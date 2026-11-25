@@ -1,0 +1,32 @@
+name: publish
+on:
+  schedule:
+    # Slots are 09:00, 13:00, 18:00 Colombo = 03:30, 07:30, 12:30 UTC.
+    # Runs every 15 min for the hour of each slot and the hour after, as a retry buffer.
+    - cron: "*/15 3,4,7,8,12,13 * * *"
+  workflow_dispatch:
+
+concurrency: publish
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publish what is due
+        run: python publisher.py run
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "scheduler"
+          git config user.email "scheduler@users.noreply.github.com"
+          git add schedule.json
+          git diff --cached --quiet || (git commit -m "update schedule state" && git pull --rebase && git push)
