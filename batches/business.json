@@ -1,0 +1,211 @@
+[
+  {
+    "posts": [
+      "Reorder when stock hits a number, not when the shelf looks empty. By then you are already a week late.\nThe 5 rules for a reorder point:\n\n1. Write one number per item",
+      "Next to each item in your stock sheet add a column called Reorder At. A fast seller might be 20, a slow one 3. When the count drops to that number, you order. No debate, no guessing.",
+      "2. Base it on delivery time\n\nCount the days your supplier really takes to deliver. Multiply by units sold per day, then add a few spare units. Example: 5 days of delivery at 4 sold per day is 20, plus 5 spare makes 25.",
+      "3. Count on a fixed day\n\nPick one slot, say Monday 9am, and count every item with a pen in hand. Counting only when you feel like it lets the sheet drift away from the shelf within a month.",
+      "4. Make low stock turn red\n\nAdd one conditional format on the stock column: red when Stock is at or below Reorder At. You scan the sheet in 10 seconds instead of reading every row.",
+      "5. Re-check the numbers every 3 months\n\nSales change with seasons. Every quarter, raise the number for items that hit zero and lower it for items that sat untouched."
+    ],
+    "cta": "Finding out you're out of stock only when a customer asks? The Complete Excel ERP Business System is a 14-sheet all-in-one Excel workbook for small business, no macros, so your records live in one file instead of your head.\n\nhttps://aashik22.gumroad.com/l/smallbusinessexcelerp"
+  },
+  {
+    "posts": [
+      "you made 40 sales today and still can't say which day was your best. that's what a sales log fixes. 6 columns max:\n\n1. Date",
+      "One row per sale, or one row per day if you sell too much to log each one. Use one date format forever, like 2026-11-25, so sorting never breaks. A date typed as text is the first thing that ruins a sheet.",
+      "2. Item and quantity\n\nWrite the item exactly as it appears in your stock sheet. Same spelling, same size label. \"Blue shirt M\" and \"shirt blue medium\" count as two products when you add them up.",
+      "3. Price and discount\n\nKeep selling price and discount in separate columns. If you only record the final amount, you can never tell if a slow week was low demand or too many discounts.",
+      "4. Payment method\n\nCash, card, transfer, credit. Pick four options and use only those. At close, the cash total should match the drawer, and any gap shows up the same day.",
+      "5. Who sold it\n\nAdd staff initials or the channel: shop, WhatsApp, online. After a month a simple filter shows where your sales really come from."
+    ],
+    "cta": "Selling every day but never sure which item or day pays the bills? The Complete Excel ERP Business System gives small businesses a 14-sheet all-in-one workbook, no macros, to keep sales and records together.\n\nhttps://aashik22.gumroad.com/l/smallbusinessexcelerp"
+  },
+  {
+    "posts": [
+      "WHAT NOBODY TELLS YOU ABOUT SUPPLIERS: THE PHONE NUMBER IS THE LEAST USEFUL THING TO SAVE. 5 FIELDS TO RECORD FOR EACH ONE:\n\n1. Real lead time",
+      "Record the days from order to delivery from your last 3 orders, not their promise. If they say 3 days and you waited 6, write 6. Your reorder plan runs on this number.",
+      "2. Minimum order\n\nWrite the smallest order they accept, in units or amount. It stops you ordering 8 of something with a minimum of 12 and then waiting on a callback.",
+      "3. Price history\n\nAdd a row each time the price changes, with the date. When a supplier says prices went up slightly, you can see exactly how much since March.",
+      "4. Payment terms\n\nNote whether it's cash on delivery, 7 days or 30 days, plus the due date of every open order. Late payment to a supplier is usually a records problem.",
+      "5. A backup supplier\n\nFor your top 5 items, write a second source next to the first. You won't need it until the day you do, and that day you won't have time to search."
+    ],
+    "cta": "Supplier details scattered across chats, notebooks and memory? The Complete Excel ERP Business System is a 14-sheet all-in-one Excel workbook for small business, no macros, built to keep your business records in one place.\n\nhttps://aashik22.gumroad.com/l/smallbusinessexcelerp"
+  },
+  {
+    "posts": [
+      "the most common leave dispute isn't about leave. it's about the starting balance. how to track staff leave so it never gets argued:\n\n1. Write the opening balance",
+      "At the start of the year, or on the hire date, record each person's entitlement in days and let them see it. Anything agreed out loud goes in the sheet that day, with the date.",
+      "2. One row per leave taken\n\nColumns: name, type, start date, end date, days counted. Never overwrite the balance, only add rows. The balance is then a sum, so any error can be traced.",
+      "3. Decide what counts as a day\n\nHalf days count 0.5. Decide before the first dispute whether weekends or holidays inside a leave period count. Write the rule on the first sheet.",
+      "4. Label every leave type\n\nAnnual, sick, unpaid, other. Each gets its own label. A sick day deducted from annual balance by mistake is a classic error, and a type column catches it.",
+      "5. Send balances on the 1st\n\nOn the first of each month, send every person their remaining days. Two minutes of copying numbers saves an argument in December."
+    ],
+    "cta": "Leave balances turning into an argument every December? The Monthly Attendance Tracker is a smart Excel attendance management template that keeps attendance and leave in one clean sheet.\n\nhttps://aashik22.gumroad.com/l/monthly-employee-attendance-tracker"
+  },
+  {
+    "posts": [
+      "How to handle late arrivals without a fight every week:\n\n1. Define late in minutes",
+      "\"Late\" must be a number. Example: after 9:10 is late, 9:00 to 9:10 is the grace window. Say it once, in writing, so nobody has to guess.",
+      "2. Record the actual time in\n\nWrite the real clock-in time, not just a tick. A tick says present. A time shows that someone is 12 minutes late every Tuesday.",
+      "3. Log it the same day\n\nRecord arrivals before you leave that evening. Entries made on Friday for Monday are guesses, and your staff know it.",
+      "4. Count per month, not per day\n\nOne late arrival means nothing. Set a number, like 3 lates in a month triggers a short chat. The rule targets a pattern, so it feels fair.",
+      "5. Talk with the sheet open\n\nShow the dates and times. A chat with facts takes 3 minutes. One that starts with \"you're always late\" takes an hour and goes nowhere."
+    ],
+    "cta": "Arguing about who was late and on which day? The Monthly Attendance Tracker is a smart Excel attendance management template, so every arrival is on record instead of in someone's memory.\n\nhttps://aashik22.gumroad.com/l/monthly-employee-attendance-tracker"
+  },
+  {
+    "posts": [
+      "THE MONTH-END ATTENDANCE CHECKLIST THAT STOPS LAST MINUTE PAYROLL FIXES. 5 CHECKS BEFORE ANYONE GETS PAID:\n\n1. Fill every blank cell",
+      "Each working day for each person needs a code: present, absent, leave, holiday, off. A blank is not a zero, it's a missing fact. Filter for blanks and chase those first.",
+      "2. Match leave to approved requests\n\nCompare leave days in the sheet with the requests you approved. Leave without a request, or a request without leave, gets sorted with that person this week.",
+      "3. Total the codes\n\nCount present, absent, leave and late for each person. The totals must add up to the days in the month. If they don't, a row is missing.",
+      "4. Check every overtime line\n\nEach overtime entry needs a date, hours and the name of who approved it. No approver means it waits. This is where payroll disputes begin.",
+      "5. Lock a copy\n\nSave the month as its own file, named 2026-11 Attendance FINAL, and stop editing it. Corrections go into next month's sheet with a note."
+    ],
+    "cta": "Month-end attendance still chased cell by cell? The Monthly Attendance Tracker is a smart Excel attendance management template made to keep the whole month in one tidy file.\n\nhttps://aashik22.gumroad.com/l/monthly-employee-attendance-tracker"
+  },
+  {
+    "posts": [
+      "shift swaps are fine. unlogged shift swaps are what cost you money. 5 rules for swaps and overtime records:\n\n1. A swap needs a written line",
+      "Two names, two dates, and who approved it. A message in the group chat doesn't count until someone copies it into the sheet that day.",
+      "2. Approve before, not after\n\nOne named person approves a swap or overtime before it happens. Approval after the fact turns into \"I thought it was fine\" within a week.",
+      "3. Log overtime in hours\n\nStart time, end time, total in quarter hours. \"Stayed a bit late\" can't be paid or refused. 17:00 to 18:45 is 1.75 hours.",
+      "4. Keep a rolling total\n\nAdd a column with overtime hours so far this month per person. If someone hits 18 hours by week 3, you can rebalance shifts before month end.",
+      "5. One owner of the sheet\n\nOnly one person edits the attendance record. Everyone else sends requests. Five people editing means five versions of the truth."
+    ],
+    "cta": "Shift swaps and overtime living in group chats? The Monthly Attendance Tracker is a smart Excel attendance management template that gives all of it one place to be recorded.\n\nhttps://aashik22.gumroad.com/l/monthly-employee-attendance-tracker"
+  },
+  {
+    "posts": [
+      "5 shop closing checks that sound too obvious to write down (that's why they get forgotten):\n\n1. Cash counted and written",
+      "Count the drawer, write the number, add your initials. If the opening float is 100 and the close is 460, the sheet shows 360 in takings with no argument.",
+      "2. Equipment by name\n\nList the real items: freezer door, AC, kettle, display lights. Walk the same route in the same order every night.",
+      "3. Doors and windows one by one\n\nBack door, side window, storage room. Give each its own line, because a single \"lock up\" line gets ticked without looking.",
+      "4. Tomorrow's first task left visible\n\nWrite one line on a whiteboard or sticky note: \"Open 9:00, delivery due, count shelf 3.\" The opener can start without calling you.",
+      "5. Initials and time next to each tick\n\nA plain tick can be faked in a second. Initials plus time takes the same effort and shows who did what."
+    ],
+    "cta": "what's the one thing that goes wrong almost every time you close up? drop it below and see how many others have the same one."
+  },
+  {
+    "posts": [
+      "YOU'VE EXPLAINED THE SAME TASK 3 TIMES THIS MONTH AND IT'S STILL NOT WRITTEN DOWN. WRITE IT ONCE: A 15 MINUTE SOP IN 5 STEPS:\n\n1. Name it by the outcome",
+      "Title the page \"Process a customer return\" or \"Close the till\", not \"Procedures\". Anyone scanning a folder should know in 2 seconds what it's for.",
+      "2. Do the task and write as you go\n\nRun the task once with a notebook, writing each action in order. Memory skips steps, doing it exposes them. Aim for 5 to 10 steps, each starting with a verb.",
+      "3. Add the numbers\n\nWhere there's a limit, write it. \"Refund up to 50 without asking, above that call me.\" Judgement calls become rules a new hire can follow.",
+      "4. Have someone else follow it\n\nHand it to a person who has never done the task. Wherever they hesitate or ask a question, add a line. That's the hole in your SOP.",
+      "5. Put it where it's used\n\nPrint it next to the till, or save it in a shared folder with a clear name. Put a \"last checked\" date at the top and review it in 6 months."
+    ],
+    "cta": "finish this sentence: \"I always have to explain how to ___\". one task per reply, I'm curious how many people say the same one."
+  },
+  {
+    "posts": [
+      "The 20 minute weekly review that shows you what to fix next week:\n\n1. Same slot every week",
+      "Pick Friday 4pm or Sunday evening and block 20 minutes. Make it a repeating calendar event. A review that depends on mood happens twice and then stops.",
+      "2. Check 3 numbers\n\nOrders or sales received, hours worked, tasks finished. Write them as one new row in a sheet each week. After 8 weeks you see a trend instead of a feeling.",
+      "3. Ask 2 questions\n\nWhat took longer than planned? What did I do twice that could become a template? One line for each answer, nothing more.",
+      "4. Pick 3 priorities for next week\n\nThree, not ten. Write them as actions with a day: \"Call supplier Tue\", not \"supplier stuff\". Whatever doesn't fit goes on a parking list.",
+      "5. Clear the small stuff\n\nUse the last 5 minutes on anything under 2 minutes: reply, file, pay, delete. Start Monday with a clean desk."
+    ],
+    "cta": "be honest: what day and time does your weekly review happen, or does it not happen at all? reply with the day."
+  },
+  {
+    "posts": [
+      "you're not undisciplined. you've just got 12 habits on a tracker built for 3. how to make one that survives a bad week:\n\n1. Start with 3 habits",
+      "Three rows, not twelve. Pick ones under 10 minutes: water at breakfast, a 10 minute walk, pack tomorrow's bag.",
+      "2. Define done in one line\n\n\"Walk\" is vague. \"Walk 10 minutes before 7pm\" is a yes or no. If you can argue with yourself about whether you did it, rewrite it.",
+      "3. Add a minimum version\n\nWrite a tiny fallback for bad days: 2 minute walk, 1 glass, 1 minute tidy. The minimum keeps the chain alive, and the chain matters more than the size.",
+      "4. Never miss twice\n\nOne missed day is data. Two in a row starts a new pattern. Mark the miss with an X and do the minimum next day, with no catching up.",
+      "5. Review on Sunday\n\nCount ticks per habit. Under 4 out of 7 means the habit is too big or at the wrong time, so shrink it or move it. Add nothing new until the current ones hit 5 of 7."
+    ],
+    "cta": "which habit do you keep dropping? name it below and the time of day you keep trying to do it."
+  },
+  {
+    "posts": [
+      "The best file name starts with the date, not the content. 5 file naming rules:\n\n1. Year first",
+      "Start with 2026-11-25, not 25-11-2026. Year, month, day sorts in true order by itself, so the newest file is always at one end of the list.",
+      "2. Then who and what\n\nNext comes the client or project, then the document type: 2026-11-25 Acme Quote. A stranger should understand it without opening it.",
+      "3. Pick one separator\n\nIf files get uploaded or shared by link, spaces can turn into %20. Choose hyphens or underscores and stick to one.",
+      "4. Version with v01, v02\n\nUse two digits so v10 sorts after v09. Never write final. When it's approved, add APPROVED at the end and stop numbering.",
+      "5. Ban the vague words\n\nNo \"new\", \"latest\", \"misc\", \"stuff\", \"scan001\". Rename scans the minute they arrive: it takes 10 seconds now and 10 minutes in a year."
+    ],
+    "cta": "what's the worst file name sitting on your computer right now? post it below, no judgement."
+  },
+  {
+    "posts": [
+      "A FOLDER SYSTEM WITH 40 TOP LEVEL FOLDERS IS JUST A MESS WITH LABELS. USE 5 AND STOP THERE:\n\n1. 01 Active",
+      "Everything you're working on this month lives here. Number the folder so it sorts first. When a project ends it leaves, so this folder never fills up.",
+      "2. 02 Admin\n\nContracts, ID scans, insurance, licences, receipts, in subfolders by year. This is where you look when someone asks for a document and you have 10 minutes.",
+      "3. 03 Reference\n\nThings you read but don't change: guides, price lists, templates, manuals. If you only open a file and never edit it, it goes here.",
+      "4. 04 Archive\n\nFinished work moves here inside a folder named by year. Don't delete and don't reorganise. Moving takes 5 seconds, sorting takes forever.",
+      "5. 05 Inbox\n\nEvery download, scan and photo lands here first. Empty it once a week by moving or deleting each file. Nothing stays longer than 7 days."
+    ],
+    "cta": "how many loose files are on your desktop right now? number only."
+  },
+  {
+    "posts": [
+      "you pack the same 12 things every trip and still forget your charger. write the packing list once and reuse it forever:\n\n1. Build the master list on return",
+      "While you unpack from your last trip, write down every item you took. 10 minutes now saves 30 minutes before every future trip.",
+      "2. Group by place, not by item\n\nHeadings: bag, bathroom, electronics, documents, clothes. You pack one group at a time, so nothing falls between categories.",
+      "3. Put documents on their own line\n\nPassport or ID, tickets, booking numbers, some cash, a card, insurance details. Check this line last, standing at the door.",
+      "4. Add trip tags\n\nTag items: beach, cold, work, kids. A 3 day work trip and a week away use the same list with different tags switched on.",
+      "5. Update after every trip\n\nWhen you get home, add what you forgot and strike what you never used. After 3 trips the list is close to perfect."
+    ],
+    "cta": "what do you forget on every single trip? one word reply."
+  },
+  {
+    "posts": [
+      "How to move house without losing a single box:\n\n1. Number every box",
+      "Write a number on the top and on two sides, not just a room name. Keep one sheet: box number, room, what's inside. You can find the kettle by looking it up.",
+      "2. Start 4 weeks out\n\nWeek 4: declutter and sell or give away. Week 3: collect boxes. Week 2: pack rooms you rarely use. Week 1: pack daily things. Last day: essentials only.",
+      "3. Pack an essentials box\n\nOne bag for the first night: chargers, toiletries, a change of clothes, kettle, cups, bin bags, a screwdriver, toilet paper. Carry it yourself, never load it onto the truck.",
+      "4. Keep one address-change list\n\nWrite every place that needs the new address: bank, work, phone, delivery apps, insurance, doctor. Tick each one off in the week you move.",
+      "5. Photograph meters and rooms\n\nTake dated photos of electricity, gas and water meters on both ends, plus each room at handover. It takes 3 minutes and gives you proof if anything is questioned."
+    ],
+    "cta": "moved recently? tell me the first thing you couldn't find afterwards."
+  },
+  {
+    "posts": [
+      "WHAT NOBODY TELLS YOU ABOUT WARRANTIES: YOU NEED THE RECEIPT AND THE DATE, NOT THE BOX. A HOME ADMIN SYSTEM IN 5 STEPS:\n\n1. Photograph the receipt on purchase day",
+      "Do it before you leave the shop, because thermal receipts fade in months. Save it as 2026-11-25 Washing Machine Receipt in a Home folder.",
+      "2. Write the warranty end date\n\nAdd a row in a sheet: product, shop, price, purchase date, warranty end. Read the end date from the paperwork instead of assuming.",
+      "3. Save the manual as a PDF\n\nSearch the model number plus \"manual PDF\" and save it in the same folder. Then recycle the 80 page paper booklet.",
+      "4. Note the model and serial number\n\nWrite both in the sheet. Support will ask for them on every call, and the sticker is always on the back where you can't reach.",
+      "5. Set a reminder 1 month before expiry\n\nPut it in your calendar. If something is faulty, you can claim or repair it while cover still exists."
+    ],
+    "cta": "which appliance died right after its warranty ended? brand and how long it lasted, go."
+  },
+  {
+    "posts": [
+      "The best monthly plan has fewer than 10 lines on it. One page, 5 sections:\n\n1. Fixed dates box",
+      "Write only things that cannot move: appointments, deadlines, payments, trips. Enter them first so everything else gets planned around them.",
+      "2. Three goals with an end point\n\nThree lines you can count: \"Send 10 quotes\", \"Finish the storeroom shelves\", \"Walk 12 times\". If you can't count it, rewrite it.",
+      "3. Four weekly blocks\n\nOne box per week, each with a single big task. Put the heaviest task in the week with the fewest fixed dates.",
+      "4. A waiting-on list\n\nWrite what you're waiting for from other people, with the date you asked. Check it every Friday and nudge anything older than 5 days.",
+      "5. A parking lot\n\nOne corner for ideas that appear mid-month. They don't get done this month. Read the list at the next planning session and pick one."
+    ],
+    "cta": "fill in the blank: \"this month my one non-negotiable is ___\". reply with yours."
+  },
+  {
+    "posts": [
+      "you know your best seller, your slowest payer and your next delivery date. it's all in your head, and so is the risk. 5 things to move onto a sheet:\n\n1. Who owes you",
+      "Customer, amount, date billed, date promised. Check the list every Monday and message anything past due that day. \"I'll remember\" works until 8 customers owe you at once.",
+      "2. Prices you agreed\n\nWrite what you quoted each regular customer. Otherwise you quote 100 on Monday and 90 on Thursday, and they remember.",
+      "3. What you owe\n\nSupplier, amount, due date. Seeing the due dates side by side tells you what to pay first.",
+      "4. Expected delivery dates\n\nNote ordered date and expected date for every open order. A late delivery is spotted on day 1, not when you run out.",
+      "5. Where things are\n\nSpare keys, invoice book, cash box, supplier contacts. If you're ill tomorrow, someone else can read the sheet and carry on."
+    ],
+    "cta": "Everything about your business living in one person's head? The Complete Excel ERP Business System is a 14-sheet all-in-one Excel workbook for small business, no macros, to get it out of your head and into one file.\n\nhttps://aashik22.gumroad.com/l/smallbusinessexcelerp"
+  },
+  {
+    "posts": [
+      "5 things that sound lazy but make your week easier:\n\n1. Eat the same breakfast and lunch on weekdays",
+      "That's 10 decisions gone before 9am. Shop for those two meals once and your mornings run without thinking.",
+      "2. Stop mid task on purpose\n\nBefore you finish for the day, write the exact next step on the page: \"Call Sam about quote, number in sheet.\" Tomorrow you start in 30 seconds instead of 20 minutes.",
+      "3. Batch errands into one trip\n\nKeep a phone note called Errands. Go once a week, in an order that follows one route. Four small trips become one.",
+      "4. Save replies you send twice\n\nThe third time you type something, it becomes a saved reply: directions, prices, opening hours, thank you messages. Paste, adjust, send.",
+      "5. Book a Loose Ends hour\n\nPut 1 hour on Friday with that name. Small jobs wait there all week: calls, forms, returns, filing. Nothing else gets to steal that slot."
+    ],
+    "cta": "what's the laziest-looking thing you do that actually saves you time? tell me below."
+  }
+]

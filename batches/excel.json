@@ -1,0 +1,211 @@
+[
+  {
+    "posts": [
+      "VLOOKUP is not the default anymore. XLOOKUP fixes its 4 worst habits:\n\n1. Syntax you can actually read",
+      "=XLOOKUP(what to find, where to look, what to return). Example: =XLOOKUP(A2,Products[ID],Products[Price]). Three boxes, no column numbers to count.",
+      "2. It looks left\n\nVLOOKUP can only return columns to the right of the lookup column. XLOOKUP has a separate return range, so it can pull from any column in any direction.",
+      "3. Exact match is the default\n\nVLOOKUP needs FALSE at the end or it quietly guesses and returns wrong prices. XLOOKUP is exact unless you ask otherwise.",
+      "4. Built in not found message\n\nThe 4th argument replaces IFERROR: =XLOOKUP(A2,B:B,C:C,\"Missing\"). No wrapping, no nesting.",
+      "5. Inserting a column won't break it\n\nVLOOKUP's column number 3 turns into the wrong column when someone inserts one. XLOOKUP points at the column itself, so it moves with it. Needs Excel 2021 or Microsoft 365."
+    ],
+    "cta": "Still unsure which lookup to use?\n\nThe Excel & Data Analyst Survival Sheet is free: a 9 page cheat sheet with the formulas, SQL and a learning roadmap in one place.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+  },
+  {
+    "posts": [
+      "i watched someone click 40 times for something 3 keys do. 5 shortcuts that fix that:\n\n1. Ctrl + Arrow",
+      "Jumps to the last filled cell in that direction. Add Shift (Ctrl+Shift+Down) and it selects everything to the end of the data. On a 50,000 row sheet this replaces a full minute of scrolling.",
+      "2. Ctrl + ; and Ctrl + Shift + ;\n\nCtrl+; types today's date as a fixed value. Ctrl+Shift+; types the current time. Neither changes tomorrow, unlike =TODAY().",
+      "3. F4\n\nInside a formula, F4 cycles A1, $A$1, A$1, $A1 so you lock the right part. Outside a formula, F4 repeats your last action, like a fill colour or inserting a row.",
+      "4. Ctrl + Shift + L\n\nTurns filters on or off for the header row. Select any cell in your data first. Use Alt+Down Arrow to open the filter dropdown without the mouse.",
+      "5. Alt + =\n\nTypes an AutoSum for the column or row next to your cell. Press Enter to accept. Faster than typing =SUM( and dragging a range."
+    ],
+    "cta": "Googling the same shortcut every week?\n\nI put the ones I actually use into the Excel & Data Analyst Survival Sheet, a free 9 page cheat sheet with formulas, SQL and a roadmap. Print it, stick it next to your screen.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+  },
+  {
+    "posts": [
+      "How to clean a messy export in 5 steps without writing a macro:\n\n1. Kill the extra spaces",
+      "=TRIM(A2) removes leading, trailing and double spaces. Hidden spaces are the reason two identical looking names fail a lookup.",
+      "2. Strip the invisible characters\n\n=CLEAN(A2) removes line breaks and other non printing characters. Web exports also hide a non breaking space: =SUBSTITUTE(A2,CHAR(160),\" \"). Combine them: =TRIM(CLEAN(A2)).",
+      "3. Fix the case\n\n=PROPER(A2) for names, =UPPER(A2) for codes, =LOWER(A2) for emails. Then copy the results and Paste Special > Values over the originals.",
+      "4. Split what's glued together\n\nSelect the column, Data > Text to Columns > Delimited. Pick comma, space or dash and Excel splits \"Khan, Ali\" into two columns.",
+      "5. Remove duplicates last, on a copy\n\nData > Remove Duplicates. Tick only the columns that define a duplicate, like Invoice No, not every column. Do it after cleaning, or \"Ali \" and \"Ali\" both survive."
+    ],
+    "cta": "Every export is a mess and you fix it by hand again?\n\nThe Excel & Data Analyst Survival Sheet is free: 9 pages of formulas, SQL and a roadmap, including the cleaning formulas you'll reuse every week.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+  },
+  {
+    "posts": [
+      "the Ctrl+T rule that stops your formulas breaking when data grows:\n\n1. Turn the range into a Table",
+      "Click any cell in your data, press Ctrl+T, tick \"My table has headers\". You get filters, banded rows and a structure Excel understands.",
+      "2. Formulas grow with it\n\n=SUM(Sales[Amount]) includes new rows automatically. Compare that with =SUM(B2:B500), which silently misses row 501.",
+      "3. Give it a real name\n\nTable Design tab, Table Name box on the left. Call it Sales or Orders. Formulas then read =SUMIFS(Sales[Amount],Sales[Region],\"North\") instead of cell addresses.",
+      "4. One formula fills the whole column\n\nType a formula in the first empty column of a table and it fills every row, including future ones. Edit one cell and the whole column follows.",
+      "5. Pivots and charts follow too\n\nBuild a pivot or chart from a Table and new rows are included after Refresh. Add click filters with Table Design > Insert Slicer."
+    ],
+    "cta": "what's the one thing in your spreadsheet that breaks every time you add new rows? drop it below"
+  },
+  {
+    "posts": [
+      "DATA VALIDATION IS THE MOST BORING BUTTON IN EXCEL. IT ALSO STOPS MOST TYPOS BEFORE THEY START:\n\n1. Make the dropdown",
+      "Select the cells, then Data > Data Validation > Allow: List. For a short list, type the options in Source separated by commas: Paid,Unpaid,Overdue.",
+      "2. Point it at a real list\n\nFor longer lists, put the options in a column and select it as the Source. Use a Table column and the dropdown grows when you add an option.",
+      "3. Build a dependent dropdown\n\nName each city list after its country (Edit in Name Box). Second dropdown Source: =INDIRECT(A2). Names can't contain spaces, so use Saudi_Arabia.",
+      "4. Know what it does not stop\n\nTyping a wrong value gets blocked, but pasting over a cell skips validation. Check with Data > Data Validation > Circle Invalid Data.",
+      "5. Add a hint\n\nInput Message tab shows a small note when the cell is selected, like \"Pick a status\". Put it on the cells people always get wrong."
+    ],
+    "cta": "what's the one column in your sheet where people type 5 different spellings of the same thing? drop it below"
+  },
+  {
+    "posts": [
+      "you colour cells by hand every Monday. 5 conditional formatting rules that do it for you:\n\n1. Highlight duplicates",
+      "Select the column, Home > Conditional Formatting > Highlight Cells Rules > Duplicate Values. Repeated invoice numbers light up instantly.",
+      "2. Flag overdue items\n\nNew Rule > Use a formula: =AND($D2<TODAY(),$E2<>\"Paid\"). Red when the due date has passed and the status isn't Paid.",
+      "3. Colour the whole row\n\nSelect A2:F500 and use a formula like =$E2=\"Paid\". The dollar sign locks the column, so the row follows the status in column E.",
+      "4. Data bars\n\nHome > Conditional Formatting > Data Bars. A bar appears inside each cell sized by value. A quick chart with no chart.",
+      "5. Clean up the stacked rules\n\nConditional Formatting > Manage Rules > Show rules for: This Worksheet. Copy and paste creates hundreds of duplicate rules that slow the file. Delete the extras."
+    ],
+    "cta": "which rule would save you the most time right now: duplicates, overdue dates or whole row colour? reply with one"
+  },
+  {
+    "posts": [
+      "What nobody tells you about pivot tables:\n\n1. They break on messy data",
+      "You need one header row, no blank rows or columns, no merged cells. Most \"my pivot is broken\" problems are one empty header cell.",
+      "2. Four boxes run everything\n\nFilters, Columns, Rows, Values. Drag Region to Rows and Sales to Values and you have totals per region in 10 seconds. Click inside the data, then Insert > PivotTable.",
+      "3. Sum or Count matters\n\nIf Sales shows Count instead of Sum, there's a blank or a text value in that column. Right-click a value > Summarize Values By > Sum, then fix the source.",
+      "4. Dates group themselves\n\nRight-click a date in Rows > Group > Months and Years. Daily transactions become monthly totals with two clicks.",
+      "5. It does not refresh itself\n\nRight-click > Refresh, or Alt+F5. If you add rows outside the old range, nothing shows up. Use a Table (Ctrl+T) as the source so it grows."
+    ],
+    "cta": "Pivot tables confusing every time?\n\nThe Excel & Data Analyst Survival Sheet is a free 9 page cheat sheet: formulas, SQL and a learning roadmap that tells you what to learn before pivots.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+  },
+  {
+    "posts": [
+      "your Excel dashboard doesn't need 12 charts. it needs 4 numbers and 1 chart:\n\n1. Pick 4 Monday questions",
+      "What would you ask first thing on Monday? Sales this month, vs last month, biggest customer, unpaid total. Each answer becomes one big number.",
+      "2. Calculate away from the dashboard\n\nThree sheets: Data, Calc, Dashboard. The dashboard only holds links like =Calc!B2 and a chart. Nothing to break by accident.",
+      "3. One chart that matches the question\n\nLine chart for change over time, bar chart for comparing categories. Select the data, Insert > Recommended Charts, then delete the gridlines.",
+      "4. Add slicers\n\nClick a Table or pivot, Insert > Slicer, pick Month and Region. For several pivots at once, right-click the slicer > Report Connections.",
+      "5. Hide the mess, lock the layout\n\nView > untick Gridlines and Headings. Review > Protect Sheet so nobody drags a chart by mistake. Set a print area under Page Layout."
+    ],
+    "cta": "what's the one number you check in your spreadsheet every single day? drop it below"
+  },
+  {
+    "posts": [
+      "you're not bad at Excel. you've just never been told what these 5 errors mean:\n\n1. #N/A",
+      "The lookup found nothing. Check for trailing spaces and for numbers stored as text. Wrap it only after fixing the cause: =IFNA(XLOOKUP(...),\"Not found\").",
+      "2. #REF!\n\nA cell the formula pointed at was deleted. Press Ctrl+Z straight away. Otherwise click into the formula and rebuild the broken part.",
+      "3. #VALUE!\n\nYou did maths on text, like \"12 kg\"+5. Test with =ISNUMBER(A2). Fix by removing the unit with SUBSTITUTE or converting with VALUE.",
+      "4. #DIV/0!\n\nDividing by zero or an empty cell. =IF(B2=0,\"\",A2/B2) shows a blank. IFERROR hides every error type, including real mistakes.",
+      "5. #####\n\nNot an error. The column is too narrow, or a date is negative. Double-click the right edge of the column header to autofit."
+    ],
+    "cta": "Tired of decoding red error codes?\n\nThe Excel & Data Analyst Survival Sheet is free: 9 pages of formulas, SQL and a roadmap, so you know which formula to reach for before it errors.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+  },
+  {
+    "posts": [
+      "Your SUM says 0 and the numbers are right there. Here's the 10 second reason:\n\n1. They're text, not numbers",
+      "A small green triangle in the cell corner means a number stored as text. Select the cells, click the yellow warning icon, choose Convert to Number.",
+      "2. Check the alignment\n\nReal numbers sit on the right of a cell. Text sits on the left. If your column is left aligned, it's probably text.",
+      "3. Multiply by 1 in bulk\n\nType 1 in a blank cell and copy it. Select the bad cells, Paste Special > Multiply. Hundreds convert at once.",
+      "4. Count the difference\n\n=COUNT(A:A) counts real numbers. =COUNTA(A:A) counts everything filled. If they don't match, the gap is text.",
+      "5. Stop it at import\n\nUse Data > From Text/CSV and set the column type to Decimal Number before loading. Web data often hides a non breaking space, so clean with =VALUE(SUBSTITUTE(A2,CHAR(160),\"\"))."
+    ],
+    "cta": "does your SUM ever lie to you? tell me the weirdest reason you found"
+  },
+  {
+    "posts": [
+      "THE 13 WEEK ORDER TO LEARN EXCEL IN, SO YOU'RE USEFUL BY WEEK 4:\n\n1. Weeks 1 to 2: the base",
+      "Tables (Ctrl+T), filters, sort, freeze panes and the 10 shortcuts you use daily. Everything else sits on top of this.",
+      "2. Weeks 3 to 4: core formulas\n\nSUM, SUMIFS, COUNTIFS, IF and XLOOKUP. Practise on your own bank statement or sales list, not fake data.",
+      "3. Weeks 5 to 6: cleaning\n\nTRIM, Text to Columns, real dates versus text dates, Remove Duplicates. Real exports are always messy.",
+      "4. Weeks 7 to 9: pivots and charts\n\nBuild one monthly report from raw data with a pivot and one chart. Refresh it next month with new data.",
+      "5. Weeks 10 to 13: Power Query and SQL\n\nPower Query for repeatable cleaning, then SQL basics: SELECT, WHERE, GROUP BY, JOIN. One small project per tool."
+    ],
+    "cta": "Don't know what to learn first?\n\nThe Excel & Data Analyst Survival Sheet is a free 9 page cheat sheet with formulas, SQL and a step by step learning roadmap.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+  },
+  {
+    "posts": [
+      "you're copying numbers out of a filter and adding them by hand. SUMIFS does it in one cell:\n\n1. Learn the order",
+      "=SUMIFS(sum_range, criteria_range1, criteria1, criteria_range2, criteria2). The range you add up comes first. It's the opposite of the older SUMIF.",
+      "2. Two conditions in one formula\n\n=SUMIFS(C:C,A:A,\"Dubai\",B:B,\"Paid\") adds column C where column A is Dubai and column B is Paid. Add more pairs as you need.",
+      "3. Date ranges\n\nWith start date in E1 and end date in E2: =SUMIFS(C:C,A:A,\">=\"&E1,A:A,\"<=\"&E2). Joining the operator and the cell with & is the whole trick.",
+      "4. Wildcards and counting\n\n\"*shirt*\" matches any text containing shirt. COUNTIFS uses the same pairs without a sum range: =COUNTIFS(B:B,\"Paid\",A:A,\"Dubai\").",
+      "5. Keep ranges the same size\n\nA:A with C:C is fine. A2:A100 with C2:C90 gives #VALUE!. Table columns like Sales[Amount] stay matched automatically."
+    ],
+    "cta": "SUMIFS and COUNTIFS in one place?\n\nThe Excel & Data Analyst Survival Sheet is free: a 9 page cheat sheet with the formulas, SQL and a roadmap. Takes one minute to grab.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+  },
+  {
+    "posts": [
+      "Remove Duplicates is the riskiest button on the Data tab:\n\n1. It destroys the original",
+      "Data > Remove Duplicates deletes rows for good once you save. Copy the sheet first (right-click tab > Move or Copy).",
+      "2. UNIQUE does it safely\n\n=UNIQUE(A2:A500) spills a clean list next to your data and leaves the source untouched. Works for multiple columns too: =UNIQUE(A2:C500). Needs Excel 2021 or 365.",
+      "3. Look before you delete\n\nNext to each row type =COUNTIF(A:A,A2). Filter for anything above 1 and check the rows are real duplicates.",
+      "4. Pick the right columns\n\nIn the Remove Duplicates box, tick only the columns that define a duplicate. Ticking Email alone keeps the first row per email and deletes the rest.",
+      "5. Spaces still fool it\n\nIt ignores upper and lower case, so \"ALI\" and \"ali\" match. But \"Ali \" with a trailing space does not. Run =TRIM() first."
+    ],
+    "cta": "have you ever deleted the wrong rows and only noticed a week later? what happened"
+  },
+  {
+    "posts": [
+      "YOUR DATES LOOK LIKE DATES BUT SORT LIKE WORDS. 5 FIXES:\n\n1. Test if it's a real date",
+      "=ISNUMBER(A2) returns TRUE for a real date. Real dates sit on the right of the cell. Text dates sit on the left.",
+      "2. Convert text dates\n\nSelect the column, Data > Text to Columns > Next > Next, set Column data format to Date, and pick DMY or MDY to match your data. Finish.",
+      "3. Tenure and age\n\n=DATEDIF(A2,TODAY(),\"Y\") gives full years. Use \"M\" for months. It works but won't autocomplete, so type it fully.",
+      "4. Deadlines\n\n=EOMONTH(A2,0) is the last day of the month. =WORKDAY(A2,10) is 10 working days later, skipping weekends. =A2+30 is a plain 30 day due date.",
+      "5. Pull out parts\n\n=TEXT(A2,\"mmm yyyy\") gives Jan 2026 for grouping. =WEEKDAY(A2,2) returns 1 for Monday through 7 for Sunday."
+    ],
+    "cta": "what's the worst date format you've ever had to fix? drop an example below"
+  },
+  {
+    "posts": [
+      "THE 5 QUERIES THAT TELL YOU EVERYTHING ABOUT A TABLE YOU'VE NEVER SEEN:\n\n1. See the shape",
+      "SELECT * FROM orders LIMIT 10; shows the columns and a few rows. In SQL Server use SELECT TOP 10 * FROM orders; instead.",
+      "2. Count the rows\n\nSELECT COUNT(*) FROM orders; gives the row count. SELECT COUNT(DISTINCT customer_id) FROM orders; gives unique customers. Like a pivot count.",
+      "3. Find the messy values\n\nSELECT status, COUNT(*) FROM orders GROUP BY status; reveals \"paid\", \"Paid\" and \"PAID\" as separate groups. Same as a pivot with Status in Rows.",
+      "4. Check the date range\n\nSELECT MIN(order_date), MAX(order_date) FROM orders; tells you if the data is this year or stops in 2023.",
+      "5. Hunt the blanks\n\nSELECT * FROM orders WHERE customer_id IS NULL; NULL isn't an empty string, and = NULL never matches anything. Always use IS NULL."
+    ],
+    "cta": "Want SQL explained in Excel terms?\n\nThe Excel & Data Analyst Survival Sheet is free: a 9 page cheat sheet with formulas, SQL and a roadmap, written for people who start in spreadsheets.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+  },
+  {
+    "posts": [
+      "A template isn't a spreadsheet you saved. It's a spreadsheet nobody can break:\n\n1. Save it as a template",
+      "File > Save As > Excel Template (.xltx). Opening it creates a fresh copy every time, so the master never gets overwritten.",
+      "2. Colour only the input cells\n\nLight yellow means type here. Everything else is a formula. People stop typing over your totals when the rule is that obvious.",
+      "3. Lock everything else\n\nSelect the yellow cells, Ctrl+1 > Protection, untick Locked. Then Review > Protect Sheet. Only the yellow cells can be edited now.",
+      "4. Clear the sample data fast\n\nPress F5 > Special > Constants > OK. It selects only typed values, not formulas. Hit Delete and the template is clean.",
+      "5. Add a first tab with 5 lines\n\nName it Read Me. What each yellow cell is, where the totals are, which Excel version it needs. Five lines, no paragraphs."
+    ],
+    "cta": "what's the one spreadsheet you rebuild from scratch every month? tell me and i'll say if it should be a template"
+  },
+  {
+    "posts": [
+      "WHAT NOBODY TELLS YOU ABOUT FLASH FILL (CTRL+E):\n\n1. It copies a pattern",
+      "Type the first result by hand next to your data, such as \"Ali\" from \"Ali Khan\". Start the second one, then press Ctrl+E. It fills the rest.",
+      "2. It does not update\n\nFlash Fill gives fixed values. Change the source name and the result stays old. If the data will change, use formulas.",
+      "3. Check the last rows\n\nIt guesses the pattern. If your list has \"Dr. Sara Noor\" in row 400, the guess may be wrong. Scroll to the bottom and test.",
+      "4. Formula versions\n\nSplitting: =TEXTSPLIT(A2,\" \") in 365. Older Excel: =LEFT(A2,FIND(\" \",A2)-1) for the first name.",
+      "5. Joining and extracting\n\n=TEXTJOIN(\", \",TRUE,A2:C2) joins with commas and skips blanks. For INV-2026-0042 use =RIGHT(A2,4) to get 0042."
+    ],
+    "cta": "which do you reach for first: Flash Fill or a formula? reply with one and why"
+  },
+  {
+    "posts": [
+      "how to read an IF formula without panic:\n\n1. It's one sentence",
+      "=IF(test, then this, otherwise that). =IF(B2>=50,\"Pass\",\"Fail\") reads as: if B2 is 50 or more, say Pass, otherwise Fail.",
+      "2. Use IFS instead of nesting\n\n=IFS(B2>=90,\"A\",B2>=75,\"B\",B2>=50,\"C\",TRUE,\"F\"). The first true condition wins, so order them from highest to lowest. TRUE at the end catches everything else.",
+      "3. Combine tests\n\n=IF(AND(B2>0,C2=\"Paid\"),\"OK\",\"Check\"). AND needs every test to be true. OR needs just one.",
+      "4. Quotes decide everything\n\nText goes in quotes: \"Paid\". Numbers and cell references don't. Writing Paid without quotes gives #NAME?.",
+      "5. Keep empty rows quiet\n\n=IF(A2=\"\",\"\",A2*1.05) shows nothing on blank rows instead of 0. Use it when you fill formulas down past your data."
+    ],
+    "cta": "what's an IF formula you wrote once and are now scared to touch? paste it below"
+  },
+  {
+    "posts": [
+      "Power Query is the Excel feature people skip because it sounds like programming. It's all clicks:\n\n1. Load the file",
+      "Data > Get Data > From Text/CSV (or From Excel Workbook). Click Transform Data instead of Load. The Power Query editor opens.",
+      "2. Every click is saved\n\nThe Applied Steps list on the right records each action. Removing a column or trimming spaces becomes a step you can reorder or delete.",
+      "3. Three transforms that matter\n\nTransform > Format > Trim. Home > Split Column by Delimiter. Select month columns > Transform > Unpivot Columns to turn wide data into rows.",
+      "4. Load it as a table\n\nHome > Close & Load. The cleaned data lands in a Table you can pivot straight away.",
+      "5. Next month, one click\n\nReplace the source file, then Data > Refresh All (Ctrl+Alt+F5). All the steps replay. From Folder can even combine 12 monthly files."
+    ],
+    "cta": "what's the one cleaning job you repeat every month that you wish was one click? drop it below"
+  }
+]

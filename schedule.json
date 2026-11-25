@@ -1,5 +1,1242 @@
 {
   "timezone_offset": "+05:30",
-  "slots": ["09:00", "13:00", "18:00"],
-  "threads": []
+  "slots": [
+    "09:00",
+    "13:00",
+    "18:00"
+  ],
+  "threads": [
+    {
+      "id": "t001",
+      "publish_at": "2026-11-26T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "your notes app is not your to-do list. your calendar is not your idea bin.\n\nsimple rule for which tool does what:\n\n1. Thinking or saving something → Notes",
+        "Ideas, drafts, meeting notes, gift ideas, anything you want to find later. Notes is a place to dump, not a place to act. If you keep tasks here they rot under 400 other notes.",
+        "2. Doing something → Reminders\n\nIf it has a due date or someone is waiting on it, it goes in Reminders with an alert. One line, one action, like Call the landlord. Anything vaguer than that belongs back in Notes.",
+        "3. Needs a time block → Calendar\n\nThe gym, the report, the hour you need to finish the thing. If it takes more than 30 minutes and you keep not starting it, give it a slot. A calendar is for time, not for wishes.",
+        "4. Numbers → a spreadsheet\n\nAnything you add, compare or track over time: money, hours, stock, bills. Numbers typed into Notes are why you never know where the month went. One simple sheet beats five scattered lists.",
+        "5. Files → one folder, dates first\n\nPDFs, receipts, screenshots, contracts. Name them like 2026-11-25 Electricity bill and they sort themselves. Most life admin problems start when a tool is used for the wrong job."
+      ],
+      "cta": "I post templates, guides and tools that make everyday life easier, every day. Follow along if you'd rather have a system than another app."
+    },
+    {
+      "id": "t002",
+      "publish_at": "2026-11-27T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "how to stay broke without trying (works every time):\n\n1. Never look at your balance",
+        "Check it only when a payment fails. Avoiding the app feels like peace but it's just delayed panic. Ten seconds on payday and once a week ruins this strategy completely.",
+        "2. Treat small purchases as free\n\nCoffee, delivery fees, one tap subscriptions. None of them hurts alone, which is exactly why they work. Add up one month of them just once and you'll have the real number.",
+        "3. Pay yourself last\n\nWait to see what's left at month end, then save that. There is never anything left. Move the money the day you get paid and spend what remains.",
+        "4. Keep every bill date in your head\n\nLate fees are the most expensive way to be forgetful. Put each due date in a sheet or a calendar alert and let the reminder do the remembering.",
+        "5. Repeat\n\nSame habits, same month, same surprise. Instead: write down every amount for 30 days in one place, split it into fixed and flexible, and cut the one line that annoys you most. That's the whole fix."
+      ],
+      "cta": "If your money vanishes every month and you can't say where, this is the fix I built: an Excel budget planner with monthly and annual tracking. Type your numbers in and see where it all went. Here it is:\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
+    },
+    {
+      "id": "t003",
+      "publish_at": "2026-11-27T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "I'm a data analyst, and I keep hearing the same complaint:\n\n\"my Excel file takes forever to open.\"\n\nIf that's you, the file is telling you something. Here's what's usually going on (and the fix):\n\n1. Formulas that point at whole columns",
+        "Formulas like A:A make Excel check a million rows. Change them to the real range, like A2:A5000, or turn the data into a table with Ctrl+T. This alone often makes a slow file feel normal again.",
+        "2. Formatting on empty rows\n\nSomeone formatted every row down to 1,048,576 and the file ballooned. Select the empty rows under your data, delete them (not just clear), save, then press Ctrl+End to see where Excel thinks your data stops.",
+        "3. Volatile functions everywhere\n\nOFFSET, INDIRECT and TODAY recalculate every time you touch anything. Swap OFFSET and INDIRECT for INDEX or a table reference where you can. Keep TODAY in one cell and point everything else at it.",
+        "4. Lookups on huge ranges\n\nVLOOKUP scanning 100,000 rows and copied down 50,000 times adds up fast. Use XLOOKUP or INDEX MATCH on exact ranges. If results won't change, paste them as values and let the formulas go.",
+        "5. Old links and pasted images\n\nScreenshots and links to files that no longer exist bloat a workbook quietly. Go to Data, then Edit Links, and break the dead ones. Remove or compress images you don't need."
+      ],
+      "cta": "I put the formulas, shortcuts, SQL basics and a learning roadmap into a free 9 page cheat sheet. Keep it next to your keyboard:\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+    },
+    {
+      "id": "t004",
+      "publish_at": "2026-11-27T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "OLD WAY VS NEW WAY OF RUNNING A SMALL BUSINESS (5 SWAPS):\n\n1. Stock in your head → stock in a sheet",
+        "You know what's on the shelf until you don't. One sheet with item, quantity in, quantity out and a reorder level tells you what to buy before a customer asks for something you don't have.",
+        "2. Sales in WhatsApp → sales in one log\n\nScrolling chats to work out last month's revenue is how money goes missing. Log date, customer, item, amount and paid or not, every day. Month end takes ten minutes instead of a weekend.",
+        "3. Notebook bills → numbered invoices\n\nHandwritten bills get lost, copied wrong or disputed. A numbered invoice with a due date and a paid status is proof for both sides, and it shows you who still owes you.",
+        "4. Guessing profit → seeing it\n\nRevenue minus costs, per month, in one cell. Most owners know what came in and not what stayed. Once you can see it you can price properly and drop what doesn't earn.",
+        "5. One giant file → connected tabs\n\nSales, stock, customers and expenses each on their own tab, feeding one summary. Change a number once and everything updates. None of it needs macros."
+      ],
+      "cta": "I built this whole system as a 14 sheet Excel workbook that runs the basics of a small business in one file, no macros. Here it is:\nhttps://aashik22.gumroad.com/l/smallbusinessexcelerp"
+    },
+    {
+      "id": "t005",
+      "publish_at": "2026-11-28T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "how to actually track staff attendance.\n\nthe wrong way: WhatsApp messages, a paper register nobody checks, memory at month end.\n\nthe right way, in 5 rules:\n\n1. One sheet, one row per person",
+        "Names down the side, days of the month across the top. Anyone can read it in five seconds and nothing hides in a chat. Keep one tab per month so old data never gets touched.",
+        "2. Fixed codes\n\nP, A, L, H and nothing else. Free text breaks totals and starts arguments about what someone meant. Use a dropdown so nobody can type the wrong thing.",
+        "3. Fill it the same day\n\nTwo minutes at the end of the shift beats rebuilding 30 days from memory. Memory based attendance is where every payroll dispute starts.",
+        "4. Let formulas count\n\nPresent days, absences and leave balance should calculate themselves. If you're adding on a calculator you'll slip in month three. Show the leave balance where the employee can see it.",
+        "5. Lock the month once it's closed\n\nProtect the tab after payroll runs. Corrections go in the next month with a note. It protects you and the employee from silent edits."
+      ],
+      "cta": "If you'd rather not build this yourself, this is the Excel attendance tracker I made, with monthly sheets and leave totals already set up. Here it is:\nhttps://aashik22.gumroad.com/l/monthly-employee-attendance-tracker"
+    },
+    {
+      "id": "t006",
+      "publish_at": "2026-11-28T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "A PATTERN I HAVE NOTICED IN PEOPLE WHO ALWAYS SEEM ORGANISED:\n\n1. They write everything down immediately",
+        "Not at the end of the day, in the moment. They trust a note more than their memory and they've stopped feeling clever about remembering things. The thought is out of their head in five seconds.",
+        "2. They have fewer systems than you\n\nOne calendar, one notes app, one list. Not four apps checked at random. The system is so boring they never have to think about it.",
+        "3. They decide once\n\nSame breakfast, same bag by the door, same day for laundry and bills. Fewer daily decisions leaves energy for the ones that matter. From outside it looks like discipline.",
+        "4. They plan tomorrow before closing the laptop\n\nThree tasks, written down, two minutes. They start the morning working instead of deciding where to start. Mornings stop being a negotiation.",
+        "5. They leave slack\n\nTheir calendar is never packed to the minute. A buffer between things is why they seem calm when something runs late. The calm is scheduled."
+      ],
+      "cta": "I post templates, guides and tools that make everyday life easier, every day. Follow along if you'd rather have a system than another app."
+    },
+    {
+      "id": "t007",
+      "publish_at": "2026-11-28T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "5 SIGNS YOUR CV IS GETTING REJECTED BEFORE A HUMAN READS IT\n\n(And the reason you'd never notice.)\n\n1. It's built in columns or text boxes",
+        "Fancy templates with two columns, icons and text boxes can scramble when software reads them, so your job history comes out in the wrong order. You'll never see it happen. Single column, standard fonts and plain headings is the safest layout.",
+        "2. Your job title doesn't match theirs\n\nThey advertise Data Analyst and your CV says Reporting Ninja. Use the title they use, if it's honest. Searches and software look for the exact words.",
+        "3. Your skills are buried on page two\n\nPut your top five near the top, where a ten second scan lands. If the top third doesn't say what you do and what you've achieved, the rest often never gets read.",
+        "4. Duties instead of results\n\nResponsible for reports tells them nothing. A line like cut weekly reporting from 6 hours to 40 minutes tells them everything. Use your own real numbers, even rough ones.",
+        "5. The file itself\n\nSend a PDF named Firstname_Lastname_CV, not Final_v7_NEW. Unless they ask for Word, keep the formatting locked. It sounds small, but it's the first thing they see."
+      ],
+      "cta": "I put a clean CV template, a writing guide and interview prep into one pack. Fill it in once and send it anywhere:\nhttps://aashik22.gumroad.com/l/cvtemplate"
+    },
+    {
+      "id": "t008",
+      "publish_at": "2026-11-29T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "if you can't send a clean invoice, you won't get paid on the big projects either.\n\n5 things to agree in writing before any work starts:\n\n1. The total price",
+        "Not a rate, the total. Hourly numbers invite arguments about hours. If the scope is fixed, quote a fixed number and write down what's included.",
+        "2. What counts as finished\n\nList the deliverables and how many rounds of changes are included. Without it, finished means whatever the client feels like today. Two rounds is a common line.",
+        "3. When you get paid\n\nA deposit before you start, the rest on delivery or by a set date. Use exact dates, never soon. Work you haven't been paid for is a loan.",
+        "4. How you get paid\n\nBank details, payment link, currency, and who covers transfer fees. If they have to ask, you've lost a day. Put it on the invoice, not in a chat.",
+        "5. What happens when it's late\n\nOne line is enough: invoices unpaid after 14 days pause new work. You'll rarely use it. It changes how people prioritise your invoice."
+      ],
+      "cta": "I made an Excel invoice generator with automated invoicing and a payment tracker in one file, so every invoice goes out clean and you can see who still owes you. Here it is:\nhttps://aashik22.gumroad.com/l/wuwycy"
+    },
+    {
+      "id": "t009",
+      "publish_at": "2026-11-29T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "if you know Excel, you already know SQL. 5 Excel moves and their SQL twin:\n\n1. Filter → WHERE",
+        "In Excel you filter a column to show only Dubai. In SQL it's WHERE city = 'Dubai'. Same idea, you just type it instead of clicking.",
+        "2. Sort → ORDER BY\n\nSort A to Z is ORDER BY name. Add DESC for biggest first. There is nothing more to it.",
+        "3. SUMIFS and pivots → GROUP BY\n\nTotal per category is SUM(amount) with GROUP BY category. A pivot table does the same job with the mouse. If you can build a pivot, you already understand GROUP BY.",
+        "4. VLOOKUP → JOIN\n\nPulling a price from another sheet by matching an ID is a JOIN on that ID. SQL does it for the whole table at once, with no formulas to copy down.",
+        "5. Remove Duplicates → DISTINCT\n\nSELECT DISTINCT city gives you each city once, without destroying your original data. Practise on a small table before you touch anything real."
+      ],
+      "cta": "My free 9 page cheat sheet has the formulas, the SQL basics and a roadmap for going from Excel user to analyst. Grab it here:\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+    },
+    {
+      "id": "t010",
+      "publish_at": "2026-11-29T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "you don't need to cancel every coffee, stop going out or live on rice.\n\nyou need to see where the money goes. 5 steps, 30 days:\n\n1. Log every amount",
+        "Date, amount, what it was. Same day, one place. Don't judge it and don't change your behaviour yet, you're collecting evidence. A month of honest data beats a year of guessing.",
+        "2. Split it into fixed and flexible\n\nRent, bills and loan payments go in one pile. Food, transport and fun go in the other. The flexible pile is where you have control, so that's the only pile you work on.",
+        "3. Find the three biggest leaks\n\nSort the flexible pile by amount. The top three lines are usually most of the problem. Ignore the small stuff until those are handled.",
+        "4. Set one cap per leak\n\nA number you can actually keep, not a fantasy. If you spend 400 on takeaway, aim for 300, not 0. Smaller cuts stick.",
+        "5. Review on the 1st\n\nTen minutes, same day every month. Did the caps hold, what moved, what's next. Doing this twelve times beats any single big resolution."
+      ],
+      "cta": "If you want all of this already built, here's my annual and monthly budget planner in Excel. You type the numbers in and it does the totals:\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
+    },
+    {
+      "id": "t011",
+      "publish_at": "2026-11-30T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "the one page life admin sheet that stops things falling through the cracks:\n\n1. Renewals and deadlines",
+        "Passport, car insurance, subscriptions, warranties, domain names. Four columns: item, date, cost, how to cancel. Set a reminder 30 days before each date. You'll stop paying for things you forgot you had.",
+        "2. Who to call\n\nLandlord, insurance, bank helpline, electrician, your doctor's clinic. Names and numbers in one place, not scattered across five chats. You only need it on a bad day, and that's the point.",
+        "3. Where things are\n\nWhere the passport, spare keys, router login and important documents live. One line each. When someone else needs to find something, they don't have to call you.",
+        "4. Accounts you have\n\nWhich services you have an account with and which email each one uses. Never write passwords in the sheet, use a password manager for those. Just know what exists.",
+        "5. A monthly check\n\nFirst Sunday, five minutes: scan the sheet, update what changed, cancel one thing you don't use. A system you review monthly stays alive. One you set up once goes stale."
+      ],
+      "cta": "I post templates, guides and tools that make everyday life easier, every day. Follow along if you'd rather have a system than another app."
+    },
+    {
+      "id": "t012",
+      "publish_at": "2026-11-30T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "STOP SAYING \"I'M A HARD WORKER\" IN INTERVIEWS.\n\nThe interviewer has heard it from every candidate this week.\n\nSwap it for one of these 5 instead:\n\n1. A specific result",
+        "Say what changed because of you. For example: I rebuilt the monthly report and it went from half a day to an hour. That beats any adjective. Pick the story before the interview and put a real number in it.",
+        "2. A problem you spotted\n\nShow you noticed something nobody asked you to fix. Say what you saw, what you did and what happened. It proves initiative better than claiming you have initiative.",
+        "3. A mistake and what you changed\n\nPick a small real one, say it plainly and finish on the fix. Interviewers trust people who can describe their own errors. Don't hide behind perfectionism as your weakness.",
+        "4. Something you learned fast\n\nA tool, a process, a new role. Say how long it took and how you did it. It answers can you pick this up without them having to ask.",
+        "5. A question about their problem\n\nAsk what the first three months should look like. It tells them you're thinking about the work, not just the job. Write two questions down before you walk in."
+      ],
+      "cta": "The CV Pack I made also has interview prep, so you walk in with stories ready instead of improvising. Here it is:\nhttps://aashik22.gumroad.com/l/cvtemplate"
+    },
+    {
+      "id": "t013",
+      "publish_at": "2026-11-30T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "you're paying for at least 3 things you forgot you signed up for. here's the 20 minute fix:\n\n1. Pull 3 months of statements",
+        "Open your bank and card statements for the last 3 months. Highlight every charge that repeats. Monthly ones are easy to spot, but yearly ones only show up if you go back 12 months, so scan the whole year once.",
+        "2. Write each one on a list\n\nName, amount, how often it bills, and the date it renews. Convert everything to a monthly number so you can compare. A 60 a year app is 5 a month.",
+        "3. Ask one question per line\n\nDid I use this in the last 30 days? If the answer is no, cancel it today. Don't tell yourself you'll start using it next month.",
+        "4. Cancel before you feel ready\n\nCancel the unused ones right now, on the same day, while the list is open. Take a screenshot of the confirmation page. Check the next statement to make sure the charge stopped.",
+        "5. Put the list somewhere you'll see it\n\nKeep it in one sheet with renewal dates and add a reminder 7 days before each yearly one. Redo the audit every 6 months, it takes 10 minutes the second time."
+      ],
+      "cta": "you know that feeling when a charge hits and you have no idea what it's for? that's the gap. the Annual & Monthly Budget Planner is an automated Excel money tracker where your subscriptions and fixed costs sit in one place, month by month.\n\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
+    },
+    {
+      "id": "t014",
+      "publish_at": "2026-12-01T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "VLOOKUP is not the default anymore. XLOOKUP fixes its 4 worst habits:\n\n1. Syntax you can actually read",
+        "=XLOOKUP(what to find, where to look, what to return). Example: =XLOOKUP(A2,Products[ID],Products[Price]). Three boxes, no column numbers to count.",
+        "2. It looks left\n\nVLOOKUP can only return columns to the right of the lookup column. XLOOKUP has a separate return range, so it can pull from any column in any direction.",
+        "3. Exact match is the default\n\nVLOOKUP needs FALSE at the end or it quietly guesses and returns wrong prices. XLOOKUP is exact unless you ask otherwise.",
+        "4. Built in not found message\n\nThe 4th argument replaces IFERROR: =XLOOKUP(A2,B:B,C:C,\"Missing\"). No wrapping, no nesting.",
+        "5. Inserting a column won't break it\n\nVLOOKUP's column number 3 turns into the wrong column when someone inserts one. XLOOKUP points at the column itself, so it moves with it. Needs Excel 2021 or Microsoft 365."
+      ],
+      "cta": "Still unsure which lookup to use?\n\nThe Excel & Data Analyst Survival Sheet is free: a 9 page cheat sheet with the formulas, SQL and a learning roadmap in one place.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+    },
+    {
+      "id": "t015",
+      "publish_at": "2026-12-01T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "The one page rule that keeps your CV from turning into a wall of text:\n\n1. Cut roles older than 10 years to one line",
+        "Old jobs get a title, company and dates, nothing else. Recruiters care about what you did recently, not a first job from long ago. If a role has nothing to do with the one you want, one line is plenty.",
+        "2. Keep 3 to 5 bullets per recent role\n\nYour newest role gets 4 or 5 bullets. The one before it gets 3. Anything older gets 1 or 2. If a bullet needs 3 lines, split it or cut it.",
+        "3. Shrink margins, not the font\n\nMargins of 1.5 to 2 cm are fine. Keep the font at 10.5 to 11 pt so it stays readable on a phone. Dropping to 8 pt to fit more text is how CVs get skipped.",
+        "4. Delete the filler lines\n\nRemove the objective paragraph, \"References available on request\" and your full street address. City and country is enough. Those lines eat space and say nothing.",
+        "5. Export to PDF and check it is exactly one page\n\nWord and Google Docs shift layouts between devices. Export to PDF and open it on your phone. Two pages is fine for a long career, but page 2 should never hold just 3 lines."
+      ],
+      "cta": "Rewriting your CV every weekend and still unsure what belongs on that one page? The CV Pack gives you a professional CV template, a writing guide and interview prep in one download, so you start from a layout that already works.\n\nhttps://aashik22.gumroad.com/l/cvtemplate"
+    },
+    {
+      "id": "t016",
+      "publish_at": "2026-12-01T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "Reorder when stock hits a number, not when the shelf looks empty. By then you are already a week late.\nThe 5 rules for a reorder point:\n\n1. Write one number per item",
+        "Next to each item in your stock sheet add a column called Reorder At. A fast seller might be 20, a slow one 3. When the count drops to that number, you order. No debate, no guessing.",
+        "2. Base it on delivery time\n\nCount the days your supplier really takes to deliver. Multiply by units sold per day, then add a few spare units. Example: 5 days of delivery at 4 sold per day is 20, plus 5 spare makes 25.",
+        "3. Count on a fixed day\n\nPick one slot, say Monday 9am, and count every item with a pen in hand. Counting only when you feel like it lets the sheet drift away from the shelf within a month.",
+        "4. Make low stock turn red\n\nAdd one conditional format on the stock column: red when Stock is at or below Reorder At. You scan the sheet in 10 seconds instead of reading every row.",
+        "5. Re-check the numbers every 3 months\n\nSales change with seasons. Every quarter, raise the number for items that hit zero and lower it for items that sat untouched."
+      ],
+      "cta": "Finding out you're out of stock only when a customer asks? The Complete Excel ERP Business System is a 14-sheet all-in-one Excel workbook for small business, no macros, so your records live in one file instead of your head.\n\nhttps://aashik22.gumroad.com/l/smallbusinessexcelerp"
+    },
+    {
+      "id": "t017",
+      "publish_at": "2026-12-02T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "The 24 hour rule that kills most impulse buys:\n\n1. Put it in a list, not the cart",
+        "Anything over a number you choose (say 30) goes on a note instead of into checkout. Write the item, price and date. Close the tab.",
+        "2. Wait a full 24 hours\n\nNot until later today. A full day. Most wants fade because they were tied to a mood, not a need.",
+        "3. Ask what it replaces\n\nIf you buy this, what are you not buying? Link the price to something real, like one week of groceries or a utility bill.",
+        "4. Check the list the next day\n\nIf you still want it, buy it without guilt. If you forgot about it, you just saved the money for free. Cross it off either way.",
+        "5. Scale the wait to the price\n\nUnder 30: 24 hours. 30 to 200: 3 days. Over 200: 7 days. Write the tiers on the note so you don't negotiate with yourself in the moment."
+      ],
+      "cta": "be honest: what's the last thing you bought at 11pm that you'd return if returning wasn't annoying? drop it below, no judgment."
+    },
+    {
+      "id": "t018",
+      "publish_at": "2026-12-02T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "i watched someone click 40 times for something 3 keys do. 5 shortcuts that fix that:\n\n1. Ctrl + Arrow",
+        "Jumps to the last filled cell in that direction. Add Shift (Ctrl+Shift+Down) and it selects everything to the end of the data. On a 50,000 row sheet this replaces a full minute of scrolling.",
+        "2. Ctrl + ; and Ctrl + Shift + ;\n\nCtrl+; types today's date as a fixed value. Ctrl+Shift+; types the current time. Neither changes tomorrow, unlike =TODAY().",
+        "3. F4\n\nInside a formula, F4 cycles A1, $A$1, A$1, $A1 so you lock the right part. Outside a formula, F4 repeats your last action, like a fill colour or inserting a row.",
+        "4. Ctrl + Shift + L\n\nTurns filters on or off for the header row. Select any cell in your data first. Use Alt+Down Arrow to open the filter dropdown without the mouse.",
+        "5. Alt + =\n\nTypes an AutoSum for the column or row next to your cell. Press Enter to accept. Faster than typing =SUM( and dragging a range."
+      ],
+      "cta": "Googling the same shortcut every week?\n\nI put the ones I actually use into the Excel & Data Analyst Survival Sheet, a free 9 page cheat sheet with formulas, SQL and a roadmap. Print it, stick it next to your screen.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+    },
+    {
+      "id": "t019",
+      "publish_at": "2026-12-02T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "you rewrote your CV 6 times and still got silence. you never changed the one thing the filter reads:\n\n1. copy the job title exactly",
+        "If the ad says \"Accounts Payable Specialist\", use that near the top, not \"Finance Wizard\". Systems and recruiters search for the title in the ad. Only do this when it honestly matches what you do.",
+        "2. Pull 8 to 10 keywords from the ad\n\nHighlight every skill, tool and noun in the job ad. Words that appear twice matter most. Make sure at least 8 of them show up in your CV.",
+        "3. Write both the full name and the short form\n\nUse \"Search Engine Optimisation (SEO)\" once, not just one version. Same for \"Customer Relationship Management (CRM)\". A search for either term then finds you.",
+        "4. Put keywords inside bullets, not only a skills list\n\nA skills list proves nothing. \"Built a weekly sales report in Excel using pivot tables\" proves the skill and carries the keyword. Keep the skills list as backup.",
+        "5. Rebuild it per application in 10 minutes\n\nKeep one master CV with everything. For each job, copy it, move the best matching bullets to the top and swap in the ad's wording where it is true. Never add a skill you do not have."
+      ],
+      "cta": "Sending CV after CV and hearing nothing back? Inside the CV Pack: a professional CV template, a writing guide that shows how to word each section, and interview prep for when the replies finally arrive.\n\nhttps://aashik22.gumroad.com/l/cvtemplate"
+    },
+    {
+      "id": "t020",
+      "publish_at": "2026-12-03T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "you made 40 sales today and still can't say which day was your best. that's what a sales log fixes. 6 columns max:\n\n1. Date",
+        "One row per sale, or one row per day if you sell too much to log each one. Use one date format forever, like 2026-11-25, so sorting never breaks. A date typed as text is the first thing that ruins a sheet.",
+        "2. Item and quantity\n\nWrite the item exactly as it appears in your stock sheet. Same spelling, same size label. \"Blue shirt M\" and \"shirt blue medium\" count as two products when you add them up.",
+        "3. Price and discount\n\nKeep selling price and discount in separate columns. If you only record the final amount, you can never tell if a slow week was low demand or too many discounts.",
+        "4. Payment method\n\nCash, card, transfer, credit. Pick four options and use only those. At close, the cash total should match the drawer, and any gap shows up the same day.",
+        "5. Who sold it\n\nAdd staff initials or the channel: shop, WhatsApp, online. After a month a simple filter shows where your sales really come from."
+      ],
+      "cta": "Selling every day but never sure which item or day pays the bills? The Complete Excel ERP Business System gives small businesses a 14-sheet all-in-one workbook, no macros, to keep sales and records together.\n\nhttps://aashik22.gumroad.com/l/smallbusinessexcelerp"
+    },
+    {
+      "id": "t021",
+      "publish_at": "2026-12-03T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "what nobody tells you about annual bills:\n\n1. They don't feel big until they land",
+        "Insurance, domain renewals, memberships and registration look small as a yearly number, then arrive together in one bad month. Add them all up once. The total is usually higher than you guessed.",
+        "2. Divide each by 12\n\nA 600 yearly bill is 50 a month. Do this for every annual cost and add the results. That total is what you need to set aside every month.",
+        "3. Use a separate pot\n\nMove that monthly total into a different account or a labelled savings pot on payday. Out of sight means it won't get spent on groceries.",
+        "4. Add a due date column\n\nNext to each bill, write the exact month it hits. Sort the list by date so you can see which one is coming first and whether the pot covers it.",
+        "5. Spend from the pot only on those bills\n\nWhen the bill arrives, pay it from the pot and the balance drops. Nothing in your normal account changes, so there's no surprise month."
+      ],
+      "cta": "annual bills only hurt because the money isn't set aside month by month. the Annual & Monthly Budget Planner is an automated Excel money tracker built to lay out your year and your month in one file, so the big bills are planned instead of ambushing you.\n\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
+    },
+    {
+      "id": "t022",
+      "publish_at": "2026-12-03T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "How to clean a messy export in 5 steps without writing a macro:\n\n1. Kill the extra spaces",
+        "=TRIM(A2) removes leading, trailing and double spaces. Hidden spaces are the reason two identical looking names fail a lookup.",
+        "2. Strip the invisible characters\n\n=CLEAN(A2) removes line breaks and other non printing characters. Web exports also hide a non breaking space: =SUBSTITUTE(A2,CHAR(160),\" \"). Combine them: =TRIM(CLEAN(A2)).",
+        "3. Fix the case\n\n=PROPER(A2) for names, =UPPER(A2) for codes, =LOWER(A2) for emails. Then copy the results and Paste Special > Values over the originals.",
+        "4. Split what's glued together\n\nSelect the column, Data > Text to Columns > Delimited. Pick comma, space or dash and Excel splits \"Khan, Ali\" into two columns.",
+        "5. Remove duplicates last, on a copy\n\nData > Remove Duplicates. Tick only the columns that define a duplicate, like Invoice No, not every column. Do it after cleaning, or \"Ali \" and \"Ali\" both survive."
+      ],
+      "cta": "Every export is a mess and you fix it by hand again?\n\nThe Excel & Data Analyst Survival Sheet is free: 9 pages of formulas, SQL and a roadmap, including the cleaning formulas you'll reuse every week.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+    },
+    {
+      "id": "t023",
+      "publish_at": "2026-12-04T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "How to follow up after an interview without sounding desperate:\n\n1. Send it within 24 hours",
+        "Send the thank-you email the same evening or the next morning. After 48 hours it reads as an afterthought. Keep it under 120 words.",
+        "2. Use the interviewer's own words\n\nMention one specific thing they said, like \"you mentioned the team is moving to a new reporting system\". It proves you listened. Generic thanks looks like a template.",
+        "3. Add one line of value\n\nConnect yourself to their problem in one sentence: \"I have built that kind of report before and can share an example.\" Offer it. Do not attach 6 files nobody asked for.",
+        "4. Ask the timeline once\n\nBefore you leave, ask \"When should I expect to hear back?\". Your follow-up then has a date to point to. If you forgot, ask it in the email.",
+        "5. Chase once, after the date passes\n\nWait 2 working days past their date and send a 2 line nudge: you are still interested, and you would welcome any update. If there is no answer, stop and put your energy into other applications."
+      ],
+      "cta": "what's the longest you've ever waited to hear back after an interview? drop the number of days below"
+    },
+    {
+      "id": "t024",
+      "publish_at": "2026-12-04T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "WHAT NOBODY TELLS YOU ABOUT SUPPLIERS: THE PHONE NUMBER IS THE LEAST USEFUL THING TO SAVE. 5 FIELDS TO RECORD FOR EACH ONE:\n\n1. Real lead time",
+        "Record the days from order to delivery from your last 3 orders, not their promise. If they say 3 days and you waited 6, write 6. Your reorder plan runs on this number.",
+        "2. Minimum order\n\nWrite the smallest order they accept, in units or amount. It stops you ordering 8 of something with a minimum of 12 and then waiting on a callback.",
+        "3. Price history\n\nAdd a row each time the price changes, with the date. When a supplier says prices went up slightly, you can see exactly how much since March.",
+        "4. Payment terms\n\nNote whether it's cash on delivery, 7 days or 30 days, plus the due date of every open order. Late payment to a supplier is usually a records problem.",
+        "5. A backup supplier\n\nFor your top 5 items, write a second source next to the first. You won't need it until the day you do, and that day you won't have time to search."
+      ],
+      "cta": "Supplier details scattered across chats, notebooks and memory? The Complete Excel ERP Business System is a 14-sheet all-in-one Excel workbook for small business, no macros, built to keep your business records in one place.\n\nhttps://aashik22.gumroad.com/l/smallbusinessexcelerp"
+    },
+    {
+      "id": "t025",
+      "publish_at": "2026-12-04T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "A DISCLAIMER BEFORE YOU THROW AWAY ANOTHER BOX: THE MOST EXPENSIVE PART OF A BROKEN APPLIANCE IS NOT THE REPAIR, IT'S NOT HAVING THE RECEIPT.\n\n1. Photograph it the day you buy it",
+        "Take a photo of the receipt before it leaves your hand. Thermal paper fades in months, so the paper copy will be blank when you need it.",
+        "2. Name the file properly\n\nItem, store, date, price. Example: washing-machine_storename_2026-03_450. You'll find it by searching one word.",
+        "3. Note the warranty end date\n\nWrite the date the warranty ends in the file name or in a sheet. Set a reminder 30 days before so you can test the item while it's still covered.",
+        "4. Keep the return window in mind\n\nMany stores give a limited window to return things. Check it at purchase and set a reminder for 2 days before it closes, if you're unsure about the item.",
+        "5. Make one folder for all of it\n\nOne folder called Receipts, with a sub folder per year. Takes 10 seconds per purchase and saves hours of arguing with a support chat."
+      ],
+      "cta": "what's something you paid to replace or repair that you're pretty sure was still under warranty? drop the item below."
+    },
+    {
+      "id": "t026",
+      "publish_at": "2026-12-05T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "the Ctrl+T rule that stops your formulas breaking when data grows:\n\n1. Turn the range into a Table",
+        "Click any cell in your data, press Ctrl+T, tick \"My table has headers\". You get filters, banded rows and a structure Excel understands.",
+        "2. Formulas grow with it\n\n=SUM(Sales[Amount]) includes new rows automatically. Compare that with =SUM(B2:B500), which silently misses row 501.",
+        "3. Give it a real name\n\nTable Design tab, Table Name box on the left. Call it Sales or Orders. Formulas then read =SUMIFS(Sales[Amount],Sales[Region],\"North\") instead of cell addresses.",
+        "4. One formula fills the whole column\n\nType a formula in the first empty column of a table and it fills every row, including future ones. Edit one cell and the whole column follows.",
+        "5. Pivots and charts follow too\n\nBuild a pivot or chart from a Table and new rows are included after Refresh. Add click filters with Table Design > Insert Slicer."
+      ],
+      "cta": "what's the one thing in your spreadsheet that breaks every time you add new rows? drop it below"
+    },
+    {
+      "id": "t027",
+      "publish_at": "2026-12-05T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "THE 30 MINUTE CHECKLIST FOR THE NIGHT BEFORE ANY INTERVIEW:\n\n1. MATCH 3 AD REQUIREMENTS TO 3 EXAMPLES",
+        "Take the 3 biggest requirements in the job ad. Write one real example for each, with a number if you have one. Spend 10 minutes here, because this is most of the interview.",
+        "2. Spend 5 minutes on the company\n\nRead their About page and latest news. Write down what they sell, who buys it and one recent thing you can mention. One specific detail beats \"I love your culture\".",
+        "3. Prepare your answer to \"why are you leaving?\"\n\nKeep it forward looking: what you want more of, not what you hate about your boss. Say it out loud twice. Two sentences is enough.",
+        "4. Pack everything\n\nPrint 2 copies of your CV, pack a pen and notebook, and screenshot the address or meeting link. Test the route or the video link tonight. Set 2 alarms.",
+        "5. Fix the first 60 seconds\n\nRehearse your opening answer once, out loud. Lay out your outfit now. Stop by 10pm, because sleep beats one more hour of cramming."
+      ],
+      "cta": "Interview tomorrow and your prep plan is \"wing it\"? The CV Pack bundles a professional CV template, a writing guide and interview prep, so your documents and your answers get ready together.\n\nhttps://aashik22.gumroad.com/l/cvtemplate"
+    },
+    {
+      "id": "t028",
+      "publish_at": "2026-12-05T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "the most common leave dispute isn't about leave. it's about the starting balance. how to track staff leave so it never gets argued:\n\n1. Write the opening balance",
+        "At the start of the year, or on the hire date, record each person's entitlement in days and let them see it. Anything agreed out loud goes in the sheet that day, with the date.",
+        "2. One row per leave taken\n\nColumns: name, type, start date, end date, days counted. Never overwrite the balance, only add rows. The balance is then a sum, so any error can be traced.",
+        "3. Decide what counts as a day\n\nHalf days count 0.5. Decide before the first dispute whether weekends or holidays inside a leave period count. Write the rule on the first sheet.",
+        "4. Label every leave type\n\nAnnual, sick, unpaid, other. Each gets its own label. A sick day deducted from annual balance by mistake is a classic error, and a type column catches it.",
+        "5. Send balances on the 1st\n\nOn the first of each month, send every person their remaining days. Two minutes of copying numbers saves an argument in December."
+      ],
+      "cta": "Leave balances turning into an argument every December? The Monthly Attendance Tracker is a smart Excel attendance management template that keeps attendance and leave in one clean sheet.\n\nhttps://aashik22.gumroad.com/l/monthly-employee-attendance-tracker"
+    },
+    {
+      "id": "t029",
+      "publish_at": "2026-12-06T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "you're not forgetful. you've just stored every renewal date in your head.\n\n1. List everything that renews",
+        "Car insurance, passport, ID card, driving licence, rent contract, domain, gym, phone plan, visa. Go through your wallet and your inbox, and write each one down. Most people find 10 or more.",
+        "2. Write the exact expiry date\n\nNot 'around March'. The actual day. Check the document itself, because assumed dates are wrong more often than you'd think.",
+        "3. Set two reminders per item\n\nOne 60 days before and one 14 days before. Some renewals need an appointment, a photo or a form, and 14 days is too late to start.",
+        "4. Note what each one needs\n\nNext to the date, write what you need to renew it. For example: old card, passport photo, 2 forms, a fee. The reminder then tells you what to do instead of just telling you it's coming.",
+        "5. Keep it in one place\n\nA single sheet or one calendar, not 3 apps. Check it on the first day of every month and add any new item the same day it enters your life."
+      ],
+      "cta": "fill in the blank: the last thing I let expire was my ______. drop it below, I'll bet someone says passport."
+    },
+    {
+      "id": "t030",
+      "publish_at": "2026-12-06T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "DATA VALIDATION IS THE MOST BORING BUTTON IN EXCEL. IT ALSO STOPS MOST TYPOS BEFORE THEY START:\n\n1. Make the dropdown",
+        "Select the cells, then Data > Data Validation > Allow: List. For a short list, type the options in Source separated by commas: Paid,Unpaid,Overdue.",
+        "2. Point it at a real list\n\nFor longer lists, put the options in a column and select it as the Source. Use a Table column and the dropdown grows when you add an option.",
+        "3. Build a dependent dropdown\n\nName each city list after its country (Edit in Name Box). Second dropdown Source: =INDIRECT(A2). Names can't contain spaces, so use Saudi_Arabia.",
+        "4. Know what it does not stop\n\nTyping a wrong value gets blocked, but pasting over a cell skips validation. Check with Data > Data Validation > Circle Invalid Data.",
+        "5. Add a hint\n\nInput Message tab shows a small note when the cell is selected, like \"Pick a status\". Put it on the cells people always get wrong."
+      ],
+      "cta": "what's the one column in your sheet where people type 5 different spellings of the same thing? drop it below"
+    },
+    {
+      "id": "t031",
+      "publish_at": "2026-12-06T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "what nobody tells you about negotiating a job offer:\n\n1. you can ask for time",
+        "\"Thank you, I'm excited. Can I come back to you by Thursday?\" is a normal sentence. Asking for 2 days does not make anyone withdraw an offer. Use that time to read the contract line by line.",
+        "2. Get the full package in writing\n\nAsk for base pay, bonus, notice period, leave days, probation length and benefits in one email. Verbal promises get forgotten. If it is not written down, treat it as not offered.",
+        "3. Negotiate more than one item\n\nIf pay is fixed, ask about extra leave days, start date, remote days, a training budget or a review after 6 months. Pick 2 things you really want and rank them before the call.",
+        "4. Say your ask, then stop talking\n\nUse one clean sentence: \"Based on the scope of the role, I'd like to discuss X.\" Then wait. Do not fill the silence with apologies or explanations.",
+        "5. Get the final version before you resign\n\nDo not hand in your notice until you hold the signed contract. Check it matches the email word for word. If anything differs, fix it while you still have your current job."
+      ],
+      "cta": "what's the one thing you wish you had asked for in your last job offer? drop it below"
+    },
+    {
+      "id": "t032",
+      "publish_at": "2026-12-07T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "How to handle late arrivals without a fight every week:\n\n1. Define late in minutes",
+        "\"Late\" must be a number. Example: after 9:10 is late, 9:00 to 9:10 is the grace window. Say it once, in writing, so nobody has to guess.",
+        "2. Record the actual time in\n\nWrite the real clock-in time, not just a tick. A tick says present. A time shows that someone is 12 minutes late every Tuesday.",
+        "3. Log it the same day\n\nRecord arrivals before you leave that evening. Entries made on Friday for Monday are guesses, and your staff know it.",
+        "4. Count per month, not per day\n\nOne late arrival means nothing. Set a number, like 3 lates in a month triggers a short chat. The rule targets a pattern, so it feels fair.",
+        "5. Talk with the sheet open\n\nShow the dates and times. A chat with facts takes 3 minutes. One that starts with \"you're always late\" takes an hour and goes nowhere."
+      ],
+      "cta": "Arguing about who was late and on which day? The Monthly Attendance Tracker is a smart Excel attendance management template, so every arrival is on record instead of in someone's memory.\n\nhttps://aashik22.gumroad.com/l/monthly-employee-attendance-tracker"
+    },
+    {
+      "id": "t033",
+      "publish_at": "2026-12-07T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "Saving what's left at the end of the month doesn't work. there's never anything left.\n\n1. Move the money on payday",
+        "Set a standing transfer that runs the day your salary lands, not a week later. If it's still in your account on day 3, it's already half spent.",
+        "2. Start with a number you won't miss\n\nIf 10 percent feels huge, start with 3. The habit matters more than the amount in month one. Raise it by 1 percent each month.",
+        "3. Send it to a separate account\n\nUse a different bank or a pot that isn't in your main app. If you can see it every time you open your balance, you'll dip into it.",
+        "4. Make the transfer automatic\n\nDo it once and don't touch it again. A rule you set up one time beats willpower you need every month.",
+        "5. Spend what remains without guilt\n\nAfter bills and savings are moved, the rest is yours. You don't have to track every coffee, because the important things are already done."
+      ],
+      "cta": "real question: what percent of your pay actually gets saved right now? give me a number, even if it's zero. no one's judging."
+    },
+    {
+      "id": "t034",
+      "publish_at": "2026-12-07T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "you colour cells by hand every Monday. 5 conditional formatting rules that do it for you:\n\n1. Highlight duplicates",
+        "Select the column, Home > Conditional Formatting > Highlight Cells Rules > Duplicate Values. Repeated invoice numbers light up instantly.",
+        "2. Flag overdue items\n\nNew Rule > Use a formula: =AND($D2<TODAY(),$E2<>\"Paid\"). Red when the due date has passed and the status isn't Paid.",
+        "3. Colour the whole row\n\nSelect A2:F500 and use a formula like =$E2=\"Paid\". The dollar sign locks the column, so the row follows the status in column E.",
+        "4. Data bars\n\nHome > Conditional Formatting > Data Bars. A bar appears inside each cell sized by value. A quick chart with no chart.",
+        "5. Clean up the stacked rules\n\nConditional Formatting > Manage Rules > Show rules for: This Worksheet. Copy and paste creates hundreds of duplicate rules that slow the file. Delete the extras."
+      ],
+      "cta": "which rule would save you the most time right now: duplicates, overdue dates or whole row colour? reply with one"
+    },
+    {
+      "id": "t035",
+      "publish_at": "2026-12-08T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "Your freelance proposal is too long. Clients read the first 3 lines and decide.\n\n1. Open with their problem, not your bio",
+        "Start with \"You need 400 product photos edited by Friday\", not \"I am a passionate freelancer with 5 years of experience\". Use the words from their job post. It proves you read it.",
+        "2. Name exactly what you will deliver\n\nList outputs: \"a cleaned Excel file, a summary tab and one revision round\". Formats, quantities, dates. Vague promises get vague replies.",
+        "3. Add one relevant proof\n\nName or link one past job close to theirs. One near match beats five random examples. If you have none, offer a small sample on a few rows.",
+        "4. State price and timeline clearly\n\nGive one number or 3 clear options, plus a delivery date. Hiding the price makes clients assume it is high. Say what is included and what costs extra.",
+        "5. End with one easy next step\n\nClose with a single question, such as \"Can you send the file so I can confirm the timeline?\". One question gets more answers than \"let me know your thoughts\". Keep the whole proposal under 150 words."
+      ],
+      "cta": "freelancers: paste the first line of your last proposal below. let's see how many of us open with \"I am passionate about\""
+    },
+    {
+      "id": "t036",
+      "publish_at": "2026-12-08T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "THE MONTH-END ATTENDANCE CHECKLIST THAT STOPS LAST MINUTE PAYROLL FIXES. 5 CHECKS BEFORE ANYONE GETS PAID:\n\n1. Fill every blank cell",
+        "Each working day for each person needs a code: present, absent, leave, holiday, off. A blank is not a zero, it's a missing fact. Filter for blanks and chase those first.",
+        "2. Match leave to approved requests\n\nCompare leave days in the sheet with the requests you approved. Leave without a request, or a request without leave, gets sorted with that person this week.",
+        "3. Total the codes\n\nCount present, absent, leave and late for each person. The totals must add up to the days in the month. If they don't, a row is missing.",
+        "4. Check every overtime line\n\nEach overtime entry needs a date, hours and the name of who approved it. No approver means it waits. This is where payroll disputes begin.",
+        "5. Lock a copy\n\nSave the month as its own file, named 2026-11 Attendance FINAL, and stop editing it. Corrections go into next month's sheet with a note."
+      ],
+      "cta": "Month-end attendance still chased cell by cell? The Monthly Attendance Tracker is a smart Excel attendance management template made to keep the whole month in one tidy file.\n\nhttps://aashik22.gumroad.com/l/monthly-employee-attendance-tracker"
+    },
+    {
+      "id": "t037",
+      "publish_at": "2026-12-08T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "THE 10 MINUTE SUNDAY MONEY CHECK THAT STOPS SURPRISES:\n\n1. Open every account once",
+        "Bank, card, savings, wallet apps. Look at the balances, not the details. 2 minutes, phone in hand, same day every week.",
+        "2. Scan the last 7 days\n\nScroll through each transaction since last Sunday. Flag anything you don't recognise and anything you'd forgotten about. Report a mystery charge the same day.",
+        "3. Check what's due this week\n\nLook at the next 7 days of bills and make sure the account paying them has enough. A failed payment costs a fee and sometimes a late mark.",
+        "4. Update your spending total\n\nAdd the week's spending to your tracker, by category. Compare it to your plan for the month. If one category is already at 70 percent by week 2, you know before the month ends.",
+        "5. Pick one change for the week\n\nJust one. Skip a delivery, cancel a thing, move 20 to savings. Then close the apps and stop thinking about money until next Sunday."
+      ],
+      "cta": "if the Sunday check feels like too much to build from scratch, the Annual & Monthly Budget Planner is an automated Excel money tracker where your weekly numbers feed into a monthly and yearly view, so you're updating one place.\n\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
+    },
+    {
+      "id": "t038",
+      "publish_at": "2026-12-09T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "What nobody tells you about pivot tables:\n\n1. They break on messy data",
+        "You need one header row, no blank rows or columns, no merged cells. Most \"my pivot is broken\" problems are one empty header cell.",
+        "2. Four boxes run everything\n\nFilters, Columns, Rows, Values. Drag Region to Rows and Sales to Values and you have totals per region in 10 seconds. Click inside the data, then Insert > PivotTable.",
+        "3. Sum or Count matters\n\nIf Sales shows Count instead of Sum, there's a blank or a text value in that column. Right-click a value > Summarize Values By > Sum, then fix the source.",
+        "4. Dates group themselves\n\nRight-click a date in Rows > Group > Months and Years. Daily transactions become monthly totals with two clicks.",
+        "5. It does not refresh itself\n\nRight-click > Refresh, or Alt+F5. If you add rows outside the old range, nothing shows up. Use a Table (Ctrl+T) as the source so it grows."
+      ],
+      "cta": "Pivot tables confusing every time?\n\nThe Excel & Data Analyst Survival Sheet is a free 9 page cheat sheet: formulas, SQL and a learning roadmap that tells you what to learn before pivots.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+    },
+    {
+      "id": "t039",
+      "publish_at": "2026-12-09T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "you answer one client message at 11pm and now they expect it every night. set the rules in week one:\n\n1. state your reply hours",
+        "Write it in your first message: \"I reply Monday to Friday, 9 to 6, within 24 hours.\" Clients adapt to whatever you set on day one. Reply at midnight once and that becomes the rule.",
+        "2. Move everything to one channel\n\nPick email or one chat app and use only that. Redirect the rest with \"Can you send this by email so nothing gets lost?\". Briefs go missing when they are spread across 4 apps.",
+        "3. Confirm every call in writing\n\nAfter any call, send 3 lines: what was agreed, who does what, and the deadline. Send it within 1 hour. If a dispute comes later, that message is your record.",
+        "4. Send status updates before they ask\n\nUse a fixed format: \"Done: A and B. Next: C by Thursday. Need from you: the logo file.\" Clients who are informed do not chase.",
+        "5. Say no with a date\n\nInstead of refusing, say \"I can't fit this in this week, I can start next Monday.\" A clear date sounds professional. A flat no or a silent delay does not."
+      ],
+      "cta": "freelancers: what's the most unreasonable time a client has ever messaged you? drop it below"
+    },
+    {
+      "id": "t040",
+      "publish_at": "2026-12-09T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "shift swaps are fine. unlogged shift swaps are what cost you money. 5 rules for swaps and overtime records:\n\n1. A swap needs a written line",
+        "Two names, two dates, and who approved it. A message in the group chat doesn't count until someone copies it into the sheet that day.",
+        "2. Approve before, not after\n\nOne named person approves a swap or overtime before it happens. Approval after the fact turns into \"I thought it was fine\" within a week.",
+        "3. Log overtime in hours\n\nStart time, end time, total in quarter hours. \"Stayed a bit late\" can't be paid or refused. 17:00 to 18:45 is 1.75 hours.",
+        "4. Keep a rolling total\n\nAdd a column with overtime hours so far this month per person. If someone hits 18 hours by week 3, you can rebalance shifts before month end.",
+        "5. One owner of the sheet\n\nOnly one person edits the attendance record. Everyone else sends requests. Five people editing means five versions of the truth."
+      ],
+      "cta": "Shift swaps and overtime living in group chats? The Monthly Attendance Tracker is a smart Excel attendance management template that gives all of it one place to be recorded.\n\nhttps://aashik22.gumroad.com/l/monthly-employee-attendance-tracker"
+    },
+    {
+      "id": "t041",
+      "publish_at": "2026-12-10T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "how to never pay a late fee without setting 12 different reminders:\n\n1. List every due date",
+        "Rent, phone, internet, electricity, cards, loan, insurance. Write the day of the month each one is due. Most people have them scattered across the whole month.",
+        "2. Call and move them\n\nMany providers let you change the billing date. Ask for the 1st to the 5th, right after payday. It's one phone call or chat per bill.",
+        "3. Turn on auto pay for fixed bills\n\nRent, internet, phone and anything with the same amount each month. Keep the variable ones manual so you can check the amount.",
+        "4. Keep a small buffer in the paying account\n\nLeave one extra month of the smallest bill sitting there. A buffer stops one short month from becoming a string of fees.",
+        "5. Check once a month that they all went through\n\nOpen the account on the 6th and look for each payment. It takes 3 minutes and catches the one that failed silently."
+      ],
+      "cta": "which bill do you always pay at the last minute? say the bill below, and the day it's due."
+    },
+    {
+      "id": "t042",
+      "publish_at": "2026-12-10T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "your Excel dashboard doesn't need 12 charts. it needs 4 numbers and 1 chart:\n\n1. Pick 4 Monday questions",
+        "What would you ask first thing on Monday? Sales this month, vs last month, biggest customer, unpaid total. Each answer becomes one big number.",
+        "2. Calculate away from the dashboard\n\nThree sheets: Data, Calc, Dashboard. The dashboard only holds links like =Calc!B2 and a chart. Nothing to break by accident.",
+        "3. One chart that matches the question\n\nLine chart for change over time, bar chart for comparing categories. Select the data, Insert > Recommended Charts, then delete the gridlines.",
+        "4. Add slicers\n\nClick a Table or pivot, Insert > Slicer, pick Month and Region. For several pivots at once, right-click the slicer > Report Connections.",
+        "5. Hide the mess, lock the layout\n\nView > untick Gridlines and Headings. Review > Protect Sheet so nobody drags a chart by mistake. Set a print area under Page Layout."
+      ],
+      "cta": "what's the one number you check in your spreadsheet every single day? drop it below"
+    },
+    {
+      "id": "t043",
+      "publish_at": "2026-12-10T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "THE LATE PAYMENT STARTED THE DAY YOU SAID YES. 5 PAYMENT TERMS THAT PREVENT IT:\n\n1. A DEPOSIT BEFORE ANY WORK",
+        "Ask for a share upfront, such as 30 to 50 percent, before you start. It filters out clients who were never going to pay. Present it as a standard step: \"I begin once the deposit is received.\"",
+        "2. Milestones for big jobs\n\nSplit anything large into stages and invoice at each one. Example: 40 percent at start, 30 at draft, 30 at delivery. You never carry more than one stage of unpaid work.",
+        "3. A payment deadline written on the quote\n\nWrite \"Payment due within 7 days\" or \"Net 14\" on the quote. Shorter is better for small jobs. If a company insists on 60 days, ask for a bigger deposit to balance it.",
+        "4. A late fee line\n\nAdd one sentence: \"Invoices unpaid after the due date may incur a late fee of X percent per month.\" Check what is allowed in your country first. Often just having the line makes people pay on time.",
+        "5. Final files released on payment\n\nSend a preview or watermarked version first. Hand over the final files once the last payment lands. Put it in the quote so it never feels personal."
+      ],
+      "cta": "Not sure whether that deposit and the second payment ever arrived? The Excel Invoice Generator does automated invoicing and tracks every payment in one workbook.\n\nhttps://aashik22.gumroad.com/l/wuwycy"
+    },
+    {
+      "id": "t044",
+      "publish_at": "2026-12-11T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "5 shop closing checks that sound too obvious to write down (that's why they get forgotten):\n\n1. Cash counted and written",
+        "Count the drawer, write the number, add your initials. If the opening float is 100 and the close is 460, the sheet shows 360 in takings with no argument.",
+        "2. Equipment by name\n\nList the real items: freezer door, AC, kettle, display lights. Walk the same route in the same order every night.",
+        "3. Doors and windows one by one\n\nBack door, side window, storage room. Give each its own line, because a single \"lock up\" line gets ticked without looking.",
+        "4. Tomorrow's first task left visible\n\nWrite one line on a whiteboard or sticky note: \"Open 9:00, delivery due, count shelf 3.\" The opener can start without calling you.",
+        "5. Initials and time next to each tick\n\nA plain tick can be faked in a second. Initials plus time takes the same effort and shows who did what."
+      ],
+      "cta": "what's the one thing that goes wrong almost every time you close up? drop it below and see how many others have the same one."
+    },
+    {
+      "id": "t045",
+      "publish_at": "2026-12-11T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "5 THINGS THAT FEEL CHEEKY BUT ARE ACTUALLY SMART WITH YOUR BILLS:\n\n1. Ask for a better price on your plan",
+        "Phone, internet and insurance providers often have cheaper plans they don't mention. Call, say you're comparing options and ask what they can offer. The worst answer is no.",
+        "2. Mention a competitor's price\n\nHave the number ready before you call. Say you've seen the same service for less and you'd prefer to stay if they can match it.",
+        "3. Ask them to waive a first late fee\n\nIf you're normally on time, ask politely. Many will do it once, but you only find out by asking.",
+        "4. Ask what's cancelled if you leave\n\nTell them you're thinking of cancelling and see if they offer a retention deal. Write down the new price and the length of the contract before you agree.",
+        "5. Review the plan every year\n\nPrices creep up after the first term ends. Put a reminder 30 days before the contract ends so you have time to compare and switch."
+      ],
+      "cta": "which bill have you never once tried to negotiate? name it below and I'll tell you what to say."
+    },
+    {
+      "id": "t046",
+      "publish_at": "2026-12-11T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "you're not bad at Excel. you've just never been told what these 5 errors mean:\n\n1. #N/A",
+        "The lookup found nothing. Check for trailing spaces and for numbers stored as text. Wrap it only after fixing the cause: =IFNA(XLOOKUP(...),\"Not found\").",
+        "2. #REF!\n\nA cell the formula pointed at was deleted. Press Ctrl+Z straight away. Otherwise click into the formula and rebuild the broken part.",
+        "3. #VALUE!\n\nYou did maths on text, like \"12 kg\"+5. Test with =ISNUMBER(A2). Fix by removing the unit with SUBSTITUTE or converting with VALUE.",
+        "4. #DIV/0!\n\nDividing by zero or an empty cell. =IF(B2=0,\"\",A2/B2) shows a blank. IFERROR hides every error type, including real mistakes.",
+        "5. #####\n\nNot an error. The column is too narrow, or a date is negative. Double-click the right edge of the column header to autofit."
+      ],
+      "cta": "Tired of decoding red error codes?\n\nThe Excel & Data Analyst Survival Sheet is free: 9 pages of formulas, SQL and a roadmap, so you know which formula to reach for before it errors.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+    },
+    {
+      "id": "t047",
+      "publish_at": "2026-12-12T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "The 5 step protocol that gets late invoices paid without a fight:\n\n1. Day 1 after the due date: friendly reminder",
+        "Send a 2 line email with the invoice attached again: \"Hi Sam, just checking invoice 0042 for 450 arrived. The due date was yesterday.\" Assume it slipped through. Most late payments are simply forgotten.",
+        "2. Day 7: ask a direct question\n\nWrite \"Can you confirm the payment date for invoice 0042?\". A question needs an answer, a reminder can be ignored. Get a date in writing.",
+        "3. Day 14: call or send a voice note\n\nContact the person who approves payments, not the person who hired you. Ask \"What is holding it up?\". Often it is a missing PO number or a form, and you can fix it on the spot.",
+        "4. Day 21: send a final notice\n\nKeep it factual: invoice number, amount, original due date, and a new deadline 5 working days out. State that further work pauses until it is paid. No insults, no threats.",
+        "5. Pause the work and keep a paper trail\n\nStop new work for that client. Save every email, the signed quote and proof of delivery in one folder. If you ever need outside help, that folder is what they will ask for."
+      ],
+      "cta": "Chasing the same client for the third time and cannot remember when the invoice went out? The Excel Invoice Generator is an automated invoicing workbook that doubles as a payment tracker, so due dates and unpaid invoices sit in one place.\n\nhttps://aashik22.gumroad.com/l/wuwycy"
+    },
+    {
+      "id": "t048",
+      "publish_at": "2026-12-12T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "YOU'VE EXPLAINED THE SAME TASK 3 TIMES THIS MONTH AND IT'S STILL NOT WRITTEN DOWN. WRITE IT ONCE: A 15 MINUTE SOP IN 5 STEPS:\n\n1. Name it by the outcome",
+        "Title the page \"Process a customer return\" or \"Close the till\", not \"Procedures\". Anyone scanning a folder should know in 2 seconds what it's for.",
+        "2. Do the task and write as you go\n\nRun the task once with a notebook, writing each action in order. Memory skips steps, doing it exposes them. Aim for 5 to 10 steps, each starting with a verb.",
+        "3. Add the numbers\n\nWhere there's a limit, write it. \"Refund up to 50 without asking, above that call me.\" Judgement calls become rules a new hire can follow.",
+        "4. Have someone else follow it\n\nHand it to a person who has never done the task. Wherever they hesitate or ask a question, add a line. That's the hole in your SOP.",
+        "5. Put it where it's used\n\nPrint it next to the till, or save it in a shared folder with a clear name. Put a \"last checked\" date at the top and review it in 6 months."
+      ],
+      "cta": "finish this sentence: \"I always have to explain how to ___\". one task per reply, I'm curious how many people say the same one."
+    },
+    {
+      "id": "t049",
+      "publish_at": "2026-12-12T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "Your first emergency fund isn't 6 months of expenses. It's one bad week.\n\n1. Start with one week of essentials",
+        "Rent share, food, transport, one phone bill. Add up what a week costs you at the bare minimum. That number is your first goal.",
+        "2. Put it in a separate account\n\nNot your daily one. A savings account you can reach in a day but can't tap by accident at the till.",
+        "3. Fund it in small amounts\n\n10 or 20 every payday. Don't wait for a lump sum, because it never shows up. Watch it hit the first target in a couple of months.",
+        "4. Decide what counts as an emergency\n\nWrite the rule down. A broken phone you need for work, a medical bill or a car repair is one. A sale is not.",
+        "5. Refill it after you use it\n\nIf you spend 100, the next payday goes back in until it's full. Then raise the goal to 2 weeks, then a month. Build it in layers."
+      ],
+      "cta": "what's the one thing that has actually emptied your emergency fund (or would)? type it below, and be specific."
+    },
+    {
+      "id": "t050",
+      "publish_at": "2026-12-13T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "Your SUM says 0 and the numbers are right there. Here's the 10 second reason:\n\n1. They're text, not numbers",
+        "A small green triangle in the cell corner means a number stored as text. Select the cells, click the yellow warning icon, choose Convert to Number.",
+        "2. Check the alignment\n\nReal numbers sit on the right of a cell. Text sits on the left. If your column is left aligned, it's probably text.",
+        "3. Multiply by 1 in bulk\n\nType 1 in a blank cell and copy it. Select the bad cells, Paste Special > Multiply. Hundreds convert at once.",
+        "4. Count the difference\n\n=COUNT(A:A) counts real numbers. =COUNTA(A:A) counts everything filled. If they don't match, the gap is text.",
+        "5. Stop it at import\n\nUse Data > From Text/CSV and set the column type to Decimal Number before loading. Web data often hides a non breaking space, so clean with =VALUE(SUBSTITUTE(A2,CHAR(160),\"\"))."
+      ],
+      "cta": "does your SUM ever lie to you? tell me the weirdest reason you found"
+    },
+    {
+      "id": "t051",
+      "publish_at": "2026-12-13T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "what nobody tells you about invoices: the boring details decide how fast you get paid:\n\n1. a unique invoice number",
+        "Number every invoice in order: 0001, 0002, 0003. Finance teams can lose or reject invoices with no number. It also lets you say \"invoice 0007\" instead of \"that one from last month\".",
+        "2. The client's exact legal name\n\nUse the full company name and billing address exactly as they gave it, plus any PO or reference number. A wrong name can send your invoice back to the start of the queue.",
+        "3. Itemised lines with dates\n\nList each service with a date, quantity and price. \"Design work: 450\" invites questions. \"3 logo concepts, 12 to 14 March: 450\" does not.",
+        "4. A real due date and payment details\n\nWrite the due date as an actual date, like 28 March, not \"in 14 days\". Put bank details or the payment link right under the total. Paying should take 30 seconds.",
+        "5. Send it to the right person\n\nAsk who approves payments and email the invoice straight to them, PDF attached, invoice number in the subject line. Sending it only to your day to day contact often leaves it stuck."
+      ],
+      "cta": "Retyping the same invoice details into a blank document every single time? The Excel Invoice Generator is an automated invoicing workbook with a payment tracker built in.\n\nhttps://aashik22.gumroad.com/l/wuwycy"
+    },
+    {
+      "id": "t052",
+      "publish_at": "2026-12-13T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "The 20 minute weekly review that shows you what to fix next week:\n\n1. Same slot every week",
+        "Pick Friday 4pm or Sunday evening and block 20 minutes. Make it a repeating calendar event. A review that depends on mood happens twice and then stops.",
+        "2. Check 3 numbers\n\nOrders or sales received, hours worked, tasks finished. Write them as one new row in a sheet each week. After 8 weeks you see a trend instead of a feeling.",
+        "3. Ask 2 questions\n\nWhat took longer than planned? What did I do twice that could become a template? One line for each answer, nothing more.",
+        "4. Pick 3 priorities for next week\n\nThree, not ten. Write them as actions with a day: \"Call supplier Tue\", not \"supplier stuff\". Whatever doesn't fit goes on a parking list.",
+        "5. Clear the small stuff\n\nUse the last 5 minutes on anything under 2 minutes: reply, file, pay, delete. Start Monday with a clean desk."
+      ],
+      "cta": "be honest: what day and time does your weekly review happen, or does it not happen at all? reply with the day."
+    },
+    {
+      "id": "t053",
+      "publish_at": "2026-12-14T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "you have 3 folders called 'new folder' and one of them has your lease in it.\n\n1. Make 6 top level folders",
+        "Identity, Money, Home, Work, Health, Vehicle. That's the whole system. Anything more detailed lives inside those.",
+        "2. Scan the big five first\n\nPassport, ID, driving licence, current lease or ownership papers and insurance policies. Save them as PDFs with clear names like passport_2026-expiry-2031.",
+        "3. Use the same name format every time\n\nItem, then date, then detail. A search for 'insurance' should show every policy at once without opening a single file.",
+        "4. Keep a backup in a second place\n\nOne in cloud storage, one on a drive at home. If your phone is lost, you shouldn't be rebuilding your life from emails.",
+        "5. Do the monthly 5 minute clear out\n\nMove new downloads and screenshots into the right folder on the same day each month. Delete duplicates. The system stays clean if it never gets big."
+      ],
+      "cta": "quick poll: how long would it take you right now to find a scan of your passport? reply with the number of minutes."
+    },
+    {
+      "id": "t054",
+      "publish_at": "2026-12-14T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "THE 13 WEEK ORDER TO LEARN EXCEL IN, SO YOU'RE USEFUL BY WEEK 4:\n\n1. Weeks 1 to 2: the base",
+        "Tables (Ctrl+T), filters, sort, freeze panes and the 10 shortcuts you use daily. Everything else sits on top of this.",
+        "2. Weeks 3 to 4: core formulas\n\nSUM, SUMIFS, COUNTIFS, IF and XLOOKUP. Practise on your own bank statement or sales list, not fake data.",
+        "3. Weeks 5 to 6: cleaning\n\nTRIM, Text to Columns, real dates versus text dates, Remove Duplicates. Real exports are always messy.",
+        "4. Weeks 7 to 9: pivots and charts\n\nBuild one monthly report from raw data with a pivot and one chart. Refresh it next month with new data.",
+        "5. Weeks 10 to 13: Power Query and SQL\n\nPower Query for repeatable cleaning, then SQL basics: SELECT, WHERE, GROUP BY, JOIN. One small project per tool."
+      ],
+      "cta": "Don't know what to learn first?\n\nThe Excel & Data Analyst Survival Sheet is a free 9 page cheat sheet with formulas, SQL and a step by step learning roadmap.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+    },
+    {
+      "id": "t055",
+      "publish_at": "2026-12-14T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "You're not bad at getting paid. You've just got no list of who owes you what.\n\n1. One row per invoice",
+        "Columns: invoice number, client, amount, date sent, due date, status. Six columns is enough. Every invoice you send goes in on the same day.",
+        "2. A status with only 3 values\n\nDraft, Sent, Paid. Add Overdue as a fourth if you can make it automatic from the due date. No free text, so you can filter in 2 clicks.",
+        "3. A total owed at the top\n\nOne cell that adds up everything not marked Paid. Look at it every Monday. Seeing a figure like 1,850 outstanding is what makes you send the reminder.",
+        "4. A 10 minute weekly check\n\nPick the same slot every week. Filter for overdue, send a reminder to each client and note the date you chased. Skip a week and the list goes stale.",
+        "5. Log payments the day they land\n\nFill in the paid date and amount when the money arrives, not at month end. Part payments and short transfers show up straight away. Your records then match your bank."
+      ],
+      "cta": "Your \"who owes me\" list lives in your head and 3 chat threads? The Excel Invoice Generator gives you automated invoicing and a payment tracker in a single Excel file.\n\nhttps://aashik22.gumroad.com/l/wuwycy"
+    },
+    {
+      "id": "t056",
+      "publish_at": "2026-12-15T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "you're not undisciplined. you've just got 12 habits on a tracker built for 3. how to make one that survives a bad week:\n\n1. Start with 3 habits",
+        "Three rows, not twelve. Pick ones under 10 minutes: water at breakfast, a 10 minute walk, pack tomorrow's bag.",
+        "2. Define done in one line\n\n\"Walk\" is vague. \"Walk 10 minutes before 7pm\" is a yes or no. If you can argue with yourself about whether you did it, rewrite it.",
+        "3. Add a minimum version\n\nWrite a tiny fallback for bad days: 2 minute walk, 1 glass, 1 minute tidy. The minimum keeps the chain alive, and the chain matters more than the size.",
+        "4. Never miss twice\n\nOne missed day is data. Two in a row starts a new pattern. Mark the miss with an X and do the minimum next day, with no catching up.",
+        "5. Review on Sunday\n\nCount ticks per habit. Under 4 out of 7 means the habit is too big or at the wrong time, so shrink it or move it. Add nothing new until the current ones hit 5 of 7."
+      ],
+      "cta": "which habit do you keep dropping? name it below and the time of day you keep trying to do it."
+    },
+    {
+      "id": "t057",
+      "publish_at": "2026-12-15T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "FREE TRIALS ARE NOT FREE. THEY COST YOU ONE CALENDAR REMINDER YOU DIDN'T SET.\n\n1. Set the reminder before you sign up",
+        "Open your calendar first and add an alert for 2 days before the trial ends. Doing it after means you won't.",
+        "2. Use a card with a low limit if you can\n\nSome people use a prepaid or virtual card for trials. When the trial ends and the card is empty, the charge simply fails.",
+        "3. Cancel on day 1\n\nMost services let you cancel straight away and still use the trial until it ends. Check the settings once, then cancel immediately.",
+        "4. Screenshot the end date\n\nSave the page that says when the trial ends and what it costs after. You'll need that if a charge appears anyway.",
+        "5. Write what you wanted from it\n\nOne line: 'I'm testing this for X'. If you haven't done X by the second-to-last day, you already have your answer."
+      ],
+      "cta": "which free trial have you accidentally paid for the longest? tell me the app and how many months. be honest."
+    },
+    {
+      "id": "t058",
+      "publish_at": "2026-12-15T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "you're copying numbers out of a filter and adding them by hand. SUMIFS does it in one cell:\n\n1. Learn the order",
+        "=SUMIFS(sum_range, criteria_range1, criteria1, criteria_range2, criteria2). The range you add up comes first. It's the opposite of the older SUMIF.",
+        "2. Two conditions in one formula\n\n=SUMIFS(C:C,A:A,\"Dubai\",B:B,\"Paid\") adds column C where column A is Dubai and column B is Paid. Add more pairs as you need.",
+        "3. Date ranges\n\nWith start date in E1 and end date in E2: =SUMIFS(C:C,A:A,\">=\"&E1,A:A,\"<=\"&E2). Joining the operator and the cell with & is the whole trick.",
+        "4. Wildcards and counting\n\n\"*shirt*\" matches any text containing shirt. COUNTIFS uses the same pairs without a sum range: =COUNTIFS(B:B,\"Paid\",A:A,\"Dubai\").",
+        "5. Keep ranges the same size\n\nA:A with C:C is fine. A2:A100 with C2:C90 gives #VALUE!. Table columns like Sales[Amount] stay matched automatically."
+      ],
+      "cta": "SUMIFS and COUNTIFS in one place?\n\nThe Excel & Data Analyst Survival Sheet is free: a 9 page cheat sheet with the formulas, SQL and a roadmap. Takes one minute to grab.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+    },
+    {
+      "id": "t059",
+      "publish_at": "2026-12-16T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "DO NOT END AN INTERVIEW WITH \"NO, I THINK YOU COVERED EVERYTHING.\" ASK THESE 5 INSTEAD:\n\n1. WHAT DOES SUCCESS LOOK LIKE IN THE FIRST 90 DAYS?",
+        "It tells you what they will actually judge you on. Write the answer down while they speak. You can echo it back in your follow-up email.",
+        "2. What is the hardest part of this role?\n\nAn honest answer shows you the real job, not the ad. If they dodge it, note that. Reply with how you would handle it.",
+        "3. Who would I work with day to day?\n\nYou learn the team size, who you report to and how people communicate. Ask if you can meet them. A team that will not let you meet them is information.",
+        "4. What happened to the last person in this role?\n\nAsk it neutrally. Promoted, moved on or brand new role are all fine answers. A long awkward pause tells you something too.",
+        "5. What are the next steps and the timeline?\n\nEnd with this. You get a date to follow up on, and it shows you are ready to move. Thank them and repeat your interest in one sentence."
+      ],
+      "cta": "what's the best question you've ever asked at the end of an interview? drop it below"
+    },
+    {
+      "id": "t060",
+      "publish_at": "2026-12-16T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "The best file name starts with the date, not the content. 5 file naming rules:\n\n1. Year first",
+        "Start with 2026-11-25, not 25-11-2026. Year, month, day sorts in true order by itself, so the newest file is always at one end of the list.",
+        "2. Then who and what\n\nNext comes the client or project, then the document type: 2026-11-25 Acme Quote. A stranger should understand it without opening it.",
+        "3. Pick one separator\n\nIf files get uploaded or shared by link, spaces can turn into %20. Choose hyphens or underscores and stick to one.",
+        "4. Version with v01, v02\n\nUse two digits so v10 sorts after v09. Never write final. When it's approved, add APPROVED at the end and stop numbering.",
+        "5. Ban the vague words\n\nNo \"new\", \"latest\", \"misc\", \"stuff\", \"scan001\". Rename scans the minute they arrive: it takes 10 seconds now and 10 minutes in a year."
+      ],
+      "cta": "what's the worst file name sitting on your computer right now? post it below, no judgement."
+    },
+    {
+      "id": "t061",
+      "publish_at": "2026-12-16T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "The rule that stops most bad purchases: cost per use.\n\n1. Divide the price by how often you'll use it",
+        "A 120 jacket you'll wear 100 times costs 1.20 per wear. A 40 gadget used 3 times costs 13 each. Do this before you buy.",
+        "2. Be honest about the number of uses\n\nThink about what you did with the last similar thing. If you bought 2 gym outfits and wear one, use that real number.",
+        "3. Compare against the cheaper option\n\nA 20 pair that dies in 3 months can cost more than a 70 pair that lasts 3 years. Work out the cost per month for both.",
+        "4. Use it for subscriptions too\n\nA 15 a month service you open twice a month costs 7.50 per visit. If a single visit isn't worth that, cancel it.",
+        "5. Keep a no-regret list\n\nWrite down the buys you've never regretted and what they had in common. Use that list as your filter next time."
+      ],
+      "cta": "what's the best cost per use item you own? name it and say how many years you've had it."
+    },
+    {
+      "id": "t062",
+      "publish_at": "2026-12-17T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "Remove Duplicates is the riskiest button on the Data tab:\n\n1. It destroys the original",
+        "Data > Remove Duplicates deletes rows for good once you save. Copy the sheet first (right-click tab > Move or Copy).",
+        "2. UNIQUE does it safely\n\n=UNIQUE(A2:A500) spills a clean list next to your data and leaves the source untouched. Works for multiple columns too: =UNIQUE(A2:C500). Needs Excel 2021 or 365.",
+        "3. Look before you delete\n\nNext to each row type =COUNTIF(A:A,A2). Filter for anything above 1 and check the rows are real duplicates.",
+        "4. Pick the right columns\n\nIn the Remove Duplicates box, tick only the columns that define a duplicate. Ticking Email alone keeps the first row per email and deletes the rest.",
+        "5. Spaces still fool it\n\nIt ignores upper and lower case, so \"ALI\" and \"ali\" match. But \"Ali \" with a trailing space does not. Run =TRIM() first."
+      ],
+      "cta": "have you ever deleted the wrong rows and only noticed a week later? what happened"
+    },
+    {
+      "id": "t063",
+      "publish_at": "2026-12-17T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "the 60 second formula for \"tell me about yourself\" that stops you rambling:\n\n1. present: what you do now",
+        "One sentence: job title, how long, one thing you handle. \"I'm a sales analyst at a retail company and I build the weekly reports for 12 stores.\" 15 seconds, no life story.",
+        "2. Past: one proof point\n\nPick one achievement that fits this job, with a number if possible. \"Last year I cut a weekly report from 3 hours to 20 minutes using Excel.\" Choose the one that matches the ad.",
+        "3. Skills: what they are hiring for\n\nName the 2 skills the job ad stresses most, in the ad's own wording. \"Excel, pivot tables and presenting to non technical managers.\" Nothing extra.",
+        "4. Future: why this role\n\nOne sentence: \"I want a role where I own reporting for a whole department, and this is that.\" Tie it to something in their ad. Never say \"I just need a change\".",
+        "5. Time it at 60 seconds\n\nSay it out loud with a timer. Over 90 seconds means cut the past section. Record it on your phone and listen once. When you finish, stop talking and wait."
+      ],
+      "cta": "Freeze every time someone says \"tell me about yourself\"? The CV Pack includes interview prep alongside a professional CV template and a writing guide, so you walk into the room with a plan.\n\nhttps://aashik22.gumroad.com/l/cvtemplate"
+    },
+    {
+      "id": "t064",
+      "publish_at": "2026-12-17T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "A FOLDER SYSTEM WITH 40 TOP LEVEL FOLDERS IS JUST A MESS WITH LABELS. USE 5 AND STOP THERE:\n\n1. 01 Active",
+        "Everything you're working on this month lives here. Number the folder so it sorts first. When a project ends it leaves, so this folder never fills up.",
+        "2. 02 Admin\n\nContracts, ID scans, insurance, licences, receipts, in subfolders by year. This is where you look when someone asks for a document and you have 10 minutes.",
+        "3. 03 Reference\n\nThings you read but don't change: guides, price lists, templates, manuals. If you only open a file and never edit it, it goes here.",
+        "4. 04 Archive\n\nFinished work moves here inside a folder named by year. Don't delete and don't reorganise. Moving takes 5 seconds, sorting takes forever.",
+        "5. 05 Inbox\n\nEvery download, scan and photo lands here first. Empty it once a week by moving or deleting each file. Nothing stays longer than 7 days."
+      ],
+      "cta": "how many loose files are on your desktop right now? number only."
+    },
+    {
+      "id": "t065",
+      "publish_at": "2026-12-18T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "what nobody tells you about splitting bills with flatmates:\n\n1. Agree the split in writing",
+        "Rent, utilities, internet, shared groceries. Put the percentages in one message everyone replies to. A shared text beats a memory every time.",
+        "2. Decide who pays what\n\nOne person pays the electricity, another pays the internet. Everyone sends their share to the payer by the same date each month.",
+        "3. Use one shared sheet\n\nColumns: date, item, who paid, amount, split. Check it on the last day of the month and settle the difference in one go instead of ten tiny transfers.",
+        "4. Settle the day you see the bill\n\nIf someone covers a cost, request the money straight away. A gap of 3 weeks turns into resentment.",
+        "5. Agree what happens when someone leaves\n\nWho covers the deposit, the notice period and the final bill. Write it before the first month, not during the argument."
+      ],
+      "cta": "worst flatmate money moment: the one who ______. finish the sentence below."
+    },
+    {
+      "id": "t066",
+      "publish_at": "2026-12-18T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "YOUR DATES LOOK LIKE DATES BUT SORT LIKE WORDS. 5 FIXES:\n\n1. Test if it's a real date",
+        "=ISNUMBER(A2) returns TRUE for a real date. Real dates sit on the right of the cell. Text dates sit on the left.",
+        "2. Convert text dates\n\nSelect the column, Data > Text to Columns > Next > Next, set Column data format to Date, and pick DMY or MDY to match your data. Finish.",
+        "3. Tenure and age\n\n=DATEDIF(A2,TODAY(),\"Y\") gives full years. Use \"M\" for months. It works but won't autocomplete, so type it fully.",
+        "4. Deadlines\n\n=EOMONTH(A2,0) is the last day of the month. =WORKDAY(A2,10) is 10 working days later, skipping weekends. =A2+30 is a plain 30 day due date.",
+        "5. Pull out parts\n\n=TEXT(A2,\"mmm yyyy\") gives Jan 2026 for grouping. =WEEKDAY(A2,2) returns 1 for Monday through 7 for Sunday."
+      ],
+      "cta": "what's the worst date format you've ever had to fix? drop an example below"
+    },
+    {
+      "id": "t067",
+      "publish_at": "2026-12-18T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "Your CV does not need more experience. It needs better bullets. 5 rewrites:\n\n1. Swap \"responsible for\" for an action verb",
+        "Replace \"Responsible for monthly reports\" with \"Built monthly reports for 5 departments\". Start every bullet with a verb like built, cut, sent, trained or ran. One verb, one result.",
+        "2. Add a number to every bullet you can\n\nUse people, money, hours, percentages or volume. \"Handled customer emails\" becomes \"Answered about 40 customer emails a day\". If you do not know the exact figure, use an honest estimate with \"about\".",
+        "3. Show the result, not the duty\n\nDuty: \"Managed the stock sheet.\" Result: \"Kept the stock sheet accurate so orders shipped on time.\" After each bullet, ask yourself \"so what happened because of this?\".",
+        "4. Cut bullets longer than 2 lines\n\nA 3 line bullet gets skimmed. Split it or delete half. Aim for 15 to 25 words each.",
+        "5. Replace adjectives with proof\n\nDelete \"team player\" and \"passionate\". Swap each one for a fact: \"Trained 3 new starters in their first month.\" Proof beats adjectives every time."
+      ],
+      "cta": "CV bullets that read like a job description? The CV Pack has a writing guide that walks you through the wording, a professional CV template to put it in, and interview prep for what comes next.\n\nhttps://aashik22.gumroad.com/l/cvtemplate"
+    },
+    {
+      "id": "t068",
+      "publish_at": "2026-12-19T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "you pack the same 12 things every trip and still forget your charger. write the packing list once and reuse it forever:\n\n1. Build the master list on return",
+        "While you unpack from your last trip, write down every item you took. 10 minutes now saves 30 minutes before every future trip.",
+        "2. Group by place, not by item\n\nHeadings: bag, bathroom, electronics, documents, clothes. You pack one group at a time, so nothing falls between categories.",
+        "3. Put documents on their own line\n\nPassport or ID, tickets, booking numbers, some cash, a card, insurance details. Check this line last, standing at the door.",
+        "4. Add trip tags\n\nTag items: beach, cold, work, kids. A 3 day work trip and a week away use the same list with different tags switched on.",
+        "5. Update after every trip\n\nWhen you get home, add what you forgot and strike what you never used. After 3 trips the list is close to perfect."
+      ],
+      "cta": "what do you forget on every single trip? one word reply."
+    },
+    {
+      "id": "t069",
+      "publish_at": "2026-12-19T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "You spend more on groceries than you think because you shop 4 times a week for 'just a few things'.\n\n1. Total up one month first",
+        "Add up every grocery transaction from last month, including the quick top ups. Most people are surprised by the number.",
+        "2. Count the trips\n\nNote how many separate trips you made. Each one has an impulse item attached, which adds up faster than the big shop.",
+        "3. Plan 5 dinners before you go\n\nCheck what you already have, write a list for the missing items and buy only those. Leave 2 nights flexible for leftovers.",
+        "4. Set a weekly cap\n\nTake your monthly number, divide by 4 and set it as the limit. Track it in a sheet every time you shop so you know what's left.",
+        "5. Check the receipt for the same 3 repeats\n\nLook for snacks, drinks or delivery fees that show up every week. Replace one of them and see what changes next month."
+      ],
+      "cta": "if you can't see where the grocery money is going, the Annual & Monthly Budget Planner is an automated Excel money tracker where you log spending by category and watch each month against your plan. Food is the first row most people fill in.\n\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
+    },
+    {
+      "id": "t070",
+      "publish_at": "2026-12-19T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "THE 5 QUERIES THAT TELL YOU EVERYTHING ABOUT A TABLE YOU'VE NEVER SEEN:\n\n1. See the shape",
+        "SELECT * FROM orders LIMIT 10; shows the columns and a few rows. In SQL Server use SELECT TOP 10 * FROM orders; instead.",
+        "2. Count the rows\n\nSELECT COUNT(*) FROM orders; gives the row count. SELECT COUNT(DISTINCT customer_id) FROM orders; gives unique customers. Like a pivot count.",
+        "3. Find the messy values\n\nSELECT status, COUNT(*) FROM orders GROUP BY status; reveals \"paid\", \"Paid\" and \"PAID\" as separate groups. Same as a pivot with Status in Rows.",
+        "4. Check the date range\n\nSELECT MIN(order_date), MAX(order_date) FROM orders; tells you if the data is this year or stops in 2023.",
+        "5. Hunt the blanks\n\nSELECT * FROM orders WHERE customer_id IS NULL; NULL isn't an empty string, and = NULL never matches anything. Always use IS NULL."
+      ],
+      "cta": "Want SQL explained in Excel terms?\n\nThe Excel & Data Analyst Survival Sheet is free: a 9 page cheat sheet with formulas, SQL and a roadmap, written for people who start in spreadsheets.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+    },
+    {
+      "id": "t071",
+      "publish_at": "2026-12-20T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "5 job hunt habits that look lazy but are actually smart:\n\n1. applying to fewer jobs",
+        "10 tailored applications usually get more replies than 50 copy paste ones. Spend 30 minutes per job: adjust the top third of your CV and write 3 lines on why this company. Aim for quality.",
+        "2. Skipping bad fits\n\nIf the ad lists 8 must haves and you have 2, skip it. Save that hour for roles where you match at least half. Fewer, better applications.",
+        "3. Keeping one master CV\n\nStore every job, project and number you have ever had in one document. For each application, copy it and delete down to what fits. You never rewrite from scratch.",
+        "4. Tracking everything in a sheet\n\nColumns: company, role, date applied, contact, link, next step date. Without the next step date, applications die silently. It takes 5 minutes a day.",
+        "5. Messaging the hiring person directly\n\nAfter applying, find the hiring manager or a team member on LinkedIn. Send 3 lines: who you are, that you applied, one relevant skill. It feels pushy, but it puts your name in front of a person, not a filter."
+      ],
+      "cta": "how many applications did it take you to land your last job? drop your number below, no judgement"
+    },
+    {
+      "id": "t072",
+      "publish_at": "2026-12-20T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "How to move house without losing a single box:\n\n1. Number every box",
+        "Write a number on the top and on two sides, not just a room name. Keep one sheet: box number, room, what's inside. You can find the kettle by looking it up.",
+        "2. Start 4 weeks out\n\nWeek 4: declutter and sell or give away. Week 3: collect boxes. Week 2: pack rooms you rarely use. Week 1: pack daily things. Last day: essentials only.",
+        "3. Pack an essentials box\n\nOne bag for the first night: chargers, toiletries, a change of clothes, kettle, cups, bin bags, a screwdriver, toilet paper. Carry it yourself, never load it onto the truck.",
+        "4. Keep one address-change list\n\nWrite every place that needs the new address: bank, work, phone, delivery apps, insurance, doctor. Tick each one off in the week you move.",
+        "5. Photograph meters and rooms\n\nTake dated photos of electricity, gas and water meters on both ends, plus each room at handover. It takes 3 minutes and gives you proof if anything is questioned."
+      ],
+      "cta": "moved recently? tell me the first thing you couldn't find afterwards."
+    },
+    {
+      "id": "t073",
+      "publish_at": "2026-12-20T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "how to budget with irregular income without guessing:\n\n1. Find your lowest recent month",
+        "Look at the last 6 months of income and take the lowest one. That's the number you plan around, not the best month.",
+        "2. List the fixed costs first\n\nRent, bills, transport, debt payments. If the lowest month covers these, you're safe. If it doesn't, you know the gap to close.",
+        "3. Pay yourself a fixed salary\n\nOn a good month, move the extra into a holding account. Each payday, pay yourself the same amount from it, so your spending stays steady.",
+        "4. Set aside tax money straight away\n\nCheck the rules where you live, then move that portion out of every payment on the day it lands. Don't treat it as spendable.",
+        "5. Review the average every 3 months\n\nIf your lowest month has gone up, raise your salary a bit. If it's dropped, cut the flexible costs before the account tells you to."
+      ],
+      "cta": "when income changes every month, a plan on a napkin breaks. the Annual & Monthly Budget Planner is an automated Excel money tracker for laying out your month and year, so you can see what you earned, what's committed and what's left.\n\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
+    },
+    {
+      "id": "t074",
+      "publish_at": "2026-12-21T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "A template isn't a spreadsheet you saved. It's a spreadsheet nobody can break:\n\n1. Save it as a template",
+        "File > Save As > Excel Template (.xltx). Opening it creates a fresh copy every time, so the master never gets overwritten.",
+        "2. Colour only the input cells\n\nLight yellow means type here. Everything else is a formula. People stop typing over your totals when the rule is that obvious.",
+        "3. Lock everything else\n\nSelect the yellow cells, Ctrl+1 > Protection, untick Locked. Then Review > Protect Sheet. Only the yellow cells can be edited now.",
+        "4. Clear the sample data fast\n\nPress F5 > Special > Constants > OK. It selects only typed values, not formulas. Hit Delete and the template is clean.",
+        "5. Add a first tab with 5 lines\n\nName it Read Me. What each yellow cell is, where the totals are, which Excel version it needs. Five lines, no paragraphs."
+      ],
+      "cta": "what's the one spreadsheet you rebuild from scratch every month? tell me and i'll say if it should be a template"
+    },
+    {
+      "id": "t075",
+      "publish_at": "2026-12-21T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "You said \"sure, quick change\" and a 2 hour job just got added for free. 5 lines that stop scope creep:\n\n1. \"That sits outside the original scope\"",
+        "Say it calmly with the quote attached: \"The quote covers 3 pages and 2 revision rounds, this is a 4th page.\" Point at the document, not at your feelings. Then give the price for the extra.",
+        "2. \"That was round 1 of 2\"\n\nPut the number of revisions in the quote and count them out loud. Clients who know the count give clearer feedback. Extra rounds get billed at the rate you stated.",
+        "3. \"Please send all feedback in one message\"\n\nAsk for one combined list, not 6 messages over 3 days. Say you will start edits once you have everything. It stops you redoing changes that contradict each other.",
+        "4. \"I can add that, here is the cost and date\"\n\nNever say \"sure\" on the spot. Reply with \"I can add that for X, and it moves delivery to Friday.\" The client decides with full information and you stay friendly.",
+        "5. \"Please approve that in writing\"\n\nBefore any extra work, get a yes by email with the price and new date. A thumbs up emoji is not a contract. It takes 1 minute and protects the whole payment."
+      ],
+      "cta": "what's the sneakiest \"quick small change\" a client has ever asked you for? drop it below"
+    },
+    {
+      "id": "t076",
+      "publish_at": "2026-12-21T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "WHAT NOBODY TELLS YOU ABOUT WARRANTIES: YOU NEED THE RECEIPT AND THE DATE, NOT THE BOX. A HOME ADMIN SYSTEM IN 5 STEPS:\n\n1. Photograph the receipt on purchase day",
+        "Do it before you leave the shop, because thermal receipts fade in months. Save it as 2026-11-25 Washing Machine Receipt in a Home folder.",
+        "2. Write the warranty end date\n\nAdd a row in a sheet: product, shop, price, purchase date, warranty end. Read the end date from the paperwork instead of assuming.",
+        "3. Save the manual as a PDF\n\nSearch the model number plus \"manual PDF\" and save it in the same folder. Then recycle the 80 page paper booklet.",
+        "4. Note the model and serial number\n\nWrite both in the sheet. Support will ask for them on every call, and the sticker is always on the back where you can't reach.",
+        "5. Set a reminder 1 month before expiry\n\nPut it in your calendar. If something is faulty, you can claim or repair it while cover still exists."
+      ],
+      "cta": "which appliance died right after its warranty ended? brand and how long it lasted, go."
+    },
+    {
+      "id": "t077",
+      "publish_at": "2026-12-22T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "THIS ISN'T FINANCIAL ADVICE, BUT READ YOUR CARD STATEMENT LINE BY LINE ONCE A MONTH.\n\n1. Do it at the same time each month",
+        "Pick the day the statement is issued. Open it, grab a pen or a highlighter and go through every line.",
+        "2. Check for charges you don't recognise\n\nSearch the merchant name if you're not sure. Contact the bank the same day if something looks wrong, because there are time limits on disputes.",
+        "3. Look for duplicates\n\nThe same amount charged twice on the same day happens more often than you'd expect, especially with hotels, fuel and online shops. Dispute the extra one right away.",
+        "4. Mark what could have been cheaper\n\nDelivery fees, foreign transaction fees and subscriptions with a price rise. Circle each and decide what to change.",
+        "5. Match the total against your tracker\n\nThe statement total should equal what you logged. If there's a gap, find the missing entries now while you can still remember them."
+      ],
+      "cta": "how many charges on your last statement could you explain right now without opening your phone? reply with a number."
+    },
+    {
+      "id": "t078",
+      "publish_at": "2026-12-22T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "WHAT NOBODY TELLS YOU ABOUT FLASH FILL (CTRL+E):\n\n1. It copies a pattern",
+        "Type the first result by hand next to your data, such as \"Ali\" from \"Ali Khan\". Start the second one, then press Ctrl+E. It fills the rest.",
+        "2. It does not update\n\nFlash Fill gives fixed values. Change the source name and the result stays old. If the data will change, use formulas.",
+        "3. Check the last rows\n\nIt guesses the pattern. If your list has \"Dr. Sara Noor\" in row 400, the guess may be wrong. Scroll to the bottom and test.",
+        "4. Formula versions\n\nSplitting: =TEXTSPLIT(A2,\" \") in 365. Older Excel: =LEFT(A2,FIND(\" \",A2)-1) for the first name.",
+        "5. Joining and extracting\n\n=TEXTJOIN(\", \",TRUE,A2:C2) joins with commas and skips blanks. For INV-2026-0042 use =RIGHT(A2,4) to get 0042."
+      ],
+      "cta": "which do you reach for first: Flash Fill or a formula? reply with one and why"
+    },
+    {
+      "id": "t079",
+      "publish_at": "2026-12-22T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "YOU ARE NOT UNHIREABLE. YOU HAVE JUST EXPLAINED THE GAP BADLY.\n\n1. STATE IT IN ONE LINE",
+        "Put it on the CV like a job: \"Career break, 2023 to 2024: caring for a family member.\" Dates, reason, done. A missing explanation makes the reader invent one.",
+        "2. Add what you did during it\n\nList real things: a course, freelance jobs, volunteering, a personal project. Even 1 certificate or 3 small gigs counts. Include only what is true and checkable.",
+        "3. Use years only if months look messy\n\nWriting \"2022 to 2023\" instead of exact months is common practice. Be ready to give the exact months if asked. Never invent or stretch dates.",
+        "4. Prepare a 2 sentence spoken answer\n\n\"I took 8 months out to do X. Since then I have done Y, and I am ready to return to Z.\" Say it calmly, then move on to the role. Do not apologise.",
+        "5. Lead with skills, not dates\n\nPut a short summary at the top and your most relevant projects first. Keep the dates visible. Let skills be the first thing they read."
+      ],
+      "cta": "have you ever had a gap on your CV? drop what you wrote for it below"
+    },
+    {
+      "id": "t080",
+      "publish_at": "2026-12-23T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "The best monthly plan has fewer than 10 lines on it. One page, 5 sections:\n\n1. Fixed dates box",
+        "Write only things that cannot move: appointments, deadlines, payments, trips. Enter them first so everything else gets planned around them.",
+        "2. Three goals with an end point\n\nThree lines you can count: \"Send 10 quotes\", \"Finish the storeroom shelves\", \"Walk 12 times\". If you can't count it, rewrite it.",
+        "3. Four weekly blocks\n\nOne box per week, each with a single big task. Put the heaviest task in the week with the fewest fixed dates.",
+        "4. A waiting-on list\n\nWrite what you're waiting for from other people, with the date you asked. Check it every Friday and nudge anything older than 5 days.",
+        "5. A parking lot\n\nOne corner for ideas that appear mid-month. They don't get done this month. Read the list at the next planning session and pick one."
+      ],
+      "cta": "fill in the blank: \"this month my one non-negotiable is ___\". reply with yours."
+    },
+    {
+      "id": "t081",
+      "publish_at": "2026-12-23T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "the December protocol that sets up next year's money in 45 minutes:\n\n1. Add up the year's spending by category",
+        "Use your statements or your tracker. Food, housing, transport, subscriptions, fun. Keep it to 6 or 7 categories.",
+        "2. Compare it with what you planned\n\nMark where you went over and where you came under. The biggest gap is the first thing to fix, not the smallest.",
+        "3. List every annual bill for next year\n\nRenewals, memberships, insurance, travel. Write the month and the amount, then divide each by 12 for your monthly set aside.",
+        "4. Set 3 money goals with numbers\n\nNot 'save more'. Something like 'move 150 a month' or 'clear card by June'. Each one needs an amount and a date.",
+        "5. Build next year's monthly plan\n\nCopy this year's version, update the amounts and lock the fixed costs. Set a reminder for the first Sunday of each month to review it."
+      ],
+      "cta": "want a ready layout for that December session? the Annual & Monthly Budget Planner is an automated Excel money tracker with a monthly and an annual view, so you can plan the new year without drawing columns from scratch.\n\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
+    },
+    {
+      "id": "t082",
+      "publish_at": "2026-12-23T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "how to read an IF formula without panic:\n\n1. It's one sentence",
+        "=IF(test, then this, otherwise that). =IF(B2>=50,\"Pass\",\"Fail\") reads as: if B2 is 50 or more, say Pass, otherwise Fail.",
+        "2. Use IFS instead of nesting\n\n=IFS(B2>=90,\"A\",B2>=75,\"B\",B2>=50,\"C\",TRUE,\"F\"). The first true condition wins, so order them from highest to lowest. TRUE at the end catches everything else.",
+        "3. Combine tests\n\n=IF(AND(B2>0,C2=\"Paid\"),\"OK\",\"Check\"). AND needs every test to be true. OR needs just one.",
+        "4. Quotes decide everything\n\nText goes in quotes: \"Paid\". Numbers and cell references don't. Writing Paid without quotes gives #NAME?.",
+        "5. Keep empty rows quiet\n\n=IF(A2=\"\",\"\",A2*1.05) shows nothing on blank rows instead of 0. Use it when you fill formulas down past your data."
+      ],
+      "cta": "what's an IF formula you wrote once and are now scared to touch? paste it below"
+    },
+    {
+      "id": "t083",
+      "publish_at": "2026-12-24T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "HOW TO QUOTE A FREELANCE JOB WITHOUT UNDERCUTTING YOURSELF:\n\n1. START FROM HOURS, NOT GUESSES",
+        "Estimate the hours for each task, then add a buffer of about a quarter for revisions and messages. Multiply by the hourly number you need to live on. If the total feels scary, you probably priced it right.",
+        "2. Offer 3 packages\n\nBasic, Standard and Premium, with clear differences in scope. Clients choose between your options instead of choosing between you and a cheaper stranger. Write what each one includes.",
+        "3. Quote the project, not the hour\n\nGive a fixed price for a defined scope. Hourly pricing punishes you for getting faster. State exactly what is included and what costs extra.",
+        "4. Cut scope, not your rate\n\nIf the budget is lower, remove features instead of lowering the price. \"For that budget I can do 5 pages instead of 8.\" The client still gets a deal and your rate stays intact.",
+        "5. Put an expiry date on the quote\n\nWrite \"Valid for 14 days\". Your price depends on your calendar and costs. A date stops clients coming back 3 months later asking for the old number."
+      ],
+      "cta": "how do you price your work: hourly, per project or per package? drop it below"
+    },
+    {
+      "id": "t084",
+      "publish_at": "2026-12-24T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "you know your best seller, your slowest payer and your next delivery date. it's all in your head, and so is the risk. 5 things to move onto a sheet:\n\n1. Who owes you",
+        "Customer, amount, date billed, date promised. Check the list every Monday and message anything past due that day. \"I'll remember\" works until 8 customers owe you at once.",
+        "2. Prices you agreed\n\nWrite what you quoted each regular customer. Otherwise you quote 100 on Monday and 90 on Thursday, and they remember.",
+        "3. What you owe\n\nSupplier, amount, due date. Seeing the due dates side by side tells you what to pay first.",
+        "4. Expected delivery dates\n\nNote ordered date and expected date for every open order. A late delivery is spotted on day 1, not when you run out.",
+        "5. Where things are\n\nSpare keys, invoice book, cash box, supplier contacts. If you're ill tomorrow, someone else can read the sheet and carry on."
+      ],
+      "cta": "Everything about your business living in one person's head? The Complete Excel ERP Business System is a 14-sheet all-in-one Excel workbook for small business, no macros, to get it out of your head and into one file.\n\nhttps://aashik22.gumroad.com/l/smallbusinessexcelerp"
+    },
+    {
+      "id": "t085",
+      "publish_at": "2026-12-24T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "5 money habits that sound lazy but are actually smart:\n\n1. Eating the same 3 lunches",
+        "Fewer decisions and a predictable grocery list. You'll waste less food and spend about the same every week.",
+        "2. Using one card for all bills\n\nOne statement, one place to check and one due date. It's easier to spot a surprise charge when there are fewer places to look.",
+        "3. Not checking prices every day\n\nObsessing over deals costs time and tends to make you buy things you didn't need. Check once, before a big purchase.",
+        "4. Buying the same thing again when it works\n\nIf a pair of shoes or a pan lasts 5 years, buy the same one. Don't spend a Saturday researching a replacement.",
+        "5. Doing money admin in one session\n\nBills, receipts, transfers and tracking in a single 30 minute block each week. It's less painful than 10 small interruptions."
+      ],
+      "cta": "which one of these are you already doing? reply with the number, and add one lazy habit of your own that saves you money."
+    },
+    {
+      "id": "t086",
+      "publish_at": "2026-12-25T09:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "Power Query is the Excel feature people skip because it sounds like programming. It's all clicks:\n\n1. Load the file",
+        "Data > Get Data > From Text/CSV (or From Excel Workbook). Click Transform Data instead of Load. The Power Query editor opens.",
+        "2. Every click is saved\n\nThe Applied Steps list on the right records each action. Removing a column or trimming spaces becomes a step you can reorder or delete.",
+        "3. Three transforms that matter\n\nTransform > Format > Trim. Home > Split Column by Delimiter. Select month columns > Transform > Unpivot Columns to turn wide data into rows.",
+        "4. Load it as a table\n\nHome > Close & Load. The cleaned data lands in a Table you can pivot straight away.",
+        "5. Next month, one click\n\nReplace the source file, then Data > Refresh All (Ctrl+Alt+F5). All the steps replay. From Folder can even combine 12 monthly files."
+      ],
+      "cta": "what's the one cleaning job you repeat every month that you wish was one click? drop it below"
+    },
+    {
+      "id": "t087",
+      "publish_at": "2026-12-25T13:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "Most freelance projects do not fail at the work. They fail in the first 10 minutes. Ask these 5 things before you start:\n\n1. What does done look like?",
+        "Get the client to describe the finished result in one sentence: format, size, number of items. Write it back to them. \"Done means 5 cleaned sheets in .xlsx by Friday.\" Agree on it before any work.",
+        "2. Who gives final approval?\n\nFind out whether one person or a committee signs off. 3 people with 3 opinions means more revisions. Ask for one named decision maker and one set of feedback.",
+        "3. What do you need from them, and by when?\n\nList the files, logins, logos and text you need, with a date for each. If their delay moves your deadline, say so in writing.",
+        "4. What have they already tried?\n\nAsk what they did before and why they stopped. You learn what they dislike before you build exactly that. It takes 2 minutes.",
+        "5. What deadline or budget cannot move?\n\nAsk for the hard limits: the total budget and the date that matters, like a launch. If they give no number, offer 3 options to react to. Plan your order of work around the real deadline."
+      ],
+      "cta": "what's the question you wish you had asked before your worst client project? drop it below"
+    },
+    {
+      "id": "t088",
+      "publish_at": "2026-12-25T18:00:00+05:30",
+      "status": "pending",
+      "posts": [
+        "5 things that sound lazy but make your week easier:\n\n1. Eat the same breakfast and lunch on weekdays",
+        "That's 10 decisions gone before 9am. Shop for those two meals once and your mornings run without thinking.",
+        "2. Stop mid task on purpose\n\nBefore you finish for the day, write the exact next step on the page: \"Call Sam about quote, number in sheet.\" Tomorrow you start in 30 seconds instead of 20 minutes.",
+        "3. Batch errands into one trip\n\nKeep a phone note called Errands. Go once a week, in an order that follows one route. Four small trips become one.",
+        "4. Save replies you send twice\n\nThe third time you type something, it becomes a saved reply: directions, prices, opening hours, thank you messages. Paste, adjust, send.",
+        "5. Book a Loose Ends hour\n\nPut 1 hour on Friday with that name. Small jobs wait there all week: calls, forms, returns, filing. Nothing else gets to steal that slot."
+      ],
+      "cta": "what's the laziest-looking thing you do that actually saves you time? tell me below."
+    }
+  ]
 }

@@ -23,7 +23,8 @@ While the app stays in development mode and you are a tester on it, you can post
 ## Adding content
 Send me the topic or the month, I write a batch file like `batch_001.json`. Then:
 
-    python publisher.py assign batch_002.json --start 2026-12-01
+    python publisher.py assign batch_003.json --start 2026-12-01
+    (or a start time: --start 2026-11-26T18:00:00+05:30 to skip earlier slots)
     python publisher.py validate
     git add . && git commit -m "new batch" && git push
 
@@ -38,3 +39,6 @@ Tokens last 60 days. Run `THREADS_ACCESS_TOKEN=old python publisher.py refresh`,
 - A thread cut off halfway resumes where it stopped on the next run.
 - If you change the slot times in `schedule.json`, change the cron hours in `.github/workflows/publish.yml` to match.
 - `python publisher.py status` shows what is pending, published or failed.
+
+## Where to see what is scheduled
+There is no dashboard. Open `schedule.json` in your GitHub repo: every thread shows its time and a status (pending, published, missed, failed). The Actions tab shows each run's log. Published threads appear on your Threads profile.

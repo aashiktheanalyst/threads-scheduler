@@ -4,6 +4,8 @@
 Commands:
   python publisher.py validate              check every thread against your rules
   python publisher.py assign batch.json     put a batch of threads into the next free slots
+  python publisher.py check batch.json      validate a batch file without adding it
+  python publisher.py calendar              rewrite SCHEDULE.md
   python publisher.py status                what is pending, published, failed
   python publisher.py run                   publish everything that is due (the cron job runs this)
   python publisher.py run --dry             show what would be published, post nothing
@@ -189,7 +191,15 @@ def assign(batch_path, start=None):
         print("nothing added, fix the items above first")
         return 1
     now = datetime.now(tz)
-    day = datetime.fromisoformat(start).date() if start else now.date()
+    # --start accepts a date (2026-12-01) or a date and time (2026-11-26T18:00) to skip earlier slots
+    earliest = now + timedelta(minutes=10)
+    if start:
+        s = datetime.fromisoformat(start)
+        day = s.date()
+        if "T" in start or " " in start:
+            earliest = max(earliest, s.replace(tzinfo=s.tzinfo or tz))
+    else:
+        day = now.date()
     taken = {parse_ts(t["publish_at"]) for t in d["threads"]}
 
     def slots_from(day):
@@ -204,7 +214,7 @@ def assign(batch_path, start=None):
     for item in batch:
         while True:
             ts = next(gen)
-            if ts > now + timedelta(minutes=10) and ts not in taken:
+            if ts >= earliest and ts not in taken:
                 break
         n += 1
         taken.add(ts)
@@ -234,6 +244,50 @@ def status():
     return 0
 
 
+def check(path):
+    """Validate a batch file without adding anything."""
+    batch = json.loads(Path(path).read_text(encoding="utf-8"))
+    bad = 0
+    for i, item in enumerate(batch, 1):
+        probs = problems(item)
+        if not item.get("cta"):
+            probs.append("missing cta")
+        if probs:
+            bad += 1
+            print(f"item {i} ({item['posts'][0].splitlines()[0][:40]}): " + "; ".join(probs))
+    print(f"{len(batch)} threads checked, " + ("all good" if not bad else f"{bad} need fixing"))
+    return 1 if bad else 0
+
+
+def calendar():
+    """Write SCHEDULE.md: a readable list of upcoming and published threads."""
+    d = load()
+    tz = tz_from(d)
+    lines = ["# Schedule", "", "Updated automatically after every run. Times are Colombo (UTC+05:30).", ""]
+    counts = {}
+    for t in d["threads"]:
+        counts[t["status"]] = counts.get(t["status"], 0) + 1
+    lines.append("**" + ", ".join(f"{v} {k}" for k, v in sorted(counts.items())) + "**")
+    lines.append("")
+
+    def row(t):
+        ts = parse_ts(t["publish_at"]).astimezone(tz)
+        hook = t["posts"][0].splitlines()[0].replace("|", "/")[:70]
+        cta = "link" if "http" in t.get("cta", "") else ("text" if t.get("cta") else "none")
+        return f"| {ts:%a %d %b %H:%M} | {t['id']} | {t['status']} | {hook} | {cta} |"
+
+    head = ["| When | ID | Status | Hook | Follow-up |", "|---|---|---|---|---|"]
+    up = sorted((t for t in d["threads"] if t["status"] in ("pending", "partial")), key=lambda t: t["publish_at"])
+    done = sorted((t for t in d["threads"] if t["status"] not in ("pending", "partial")),
+                  key=lambda t: t["publish_at"], reverse=True)
+    lines += ["## Upcoming", ""] + head + [row(t) for t in up]
+    if done:
+        lines += ["", "## Published and past", ""] + head + [row(t) for t in done]
+    Path("SCHEDULE.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"SCHEDULE.md written ({len(up)} upcoming)")
+    return 0
+
+
 def refresh():
     token = os.environ.get("THREADS_ACCESS_TOKEN")
     if not token:
@@ -255,6 +309,10 @@ if __name__ == "__main__":
     elif cmd == "assign":
         start = args[args.index("--start") + 1] if "--start" in args else None
         sys.exit(assign(args[0], start))
+    elif cmd == "check":
+        sys.exit(check(args[0]))
+    elif cmd == "calendar":
+        sys.exit(calendar())
     elif cmd == "status":
         sys.exit(status())
     elif cmd == "run":

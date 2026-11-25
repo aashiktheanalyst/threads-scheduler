@@ -23,10 +23,13 @@ jobs:
         run: python publisher.py run
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+      - name: Refresh schedule view
+        if: always()
+        run: python publisher.py calendar
       - name: Save state
         if: always()
         run: |
           git config user.name "scheduler"
           git config user.email "scheduler@users.noreply.github.com"
-          git add schedule.json
+          git add schedule.json SCHEDULE.md
           git diff --cached --quiet || (git commit -m "update schedule state" && git pull --rebase && git push)

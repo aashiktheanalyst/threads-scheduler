@@ -1,0 +1,134 @@
+[
+  {
+    "posts": [
+      "your notes app is not your to-do list. your calendar is not your idea bin.\n\nsimple rule for which tool does what:\n\n1. Thinking or saving something → Notes",
+      "Ideas, drafts, meeting notes, gift ideas, anything you want to find later. Notes is a place to dump, not a place to act. If you keep tasks here they rot under 400 other notes.",
+      "2. Doing something → Reminders\n\nIf it has a due date or someone is waiting on it, it goes in Reminders with an alert. One line, one action, like Call the landlord. Anything vaguer than that belongs back in Notes.",
+      "3. Needs a time block → Calendar\n\nThe gym, the report, the hour you need to finish the thing. If it takes more than 30 minutes and you keep not starting it, give it a slot. A calendar is for time, not for wishes.",
+      "4. Numbers → a spreadsheet\n\nAnything you add, compare or track over time: money, hours, stock, bills. Numbers typed into Notes are why you never know where the month went. One simple sheet beats five scattered lists.",
+      "5. Files → one folder, dates first\n\nPDFs, receipts, screenshots, contracts. Name them like 2026-11-25 Electricity bill and they sort themselves. Most life admin problems start when a tool is used for the wrong job."
+    ],
+    "cta": "I post templates, guides and tools that make everyday life easier, every day. Follow along if you'd rather have a system than another app."
+  },
+  {
+    "posts": [
+      "how to stay broke without trying (works every time):\n\n1. Never look at your balance",
+      "Check it only when a payment fails. Avoiding the app feels like peace but it's just delayed panic. Ten seconds on payday and once a week ruins this strategy completely.",
+      "2. Treat small purchases as free\n\nCoffee, delivery fees, one tap subscriptions. None of them hurts alone, which is exactly why they work. Add up one month of them just once and you'll have the real number.",
+      "3. Pay yourself last\n\nWait to see what's left at month end, then save that. There is never anything left. Move the money the day you get paid and spend what remains.",
+      "4. Keep every bill date in your head\n\nLate fees are the most expensive way to be forgetful. Put each due date in a sheet or a calendar alert and let the reminder do the remembering.",
+      "5. Repeat\n\nSame habits, same month, same surprise. Instead: write down every amount for 30 days in one place, split it into fixed and flexible, and cut the one line that annoys you most. That's the whole fix."
+    ],
+    "cta": "If your money vanishes every month and you can't say where, this is the fix I built: an Excel budget planner with monthly and annual tracking. Type your numbers in and see where it all went. Here it is:\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
+  },
+  {
+    "posts": [
+      "I'm a data analyst, and I keep hearing the same complaint:\n\n\"my Excel file takes forever to open.\"\n\nIf that's you, the file is telling you something. Here's what's usually going on (and the fix):\n\n1. Formulas that point at whole columns",
+      "Formulas like A:A make Excel check a million rows. Change them to the real range, like A2:A5000, or turn the data into a table with Ctrl+T. This alone often makes a slow file feel normal again.",
+      "2. Formatting on empty rows\n\nSomeone formatted every row down to 1,048,576 and the file ballooned. Select the empty rows under your data, delete them (not just clear), save, then press Ctrl+End to see where Excel thinks your data stops.",
+      "3. Volatile functions everywhere\n\nOFFSET, INDIRECT and TODAY recalculate every time you touch anything. Swap OFFSET and INDIRECT for INDEX or a table reference where you can. Keep TODAY in one cell and point everything else at it.",
+      "4. Lookups on huge ranges\n\nVLOOKUP scanning 100,000 rows and copied down 50,000 times adds up fast. Use XLOOKUP or INDEX MATCH on exact ranges. If results won't change, paste them as values and let the formulas go.",
+      "5. Old links and pasted images\n\nScreenshots and links to files that no longer exist bloat a workbook quietly. Go to Data, then Edit Links, and break the dead ones. Remove or compress images you don't need."
+    ],
+    "cta": "I put the formulas, shortcuts, SQL basics and a learning roadmap into a free 9 page cheat sheet. Keep it next to your keyboard:\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+  },
+  {
+    "posts": [
+      "OLD WAY VS NEW WAY OF RUNNING A SMALL BUSINESS (5 SWAPS):\n\n1. Stock in your head → stock in a sheet",
+      "You know what's on the shelf until you don't. One sheet with item, quantity in, quantity out and a reorder level tells you what to buy before a customer asks for something you don't have.",
+      "2. Sales in WhatsApp → sales in one log\n\nScrolling chats to work out last month's revenue is how money goes missing. Log date, customer, item, amount and paid or not, every day. Month end takes ten minutes instead of a weekend.",
+      "3. Notebook bills → numbered invoices\n\nHandwritten bills get lost, copied wrong or disputed. A numbered invoice with a due date and a paid status is proof for both sides, and it shows you who still owes you.",
+      "4. Guessing profit → seeing it\n\nRevenue minus costs, per month, in one cell. Most owners know what came in and not what stayed. Once you can see it you can price properly and drop what doesn't earn.",
+      "5. One giant file → connected tabs\n\nSales, stock, customers and expenses each on their own tab, feeding one summary. Change a number once and everything updates. None of it needs macros."
+    ],
+    "cta": "I built this whole system as a 14 sheet Excel workbook that runs the basics of a small business in one file, no macros. Here it is:\nhttps://aashik22.gumroad.com/l/smallbusinessexcelerp"
+  },
+  {
+    "posts": [
+      "how to actually track staff attendance.\n\nthe wrong way: WhatsApp messages, a paper register nobody checks, memory at month end.\n\nthe right way, in 5 rules:\n\n1. One sheet, one row per person",
+      "Names down the side, days of the month across the top. Anyone can read it in five seconds and nothing hides in a chat. Keep one tab per month so old data never gets touched.",
+      "2. Fixed codes\n\nP, A, L, H and nothing else. Free text breaks totals and starts arguments about what someone meant. Use a dropdown so nobody can type the wrong thing.",
+      "3. Fill it the same day\n\nTwo minutes at the end of the shift beats rebuilding 30 days from memory. Memory based attendance is where every payroll dispute starts.",
+      "4. Let formulas count\n\nPresent days, absences and leave balance should calculate themselves. If you're adding on a calculator you'll slip in month three. Show the leave balance where the employee can see it.",
+      "5. Lock the month once it's closed\n\nProtect the tab after payroll runs. Corrections go in the next month with a note. It protects you and the employee from silent edits."
+    ],
+    "cta": "If you'd rather not build this yourself, this is the Excel attendance tracker I made, with monthly sheets and leave totals already set up. Here it is:\nhttps://aashik22.gumroad.com/l/monthly-employee-attendance-tracker"
+  },
+  {
+    "posts": [
+      "A PATTERN I HAVE NOTICED IN PEOPLE WHO ALWAYS SEEM ORGANISED:\n\n1. They write everything down immediately",
+      "Not at the end of the day, in the moment. They trust a note more than their memory and they've stopped feeling clever about remembering things. The thought is out of their head in five seconds.",
+      "2. They have fewer systems than you\n\nOne calendar, one notes app, one list. Not four apps checked at random. The system is so boring they never have to think about it.",
+      "3. They decide once\n\nSame breakfast, same bag by the door, same day for laundry and bills. Fewer daily decisions leaves energy for the ones that matter. From outside it looks like discipline.",
+      "4. They plan tomorrow before closing the laptop\n\nThree tasks, written down, two minutes. They start the morning working instead of deciding where to start. Mornings stop being a negotiation.",
+      "5. They leave slack\n\nTheir calendar is never packed to the minute. A buffer between things is why they seem calm when something runs late. The calm is scheduled."
+    ],
+    "cta": "I post templates, guides and tools that make everyday life easier, every day. Follow along if you'd rather have a system than another app."
+  },
+  {
+    "posts": [
+      "5 SIGNS YOUR CV IS GETTING REJECTED BEFORE A HUMAN READS IT\n\n(And the reason you'd never notice.)\n\n1. It's built in columns or text boxes",
+      "Fancy templates with two columns, icons and text boxes can scramble when software reads them, so your job history comes out in the wrong order. You'll never see it happen. Single column, standard fonts and plain headings is the safest layout.",
+      "2. Your job title doesn't match theirs\n\nThey advertise Data Analyst and your CV says Reporting Ninja. Use the title they use, if it's honest. Searches and software look for the exact words.",
+      "3. Your skills are buried on page two\n\nPut your top five near the top, where a ten second scan lands. If the top third doesn't say what you do and what you've achieved, the rest often never gets read.",
+      "4. Duties instead of results\n\nResponsible for reports tells them nothing. A line like cut weekly reporting from 6 hours to 40 minutes tells them everything. Use your own real numbers, even rough ones.",
+      "5. The file itself\n\nSend a PDF named Firstname_Lastname_CV, not Final_v7_NEW. Unless they ask for Word, keep the formatting locked. It sounds small, but it's the first thing they see."
+    ],
+    "cta": "I put a clean CV template, a writing guide and interview prep into one pack. Fill it in once and send it anywhere:\nhttps://aashik22.gumroad.com/l/cvtemplate"
+  },
+  {
+    "posts": [
+      "if you can't send a clean invoice, you won't get paid on the big projects either.\n\n5 things to agree in writing before any work starts:\n\n1. The total price",
+      "Not a rate, the total. Hourly numbers invite arguments about hours. If the scope is fixed, quote a fixed number and write down what's included.",
+      "2. What counts as finished\n\nList the deliverables and how many rounds of changes are included. Without it, finished means whatever the client feels like today. Two rounds is a common line.",
+      "3. When you get paid\n\nA deposit before you start, the rest on delivery or by a set date. Use exact dates, never soon. Work you haven't been paid for is a loan.",
+      "4. How you get paid\n\nBank details, payment link, currency, and who covers transfer fees. If they have to ask, you've lost a day. Put it on the invoice, not in a chat.",
+      "5. What happens when it's late\n\nOne line is enough: invoices unpaid after 14 days pause new work. You'll rarely use it. It changes how people prioritise your invoice."
+    ],
+    "cta": "I made an Excel invoice generator with automated invoicing and a payment tracker in one file, so every invoice goes out clean and you can see who still owes you. Here it is:\nhttps://aashik22.gumroad.com/l/wuwycy"
+  },
+  {
+    "posts": [
+      "if you know Excel, you already know SQL. 5 Excel moves and their SQL twin:\n\n1. Filter → WHERE",
+      "In Excel you filter a column to show only Dubai. In SQL it's WHERE city = 'Dubai'. Same idea, you just type it instead of clicking.",
+      "2. Sort → ORDER BY\n\nSort A to Z is ORDER BY name. Add DESC for biggest first. There is nothing more to it.",
+      "3. SUMIFS and pivots → GROUP BY\n\nTotal per category is SUM(amount) with GROUP BY category. A pivot table does the same job with the mouse. If you can build a pivot, you already understand GROUP BY.",
+      "4. VLOOKUP → JOIN\n\nPulling a price from another sheet by matching an ID is a JOIN on that ID. SQL does it for the whole table at once, with no formulas to copy down.",
+      "5. Remove Duplicates → DISTINCT\n\nSELECT DISTINCT city gives you each city once, without destroying your original data. Practise on a small table before you touch anything real."
+    ],
+    "cta": "My free 9 page cheat sheet has the formulas, the SQL basics and a roadmap for going from Excel user to analyst. Grab it here:\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+  },
+  {
+    "posts": [
+      "you don't need to cancel every coffee, stop going out or live on rice.\n\nyou need to see where the money goes. 5 steps, 30 days:\n\n1. Log every amount",
+      "Date, amount, what it was. Same day, one place. Don't judge it and don't change your behaviour yet, you're collecting evidence. A month of honest data beats a year of guessing.",
+      "2. Split it into fixed and flexible\n\nRent, bills and loan payments go in one pile. Food, transport and fun go in the other. The flexible pile is where you have control, so that's the only pile you work on.",
+      "3. Find the three biggest leaks\n\nSort the flexible pile by amount. The top three lines are usually most of the problem. Ignore the small stuff until those are handled.",
+      "4. Set one cap per leak\n\nA number you can actually keep, not a fantasy. If you spend 400 on takeaway, aim for 300, not 0. Smaller cuts stick.",
+      "5. Review on the 1st\n\nTen minutes, same day every month. Did the caps hold, what moved, what's next. Doing this twelve times beats any single big resolution."
+    ],
+    "cta": "If you want all of this already built, here's my annual and monthly budget planner in Excel. You type the numbers in and it does the totals:\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
+  },
+  {
+    "posts": [
+      "the one page life admin sheet that stops things falling through the cracks:\n\n1. Renewals and deadlines",
+      "Passport, car insurance, subscriptions, warranties, domain names. Four columns: item, date, cost, how to cancel. Set a reminder 30 days before each date. You'll stop paying for things you forgot you had.",
+      "2. Who to call\n\nLandlord, insurance, bank helpline, electrician, your doctor's clinic. Names and numbers in one place, not scattered across five chats. You only need it on a bad day, and that's the point.",
+      "3. Where things are\n\nWhere the passport, spare keys, router login and important documents live. One line each. When someone else needs to find something, they don't have to call you.",
+      "4. Accounts you have\n\nWhich services you have an account with and which email each one uses. Never write passwords in the sheet, use a password manager for those. Just know what exists.",
+      "5. A monthly check\n\nFirst Sunday, five minutes: scan the sheet, update what changed, cancel one thing you don't use. A system you review monthly stays alive. One you set up once goes stale."
+    ],
+    "cta": "I post templates, guides and tools that make everyday life easier, every day. Follow along if you'd rather have a system than another app."
+  },
+  {
+    "posts": [
+      "STOP SAYING \"I'M A HARD WORKER\" IN INTERVIEWS.\n\nThe interviewer has heard it from every candidate this week.\n\nSwap it for one of these 5 instead:\n\n1. A specific result",
+      "Say what changed because of you. For example: I rebuilt the monthly report and it went from half a day to an hour. That beats any adjective. Pick the story before the interview and put a real number in it.",
+      "2. A problem you spotted\n\nShow you noticed something nobody asked you to fix. Say what you saw, what you did and what happened. It proves initiative better than claiming you have initiative.",
+      "3. A mistake and what you changed\n\nPick a small real one, say it plainly and finish on the fix. Interviewers trust people who can describe their own errors. Don't hide behind perfectionism as your weakness.",
+      "4. Something you learned fast\n\nA tool, a process, a new role. Say how long it took and how you did it. It answers can you pick this up without them having to ask.",
+      "5. A question about their problem\n\nAsk what the first three months should look like. It tells them you're thinking about the work, not just the job. Write two questions down before you walk in."
+    ],
+    "cta": "The CV Pack I made also has interview prep, so you walk in with stories ready instead of improvising. Here it is:\nhttps://aashik22.gumroad.com/l/cvtemplate"
+  }
+]
