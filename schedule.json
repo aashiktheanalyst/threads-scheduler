@@ -39,7 +39,7 @@
       "publish_at": "2026-11-27T13:00:00+05:30",
       "status": "pending",
       "posts": [
-        "I'm a data analyst, and I keep hearing the same complaint:\n\n\"my Excel file takes forever to open.\"\n\nIf that's you, the file is telling you something. Here's what's usually going on (and the fix):\n\n1. Formulas that point at whole columns",
+        "5 reasons your Excel file takes forever to open, and the fix:\n\n1. Formulas that point at whole columns",
         "Formulas like A:A make Excel check a million rows. Change them to the real range, like A2:A5000, or turn the data into a table with Ctrl+T. This alone often makes a slow file feel normal again.",
         "2. Formatting on empty rows\n\nSomeone formatted every row down to 1,048,576 and the file ballooned. Select the empty rows under your data, delete them (not just clear), save, then press Ctrl+End to see where Excel thinks your data stops.",
         "3. Volatile functions everywhere\n\nOFFSET, INDIRECT and TODAY recalculate every time you touch anything. Swap OFFSET and INDIRECT for INDEX or a table reference where you can. Keep TODAY in one cell and point everything else at it.",
@@ -67,7 +67,7 @@
       "publish_at": "2026-11-28T09:00:00+05:30",
       "status": "pending",
       "posts": [
-        "how to actually track staff attendance.\n\nthe wrong way: WhatsApp messages, a paper register nobody checks, memory at month end.\n\nthe right way, in 5 rules:\n\n1. One sheet, one row per person",
+        "how to track staff attendance without the WhatsApp mess:\n\n1. One sheet, one row per person",
         "Names down the side, days of the month across the top. Anyone can read it in five seconds and nothing hides in a chat. Keep one tab per month so old data never gets touched.",
         "2. Fixed codes\n\nP, A, L, H and nothing else. Free text breaks totals and starts arguments about what someone meant. Use a dropdown so nobody can type the wrong thing.",
         "3. Fill it the same day\n\nTwo minutes at the end of the shift beats rebuilding 30 days from memory. Memory based attendance is where every payroll dispute starts.",
@@ -981,7 +981,7 @@
         "SELECT * FROM orders LIMIT 10; shows the columns and a few rows. In SQL Server use SELECT TOP 10 * FROM orders; instead.",
         "2. Count the rows\n\nSELECT COUNT(*) FROM orders; gives the row count. SELECT COUNT(DISTINCT customer_id) FROM orders; gives unique customers. Like a pivot count.",
         "3. Find the messy values\n\nSELECT status, COUNT(*) FROM orders GROUP BY status; reveals \"paid\", \"Paid\" and \"PAID\" as separate groups. Same as a pivot with Status in Rows.",
-        "4. Check the date range\n\nSELECT MIN(order_date), MAX(order_date) FROM orders; tells you if the data is this year or stops in 2023.",
+        "4. Check the date range\n\nRun SELECT MIN(order_date), MAX(order_date) FROM orders; before you analyse anything. It tells you in one second if the data is from this year or stops in 2023.",
         "5. Hunt the blanks\n\nSELECT * FROM orders WHERE customer_id IS NULL; NULL isn't an empty string, and = NULL never matches anything. Always use IS NULL."
       ],
       "cta": "Want SQL explained in Excel terms?\n\nThe Excel & Data Analyst Survival Sheet is free: a 9 page cheat sheet with formulas, SQL and a roadmap, written for people who start in spreadsheets.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
