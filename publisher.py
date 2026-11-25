@@ -1,0 +1,266 @@
+#!/usr/bin/env python3
+"""Free Threads scheduler. No dependencies, Python 3.9+.
+
+Commands:
+  python publisher.py validate              check every thread against your rules
+  python publisher.py assign batch.json     put a batch of threads into the next free slots
+  python publisher.py status                what is pending, published, failed
+  python publisher.py run                   publish everything that is due (the cron job runs this)
+  python publisher.py run --dry             show what would be published, post nothing
+  python publisher.py refresh               print a fresh 60 day token (needs THREADS_ACCESS_TOKEN)
+"""
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+API = os.environ.get("THREADS_API_BASE", "https://graph.threads.net/v1.0").rstrip("/")
+FILE = Path(os.environ.get("SCHEDULE_FILE", "schedule.json"))
+PUBLISH_WAIT = float(os.environ.get("PUBLISH_WAIT", "5"))      # seconds between create and publish
+CTA_DELAY = float(os.environ.get("CTA_DELAY", "60"))           # follow-up CTA goes out this long after
+MAX_LATE_HOURS = float(os.environ.get("MAX_LATE_HOURS", "6"))  # older than this and never started = missed
+MAX_PER_RUN = int(os.environ.get("MAX_PER_RUN", "3"))
+MAX_LEN = 500
+
+
+# ---------- file helpers ----------
+def load():
+    return json.loads(FILE.read_text(encoding="utf-8"))
+
+
+def save(d):
+    FILE.write_text(json.dumps(d, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def parse_ts(s):
+    dt = datetime.fromisoformat(s)
+    if dt.tzinfo is None:
+        raise ValueError(f"time '{s}' has no timezone offset")
+    return dt
+
+
+def tz_from(d):
+    s = d.get("timezone_offset", "+05:30")
+    sign = -1 if s[0] == "-" else 1
+    h, m = s[1:].split(":")
+    return timezone(sign * timedelta(hours=int(h), minutes=int(m)))
+
+
+# ---------- your writing rules ----------
+def problems(t):
+    out = []
+    posts = t.get("posts", [])
+    if not 2 <= len(posts) <= 6:
+        out.append(f"has {len(posts)} posts (want 2 to 6)")
+    texts = [(f"post {i + 1}", p) for i, p in enumerate(posts)]
+    if t.get("cta"):
+        texts.append(("cta", t["cta"]))
+    for name, x in texts:
+        if len(x) > MAX_LEN:
+            out.append(f"{name} is {len(x)} chars (limit {MAX_LEN})")
+        if "—" in x:
+            out.append(f"{name} has an em dash")
+    for i, p in enumerate(posts[1:], 2):
+        if re.search(r"^\s*[-•*]\s", p, re.M):
+            out.append(f"post {i} has a bullet point")
+    for i, p in enumerate(posts, 1):
+        if "gumroad" in p.lower() or "http" in p.lower():
+            out.append(f"post {i} has a link in the body (links go in the cta)")
+    return out
+
+
+def validate(d=None, quiet=False):
+    d = d or load()
+    bad = 0
+    for t in d["threads"]:
+        if t.get("status") not in (None, "pending"):
+            continue
+        p = problems(t)
+        if p:
+            bad += 1
+            print(f"{t.get('id', '?')}: " + "; ".join(p))
+    if not quiet:
+        print("all good" if not bad else f"{bad} thread(s) need fixing")
+    return bad
+
+
+# ---------- Threads API ----------
+def call(method, path, token, params=None):
+    params = dict(params or {})
+    params["access_token"] = token
+    url = path if path.startswith("http") else f"{API}/{path}"
+    data = None
+    if method == "GET":
+        url += "?" + urllib.parse.urlencode(params)
+    else:
+        data = urllib.parse.urlencode(params).encode()
+    req = urllib.request.Request(url, data=data, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"HTTP {e.code}: {e.read().decode(errors='replace')[:300]}") from None
+
+
+def publish_text(user_id, token, text, reply_to=None):
+    params = {"media_type": "TEXT", "text": text}
+    if reply_to:
+        params["reply_to_id"] = reply_to
+    container = call("POST", f"{user_id}/threads", token, params)
+    time.sleep(PUBLISH_WAIT)
+    return call("POST", f"{user_id}/threads_publish", token, {"creation_id": container["id"]})["id"]
+
+
+# ---------- commands ----------
+def run(dry=False):
+    d = load()
+    now = datetime.now(timezone.utc)
+    due = sorted(
+        (t for t in d["threads"]
+         if t["status"] in ("pending", "partial") and parse_ts(t["publish_at"]) <= now),
+        key=lambda t: t["publish_at"],
+    )
+    if not due:
+        print("nothing due")
+        return 0
+    token = os.environ.get("THREADS_ACCESS_TOKEN")
+    if not token and not dry:
+        print("THREADS_ACCESS_TOKEN is not set", file=sys.stderr)
+        return 1
+    user_id, failed = None, False
+    for t in due[:MAX_PER_RUN]:
+        late = now - parse_ts(t["publish_at"])
+        if t["status"] == "pending" and late > timedelta(hours=MAX_LATE_HOURS):
+            t["status"] = "missed"
+            save(d)
+            print(f"{t['id']}: missed (more than {MAX_LATE_HOURS:g}h late)")
+            continue
+        if t["status"] == "partial" and late > timedelta(hours=24):
+            t["status"] = "failed"
+            save(d)
+            print(f"{t['id']}: gave up after 24h")
+            continue
+        if dry:
+            print(f"[dry] would publish {t['id']} ({len(t['posts'])} posts + cta={bool(t.get('cta'))})")
+            continue
+        try:
+            if user_id is None:
+                user_id = call("GET", "me", token, {"fields": "id"})["id"]
+            ids = t.setdefault("published_ids", [])
+            while len(ids) < len(t["posts"]):
+                reply_to = ids[-1] if ids else None
+                new_id = publish_text(user_id, token, t["posts"][len(ids)], reply_to)
+                ids.append(new_id)
+                t["status"] = "partial"
+                save(d)
+            if t.get("cta") and not t.get("cta_id"):
+                time.sleep(CTA_DELAY)
+                t["cta_id"] = publish_text(user_id, token, t["cta"], ids[-1])
+            t["status"] = "published"
+            t["published_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+            t.pop("last_error", None)
+            save(d)
+            print(f"{t['id']}: published")
+        except Exception as e:  # keep going, retry next run
+            t["last_error"] = str(e)[:300]
+            save(d)
+            print(f"{t['id']}: FAILED {e}", file=sys.stderr)
+            failed = True
+    return 1 if failed else 0
+
+
+def assign(batch_path, start=None):
+    d = load()
+    tz = tz_from(d)
+    batch = json.loads(Path(batch_path).read_text(encoding="utf-8"))
+    errors = 0
+    for i, item in enumerate(batch, 1):
+        p = problems(item)
+        if p:
+            errors += 1
+            print(f"batch item {i}: " + "; ".join(p))
+    if errors:
+        print("nothing added, fix the items above first")
+        return 1
+    now = datetime.now(tz)
+    day = datetime.fromisoformat(start).date() if start else now.date()
+    taken = {parse_ts(t["publish_at"]) for t in d["threads"]}
+
+    def slots_from(day):
+        while True:
+            for s in d["slots"]:
+                hh, mm = map(int, s.split(":"))
+                yield datetime(day.year, day.month, day.day, hh, mm, tzinfo=tz)
+            day += timedelta(days=1)
+
+    gen = slots_from(day)
+    n = len(d["threads"])
+    for item in batch:
+        while True:
+            ts = next(gen)
+            if ts > now + timedelta(minutes=10) and ts not in taken:
+                break
+        n += 1
+        taken.add(ts)
+        entry = {"id": f"t{n:03d}", "publish_at": ts.isoformat(), "status": "pending",
+                 "posts": item["posts"]}
+        if item.get("cta"):
+            entry["cta"] = item["cta"]
+        d["threads"].append(entry)
+        print(f"{entry['id']}  {ts:%a %d %b %H:%M}  {item['posts'][0].splitlines()[0][:60]}")
+    save(d)
+    return 0
+
+
+def status():
+    d = load()
+    counts = {}
+    for t in d["threads"]:
+        counts[t["status"]] = counts.get(t["status"], 0) + 1
+    print(counts or "empty")
+    upcoming = sorted((t for t in d["threads"] if t["status"] in ("pending", "partial")),
+                      key=lambda t: t["publish_at"])
+    for t in upcoming[:8]:
+        print(f"  {t['id']}  {t['publish_at']}  {t['posts'][0].splitlines()[0][:50]}")
+    for t in d["threads"]:
+        if t.get("last_error"):
+            print(f"  {t['id']} last error: {t['last_error']}")
+    return 0
+
+
+def refresh():
+    token = os.environ.get("THREADS_ACCESS_TOKEN")
+    if not token:
+        print("set THREADS_ACCESS_TOKEN first", file=sys.stderr)
+        return 1
+    root = API.rsplit("/v", 1)[0]
+    r = call("GET", f"{root}/refresh_access_token", token, {"grant_type": "th_refresh_token"})
+    print("new token (put it in the THREADS_ACCESS_TOKEN secret):")
+    print(r["access_token"])
+    print(f"valid for about {r.get('expires_in', 0) // 86400} days")
+    return 0
+
+
+if __name__ == "__main__":
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "run"
+    args = sys.argv[2:]
+    if cmd == "validate":
+        sys.exit(1 if validate() else 0)
+    elif cmd == "assign":
+        start = args[args.index("--start") + 1] if "--start" in args else None
+        sys.exit(assign(args[0], start))
+    elif cmd == "status":
+        sys.exit(status())
+    elif cmd == "run":
+        sys.exit(run(dry="--dry" in args))
+    elif cmd == "refresh":
+        sys.exit(refresh())
+    else:
+        print(__doc__)
+        sys.exit(1)

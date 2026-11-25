@@ -1,0 +1,35 @@
+[
+  {
+    "posts": [
+      "how to run a small business on Excel without it falling apart:\n\n1. One sheet per job, not one giant sheet",
+      "Sales, stock, expenses and customers each get their own tab. A single mega sheet gets slow, confusing and impossible to fix when one formula breaks. Link the tabs with lookups so you type each thing once.",
+      "2. Lock your formulas\n\nProtect every cell that holds a formula and leave only the input cells open. One accidental delete in a live sheet can cost you an afternoon. Review, then Protect Sheet takes 20 seconds.",
+      "3. Use dropdowns for anything you repeat\n\nCustomer names, product names, status and payment type should come from a list. Paid, paid and PAID break your totals. Data Validation turns typing into a click.",
+      "4. Keep raw entries away from reports\n\nType data on one tab and build summaries on another. You can restyle or rebuild the report any time without touching the records. Never edit a total by hand.",
+      "5. Back up every Friday\n\nSave a copy with the date in the file name, like Business_2026-11-27. Keep the last 4 and delete the rest. When something breaks you roll back instead of rebuilding."
+    ],
+    "cta": "I built a 14 sheet Excel system for small businesses that covers all of this, no macros needed. Here it is:\nhttps://aashik22.gumroad.com/l/smallbusinessexcelerp"
+  },
+  {
+    "posts": [
+      "attendance tracking rules that stop payroll arguments:\n\n1. Use fixed codes only",
+      "P for present, A for absent, L for leave, H for half day. No notes in the cells, no creative spellings. Fixed codes are the only way the totals add up properly at month end.",
+      "2. Mark it the same day\n\nFill it in at the end of the shift, not at month end from memory. Memory based attendance is where every dispute starts. Two minutes a day is all it takes.",
+      "3. Write down the late rule\n\nDecide what counts as late and what happens after three of them. Put it in one line inside the sheet. People argue less about rules they can see.",
+      "4. Calculate leave balances automatically\n\nLeave taken minus leave allowed, in a formula, in plain view. Nobody has to ask how many days they have left and you never open a calculator again.",
+      "5. Lock past months\n\nOnce a month is signed off, protect that tab. Edits after payroll has run are how errors sneak in. If something needs fixing, note it in the next month."
+    ],
+    "cta": "This is the logic behind my monthly attendance tracker in Excel, with totals and leave balances already built in. Here it is:\nhttps://aashik22.gumroad.com/l/monthly-employee-attendance-tracker"
+  },
+  {
+    "posts": [
+      "5 BORING SPREADSHEET HABITS THAT SAVE HOURS EVERY WEEK:\n\n1. Freeze the top row",
+      "Select row 2, go to View, then Freeze Panes. Now your headers stay visible when you scroll 500 rows down. Takes five seconds and you stop losing track of which column is which.",
+      "2. Turn ranges into tables\n\nClick any cell in your data and press Ctrl+T. Formulas fill down on their own, filters appear and formatting stays consistent. Charts update when you add new rows.",
+      "3. Name things clearly\n\nRename tabs from Sheet1 to Sales_2026 and give key ranges proper names. You'll understand your own file in six months. So will whoever you hand it to.",
+      "4. One format per column\n\nDates are all dates, numbers are all numbers, no text mixed in. Mixed columns are the number one reason formulas return errors. Clean it once and the rest just works.",
+      "5. Learn five shortcuts\n\nCtrl+Arrow to jump, Ctrl+Shift+L for filters, Alt+= for sum, F4 to lock a reference, Ctrl+; for today's date. Ten minutes of practice saves hours across a year."
+    ],
+    "cta": "I put the formulas, shortcuts, SQL basics and a learning roadmap into a free 9 page cheat sheet. Grab it here:\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+  }
+]
