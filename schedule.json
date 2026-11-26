@@ -158,7 +158,8 @@
         "4. Accounts you have\n\nWhich services you have an account with and which email each one uses. Never write passwords in the sheet, use a password manager for those. Just know what exists.",
         "5. A monthly check\n\nFirst Sunday, five minutes: scan the sheet, update what changed, cancel one thing you don't use. A system you review monthly stays alive. One you set up once goes stale."
       ],
-      "cta": "I post templates, guides and tools that make everyday life easier, every day. Follow along if you'd rather have a system than another app."
+      "cta": "That one page sheet is the easy part. Keeping it filled in is the hard part. The 7-Day Life Admin Reset walks you through building it in a week: one sheet a day, about 30 minutes, covering documents, money, emergency details, digital safety, check-ups and loose ends.\n{{RESET}}",
+      "cta_fallback": "what is the one piece of paperwork you would hate to have to find in a hurry? say it below."
     },
     {
       "id": "t012",
@@ -242,7 +243,7 @@
         "4. Check the list the next day\n\nIf you still want it, buy it without guilt. If you forgot about it, you just saved the money for free. Cross it off either way.",
         "5. Scale the wait to the price\n\nUnder 30: 24 hours. 30 to 200: 3 days. Over 200: 7 days. Write the tiers on the note so you don't negotiate with yourself in the moment."
       ],
-      "cta": "be honest: what's the last thing you bought at 11pm that you'd return if returning wasn't annoying? drop it below, no judgment."
+      "cta": "The 24 hour rule works better when you can see the money you are protecting. The Annual & Monthly Budget Planner is an automated Excel money tracker that shows where each month went, so the next impulse buy has to argue with a number.\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
     },
     {
       "id": "t018",
@@ -326,7 +327,7 @@
         "4. Ask the timeline once\n\nBefore you leave, ask \"When should I expect to hear back?\". Your follow-up then has a date to point to. If you forgot, ask it in the email.",
         "5. Chase once, after the date passes\n\nWait 2 working days past their date and send a 2 line nudge: you are still interested, and you would welcome any update. If there is no answer, stop and put your energy into other applications."
       ],
-      "cta": "what's the longest you've ever waited to hear back after an interview? drop the number of days below"
+      "cta": "The follow-up email is the part nobody practises. The CV Pack includes a professional CV template, a writing guide and interview prep, so you walk in ready and follow up with confidence.\nhttps://aashik22.gumroad.com/l/cvtemplate"
     },
     {
       "id": "t024",
@@ -368,7 +369,7 @@
         "4. Put the cost next to the date\n\nNext to each renewal, write what it costs and whether it renews by itself. A policy that renews at a higher price is one to review 30 days before the charge, not after. Cars, home contents and phone plans are the usual ones.",
         "5. Give every vehicle paper its own row\n\nRegistration, inspection, road tax and insurance rarely end on the same day. One row each. Missing one can turn into a fine, and nobody warns you."
       ],
-      "cta": "Dates in your head are dates you will miss.\n\nLife Admin OS is an Excel workbook (2016 or newer, no macros) with a renewals and expiry tracker. It shows days left and turns red and amber as things get close. Add your passport, car papers and policies once.\n\n{{OS}}",
+      "cta": "Expiry dates live in your head until they cost you a flight. Day 1 of the 7-Day Life Admin Reset is a sheet for your 8 key documents: type each expiry date and it flags what is expired and what to renew soon. 30 minutes, once.\n{{RESET}}",
       "cta_fallback": "which expiry date nearly caught you out? passport, car paper, a policy. say what it was and how close it got."
     },
     {
@@ -411,7 +412,8 @@
         "4. Note what each one needs\n\nNext to the date, write what you need to renew it. For example: old card, passport photo, 2 forms, a fee. The reminder then tells you what to do instead of just telling you it's coming.",
         "5. Keep it in one place\n\nA single sheet or one calendar, not 3 apps. Check it on the first day of every month and add any new item the same day it enters your life."
       ],
-      "cta": "fill in the blank: the last thing I let expire was my ______. drop it below, I'll bet someone says passport."
+      "cta": "If a date matters, it should not live in your head. The 7-Day Life Admin Reset gives you one 30 minute day for documents and expiry dates, then six more for money, home, digital safety, check-ups and loose ends. Excel workbook, progress bars fill as you go.\n{{RESET}}",
+      "cta_fallback": "which date nearly caught you out? a passport, a car paper, a policy. say what it was and how close it got."
     },
     {
       "id": "t030",
@@ -425,7 +427,7 @@
         "4. Start with the scary one\n\nBegin with the area you worry about most, like missing papers or money leaking out. Leave the tidy-up jobs for later. A real win on day one is what gets you to day two.",
         "5. Miss a day, shift everything\n\nIf you skip a day, do that day next. Never squeeze two jobs into one. Seven days can turn into nine and nobody is checking. Then repeat the whole run every 90 days."
       ],
-      "cta": "You keep planning one big sort-out week that never arrives. Fix: the 7-Day Life Admin Reset, and it is free. An Excel workbook (Excel 2016 or newer, no macros) with 7 daily sheets of about 30 minutes each, tick-off tasks with automatic progress bars, and a Reset Report that compiles your results at the end. Repeat it every 90 days.\n{{RESET}}",
+      "cta": "A week off is not the fix. One job a day is. The 7-Day Life Admin Reset is 7 sheets of about 30 minutes each, with tick-off tasks and progress bars, so you finish this time instead of restarting next month.\n{{RESET}}",
       "cta_fallback": "Be honest: how many times have you planned a big life admin week and then never started? What got in the way? Tell me below."
     },
     {
@@ -468,7 +470,7 @@
         "4. Make the transfer automatic\n\nDo it once and don't touch it again. A rule you set up one time beats willpower you need every month.",
         "5. Spend what remains without guilt\n\nAfter bills and savings are moved, the rest is yours. You don't have to track every coffee, because the important things are already done."
       ],
-      "cta": "real question: what percent of your pay actually gets saved right now? give me a number, even if it's zero. no one's judging."
+      "cta": "Paying yourself first only works if the plan exists before the month does. The Annual & Monthly Budget Planner is an automated Excel money tracker built for that: plan the year, then track each month against it.\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
     },
     {
       "id": "t034",
@@ -482,7 +484,7 @@
         "4. Question three: is there a cheaper way?\n\nLook for an annual plan, a shared plan or a lower tier. Do the sums in yearly cost, not monthly. 9.99 a month is 119.88 a year, and that number changes decisions.",
         "5. Cancel on the same day\n\nCancel while you are still in the audit, not later. Screenshot each confirmation. Then put the next audit in your calendar for 6 months out, because charges creep back."
       ],
-      "cta": "You can't cancel what you can't see.\n\nLife Admin OS has a subscription audit in Excel. Type each charge in once and it adds up your yearly cost and what you save by cancelling.\n\n{{OS}}",
+      "cta": "You just ran the 3 questions in your head. Day 2 of the 7-Day Life Admin Reset does it on the page: list every recurring charge, mark what you used, and it adds up what you pay per month, per year and what you save by cancelling.\n{{RESET}}",
       "cta_fallback": "what is the subscription you have kept longest without using it? name it and roughly how long."
     },
     {
@@ -497,7 +499,7 @@
         "4. Pick three for this week\n\nChoose three, not ten. Put each one in your calendar with a day and a time. A job with no time slot is just a wish.",
         "5. Park the rest in one place\n\nEverything else goes on one list, not five notes. Look at it once a week on the same day. If a job is still there after 3 months, either book it or delete it."
       ],
-      "cta": "Ten tiny jobs keep nagging you and none of them gets finished. Day 6 of the free 7-Day Life Admin Reset is Loose ends: about 30 minutes of tick-off tasks with an automatic progress bar. It is an Excel workbook (Excel 2016 or newer, no macros) with 7 daily sheets and a Reset Report that compiles your results. Grab it free:\n{{RESET}}",
+      "cta": "Ten unfinished jobs cost more attention than one finished afternoon. Day 6 of the 7-Day Life Admin Reset is a loose ends list with the 2 minute rule built in: write them down, mark what takes 2 minutes, give the rest a deadline.\n{{RESET}}",
       "cta_fallback": "What is the one small job you have been carrying around for months? Say it here. Naming it is half of finishing it."
     },
     {
@@ -554,8 +556,7 @@
         "4. Flag what needs paying this week\n\nOnce a week, look only at the next 7 days. Anything due inside it gets a clear mark. Ignore everything else on purpose, which keeps this a 5 minute job.",
         "5. Tick it when the money has left\n\nA bill is not done when you decide to pay it. It is done when the money left and you ticked the row. One column ends the did I pay that spiral."
       ],
-      "cta": "A late fee is a reminder you never set.\n\nLife Admin OS has a monthly bills tracker in Excel with a Pay now flag. It highlights what is due soon, so you only look at what matters this week.\n\n{{OS}}",
-      "cta_fallback": "what was your most annoying late fee, and what did it cost? a bill you forgot, or one you knew about?"
+      "cta": "Autopay hides bills. A plan shows them. Put your bills, income and savings into one Excel plan with the Annual & Monthly Budget Planner and see the month before it happens.\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
     },
     {
       "id": "t040",
@@ -583,7 +584,7 @@
         "4. Keep a small buffer in the paying account\n\nLeave one extra month of the smallest bill sitting there. A buffer stops one short month from becoming a string of fees.",
         "5. Check once a month that they all went through\n\nOpen the account on the 6th and look for each payment. It takes 3 minutes and catches the one that failed silently."
       ],
-      "cta": "which bill do you always pay at the last minute? say the bill below, and the day it's due."
+      "cta": "Late fees are a planning problem, not a memory problem. My Excel budget planner has monthly and annual views, so you lay out the month's bills in one place and nothing surprises you on the 3rd.\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
     },
     {
       "id": "t042",
@@ -597,7 +598,7 @@
         "4. SAVE THE BACKUP CODES\n\nWhen you switch on two step verification you usually get backup codes. Print them or store them offline somewhere safe. If your phone dies, those codes are your way back in.",
         "5. RETIRE THE OLD FAVOURITE\n\nThe password you have used since school is the first one anyone tries. Change it on your top 5 accounts this week, then let the manager handle the rest at 3 accounts a day."
       ],
-      "cta": "You know your passwords are a mess and keep saying you will fix it later. Day 4 of the free 7-Day Life Admin Reset is Digital life: about 30 minutes of tick-off tasks with an automatic progress bar, inside an Excel workbook (Excel 2016 or newer, no macros). 7 daily sheets, then a Reset Report that compiles your results. Free:\n{{RESET}}",
+      "cta": "Your weakest lock is the recovery email you stopped using years ago. Day 4 of the 7-Day Life Admin Reset is a 7 point digital safety check: password manager, 2 step on email and bank, recovery details, backups. Score yourself out of 7.\n{{RESET}}",
       "cta_fallback": "Quick check: do you have two step verification on your email right now? Yes, no or not sure? Reply and I will tell you where to find it."
     },
     {
@@ -626,8 +627,7 @@
         "4. Note where you bought it and how you paid\n\nStore name, order number and the card used. Some cards add cover on top of the shop's, so check your own card's terms. They differ a lot.",
         "5. Check it 30 days before cover ends\n\nThat is your window to test everything that can fail: the oven, the laptop battery, the washing machine drain. Report faults while the item is still covered."
       ],
-      "cta": "You found out the warranty ended last month.\n\nLife Admin OS has a warranties and receipts tracker in Excel. Enter the purchase date and cover length and it works out when cover ends.\n\n{{OS}}",
-      "cta_fallback": "what is the most expensive thing you paid to fix that you think was still covered? tell me what it was."
+      "cta": "what is the most expensive thing you paid to fix that you think was still covered? tell me what it was."
     },
     {
       "id": "t045",
@@ -641,7 +641,7 @@
         "4. Ask what's cancelled if you leave\n\nTell them you're thinking of cancelling and see if they offer a retention deal. Write down the new price and the length of the contract before you agree.",
         "5. Review the plan every year\n\nPrices creep up after the first term ends. Put a reminder 30 days before the contract ends so you have time to compare and switch."
       ],
-      "cta": "which bill have you never once tried to negotiate? name it below and I'll tell you what to say."
+      "cta": "Everything in that thread gets easier when your bills sit in one plan. The Annual & Monthly Budget Planner is an automated Excel money tracker, so you see what is due before it is due.\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
     },
     {
       "id": "t046",
@@ -683,7 +683,7 @@
         "4. Switch on the phone backup\n\nMost phones back up photos and contacts on their own over wifi while charging. Open the settings once, turn it on, then check the date of the last backup. Do it today.",
         "5. Test one file\n\nEvery 90 days restore a single file from your backup. A backup you have never opened is a guess. 5 minutes is enough."
       ],
-      "cta": "Your photos live on one phone and your work on one laptop, and nothing is copied anywhere. Day 4 of the 7-Day Life Admin Reset covers your digital life in about 30 minutes, and the whole workbook is free. Excel 2016 or newer, no macros, 7 daily sheets, tick-off tasks with progress bars and a Reset Report at the end. Repeat every 90 days.\n{{RESET}}",
+      "cta": "A backup you never checked is a wish. Day 4 of the 7-Day Life Admin Reset walks you through backing up your phone and your laptop, then scores your 7 digital safety checks, in about 30 minutes.\n{{RESET}}",
       "cta_fallback": "If your phone fell in a lake tonight, what would you lose for good? Photos, contacts, work files? Tell me below."
     },
     {
@@ -698,7 +698,7 @@
         "4. Decide what counts as an emergency\n\nWrite the rule down. A broken phone you need for work, a medical bill or a car repair is one. A sale is not.",
         "5. Refill it after you use it\n\nIf you spend 100, the next payday goes back in until it's full. Then raise the goal to 2 weeks, then a month. Build it in layers."
       ],
-      "cta": "what's the one thing that has actually emptied your emergency fund (or would)? type it below, and be specific."
+      "cta": "You cannot build a one bad week fund from money you never saw. Use the Annual & Monthly Budget Planner, an automated Excel money tracker: find the gap, name the fund, track it month by month.\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
     },
     {
       "id": "t050",
@@ -712,7 +712,7 @@
         "4. Name files like you will search for them\n\nYear first, then the document, then the person or company. \"2026 car insurance policy.pdf\" beats \"scan0043.pdf\" every time. Search finds it in a second.",
         "5. Tell one person where the index is\n\nAn index nobody else knows about helps nobody if you cannot be reached. Pick one trusted person and tell them where the list lives. They do not need the documents, only the list."
       ],
-      "cta": "You know the paper exists. You just can't say where.\n\nLife Admin OS has a document vault index in Excel: one row per document, where the original is, where the copy is, and when it needs a review.\n\n{{OS}}",
+      "cta": "Owning a document is not the same as finding it. Day 1 of the 7-Day Life Admin Reset lists your 8 key documents with where each original lives and flags what has expired or needs renewing soon.\n{{RESET}}",
       "cta_fallback": "what is the one document you always have to hunt for? passport, tenancy, insurance papers. which one?"
     },
     {
@@ -741,7 +741,7 @@
         "4. Rebook before you leave\n\nBook the next one at the desk or in the app while you are still there. It is the one moment you are sure to have the calendar open.",
         "5. Batch the calls\n\nPick one 30 minute slot and book all the overdue ones in a row. The calls get easier after the first. Put the date in your calendar straight after each one."
       ],
-      "cta": "Half your check-ups and services are overdue and you could not say which. Day 5 of the free 7-Day Life Admin Reset is Appointments and upkeep: about 30 minutes, with a mini tracker that calculates your check-up due dates. Excel 2016 or newer, no macros, 7 daily sheets, progress bars and a Reset Report. Free:\n{{RESET}}",
+      "cta": "Nobody skips check-ups on purpose. They just never had a due date. Day 5 of the 7-Day Life Admin Reset tracks check-ups and yearly services: enter the last date and the gap, and it works out the next due date and flags what is overdue.\n{{RESET}}",
       "cta_fallback": "What is the longest you have gone without a check-up or service you know you should book? Be honest, I will go first in the replies."
     },
     {
@@ -812,7 +812,7 @@
         "4. Screenshot the end date\n\nSave the page that says when the trial ends and what it costs after. You'll need that if a charge appears anyway.",
         "5. Write what you wanted from it\n\nOne line: 'I'm testing this for X'. If you haven't done X by the second-to-last day, you already have your answer."
       ],
-      "cta": "which free trial have you accidentally paid for the longest? tell me the app and how many months. be honest."
+      "cta": "Free trials win because no bill arrives to remind you. Put every recurring charge into your monthly plan with the Annual & Monthly Budget Planner and see it before it renews.\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
     },
     {
       "id": "t058",
@@ -840,7 +840,7 @@
         "4. What happened to the last person in this role?\n\nAsk it neutrally. Promoted, moved on or brand new role are all fine answers. A long awkward pause tells you something too.",
         "5. What are the next steps and the timeline?\n\nEnd with this. You get a date to follow up on, and it shows you are ready to move. Thank them and repeat your interest in one sentence."
       ],
-      "cta": "what's the best question you've ever asked at the end of an interview? drop it below"
+      "cta": "Interviews are won on the questions you ask. The CV Pack puts interview prep next to a professional CV template and a writing guide, so the whole job hunt is in one place.\nhttps://aashik22.gumroad.com/l/cvtemplate"
     },
     {
       "id": "t060",
@@ -868,7 +868,7 @@
         "4. Use it for subscriptions too\n\nA 15 a month service you open twice a month costs 7.50 per visit. If a single visit isn't worth that, cancel it.",
         "5. Keep a no-regret list\n\nWrite down the buys you've never regretted and what they had in common. Use that list as your filter next time."
       ],
-      "cta": "what's the best cost per use item you own? name it and say how many years you've had it."
+      "cta": "Cost per use is a spreadsheet habit. The Annual & Monthly Budget Planner shows what each month actually went on, so you can judge the next purchase against real numbers.\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
     },
     {
       "id": "t062",
@@ -882,7 +882,7 @@
         "4. Money that has to keep going\n\nRent or mortgage, utilities, phone plan, subscriptions. List what is due when and what pays it. If you are out of action for 2 weeks, these are the things that bite.",
         "5. Print it and test it\n\nPrint one copy for your person and keep one for yourself. Ask them to find your insurer's name using only that page. If they get stuck, fix the page."
       ],
-      "cta": "If you couldn't answer your phone for a week, nobody could run your life.\n\nLife Admin OS has a printable emergency sheet in Excel. Contacts, key accounts and where things are fit on one page someone else can read.\n\n{{OS}}",
+      "cta": "If you were unreachable tonight, could someone find your policy number, bank helpline and spare keys? Day 3 of the 7-Day Life Admin Reset is an 8 field emergency sheet you fill in once, in about 25 minutes.\n{{RESET}}",
       "cta_fallback": "who would you hand your emergency page to, and what is the first thing they would be stuck on?"
     },
     {
@@ -925,7 +925,7 @@
         "4. Settle the day you see the bill\n\nIf someone covers a cost, request the money straight away. A gap of 3 weeks turns into resentment.",
         "5. Agree what happens when someone leaves\n\nWho covers the deposit, the notice period and the final bill. Write it before the first month, not during the argument."
       ],
-      "cta": "worst flatmate money moment: the one who ______. finish the sentence below."
+      "cta": "Splitting bills fairly starts with seeing the real numbers. Put the shared costs into one monthly plan in the Annual & Monthly Budget Planner instead of a group chat.\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
     },
     {
       "id": "t066",
@@ -939,7 +939,7 @@
         "4. PUT BACK WHAT DRIFTED\n\nBag, keys, chargers, papers on the desk. Spend 5 minutes returning each thing to its place and binning loose scraps. Monday morning starts with one decision fewer.",
         "5. STOP AT 20\n\nSet the timer. When it rings, stop even if it is not perfect. The reset only works if you can repeat it next Sunday without dreading it."
       ],
-      "cta": "Your Sundays keep disappearing into odds and ends. The Everyday Systems Bundle is one download with 8 templates and tools: Life Admin OS, 7-Day Life Admin Reset, Annual and Monthly Budget Planner, Excel Invoice Generator, Monthly Attendance Tracker, Excel ERP system for small business (14 sheets), CV Pack, and the Excel and Data Analyst Survival Sheet.\n{{BUNDLE}}",
+      "cta": "If your Sunday reset takes 2 hours, it was never a reset. The 7-Day Life Admin Reset gives you the whole system in 7 short days, then a 15 minute monthly check and a date for your next full reset 90 days later.\n{{RESET}}",
       "cta_fallback": "What does your Sunday evening look like right now: planned, or panic about Monday? Reply with what you wish it looked like."
     },
     {
@@ -1010,7 +1010,7 @@
         "4. Tracking everything in a sheet\n\nColumns: company, role, date applied, contact, link, next step date. Without the next step date, applications die silently. It takes 5 minutes a day.",
         "5. Messaging the hiring person directly\n\nAfter applying, find the hiring manager or a team member on LinkedIn. Send 3 lines: who you are, that you applied, one relevant skill. It feels pushy, but it puts your name in front of a person, not a filter."
       ],
-      "cta": "how many applications did it take you to land your last job? drop your number below, no judgement"
+      "cta": "Job hunting well is mostly systems. The CV Pack gives you three: a professional CV template, a writing guide and interview prep.\nhttps://aashik22.gumroad.com/l/cvtemplate"
     },
     {
       "id": "t072",
@@ -1052,8 +1052,7 @@
         "4. Descale and flush\n\nKettle, washing machine, dishwasher. Run a descale or an empty hot cycle every 3 months. Do it more often if your water is hard.",
         "5. Walk the outside once a season\n\nGutters, cracks in walls, loose tiles, window seals. Take 15 minutes and photograph anything odd. Photos let you compare in 3 months."
       ],
-      "cta": "which home job have you skipped longest? descaling, gutter clearing, alarm batteries. reply with yours and roughly how many months.",
-      "cta_fallback": "which home job have you skipped longest? descaling, gutter clearing, alarm batteries. reply with yours and roughly how many months."
+      "cta": "which home job have you skipped longest? descaling, gutter clearing, alarm batteries. reply with yours and roughly how many months."
     },
     {
       "id": "t075",
@@ -1067,8 +1066,7 @@
         "4. One tool for life admin\n\nOne place that lists recurring jobs with a due date: check-ups, car service, yearly reviews. If it only lives in your head, it is already late.",
         "5. A rule for new tools\n\nA new app must replace something, not join the pile. If you cannot name what it replaces, do not install it. Review the whole list every 90 days."
       ],
-      "cta": "You have the budget in one app, invoices in another and life admin in your head. The Everyday Systems Bundle puts it in one place: one download with 8 templates and tools: Life Admin OS, 7-Day Life Admin Reset, Annual and Monthly Budget Planner, Excel Invoice Generator, Monthly Attendance Tracker, Excel ERP system for small business (14 sheets), CV Pack, and the Excel and Data Analyst Survival Sheet.\n{{BUNDLE}}",
-      "cta_fallback": "How many apps and notes do you use to run your money, paperwork and work? Count them honestly and reply with the number."
+      "cta": "Fewer tools only works if the few are good. Everything I have built so far is in one place: budget, invoices, attendance, a small business system, a CV pack and the 7-Day Life Admin Reset.\nhttps://aashik22.gumroad.com"
     },
     {
       "id": "t076",
@@ -1096,7 +1094,7 @@
         "4. Mark what could have been cheaper\n\nDelivery fees, foreign transaction fees and subscriptions with a price rise. Circle each and decide what to change.",
         "5. Match the total against your tracker\n\nThe statement total should equal what you logged. If there's a gap, find the missing entries now while you can still remember them."
       ],
-      "cta": "how many charges on your last statement could you explain right now without opening your phone? reply with a number."
+      "cta": "Reading the statement is step one. Step two is putting it somewhere you can see it. The Annual & Monthly Budget Planner is an automated Excel money tracker with monthly and annual views.\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
     },
     {
       "id": "t078",
@@ -1110,8 +1108,7 @@
         "4. Scan for charges you don't recognise\n\nRead the statement line by line once. Anything you cannot name gets looked up that day. Small unknown charges are how mistakes and old subscriptions hide.",
         "5. Plan next month's big dates\n\nBirthdays, annual bills, school fees, trips. Put the dates and amounts into next month's plan before they arrive. Most surprise costs are predictable costs nobody wrote down."
       ],
-      "cta": "A budget you rebuild every month is a budget you quit.\n\nThe Budget Planner is an automated Excel money tracker with annual and monthly planning, so your 15 minutes go on deciding, not on building a sheet.\n\nhttps://aashik22.gumroad.com/l/BudgetPlanner",
-      "cta_fallback": "how long does your monthly money check really take? 5 minutes, 15, or never? tell me."
+      "cta": "A budget you rebuild every month is a budget you quit.\n\nThe Budget Planner is an automated Excel money tracker with annual and monthly planning, so your 15 minutes go on deciding, not on building a sheet.\n\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
     },
     {
       "id": "t079",
@@ -1125,7 +1122,7 @@
         "4. Prepare a 2 sentence spoken answer\n\n\"I took 8 months out to do X. Since then I have done Y, and I am ready to return to Z.\" Say it calmly, then move on to the role. Do not apologise.",
         "5. Lead with skills, not dates\n\nPut a short summary at the top and your most relevant projects first. Keep the dates visible. Let skills be the first thing they read."
       ],
-      "cta": "have you ever had a gap on your CV? drop what you wrote for it below"
+      "cta": "A gap is a story problem, not a fact problem. The CV Pack has a writing guide and interview prep to help you tell it clearly, plus a professional CV template to put it on.\nhttps://aashik22.gumroad.com/l/cvtemplate"
     },
     {
       "id": "t080",
@@ -1139,8 +1136,7 @@
         "4. Clear the notes app\n\nA notes app is good for ideas and bad for dates. Move anything with a date to your calendar and anything with a number to a sheet. What is left is real notes.",
         "5. Move in 3 sessions\n\nDo one job per 30 minute session, not one exhausting weekend. Check the setup again after 90 days and drop whatever you stopped using."
       ],
-      "cta": "Your life is split across five apps and a notes app nobody can search. The Everyday Systems Bundle is one download with 8 templates and tools: Life Admin OS, 7-Day Life Admin Reset, Annual and Monthly Budget Planner, Excel Invoice Generator, Monthly Attendance Tracker, Excel ERP system for small business (14 sheets), CV Pack, and the Excel and Data Analyst Survival Sheet.\n{{BUNDLE}}",
-      "cta_fallback": "Which app or note do you lose things in most? Reply with the name and I will tell you where to move it."
+      "cta": "Five apps is the symptom. Scattered systems is the cause. My Excel templates for money, work, CVs and life admin are all in one place, so pick the one that matches your mess.\nhttps://aashik22.gumroad.com"
     },
     {
       "id": "t081",
@@ -1168,7 +1164,7 @@
         "4. Check what is still covered\n\nWarranties ending in the next 3 months need testing now. Use the item hard for a week. Faults found while covered are far easier to claim.",
         "5. Update your emergency sheet\n\nNew phone number, new insurer, new address, new job? Edit the sheet, print it and bin the old copy. It takes 5 minutes and it is the page that matters most when things go wrong."
       ],
-      "cta": "December admin is easy to skip and expensive to ignore.\n\nLife Admin OS has a dashboard with an admin health score, so you can see where you stand before the year ends.\n\n{{OS}}",
+      "cta": "January stress is December admin you skipped. The 7-Day Life Admin Reset is 30 minutes a day for a week: documents, money, home, digital safety, check-ups, loose ends. Finish it before the year ends and open January with a report of what you fixed.\n{{RESET}}",
       "cta_fallback": "what admin job have you pushed into next year three years running? name it."
     },
     {
@@ -1183,8 +1179,7 @@
         "4. Book January appointments now\n\nCheck-ups, services and anything with a waiting list. January fills up fast. Book while your calendar is still empty.",
         "5. Back up and clear your devices\n\nBack up this year's photos and files once, and name the backup with the year. Then delete the screenshots you will never open again."
       ],
-      "cta": "Every January you find out something expired, and you start the year behind. Day 1 of the free 7-Day Life Admin Reset is Documents: about 30 minutes, with a mini tracker that calculates your document expiry status. Excel 2016 or newer, no macros, 7 daily sheets, progress bars and a Reset Report. Repeat every 90 days.\n{{RESET}}",
-      "cta_fallback": "What is the one thing you want sorted before the new year so January starts easy? Reply with it and I will suggest where to start."
+      "cta": "What is the one thing you want sorted before the new year so January starts easy? Reply with it and I will suggest where to start."
     },
     {
       "id": "t084",
@@ -1212,7 +1207,7 @@
         "4. Buying the same thing again when it works\n\nIf a pair of shoes or a pan lasts 5 years, buy the same one. Don't spend a Saturday researching a replacement.",
         "5. Doing money admin in one session\n\nBills, receipts, transfers and tracking in a single 30 minute block each week. It's less painful than 10 small interruptions."
       ],
-      "cta": "which one of these are you already doing? reply with the number, and add one lazy habit of your own that saves you money."
+      "cta": "Every habit in that thread works better with a number attached. Set the plan once in the Annual & Monthly Budget Planner, an automated Excel money tracker, then track each month against it.\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
     },
     {
       "id": "t086",
@@ -1226,8 +1221,7 @@
         "4. Tell the people who need to know\n\nYour bank, so cards are not blocked abroad, and whoever is watching your home or pets. Give them your dates and a contact number. Do it a week before, not at the airport.",
         "5. Leave a copy behind\n\nGive one person at home a copy of your itinerary and keep photos of your documents on your phone. If something is lost, you start from a copy, not from zero."
       ],
-      "cta": "what is your closest call with a passport, visa or booking? tell me what nearly went wrong and when you noticed.",
-      "cta_fallback": "what is your closest call with a passport, visa or booking? tell me what nearly went wrong and when you noticed."
+      "cta": "what is your closest call with a passport, visa or booking? tell me what nearly went wrong and when you noticed."
     },
     {
       "id": "t087",
@@ -1241,8 +1235,7 @@
         "4. CHECK THE CALENDAR BEFORE SAYING YES\n\nBefore agreeing to anything in January, look at what is already there. Every yes is a trade with your own time.",
         "5. REST BEFORE YOU PLAN\n\nTake one full day with no planning, then write next year's list. Plans made while exhausted are almost always too big."
       ],
-      "cta": "Which of these have you done before December ends: one inbox cleared, one drawer sorted, or nothing yet? Reply with yours. And tell me the one thing you refuse to carry into next year.",
-      "cta_fallback": "Which of these have you done before December ends: one inbox cleared, one drawer sorted, or nothing yet? Reply with yours. And tell me the one thing you refuse to carry into next year."
+      "cta": "Which of these have you done before December ends: one inbox cleared, one drawer sorted, or nothing yet? Reply with yours. And tell me the one thing you refuse to carry into next year."
     },
     {
       "id": "t088",
