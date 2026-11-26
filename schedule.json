@@ -9,7 +9,7 @@
     {
       "id": "t001",
       "publish_at": "2026-11-26T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "your notes app is not your to-do list. your calendar is not your idea bin.\n\nsimple rule for which tool does what:\n\n1. Thinking or saving something → Notes",
         "Ideas, drafts, meeting notes, gift ideas, anything you want to find later. Notes is a place to dump, not a place to act. If you keep tasks here they rot under 400 other notes.",
@@ -18,7 +18,18 @@
         "4. Numbers → a spreadsheet\n\nAnything you add, compare or track over time: money, hours, stock, bills. Numbers typed into Notes are why you never know where the month went. One simple sheet beats five scattered lists.",
         "5. Files → one folder, dates first\n\nPDFs, receipts, screenshots, contracts. Name them like 2026-11-25 Electricity bill and they sort themselves. Most life admin problems start when a tool is used for the wrong job."
       ],
-      "cta": "I post templates, guides and tools that make everyday life easier, every day. Follow along if you'd rather have a system than another app."
+      "cta": "I post templates, guides and tools that make everyday life easier, every day. Follow along if you'd rather have a system than another app.",
+      "published_ids": [
+        "17905848696374289",
+        "17896897614617062",
+        "17972929146243830",
+        "18026646746997439",
+        "18043310315648210",
+        "18404888797201346"
+      ],
+      "cta_id": "18133842598694097",
+      "cta_used": "fallback",
+      "published_at": "2026-11-26T12:47:50+00:00"
     },
     {
       "id": "t002",

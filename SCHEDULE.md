@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**88 pending**
+**87 pending, 1 published**
 
 ## Upcoming
 
 | When | ID | Status | Hook | Follow-up |
 |---|---|---|---|---|
-| Thu 26 Nov 18:00 | t001 | pending | your notes app is not your to-do list. your calendar is not your idea  | text |
 | Fri 27 Nov 09:00 | t002 | pending | how to stay broke without trying (works every time): | link (live) |
 | Fri 27 Nov 13:00 | t003 | pending | 5 reasons your Excel file takes forever to open, and the fix: | link (live) |
 | Fri 27 Nov 18:00 | t004 | pending | OLD WAY VS NEW WAY OF RUNNING A SMALL BUSINESS (5 SWAPS): | link (live) |
@@ -96,3 +95,9 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 | Fri 25 Dec 09:00 | t086 | pending | How to travel over the holidays without a passport panic or a missed b | text |
 | Fri 25 Dec 13:00 | t087 | pending | 5 THINGS THAT SOUND SELFISH BUT ARE SMART TO DO BEFORE THE YEAR ENDS: | text |
 | Fri 25 Dec 18:00 | t088 | pending | 5 things that sound lazy but make your week easier: | text |
+
+## Published and past
+
+| When | ID | Status | Hook | Follow-up |
+|---|---|---|---|---|
+| Thu 26 Nov 18:00 | t001 | published | your notes app is not your to-do list. your calendar is not your idea  | text |
