@@ -54,6 +54,30 @@ def tz_from(d):
     return timezone(sign * timedelta(hours=int(h), minutes=int(m)))
 
 
+# ---------- product links (links.json) ----------
+LINKS_FILE = Path(os.environ.get("LINKS_FILE", "links.json"))
+PLACEHOLDER = re.compile(r"\{\{([A-Z0-9_]+)\}\}")
+
+
+def load_links():
+    try:
+        return json.loads(LINKS_FILE.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+
+
+def resolve_cta(t):
+    """Fill {{KEY}} with the product URL if that product is live, otherwise use cta_fallback."""
+    cta = t.get("cta", "")
+    keys = PLACEHOLDER.findall(cta)
+    if not keys:
+        return cta
+    links = load_links()
+    if all(links.get(k, {}).get("live") for k in keys):
+        return PLACEHOLDER.sub(lambda m: links[m.group(1)]["url"], cta)
+    return t.get("cta_fallback", "")
+
+
 # ---------- your writing rules ----------
 def problems(t):
     out = []
@@ -72,8 +96,19 @@ def problems(t):
         if re.search(r"^\s*[-•*]\s", p, re.M):
             out.append(f"post {i} has a bullet point")
     for i, p in enumerate(posts, 1):
-        if "gumroad" in p.lower() or "http" in p.lower():
+        if "gumroad" in p.lower() or "http" in p.lower() or "{{" in p:
             out.append(f"post {i} has a link in the body (links go in the cta)")
+    keys = PLACEHOLDER.findall(t.get("cta", ""))
+    if keys:
+        links = load_links()
+        for k in keys:
+            if k not in links:
+                out.append(f"cta uses {{{{{k}}}}} which is not in links.json")
+        fb = t.get("cta_fallback", "")
+        if not fb:
+            out.append("cta has a product link but no cta_fallback")
+        elif len(fb) > MAX_LEN or "\u2014" in fb or "http" in fb or "{{" in fb:
+            out.append("cta_fallback must be under 500 chars with no em dash or link")
     return out
 
 
@@ -161,9 +196,11 @@ def run(dry=False):
                 ids.append(new_id)
                 t["status"] = "partial"
                 save(d)
-            if t.get("cta") and not t.get("cta_id"):
+            cta = resolve_cta(t)
+            if cta and not t.get("cta_id"):
                 time.sleep(CTA_DELAY)
-                t["cta_id"] = publish_text(user_id, token, t["cta"], ids[-1])
+                t["cta_id"] = publish_text(user_id, token, cta, ids[-1])
+                t["cta_used"] = "link" if "http" in cta else "fallback"
             t["status"] = "published"
             t["published_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
             t.pop("last_error", None)
@@ -273,7 +310,10 @@ def calendar():
     def row(t):
         ts = parse_ts(t["publish_at"]).astimezone(tz)
         hook = t["posts"][0].splitlines()[0].replace("|", "/")[:70]
-        cta = "link" if "http" in t.get("cta", "") else ("text" if t.get("cta") else "none")
+        c = t.get("cta", "")
+        cta = "link (live)" if "http" in c else ("link (waits for product)" if "{{" in c else ("text" if c else "none"))
+        if "{{" in c and all(load_links().get(k, {}).get("live") for k in PLACEHOLDER.findall(c)):
+            cta = "link (live)"
         return f"| {ts:%a %d %b %H:%M} | {t['id']} | {t['status']} | {hook} | {cta} |"
 
     head = ["| When | ID | Status | Hook | Follow-up |", "|---|---|---|---|---|"]

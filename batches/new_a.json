@@ -1,0 +1,122 @@
+[
+  {
+    "posts": [
+      "you checked your passport date only after you booked the flight.\n\n1. put every expiry in one list",
+      "Passport, ID card, driving licence, visa, car registration, insurance, gym, domain names. Write them all in one place today, even the ones you think you remember. Expect at least one surprise.",
+      "2. Store the exact date, never the month\n\n\"Expires in March\" means nothing on 1 March. Write 14 March 2027. Add what the date is for, like passport or car insurance, so a row makes sense on its own.",
+      "3. Set two warnings, not one\n\nPut the first warning 60 days out and the second at 14 days. The first is for slow stuff like photos, forms and appointments. The second is the do it today alarm. Some documents need longer, so check your own country's lead times.",
+      "4. Put the cost next to the date\n\nNext to each renewal, write what it costs and whether it renews by itself. A policy that renews at a higher price is one to review 30 days before the charge, not after. Cars, home contents and phone plans are the usual ones.",
+      "5. Give every vehicle paper its own row\n\nRegistration, inspection, road tax and insurance rarely end on the same day. One row each. Missing one can turn into a fine, and nobody warns you."
+    ],
+    "cta": "Dates in your head are dates you will miss.\n\nLife Admin OS is an Excel workbook (2016 or newer, no macros) with a renewals and expiry tracker. It shows days left and turns red and amber as things get close. Add your passport, car papers and policies once.\n\n{{OS}}",
+    "cta_fallback": "which expiry date nearly caught you out? passport, car paper, a policy. say what it was and how close it got."
+  },
+  {
+    "posts": [
+      "The 3 question protocol that decides which subscriptions stay:\n\n1. List every charge from the last 3 months",
+      "Open your bank and card statements and write down every recurring charge with its date and amount. Annual ones will not show in 3 months, so search the last 12 months for words like renew and membership. Do not judge yet, just list.",
+      "2. Question one: did I use it this month?\n\nCheck the last 30 days honestly. Open the app and look at your last login or watch history. If the answer is no, it goes on the cancel list without a debate. Not \"I might\" and not \"maybe in winter\".",
+      "3. Question two: would I buy it again today?\n\nPretend you never subscribed and the price is on the screen right now. If you hesitate, cancel. You can usually rejoin later if you were wrong.",
+      "4. Question three: is there a cheaper way?\n\nLook for an annual plan, a shared plan or a lower tier. Do the sums in yearly cost, not monthly. 9.99 a month is 119.88 a year, and that number changes decisions.",
+      "5. Cancel on the same day\n\nCancel while you are still in the audit, not later. Screenshot each confirmation. Then put the next audit in your calendar for 6 months out, because charges creep back."
+    ],
+    "cta": "You can't cancel what you can't see.\n\nLife Admin OS has a subscription audit in Excel. Type each charge in once and it adds up your yearly cost and what you save by cancelling.\n\n{{OS}}",
+    "cta_fallback": "what is the subscription you have kept longest without using it? name it and roughly how long."
+  },
+  {
+    "posts": [
+      "AUTOPAY IS NOT A BILLS SYSTEM. IT JUST STOPS YOU LOOKING.\n\n1. Autopay hides price rises",
+      "A bill that goes up 8 a month is invisible when it leaves your account on its own. Once a quarter, compare each autopay amount with the last one. If it changed, find out why that week.",
+      "2. Log the due date and the pay by date\n\nThey are different days. The due date is when you are late. The pay by date is 3 days before it, which covers weekends and slow transfers. Work from the pay by date.",
+      "3. Group bills by payday\n\nIf you are paid on the 25th, bills due on the 3rd and 5th are really paid from last month's money. Tag each bill with the payday that covers it. The early month bills are the ones that cause late fees.",
+      "4. Flag what needs paying this week\n\nOnce a week, look only at the next 7 days. Anything due inside it gets a clear mark. Ignore everything else on purpose, which keeps this a 5 minute job.",
+      "5. Tick it when the money has left\n\nA bill is not done when you decide to pay it. It is done when the money left and you ticked the row. One column ends the did I pay that spiral."
+    ],
+    "cta": "A late fee is a reminder you never set.\n\nLife Admin OS has a monthly bills tracker in Excel with a Pay now flag. It highlights what is due soon, so you only look at what matters this week.\n\n{{OS}}",
+    "cta_fallback": "what was your most annoying late fee, and what did it cost? a bill you forgot, or one you knew about?"
+  },
+  {
+    "posts": [
+      "5 things that sound petty but win you repairs and refunds:\n\n1. photograph the receipt before you leave the shop",
+      "Thermal receipts can fade to blank paper. Take the photo at the till, or in the car park if you must. Name it with the item and the date.",
+      "2. Write the end date, not the length\n\n\"2 years\" means nothing in 2 years. Write the actual end date, like 14 March 2028, next to the item. Now you can see at a glance what is still covered.",
+      "3. Save the serial number\n\nPhotograph the sticker on the back or bottom of anything expensive. Repair shops and support chats ask for the serial first. Reading it from a photo beats pulling out a fridge.",
+      "4. Note where you bought it and how you paid\n\nStore name, order number and the card used. Some cards add cover on top of the shop's, so check your own card's terms. They differ a lot.",
+      "5. Check it 30 days before cover ends\n\nThat is your window to test everything that can fail: the oven, the laptop battery, the washing machine drain. Report faults while the item is still covered."
+    ],
+    "cta": "You found out the warranty ended last month.\n\nLife Admin OS has a warranties and receipts tracker in Excel. Enter the purchase date and cover length and it works out when cover ends.\n\n{{OS}}",
+    "cta_fallback": "what is the most expensive thing you paid to fix that you think was still covered? tell me what it was."
+  },
+  {
+    "posts": [
+      "What nobody tells you about important documents: owning them is not the problem, finding them is.\n\n1. An index beats a perfect folder",
+      "You do not need to scan 200 pages tonight. You need a list with each document, where the original is and where the copy is. One row per document. Ten minutes, and you stop turning the house upside down.",
+      "2. Record the original and the copy\n\nOriginal in the drawer, copy in a named cloud folder, or both. Write which is where. When a bank asks for the paper one, you should know in 10 seconds whether you have it.",
+      "3. Write the expiry or review date\n\nLeases, contracts, insurance and IDs all have a date that matters. Put it in the same row. A document you can find but cannot trust is only half useful.",
+      "4. Name files like you will search for them\n\nYear first, then the document, then the person or company. \"2026 car insurance policy.pdf\" beats \"scan0043.pdf\" every time. Search finds it in a second.",
+      "5. Tell one person where the index is\n\nAn index nobody else knows about helps nobody if you cannot be reached. Pick one trusted person and tell them where the list lives. They do not need the documents, only the list."
+    ],
+    "cta": "You know the paper exists. You just can't say where.\n\nLife Admin OS has a document vault index in Excel: one row per document, where the original is, where the copy is, and when it needs a review.\n\n{{OS}}",
+    "cta_fallback": "what is the one document you always have to hunt for? passport, tenancy, insurance papers. which one?"
+  },
+  {
+    "posts": [
+      "you're not unprepared. you've just never written it down for someone else.\n\n1. pick the person first",
+      "Choose one trusted person who would handle things if you were ill or away. Write their name at the top of the page. The sheet is written for them, not for you.",
+      "2. Contacts and medical basics\n\nEmergency contacts, your doctor, and any allergies or medication someone would be asked about. Keep it factual and short. Update it when something changes, not when you remember.",
+      "3. Where things are\n\nWhere the documents live, who your bank and insurer are, where the spare keys are. Not passwords. Just where the password manager is and who can open it.",
+      "4. Money that has to keep going\n\nRent or mortgage, utilities, phone plan, subscriptions. List what is due when and what pays it. If you are out of action for 2 weeks, these are the things that bite.",
+      "5. Print it and test it\n\nPrint one copy for your person and keep one for yourself. Ask them to find your insurer's name using only that page. If they get stuck, fix the page."
+    ],
+    "cta": "If you couldn't answer your phone for a week, nobody could run your life.\n\nLife Admin OS has a printable emergency sheet in Excel. Contacts, key accounts and where things are fit on one page someone else can read.\n\n{{OS}}",
+    "cta_fallback": "who would you hand your emergency page to, and what is the first thing they would be stuck on?"
+  },
+  {
+    "posts": [
+      "THE MOST EXPENSIVE HOME REPAIRS START AS A 5 MINUTE JOB YOU SKIPPED.\n\n1. Test the smoke alarms",
+      "Press the test button on the first of each month. Change the batteries on a fixed date, like the day the clocks change. It takes less time than reading this thread.",
+      "2. Clean the filters\n\nDryer lint trap, AC filters, cooker hood and the vacuum. Clogged ones make machines work harder and wear out sooner. Put them on a 3 month loop.",
+      "3. Touch the pipes under the sinks\n\nOnce a month, open the cupboards under the kitchen and bathroom sinks and run a dry paper towel along the pipes. A slow drip becomes a rotten cabinet in months. The towel tells the truth.",
+      "4. Descale and flush\n\nKettle, washing machine, dishwasher. Run a descale or an empty hot cycle every 3 months. Do it more often if your water is hard.",
+      "5. Walk the outside once a season\n\nGutters, cracks in walls, loose tiles, window seals. Take 15 minutes and photograph anything odd. Photos let you compare in 3 months."
+    ],
+    "cta": "which home job have you skipped longest? descaling, gutter clearing, alarm batteries. reply with yours and roughly how many months.",
+    "cta_fallback": "which home job have you skipped longest? descaling, gutter clearing, alarm batteries. reply with yours and roughly how many months."
+  },
+  {
+    "posts": [
+      "The 15 minute monthly check that catches money problems while they are small:\n\n1. Same day every month",
+      "Pick the day after payday and put it in your calendar for the next 12 months. A fixed day beats a good intention. Set a 15 minute timer and stop when it rings.",
+      "2. Compare spend to plan\n\nAdd up what you spent in each category and put it next to what you planned. Only look at the gaps. A category that is 20 over deserves one sentence on why.",
+      "3. Move leftover money on purpose\n\nIf there is money left, give it a job now: savings, debt, next month's big bill. Money with no job gets spent by Thursday.",
+      "4. Scan for charges you don't recognise\n\nRead the statement line by line once. Anything you cannot name gets looked up that day. Small unknown charges are how mistakes and old subscriptions hide.",
+      "5. Plan next month's big dates\n\nBirthdays, annual bills, school fees, trips. Put the dates and amounts into next month's plan before they arrive. Most surprise costs are predictable costs nobody wrote down."
+    ],
+    "cta": "A budget you rebuild every month is a budget you quit.\n\nThe Budget Planner is an automated Excel money tracker with annual and monthly planning, so your 15 minutes go on deciding, not on building a sheet.\n\nhttps://aashik22.gumroad.com/l/BudgetPlanner",
+    "cta_fallback": "how long does your monthly money check really take? 5 minutes, 15, or never? tell me."
+  },
+  {
+    "posts": [
+      "Most January stress is December admin you skipped. The 5 year-end checks:\n\n1. List what expires in the next 90 days",
+      "Sort your renewals by date and read the first 90 days. Insurance, passports, memberships, domains, car papers. Anything due in January or February gets handled before the holidays, because offices are slow in early January.",
+      "2. Audit subscriptions before they renew\n\nAnnual plans love to renew in January. Check which ones you used in the last 12 months. Cancel before the date, not after.",
+      "3. Gather the paperwork in one folder\n\nPull receipts, invoices and statements you might need for tax or claims into one folder named for the year. Do not trust January you to find them. Check your own country's rules on what to keep and for how long.",
+      "4. Check what is still covered\n\nWarranties ending in the next 3 months need testing now. Use the item hard for a week. Faults found while covered are far easier to claim.",
+      "5. Update your emergency sheet\n\nNew phone number, new insurer, new address, new job? Edit the sheet, print it and bin the old copy. It takes 5 minutes and it is the page that matters most when things go wrong."
+    ],
+    "cta": "December admin is easy to skip and expensive to ignore.\n\nLife Admin OS has a dashboard with an admin health score, so you can see where you stand before the year ends.\n\n{{OS}}",
+    "cta_fallback": "what admin job have you pushed into next year three years running? name it."
+  },
+  {
+    "posts": [
+      "How to travel over the holidays without a passport panic or a missed booking:\n\n1. Check passports first",
+      "Check every passport date and the entry rules for where you are going. Some places want months of validity left, so use the official government site for your destination. Do it before you pay for anything.",
+      "2. Put every booking in one place\n\nFlights, hotel, transfers, insurance, car hire. Write the reference number, the date and the name it is under. One list beats searching 6 email threads at the gate.",
+      "3. Note check-in and cancel dates\n\nWrite down when online check-in opens and the last day to cancel for free. These are the dates that cost money when missed. Set an alert 2 days earlier.",
+      "4. Tell the people who need to know\n\nYour bank, so cards are not blocked abroad, and whoever is watching your home or pets. Give them your dates and a contact number. Do it a week before, not at the airport.",
+      "5. Leave a copy behind\n\nGive one person at home a copy of your itinerary and keep photos of your documents on your phone. If something is lost, you start from a copy, not from zero."
+    ],
+    "cta": "what is your closest call with a passport, visa or booking? tell me what nearly went wrong and when you noticed.",
+    "cta_fallback": "what is your closest call with a passport, visa or booking? tell me what nearly went wrong and when you noticed."
+  }
+]

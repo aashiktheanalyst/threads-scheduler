@@ -42,3 +42,12 @@ Tokens last 60 days. Run `THREADS_ACCESS_TOKEN=old python publisher.py refresh`,
 
 ## Where to see what is scheduled
 There is no dashboard. Open `schedule.json` in your GitHub repo: every thread shows its time and a status (pending, published, missed, failed). The Actions tab shows each run's log. Published threads appear on your Threads profile.
+
+## Product links (links.json)
+Threads can point at a product with a token like `{{OS}}`, `{{RESET}}` or `{{BUNDLE}}`. The real URLs live in `links.json`.
+- `"live": false` means the product page is not published yet. The thread posts normally and its follow-up is the thread's `cta_fallback` question instead of a link.
+- Set `"live": true` once the Gumroad page is published, and every later thread posts the real link.
+- Every thread with a token must have a `cta_fallback`. `python publisher.py check file.json` and `validate` enforce it.
+
+## Seeing the schedule
+`SCHEDULE.md` is a readable list of everything upcoming and published, rewritten after every run. The Follow-up column shows `link (live)`, `link (waits for product)` or `text`.

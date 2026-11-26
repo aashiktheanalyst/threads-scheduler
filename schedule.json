@@ -361,14 +361,15 @@
       "publish_at": "2026-12-05T09:00:00+05:30",
       "status": "pending",
       "posts": [
-        "the Ctrl+T rule that stops your formulas breaking when data grows:\n\n1. Turn the range into a Table",
-        "Click any cell in your data, press Ctrl+T, tick \"My table has headers\". You get filters, banded rows and a structure Excel understands.",
-        "2. Formulas grow with it\n\n=SUM(Sales[Amount]) includes new rows automatically. Compare that with =SUM(B2:B500), which silently misses row 501.",
-        "3. Give it a real name\n\nTable Design tab, Table Name box on the left. Call it Sales or Orders. Formulas then read =SUMIFS(Sales[Amount],Sales[Region],\"North\") instead of cell addresses.",
-        "4. One formula fills the whole column\n\nType a formula in the first empty column of a table and it fills every row, including future ones. Edit one cell and the whole column follows.",
-        "5. Pivots and charts follow too\n\nBuild a pivot or chart from a Table and new rows are included after Refresh. Add click filters with Table Design > Insert Slicer."
+        "you checked your passport date only after you booked the flight.\n\n1. put every expiry in one list",
+        "Passport, ID card, driving licence, visa, car registration, insurance, gym, domain names. Write them all in one place today, even the ones you think you remember. Expect at least one surprise.",
+        "2. Store the exact date, never the month\n\n\"Expires in March\" means nothing on 1 March. Write 14 March 2027. Add what the date is for, like passport or car insurance, so a row makes sense on its own.",
+        "3. Set two warnings, not one\n\nPut the first warning 60 days out and the second at 14 days. The first is for slow stuff like photos, forms and appointments. The second is the do it today alarm. Some documents need longer, so check your own country's lead times.",
+        "4. Put the cost next to the date\n\nNext to each renewal, write what it costs and whether it renews by itself. A policy that renews at a higher price is one to review 30 days before the charge, not after. Cars, home contents and phone plans are the usual ones.",
+        "5. Give every vehicle paper its own row\n\nRegistration, inspection, road tax and insurance rarely end on the same day. One row each. Missing one can turn into a fine, and nobody warns you."
       ],
-      "cta": "what's the one thing in your spreadsheet that breaks every time you add new rows? drop it below"
+      "cta": "Dates in your head are dates you will miss.\n\nLife Admin OS is an Excel workbook (2016 or newer, no macros) with a renewals and expiry tracker. It shows days left and turns red and amber as things get close. Add your passport, car papers and policies once.\n\n{{OS}}",
+      "cta_fallback": "which expiry date nearly caught you out? passport, car paper, a policy. say what it was and how close it got."
     },
     {
       "id": "t027",
@@ -417,14 +418,15 @@
       "publish_at": "2026-12-06T13:00:00+05:30",
       "status": "pending",
       "posts": [
-        "DATA VALIDATION IS THE MOST BORING BUTTON IN EXCEL. IT ALSO STOPS MOST TYPOS BEFORE THEY START:\n\n1. Make the dropdown",
-        "Select the cells, then Data > Data Validation > Allow: List. For a short list, type the options in Source separated by commas: Paid,Unpaid,Overdue.",
-        "2. Point it at a real list\n\nFor longer lists, put the options in a column and select it as the Source. Use a Table column and the dropdown grows when you add an option.",
-        "3. Build a dependent dropdown\n\nName each city list after its country (Edit in Name Box). Second dropdown Source: =INDIRECT(A2). Names can't contain spaces, so use Saudi_Arabia.",
-        "4. Know what it does not stop\n\nTyping a wrong value gets blocked, but pasting over a cell skips validation. Check with Data > Data Validation > Circle Invalid Data.",
-        "5. Add a hint\n\nInput Message tab shows a small note when the cell is selected, like \"Pick a status\". Put it on the cells people always get wrong."
+        "Taking a week off to fix your life admin is how you fix nothing.\n\n1. A free week never shows up",
+        "Nobody has seven empty days in a row. The plan waits for the perfect week and the perfect week is always next month. Pick a start date today, even if it is tomorrow.",
+        "2. One job a day\n\nDay one is one area only, like paperwork. You finish it, close the laptop and stop. Finishing one small thing daily beats half-doing everything on a Sunday.",
+        "3. 30 minutes, with a timer\n\nSet a timer for 30 minutes. When it rings, stop even mid-task and write the next step on a sticky note. A hard stop is what makes starting easy.",
+        "4. Start with the scary one\n\nBegin with the area you worry about most, like missing papers or money leaking out. Leave the tidy-up jobs for later. A real win on day one is what gets you to day two.",
+        "5. Miss a day, shift everything\n\nIf you skip a day, do that day next. Never squeeze two jobs into one. Seven days can turn into nine and nobody is checking. Then repeat the whole run every 90 days."
       ],
-      "cta": "what's the one column in your sheet where people type 5 different spellings of the same thing? drop it below"
+      "cta": "You keep planning one big sort-out week that never arrives. Fix: the 7-Day Life Admin Reset, and it is free. An Excel workbook (Excel 2016 or newer, no macros) with 7 daily sheets of about 30 minutes each, tick-off tasks with automatic progress bars, and a Reset Report that compiles your results at the end. Repeat it every 90 days.\n{{RESET}}",
+      "cta_fallback": "Be honest: how many times have you planned a big life admin week and then never started? What got in the way? Tell me below."
     },
     {
       "id": "t031",
@@ -473,28 +475,30 @@
       "publish_at": "2026-12-07T18:00:00+05:30",
       "status": "pending",
       "posts": [
-        "you colour cells by hand every Monday. 5 conditional formatting rules that do it for you:\n\n1. Highlight duplicates",
-        "Select the column, Home > Conditional Formatting > Highlight Cells Rules > Duplicate Values. Repeated invoice numbers light up instantly.",
-        "2. Flag overdue items\n\nNew Rule > Use a formula: =AND($D2<TODAY(),$E2<>\"Paid\"). Red when the due date has passed and the status isn't Paid.",
-        "3. Colour the whole row\n\nSelect A2:F500 and use a formula like =$E2=\"Paid\". The dollar sign locks the column, so the row follows the status in column E.",
-        "4. Data bars\n\nHome > Conditional Formatting > Data Bars. A bar appears inside each cell sized by value. A quick chart with no chart.",
-        "5. Clean up the stacked rules\n\nConditional Formatting > Manage Rules > Show rules for: This Worksheet. Copy and paste creates hundreds of duplicate rules that slow the file. Delete the extras."
+        "The 3 question protocol that decides which subscriptions stay:\n\n1. List every charge from the last 3 months",
+        "Open your bank and card statements and write down every recurring charge with its date and amount. Annual ones will not show in 3 months, so search the last 12 months for words like renew and membership. Do not judge yet, just list.",
+        "2. Question one: did I use it this month?\n\nCheck the last 30 days honestly. Open the app and look at your last login or watch history. If the answer is no, it goes on the cancel list without a debate. Not \"I might\" and not \"maybe in winter\".",
+        "3. Question two: would I buy it again today?\n\nPretend you never subscribed and the price is on the screen right now. If you hesitate, cancel. You can usually rejoin later if you were wrong.",
+        "4. Question three: is there a cheaper way?\n\nLook for an annual plan, a shared plan or a lower tier. Do the sums in yearly cost, not monthly. 9.99 a month is 119.88 a year, and that number changes decisions.",
+        "5. Cancel on the same day\n\nCancel while you are still in the audit, not later. Screenshot each confirmation. Then put the next audit in your calendar for 6 months out, because charges creep back."
       ],
-      "cta": "which rule would save you the most time right now: duplicates, overdue dates or whole row colour? reply with one"
+      "cta": "You can't cancel what you can't see.\n\nLife Admin OS has a subscription audit in Excel. Type each charge in once and it adds up your yearly cost and what you save by cancelling.\n\n{{OS}}",
+      "cta_fallback": "what is the subscription you have kept longest without using it? name it and roughly how long."
     },
     {
       "id": "t035",
       "publish_at": "2026-12-08T09:00:00+05:30",
       "status": "pending",
       "posts": [
-        "Your freelance proposal is too long. Clients read the first 3 lines and decide.\n\n1. Open with their problem, not your bio",
-        "Start with \"You need 400 product photos edited by Friday\", not \"I am a passionate freelancer with 5 years of experience\". Use the words from their job post. It proves you read it.",
-        "2. Name exactly what you will deliver\n\nList outputs: \"a cleaned Excel file, a summary tab and one revision round\". Formats, quantities, dates. Vague promises get vague replies.",
-        "3. Add one relevant proof\n\nName or link one past job close to theirs. One near match beats five random examples. If you have none, offer a small sample on a few rows.",
-        "4. State price and timeline clearly\n\nGive one number or 3 clear options, plus a delivery date. Hiding the price makes clients assume it is high. Say what is included and what costs extra.",
-        "5. End with one easy next step\n\nClose with a single question, such as \"Can you send the file so I can confirm the timeline?\". One question gets more answers than \"let me know your thoughts\". Keep the whole proposal under 150 words."
+        "you're carrying 10 tiny unfinished jobs in your head right now. get them out:\n\n1. Dump them on one page",
+        "Set a timer for 10 minutes. Write every small unfinished job: the parcel to return, the form to sign, the message you owe someone. Do not sort anything yet, just get it out of your head.",
+        "2. Run the 2 minute rule\n\nAnything that takes under 2 minutes, do it now while the list is in front of you. Reply to the text, book the slot, send the photo. Most of the page disappears right here.",
+        "3. Give the rest a size\n\nNext to each leftover write 10 min, 30 min or 1 hour. Vague jobs stay stuck because you cannot tell how big they are. A size is the first step to starting.",
+        "4. Pick three for this week\n\nChoose three, not ten. Put each one in your calendar with a day and a time. A job with no time slot is just a wish.",
+        "5. Park the rest in one place\n\nEverything else goes on one list, not five notes. Look at it once a week on the same day. If a job is still there after 3 months, either book it or delete it."
       ],
-      "cta": "freelancers: paste the first line of your last proposal below. let's see how many of us open with \"I am passionate about\""
+      "cta": "Ten tiny jobs keep nagging you and none of them gets finished. Day 6 of the free 7-Day Life Admin Reset is Loose ends: about 30 minutes of tick-off tasks with an automatic progress bar. It is an Excel workbook (Excel 2016 or newer, no macros) with 7 daily sheets and a Reset Report that compiles your results. Grab it free:\n{{RESET}}",
+      "cta_fallback": "What is the one small job you have been carrying around for months? Say it here. Naming it is half of finishing it."
     },
     {
       "id": "t036",
@@ -543,14 +547,15 @@
       "publish_at": "2026-12-09T13:00:00+05:30",
       "status": "pending",
       "posts": [
-        "you answer one client message at 11pm and now they expect it every night. set the rules in week one:\n\n1. state your reply hours",
-        "Write it in your first message: \"I reply Monday to Friday, 9 to 6, within 24 hours.\" Clients adapt to whatever you set on day one. Reply at midnight once and that becomes the rule.",
-        "2. Move everything to one channel\n\nPick email or one chat app and use only that. Redirect the rest with \"Can you send this by email so nothing gets lost?\". Briefs go missing when they are spread across 4 apps.",
-        "3. Confirm every call in writing\n\nAfter any call, send 3 lines: what was agreed, who does what, and the deadline. Send it within 1 hour. If a dispute comes later, that message is your record.",
-        "4. Send status updates before they ask\n\nUse a fixed format: \"Done: A and B. Next: C by Thursday. Need from you: the logo file.\" Clients who are informed do not chase.",
-        "5. Say no with a date\n\nInstead of refusing, say \"I can't fit this in this week, I can start next Monday.\" A clear date sounds professional. A flat no or a silent delay does not."
+        "AUTOPAY IS NOT A BILLS SYSTEM. IT JUST STOPS YOU LOOKING.\n\n1. Autopay hides price rises",
+        "A bill that goes up 8 a month is invisible when it leaves your account on its own. Once a quarter, compare each autopay amount with the last one. If it changed, find out why that week.",
+        "2. Log the due date and the pay by date\n\nThey are different days. The due date is when you are late. The pay by date is 3 days before it, which covers weekends and slow transfers. Work from the pay by date.",
+        "3. Group bills by payday\n\nIf you are paid on the 25th, bills due on the 3rd and 5th are really paid from last month's money. Tag each bill with the payday that covers it. The early month bills are the ones that cause late fees.",
+        "4. Flag what needs paying this week\n\nOnce a week, look only at the next 7 days. Anything due inside it gets a clear mark. Ignore everything else on purpose, which keeps this a 5 minute job.",
+        "5. Tick it when the money has left\n\nA bill is not done when you decide to pay it. It is done when the money left and you ticked the row. One column ends the did I pay that spiral."
       ],
-      "cta": "freelancers: what's the most unreasonable time a client has ever messaged you? drop it below"
+      "cta": "A late fee is a reminder you never set.\n\nLife Admin OS has a monthly bills tracker in Excel with a Pay now flag. It highlights what is due soon, so you only look at what matters this week.\n\n{{OS}}",
+      "cta_fallback": "what was your most annoying late fee, and what did it cost? a bill you forgot, or one you knew about?"
     },
     {
       "id": "t040",
@@ -585,14 +590,15 @@
       "publish_at": "2026-12-10T13:00:00+05:30",
       "status": "pending",
       "posts": [
-        "your Excel dashboard doesn't need 12 charts. it needs 4 numbers and 1 chart:\n\n1. Pick 4 Monday questions",
-        "What would you ask first thing on Monday? Sales this month, vs last month, biggest customer, unpaid total. Each answer becomes one big number.",
-        "2. Calculate away from the dashboard\n\nThree sheets: Data, Calc, Dashboard. The dashboard only holds links like =Calc!B2 and a chart. Nothing to break by accident.",
-        "3. One chart that matches the question\n\nLine chart for change over time, bar chart for comparing categories. Select the data, Insert > Recommended Charts, then delete the gridlines.",
-        "4. Add slicers\n\nClick a Table or pivot, Insert > Slicer, pick Month and Region. For several pivots at once, right-click the slicer > Report Connections.",
-        "5. Hide the mess, lock the layout\n\nView > untick Gridlines and Headings. Review > Protect Sheet so nobody drags a chart by mistake. Set a print area under Page Layout."
+        "WHAT NOBODY TELLS YOU ABOUT PASSWORDS: THE WEAK SPOT IS YOUR RECOVERY EMAIL.\n\n1. A PASSWORD MANAGER REMEMBERS FOR YOU",
+        "Pick one password manager and let it create a long random password for every account. You only remember one strong master password. Start with email, banking and your phone account, then add the rest as you log in.",
+        "2. TWO STEP VERIFICATION ON THE BIG THREE\n\nTurn on two step verification for your email, your banking and your main social account first. Use an authenticator app or security key if offered, text codes if that is all there is. About 5 minutes each.",
+        "3. YOUR RECOVERY EMAIL IS THE MASTER KEY\n\nWhoever controls it can reset your other accounts. Give it its own strong password and two step verification. Check the address still works and the recovery phone number is current.",
+        "4. SAVE THE BACKUP CODES\n\nWhen you switch on two step verification you usually get backup codes. Print them or store them offline somewhere safe. If your phone dies, those codes are your way back in.",
+        "5. RETIRE THE OLD FAVOURITE\n\nThe password you have used since school is the first one anyone tries. Change it on your top 5 accounts this week, then let the manager handle the rest at 3 accounts a day."
       ],
-      "cta": "what's the one number you check in your spreadsheet every single day? drop it below"
+      "cta": "You know your passwords are a mess and keep saying you will fix it later. Day 4 of the free 7-Day Life Admin Reset is Digital life: about 30 minutes of tick-off tasks with an automatic progress bar, inside an Excel workbook (Excel 2016 or newer, no macros). 7 daily sheets, then a Reset Report that compiles your results. Free:\n{{RESET}}",
+      "cta_fallback": "Quick check: do you have two step verification on your email right now? Yes, no or not sure? Reply and I will tell you where to find it."
     },
     {
       "id": "t043",
@@ -613,14 +619,15 @@
       "publish_at": "2026-12-11T09:00:00+05:30",
       "status": "pending",
       "posts": [
-        "5 shop closing checks that sound too obvious to write down (that's why they get forgotten):\n\n1. Cash counted and written",
-        "Count the drawer, write the number, add your initials. If the opening float is 100 and the close is 460, the sheet shows 360 in takings with no argument.",
-        "2. Equipment by name\n\nList the real items: freezer door, AC, kettle, display lights. Walk the same route in the same order every night.",
-        "3. Doors and windows one by one\n\nBack door, side window, storage room. Give each its own line, because a single \"lock up\" line gets ticked without looking.",
-        "4. Tomorrow's first task left visible\n\nWrite one line on a whiteboard or sticky note: \"Open 9:00, delivery due, count shelf 3.\" The opener can start without calling you.",
-        "5. Initials and time next to each tick\n\nA plain tick can be faked in a second. Initials plus time takes the same effort and shows who did what."
+        "5 things that sound petty but win you repairs and refunds:\n\n1. photograph the receipt before you leave the shop",
+        "Thermal receipts can fade to blank paper. Take the photo at the till, or in the car park if you must. Name it with the item and the date.",
+        "2. Write the end date, not the length\n\n\"2 years\" means nothing in 2 years. Write the actual end date, like 14 March 2028, next to the item. Now you can see at a glance what is still covered.",
+        "3. Save the serial number\n\nPhotograph the sticker on the back or bottom of anything expensive. Repair shops and support chats ask for the serial first. Reading it from a photo beats pulling out a fridge.",
+        "4. Note where you bought it and how you paid\n\nStore name, order number and the card used. Some cards add cover on top of the shop's, so check your own card's terms. They differ a lot.",
+        "5. Check it 30 days before cover ends\n\nThat is your window to test everything that can fail: the oven, the laptop battery, the washing machine drain. Report faults while the item is still covered."
       ],
-      "cta": "what's the one thing that goes wrong almost every time you close up? drop it below and see how many others have the same one."
+      "cta": "You found out the warranty ended last month.\n\nLife Admin OS has a warranties and receipts tracker in Excel. Enter the purchase date and cover length and it works out when cover ends.\n\n{{OS}}",
+      "cta_fallback": "what is the most expensive thing you paid to fix that you think was still covered? tell me what it was."
     },
     {
       "id": "t045",
@@ -669,14 +676,15 @@
       "publish_at": "2026-12-12T13:00:00+05:30",
       "status": "pending",
       "posts": [
-        "YOU'VE EXPLAINED THE SAME TASK 3 TIMES THIS MONTH AND IT'S STILL NOT WRITTEN DOWN. WRITE IT ONCE: A 15 MINUTE SOP IN 5 STEPS:\n\n1. Name it by the outcome",
-        "Title the page \"Process a customer return\" or \"Close the till\", not \"Procedures\". Anyone scanning a folder should know in 2 seconds what it's for.",
-        "2. Do the task and write as you go\n\nRun the task once with a notebook, writing each action in order. Memory skips steps, doing it exposes them. Aim for 5 to 10 steps, each starting with a verb.",
-        "3. Add the numbers\n\nWhere there's a limit, write it. \"Refund up to 50 without asking, above that call me.\" Judgement calls become rules a new hire can follow.",
-        "4. Have someone else follow it\n\nHand it to a person who has never done the task. Wherever they hesitate or ask a question, add a line. That's the hole in your SOP.",
-        "5. Put it where it's used\n\nPrint it next to the till, or save it in a shared folder with a clear name. Put a \"last checked\" date at the top and review it in 6 months."
+        "The backup rule that survives a dropped phone, a dead laptop and a spilled coffee:\n\n1. Keep 3 copies",
+        "The original on your device plus two backups. One copy is hope. Two is better. Three means a single failure cannot take everything you own.",
+        "2. Use 2 different places\n\nNot two folders on the same laptop. An external drive plus a cloud account is the classic pair. If both sit in the same bag, one theft takes both.",
+        "3. Keep 1 copy away from home\n\nCloud storage counts. So does a drive at a family member's place. Fire, flood and theft take everything in one room at once.",
+        "4. Switch on the phone backup\n\nMost phones back up photos and contacts on their own over wifi while charging. Open the settings once, turn it on, then check the date of the last backup. Do it today.",
+        "5. Test one file\n\nEvery 90 days restore a single file from your backup. A backup you have never opened is a guess. 5 minutes is enough."
       ],
-      "cta": "finish this sentence: \"I always have to explain how to ___\". one task per reply, I'm curious how many people say the same one."
+      "cta": "Your photos live on one phone and your work on one laptop, and nothing is copied anywhere. Day 4 of the 7-Day Life Admin Reset covers your digital life in about 30 minutes, and the whole workbook is free. Excel 2016 or newer, no macros, 7 daily sheets, tick-off tasks with progress bars and a Reset Report at the end. Repeat every 90 days.\n{{RESET}}",
+      "cta_fallback": "If your phone fell in a lake tonight, what would you lose for good? Photos, contacts, work files? Tell me below."
     },
     {
       "id": "t049",
@@ -697,14 +705,15 @@
       "publish_at": "2026-12-13T09:00:00+05:30",
       "status": "pending",
       "posts": [
-        "Your SUM says 0 and the numbers are right there. Here's the 10 second reason:\n\n1. They're text, not numbers",
-        "A small green triangle in the cell corner means a number stored as text. Select the cells, click the yellow warning icon, choose Convert to Number.",
-        "2. Check the alignment\n\nReal numbers sit on the right of a cell. Text sits on the left. If your column is left aligned, it's probably text.",
-        "3. Multiply by 1 in bulk\n\nType 1 in a blank cell and copy it. Select the bad cells, Paste Special > Multiply. Hundreds convert at once.",
-        "4. Count the difference\n\n=COUNT(A:A) counts real numbers. =COUNTA(A:A) counts everything filled. If they don't match, the gap is text.",
-        "5. Stop it at import\n\nUse Data > From Text/CSV and set the column type to Decimal Number before loading. Web data often hides a non breaking space, so clean with =VALUE(SUBSTITUTE(A2,CHAR(160),\"\"))."
+        "What nobody tells you about important documents: owning them is not the problem, finding them is.\n\n1. An index beats a perfect folder",
+        "You do not need to scan 200 pages tonight. You need a list with each document, where the original is and where the copy is. One row per document. Ten minutes, and you stop turning the house upside down.",
+        "2. Record the original and the copy\n\nOriginal in the drawer, copy in a named cloud folder, or both. Write which is where. When a bank asks for the paper one, you should know in 10 seconds whether you have it.",
+        "3. Write the expiry or review date\n\nLeases, contracts, insurance and IDs all have a date that matters. Put it in the same row. A document you can find but cannot trust is only half useful.",
+        "4. Name files like you will search for them\n\nYear first, then the document, then the person or company. \"2026 car insurance policy.pdf\" beats \"scan0043.pdf\" every time. Search finds it in a second.",
+        "5. Tell one person where the index is\n\nAn index nobody else knows about helps nobody if you cannot be reached. Pick one trusted person and tell them where the list lives. They do not need the documents, only the list."
       ],
-      "cta": "does your SUM ever lie to you? tell me the weirdest reason you found"
+      "cta": "You know the paper exists. You just can't say where.\n\nLife Admin OS has a document vault index in Excel: one row per document, where the original is, where the copy is, and when it needs a review.\n\n{{OS}}",
+      "cta_fallback": "what is the one document you always have to hunt for? passport, tenancy, insurance papers. which one?"
     },
     {
       "id": "t051",
@@ -725,14 +734,15 @@
       "publish_at": "2026-12-13T18:00:00+05:30",
       "status": "pending",
       "posts": [
-        "The 20 minute weekly review that shows you what to fix next week:\n\n1. Same slot every week",
-        "Pick Friday 4pm or Sunday evening and block 20 minutes. Make it a repeating calendar event. A review that depends on mood happens twice and then stops.",
-        "2. Check 3 numbers\n\nOrders or sales received, hours worked, tasks finished. Write them as one new row in a sheet each week. After 8 weeks you see a trend instead of a feeling.",
-        "3. Ask 2 questions\n\nWhat took longer than planned? What did I do twice that could become a template? One line for each answer, nothing more.",
-        "4. Pick 3 priorities for next week\n\nThree, not ten. Write them as actions with a day: \"Call supplier Tue\", not \"supplier stuff\". Whatever doesn't fit goes on a parking list.",
-        "5. Clear the small stuff\n\nUse the last 5 minutes on anything under 2 minutes: reply, file, pay, delete. Start Monday with a clean desk."
+        "you're not lazy about check-ups. you've just never written down when each one is due.\n\n1. List what you've been skipping",
+        "Write every appointment and yearly service you are behind on: dentist, eye test, car service, AC service, the pet's vet visit. Do not judge the list. Just see how long it is.",
+        "2. Write the last date\n\nNext to each item, put the last time it happened. If you cannot remember, write unknown and treat it as overdue. You cannot work out a due date without a starting point.",
+        "3. Add the gap\n\nCheck your provider's advice or your own notes for how often each one is usually done, and add that gap to the last date. Now you have a due date, not a feeling. Their timing beats mine.",
+        "4. Rebook before you leave\n\nBook the next one at the desk or in the app while you are still there. It is the one moment you are sure to have the calendar open.",
+        "5. Batch the calls\n\nPick one 30 minute slot and book all the overdue ones in a row. The calls get easier after the first. Put the date in your calendar straight after each one."
       ],
-      "cta": "be honest: what day and time does your weekly review happen, or does it not happen at all? reply with the day."
+      "cta": "Half your check-ups and services are overdue and you could not say which. Day 5 of the free 7-Day Life Admin Reset is Appointments and upkeep: about 30 minutes, with a mini tracker that calculates your check-up due dates. Excel 2016 or newer, no macros, 7 daily sheets, progress bars and a Reset Report. Free:\n{{RESET}}",
+      "cta_fallback": "What is the longest you have gone without a check-up or service you know you should book? Be honest, I will go first in the replies."
     },
     {
       "id": "t053",
@@ -865,14 +875,15 @@
       "publish_at": "2026-12-17T09:00:00+05:30",
       "status": "pending",
       "posts": [
-        "Remove Duplicates is the riskiest button on the Data tab:\n\n1. It destroys the original",
-        "Data > Remove Duplicates deletes rows for good once you save. Copy the sheet first (right-click tab > Move or Copy).",
-        "2. UNIQUE does it safely\n\n=UNIQUE(A2:A500) spills a clean list next to your data and leaves the source untouched. Works for multiple columns too: =UNIQUE(A2:C500). Needs Excel 2021 or 365.",
-        "3. Look before you delete\n\nNext to each row type =COUNTIF(A:A,A2). Filter for anything above 1 and check the rows are real duplicates.",
-        "4. Pick the right columns\n\nIn the Remove Duplicates box, tick only the columns that define a duplicate. Ticking Email alone keeps the first row per email and deletes the rest.",
-        "5. Spaces still fool it\n\nIt ignores upper and lower case, so \"ALI\" and \"ali\" match. But \"Ali \" with a trailing space does not. Run =TRIM() first."
+        "you're not unprepared. you've just never written it down for someone else.\n\n1. pick the person first",
+        "Choose one trusted person who would handle things if you were ill or away. Write their name at the top of the page. The sheet is written for them, not for you.",
+        "2. Contacts and medical basics\n\nEmergency contacts, your doctor, and any allergies or medication someone would be asked about. Keep it factual and short. Update it when something changes, not when you remember.",
+        "3. Where things are\n\nWhere the documents live, who your bank and insurer are, where the spare keys are. Not passwords. Just where the password manager is and who can open it.",
+        "4. Money that has to keep going\n\nRent or mortgage, utilities, phone plan, subscriptions. List what is due when and what pays it. If you are out of action for 2 weeks, these are the things that bite.",
+        "5. Print it and test it\n\nPrint one copy for your person and keep one for yourself. Ask them to find your insurer's name using only that page. If they get stuck, fix the page."
       ],
-      "cta": "have you ever deleted the wrong rows and only noticed a week later? what happened"
+      "cta": "If you couldn't answer your phone for a week, nobody could run your life.\n\nLife Admin OS has a printable emergency sheet in Excel. Contacts, key accounts and where things are fit on one page someone else can read.\n\n{{OS}}",
+      "cta_fallback": "who would you hand your emergency page to, and what is the first thing they would be stuck on?"
     },
     {
       "id": "t063",
@@ -921,14 +932,15 @@
       "publish_at": "2026-12-18T13:00:00+05:30",
       "status": "pending",
       "posts": [
-        "YOUR DATES LOOK LIKE DATES BUT SORT LIKE WORDS. 5 FIXES:\n\n1. Test if it's a real date",
-        "=ISNUMBER(A2) returns TRUE for a real date. Real dates sit on the right of the cell. Text dates sit on the left.",
-        "2. Convert text dates\n\nSelect the column, Data > Text to Columns > Next > Next, set Column data format to Date, and pick DMY or MDY to match your data. Finish.",
-        "3. Tenure and age\n\n=DATEDIF(A2,TODAY(),\"Y\") gives full years. Use \"M\" for months. It works but won't autocomplete, so type it fully.",
-        "4. Deadlines\n\n=EOMONTH(A2,0) is the last day of the month. =WORKDAY(A2,10) is 10 working days later, skipping weekends. =A2+30 is a plain 30 day due date.",
-        "5. Pull out parts\n\n=TEXT(A2,\"mmm yyyy\") gives Jan 2026 for grouping. =WEEKDAY(A2,2) returns 1 for Monday through 7 for Sunday."
+        "THE SUNDAY RESET IS 20 MINUTES. IF IT TAKES 2 HOURS, YOU'RE DOING THE WRONG JOBS:\n\n1. LOOK AT THE WEEK AHEAD",
+        "Open your calendar and read the next 7 days once. Note the 2 busiest days and anything that needs prep, like a form or a gift. That takes 3 minutes.",
+        "2. CLEAR ONE INBOX, NOT ALL OF THEM\n\nPick the inbox that stresses you most and reply or archive until it is empty or 5 minutes are up. Leave the others alone. Rotate which one next Sunday.",
+        "3. WRITE THE 3 JOBS THAT MUST HAPPEN\n\nChoose 3 jobs for the week and give each a day. Not 12. Three finished jobs beat a list of twelve you resent.",
+        "4. PUT BACK WHAT DRIFTED\n\nBag, keys, chargers, papers on the desk. Spend 5 minutes returning each thing to its place and binning loose scraps. Monday morning starts with one decision fewer.",
+        "5. STOP AT 20\n\nSet the timer. When it rings, stop even if it is not perfect. The reset only works if you can repeat it next Sunday without dreading it."
       ],
-      "cta": "what's the worst date format you've ever had to fix? drop an example below"
+      "cta": "Your Sundays keep disappearing into odds and ends. The Everyday Systems Bundle is one download with 8 templates and tools: Life Admin OS, 7-Day Life Admin Reset, Annual and Monthly Budget Planner, Excel Invoice Generator, Monthly Attendance Tracker, Excel ERP system for small business (14 sheets), CV Pack, and the Excel and Data Analyst Survival Sheet.\n{{BUNDLE}}",
+      "cta_fallback": "What does your Sunday evening look like right now: planned, or panic about Monday? Reply with what you wish it looked like."
     },
     {
       "id": "t067",
@@ -1033,28 +1045,30 @@
       "publish_at": "2026-12-21T09:00:00+05:30",
       "status": "pending",
       "posts": [
-        "A template isn't a spreadsheet you saved. It's a spreadsheet nobody can break:\n\n1. Save it as a template",
-        "File > Save As > Excel Template (.xltx). Opening it creates a fresh copy every time, so the master never gets overwritten.",
-        "2. Colour only the input cells\n\nLight yellow means type here. Everything else is a formula. People stop typing over your totals when the rule is that obvious.",
-        "3. Lock everything else\n\nSelect the yellow cells, Ctrl+1 > Protection, untick Locked. Then Review > Protect Sheet. Only the yellow cells can be edited now.",
-        "4. Clear the sample data fast\n\nPress F5 > Special > Constants > OK. It selects only typed values, not formulas. Hit Delete and the template is clean.",
-        "5. Add a first tab with 5 lines\n\nName it Read Me. What each yellow cell is, where the totals are, which Excel version it needs. Five lines, no paragraphs."
+        "THE MOST EXPENSIVE HOME REPAIRS START AS A 5 MINUTE JOB YOU SKIPPED.\n\n1. Test the smoke alarms",
+        "Press the test button on the first of each month. Change the batteries on a fixed date, like the day the clocks change. It takes less time than reading this thread.",
+        "2. Clean the filters\n\nDryer lint trap, AC filters, cooker hood and the vacuum. Clogged ones make machines work harder and wear out sooner. Put them on a 3 month loop.",
+        "3. Touch the pipes under the sinks\n\nOnce a month, open the cupboards under the kitchen and bathroom sinks and run a dry paper towel along the pipes. A slow drip becomes a rotten cabinet in months. The towel tells the truth.",
+        "4. Descale and flush\n\nKettle, washing machine, dishwasher. Run a descale or an empty hot cycle every 3 months. Do it more often if your water is hard.",
+        "5. Walk the outside once a season\n\nGutters, cracks in walls, loose tiles, window seals. Take 15 minutes and photograph anything odd. Photos let you compare in 3 months."
       ],
-      "cta": "what's the one spreadsheet you rebuild from scratch every month? tell me and i'll say if it should be a template"
+      "cta": "which home job have you skipped longest? descaling, gutter clearing, alarm batteries. reply with yours and roughly how many months.",
+      "cta_fallback": "which home job have you skipped longest? descaling, gutter clearing, alarm batteries. reply with yours and roughly how many months."
     },
     {
       "id": "t075",
       "publish_at": "2026-12-21T13:00:00+05:30",
       "status": "pending",
       "posts": [
-        "You said \"sure, quick change\" and a 2 hour job just got added for free. 5 lines that stop scope creep:\n\n1. \"That sits outside the original scope\"",
-        "Say it calmly with the quote attached: \"The quote covers 3 pages and 2 revision rounds, this is a 4th page.\" Point at the document, not at your feelings. Then give the price for the extra.",
-        "2. \"That was round 1 of 2\"\n\nPut the number of revisions in the quote and count them out loud. Clients who know the count give clearer feedback. Extra rounds get billed at the rate you stated.",
-        "3. \"Please send all feedback in one message\"\n\nAsk for one combined list, not 6 messages over 3 days. Say you will start edits once you have everything. It stops you redoing changes that contradict each other.",
-        "4. \"I can add that, here is the cost and date\"\n\nNever say \"sure\" on the spot. Reply with \"I can add that for X, and it moves delivery to Friday.\" The client decides with full information and you stay friendly.",
-        "5. \"Please approve that in writing\"\n\nBefore any extra work, get a yes by email with the price and new date. A thumbs up emoji is not a contract. It takes 1 minute and protects the whole payment."
+        "what nobody tells you about organised people: they use fewer tools, not better ones.\n\n1. one tool for money",
+        "A budget sheet that shows what comes in, what goes out and what is left. Not three apps that each show half of it. If you cannot see the whole month on one screen, it is too spread out.",
+        "2. One tool for paperwork\n\nPaperwork needs two things: a folder you can find things in and a list with expiry dates. Most people have the folder and no list, then discover the passport expired at the worst time.",
+        "3. One tool for work\n\nInvoices, hours and attendance if you manage people. Work that gets paid needs a clean invoice and a record of what was done. Keep both in the same format every time.",
+        "4. One tool for life admin\n\nOne place that lists recurring jobs with a due date: check-ups, car service, yearly reviews. If it only lives in your head, it is already late.",
+        "5. A rule for new tools\n\nA new app must replace something, not join the pile. If you cannot name what it replaces, do not install it. Review the whole list every 90 days."
       ],
-      "cta": "what's the sneakiest \"quick small change\" a client has ever asked you for? drop it below"
+      "cta": "You have the budget in one app, invoices in another and life admin in your head. The Everyday Systems Bundle puts it in one place: one download with 8 templates and tools: Life Admin OS, 7-Day Life Admin Reset, Annual and Monthly Budget Planner, Excel Invoice Generator, Monthly Attendance Tracker, Excel ERP system for small business (14 sheets), CV Pack, and the Excel and Data Analyst Survival Sheet.\n{{BUNDLE}}",
+      "cta_fallback": "How many apps and notes do you use to run your money, paperwork and work? Count them honestly and reply with the number."
     },
     {
       "id": "t076",
@@ -1089,14 +1103,15 @@
       "publish_at": "2026-12-22T13:00:00+05:30",
       "status": "pending",
       "posts": [
-        "WHAT NOBODY TELLS YOU ABOUT FLASH FILL (CTRL+E):\n\n1. It copies a pattern",
-        "Type the first result by hand next to your data, such as \"Ali\" from \"Ali Khan\". Start the second one, then press Ctrl+E. It fills the rest.",
-        "2. It does not update\n\nFlash Fill gives fixed values. Change the source name and the result stays old. If the data will change, use formulas.",
-        "3. Check the last rows\n\nIt guesses the pattern. If your list has \"Dr. Sara Noor\" in row 400, the guess may be wrong. Scroll to the bottom and test.",
-        "4. Formula versions\n\nSplitting: =TEXTSPLIT(A2,\" \") in 365. Older Excel: =LEFT(A2,FIND(\" \",A2)-1) for the first name.",
-        "5. Joining and extracting\n\n=TEXTJOIN(\", \",TRUE,A2:C2) joins with commas and skips blanks. For INV-2026-0042 use =RIGHT(A2,4) to get 0042."
+        "The 15 minute monthly check that catches money problems while they are small:\n\n1. Same day every month",
+        "Pick the day after payday and put it in your calendar for the next 12 months. A fixed day beats a good intention. Set a 15 minute timer and stop when it rings.",
+        "2. Compare spend to plan\n\nAdd up what you spent in each category and put it next to what you planned. Only look at the gaps. A category that is 20 over deserves one sentence on why.",
+        "3. Move leftover money on purpose\n\nIf there is money left, give it a job now: savings, debt, next month's big bill. Money with no job gets spent by Thursday.",
+        "4. Scan for charges you don't recognise\n\nRead the statement line by line once. Anything you cannot name gets looked up that day. Small unknown charges are how mistakes and old subscriptions hide.",
+        "5. Plan next month's big dates\n\nBirthdays, annual bills, school fees, trips. Put the dates and amounts into next month's plan before they arrive. Most surprise costs are predictable costs nobody wrote down."
       ],
-      "cta": "which do you reach for first: Flash Fill or a formula? reply with one and why"
+      "cta": "A budget you rebuild every month is a budget you quit.\n\nThe Budget Planner is an automated Excel money tracker with annual and monthly planning, so your 15 minutes go on deciding, not on building a sheet.\n\nhttps://aashik22.gumroad.com/l/BudgetPlanner",
+      "cta_fallback": "how long does your monthly money check really take? 5 minutes, 15, or never? tell me."
     },
     {
       "id": "t079",
@@ -1117,14 +1132,15 @@
       "publish_at": "2026-12-23T09:00:00+05:30",
       "status": "pending",
       "posts": [
-        "The best monthly plan has fewer than 10 lines on it. One page, 5 sections:\n\n1. Fixed dates box",
-        "Write only things that cannot move: appointments, deadlines, payments, trips. Enter them first so everything else gets planned around them.",
-        "2. Three goals with an end point\n\nThree lines you can count: \"Send 10 quotes\", \"Finish the storeroom shelves\", \"Walk 12 times\". If you can't count it, rewrite it.",
-        "3. Four weekly blocks\n\nOne box per week, each with a single big task. Put the heaviest task in the week with the fewest fixed dates.",
-        "4. A waiting-on list\n\nWrite what you're waiting for from other people, with the date you asked. Check it every Friday and nudge anything older than 5 days.",
-        "5. A parking lot\n\nOne corner for ideas that appear mid-month. They don't get done this month. Read the list at the next planning session and pick one."
+        "How to run your life without five apps and a notes app full of half lists:\n\n1. Count what you actually open",
+        "For one week, write down every app and note you open for money, paperwork or admin. Most people land on 5 to 8. Seeing the number is the push you need.",
+        "2. Sort each one by job\n\nLabel every item as money, paperwork, work or life admin. Anything that fits none of the four is probably a distraction. Delete or ignore it.",
+        "3. Pick one home per job\n\nChoose one place for each job and move only the live stuff there. Old history can stay where it is. Four homes beats a scatter of fifteen.",
+        "4. Clear the notes app\n\nA notes app is good for ideas and bad for dates. Move anything with a date to your calendar and anything with a number to a sheet. What is left is real notes.",
+        "5. Move in 3 sessions\n\nDo one job per 30 minute session, not one exhausting weekend. Check the setup again after 90 days and drop whatever you stopped using."
       ],
-      "cta": "fill in the blank: \"this month my one non-negotiable is ___\". reply with yours."
+      "cta": "Your life is split across five apps and a notes app nobody can search. The Everyday Systems Bundle is one download with 8 templates and tools: Life Admin OS, 7-Day Life Admin Reset, Annual and Monthly Budget Planner, Excel Invoice Generator, Monthly Attendance Tracker, Excel ERP system for small business (14 sheets), CV Pack, and the Excel and Data Analyst Survival Sheet.\n{{BUNDLE}}",
+      "cta_fallback": "Which app or note do you lose things in most? Reply with the name and I will tell you where to move it."
     },
     {
       "id": "t081",
@@ -1145,28 +1161,30 @@
       "publish_at": "2026-12-23T18:00:00+05:30",
       "status": "pending",
       "posts": [
-        "how to read an IF formula without panic:\n\n1. It's one sentence",
-        "=IF(test, then this, otherwise that). =IF(B2>=50,\"Pass\",\"Fail\") reads as: if B2 is 50 or more, say Pass, otherwise Fail.",
-        "2. Use IFS instead of nesting\n\n=IFS(B2>=90,\"A\",B2>=75,\"B\",B2>=50,\"C\",TRUE,\"F\"). The first true condition wins, so order them from highest to lowest. TRUE at the end catches everything else.",
-        "3. Combine tests\n\n=IF(AND(B2>0,C2=\"Paid\"),\"OK\",\"Check\"). AND needs every test to be true. OR needs just one.",
-        "4. Quotes decide everything\n\nText goes in quotes: \"Paid\". Numbers and cell references don't. Writing Paid without quotes gives #NAME?.",
-        "5. Keep empty rows quiet\n\n=IF(A2=\"\",\"\",A2*1.05) shows nothing on blank rows instead of 0. Use it when you fill formulas down past your data."
+        "Most January stress is December admin you skipped. The 5 year-end checks:\n\n1. List what expires in the next 90 days",
+        "Sort your renewals by date and read the first 90 days. Insurance, passports, memberships, domains, car papers. Anything due in January or February gets handled before the holidays, because offices are slow in early January.",
+        "2. Audit subscriptions before they renew\n\nAnnual plans love to renew in January. Check which ones you used in the last 12 months. Cancel before the date, not after.",
+        "3. Gather the paperwork in one folder\n\nPull receipts, invoices and statements you might need for tax or claims into one folder named for the year. Do not trust January you to find them. Check your own country's rules on what to keep and for how long.",
+        "4. Check what is still covered\n\nWarranties ending in the next 3 months need testing now. Use the item hard for a week. Faults found while covered are far easier to claim.",
+        "5. Update your emergency sheet\n\nNew phone number, new insurer, new address, new job? Edit the sheet, print it and bin the old copy. It takes 5 minutes and it is the page that matters most when things go wrong."
       ],
-      "cta": "what's an IF formula you wrote once and are now scared to touch? paste it below"
+      "cta": "December admin is easy to skip and expensive to ignore.\n\nLife Admin OS has a dashboard with an admin health score, so you can see where you stand before the year ends.\n\n{{OS}}",
+      "cta_fallback": "what admin job have you pushed into next year three years running? name it."
     },
     {
       "id": "t083",
       "publish_at": "2026-12-24T09:00:00+05:30",
       "status": "pending",
       "posts": [
-        "HOW TO QUOTE A FREELANCE JOB WITHOUT UNDERCUTTING YOURSELF:\n\n1. START FROM HOURS, NOT GUESSES",
-        "Estimate the hours for each task, then add a buffer of about a quarter for revisions and messages. Multiply by the hourly number you need to live on. If the total feels scary, you probably priced it right.",
-        "2. Offer 3 packages\n\nBasic, Standard and Premium, with clear differences in scope. Clients choose between your options instead of choosing between you and a cheaper stranger. Write what each one includes.",
-        "3. Quote the project, not the hour\n\nGive a fixed price for a defined scope. Hourly pricing punishes you for getting faster. State exactly what is included and what costs extra.",
-        "4. Cut scope, not your rate\n\nIf the budget is lower, remove features instead of lowering the price. \"For that budget I can do 5 pages instead of 8.\" The client still gets a deal and your rate stays intact.",
-        "5. Put an expiry date on the quote\n\nWrite \"Valid for 14 days\". Your price depends on your calendar and costs. A date stops clients coming back 3 months later asking for the old number."
+        "The checklist to finish before December 31 so January starts clean:\n\n1. Check what expires next year",
+        "Go through passport, ID, licence and cards and note every expiry date. Put any date in the first 6 months into your calendar with a 60 day heads up. Do it before the holidays eat your time.",
+        "2. Fold up the loose paperwork\n\nReceipts, letters and forms from this year go into one folder labelled with the year. Bin what you clearly do not need. If you are unsure whether something official matters, keep it.",
+        "3. Do a money look back\n\nFind the 3 biggest spending categories of the year. Pick one to cut or one to start saving for. One decision, not a full budget rebuild.",
+        "4. Book January appointments now\n\nCheck-ups, services and anything with a waiting list. January fills up fast. Book while your calendar is still empty.",
+        "5. Back up and clear your devices\n\nBack up this year's photos and files once, and name the backup with the year. Then delete the screenshots you will never open again."
       ],
-      "cta": "how do you price your work: hourly, per project or per package? drop it below"
+      "cta": "Every January you find out something expired, and you start the year behind. Day 1 of the free 7-Day Life Admin Reset is Documents: about 30 minutes, with a mini tracker that calculates your document expiry status. Excel 2016 or newer, no macros, 7 daily sheets, progress bars and a Reset Report. Repeat every 90 days.\n{{RESET}}",
+      "cta_fallback": "What is the one thing you want sorted before the new year so January starts easy? Reply with it and I will suggest where to start."
     },
     {
       "id": "t084",
@@ -1201,28 +1219,30 @@
       "publish_at": "2026-12-25T09:00:00+05:30",
       "status": "pending",
       "posts": [
-        "Power Query is the Excel feature people skip because it sounds like programming. It's all clicks:\n\n1. Load the file",
-        "Data > Get Data > From Text/CSV (or From Excel Workbook). Click Transform Data instead of Load. The Power Query editor opens.",
-        "2. Every click is saved\n\nThe Applied Steps list on the right records each action. Removing a column or trimming spaces becomes a step you can reorder or delete.",
-        "3. Three transforms that matter\n\nTransform > Format > Trim. Home > Split Column by Delimiter. Select month columns > Transform > Unpivot Columns to turn wide data into rows.",
-        "4. Load it as a table\n\nHome > Close & Load. The cleaned data lands in a Table you can pivot straight away.",
-        "5. Next month, one click\n\nReplace the source file, then Data > Refresh All (Ctrl+Alt+F5). All the steps replay. From Folder can even combine 12 monthly files."
+        "How to travel over the holidays without a passport panic or a missed booking:\n\n1. Check passports first",
+        "Check every passport date and the entry rules for where you are going. Some places want months of validity left, so use the official government site for your destination. Do it before you pay for anything.",
+        "2. Put every booking in one place\n\nFlights, hotel, transfers, insurance, car hire. Write the reference number, the date and the name it is under. One list beats searching 6 email threads at the gate.",
+        "3. Note check-in and cancel dates\n\nWrite down when online check-in opens and the last day to cancel for free. These are the dates that cost money when missed. Set an alert 2 days earlier.",
+        "4. Tell the people who need to know\n\nYour bank, so cards are not blocked abroad, and whoever is watching your home or pets. Give them your dates and a contact number. Do it a week before, not at the airport.",
+        "5. Leave a copy behind\n\nGive one person at home a copy of your itinerary and keep photos of your documents on your phone. If something is lost, you start from a copy, not from zero."
       ],
-      "cta": "what's the one cleaning job you repeat every month that you wish was one click? drop it below"
+      "cta": "what is your closest call with a passport, visa or booking? tell me what nearly went wrong and when you noticed.",
+      "cta_fallback": "what is your closest call with a passport, visa or booking? tell me what nearly went wrong and when you noticed."
     },
     {
       "id": "t087",
       "publish_at": "2026-12-25T13:00:00+05:30",
       "status": "pending",
       "posts": [
-        "Most freelance projects do not fail at the work. They fail in the first 10 minutes. Ask these 5 things before you start:\n\n1. What does done look like?",
-        "Get the client to describe the finished result in one sentence: format, size, number of items. Write it back to them. \"Done means 5 cleaned sheets in .xlsx by Friday.\" Agree on it before any work.",
-        "2. Who gives final approval?\n\nFind out whether one person or a committee signs off. 3 people with 3 opinions means more revisions. Ask for one named decision maker and one set of feedback.",
-        "3. What do you need from them, and by when?\n\nList the files, logins, logos and text you need, with a date for each. If their delay moves your deadline, say so in writing.",
-        "4. What have they already tried?\n\nAsk what they did before and why they stopped. You learn what they dislike before you build exactly that. It takes 2 minutes.",
-        "5. What deadline or budget cannot move?\n\nAsk for the hard limits: the total budget and the date that matters, like a launch. If they give no number, offer 3 options to react to. Plan your order of work around the real deadline."
+        "5 THINGS THAT SOUND SELFISH BUT ARE SMART TO DO BEFORE THE YEAR ENDS:\n\n1. LEAVE ONE GROUP CHAT",
+        "If a chat only gives you noise, mute it or leave. It takes 30 seconds. Your attention is limited and January needs it.",
+        "2. DON'T SET 10 RESOLUTIONS\n\nPick 1 or 2 and write the first step with a date. Ten resolutions are a mood, not a plan.",
+        "3. CLEAN ONE DRAWER, NOT THE HOUSE\n\nChoose the drawer, inbox or folder that bugs you most and give it 20 minutes. Stop there. A finished drawer beats a half-cleaned house.",
+        "4. CHECK THE CALENDAR BEFORE SAYING YES\n\nBefore agreeing to anything in January, look at what is already there. Every yes is a trade with your own time.",
+        "5. REST BEFORE YOU PLAN\n\nTake one full day with no planning, then write next year's list. Plans made while exhausted are almost always too big."
       ],
-      "cta": "what's the question you wish you had asked before your worst client project? drop it below"
+      "cta": "Which of these have you done before December ends: one inbox cleared, one drawer sorted, or nothing yet? Reply with yours. And tell me the one thing you refuse to carry into next year.",
+      "cta_fallback": "Which of these have you done before December ends: one inbox cleared, one drawer sorted, or nothing yet? Reply with yours. And tell me the one thing you refuse to carry into next year."
     },
     {
       "id": "t088",
