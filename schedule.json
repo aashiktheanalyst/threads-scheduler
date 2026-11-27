@@ -34,7 +34,7 @@
     {
       "id": "t002",
       "publish_at": "2026-11-27T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "how to stay broke without trying (works every time):\n\n1. Never look at your balance",
         "Check it only when a payment fails. Avoiding the app feels like peace but it's just delayed panic. Ten seconds on payday and once a week ruins this strategy completely.",
@@ -43,7 +43,18 @@
         "4. Keep every bill date in your head\n\nLate fees are the most expensive way to be forgetful. Put each due date in a sheet or a calendar alert and let the reminder do the remembering.",
         "5. Repeat\n\nSame habits, same month, same surprise. Instead: write down every amount for 30 days in one place, split it into fixed and flexible, and cut the one line that annoys you most. That's the whole fix."
       ],
-      "cta": "If your money vanishes every month and you can't say where, this is the fix I built: an Excel budget planner with monthly and annual tracking. Type your numbers in and see where it all went. Here it is:\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
+      "cta": "If your money vanishes every month and you can't say where, this is the fix I built: an Excel budget planner with monthly and annual tracking. Type your numbers in and see where it all went. Here it is:\nhttps://aashik22.gumroad.com/l/BudgetPlanner",
+      "published_ids": [
+        "18422315413087083",
+        "17958776058281316",
+        "18454485778135738",
+        "18213416377366928",
+        "17956552791051013",
+        "18121159060819701"
+      ],
+      "cta_id": "18112029398217628",
+      "cta_used": "link",
+      "published_at": "2026-11-27T03:53:29+00:00"
     },
     {
       "id": "t003",
