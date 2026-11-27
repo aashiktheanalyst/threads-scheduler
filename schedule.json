@@ -84,7 +84,7 @@
     {
       "id": "t004",
       "publish_at": "2026-11-27T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "OLD WAY VS NEW WAY OF RUNNING A SMALL BUSINESS (5 SWAPS):\n\n1. Stock in your head → stock in a sheet",
         "You know what's on the shelf until you don't. One sheet with item, quantity in, quantity out and a reorder level tells you what to buy before a customer asks for something you don't have.",
@@ -93,7 +93,18 @@
         "4. Guessing profit → seeing it\n\nRevenue minus costs, per month, in one cell. Most owners know what came in and not what stayed. Once you can see it you can price properly and drop what doesn't earn.",
         "5. One giant file → connected tabs\n\nSales, stock, customers and expenses each on their own tab, feeding one summary. Change a number once and everything updates. None of it needs macros."
       ],
-      "cta": "I built this whole system as a 14 sheet Excel workbook that runs the basics of a small business in one file, no macros. Here it is:\nhttps://aashik22.gumroad.com/l/smallbusinessexcelerp"
+      "cta": "I built this whole system as a 14 sheet Excel workbook that runs the basics of a small business in one file, no macros. Here it is:\nhttps://aashik22.gumroad.com/l/smallbusinessexcelerp",
+      "published_ids": [
+        "18077131331780937",
+        "17926708572445805",
+        "18217129060363610",
+        "18008302794041032",
+        "18138119938675355",
+        "17884043043543921"
+      ],
+      "cta_id": "18117889742591339",
+      "cta_used": "link",
+      "published_at": "2026-11-27T12:59:45+00:00"
     },
     {
       "id": "t005",
