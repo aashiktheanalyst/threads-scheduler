@@ -59,7 +59,7 @@
     {
       "id": "t003",
       "publish_at": "2026-11-27T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "5 reasons your Excel file takes forever to open, and the fix:\n\n1. Formulas that point at whole columns",
         "Formulas like A:A make Excel check a million rows. Change them to the real range, like A2:A5000, or turn the data into a table with Ctrl+T. This alone often makes a slow file feel normal again.",
@@ -68,7 +68,18 @@
         "4. Lookups on huge ranges\n\nVLOOKUP scanning 100,000 rows and copied down 50,000 times adds up fast. Use XLOOKUP or INDEX MATCH on exact ranges. If results won't change, paste them as values and let the formulas go.",
         "5. Old links and pasted images\n\nScreenshots and links to files that no longer exist bloat a workbook quietly. Go to Data, then Edit Links, and break the dead ones. Remove or compress images you don't need."
       ],
-      "cta": "I put the formulas, shortcuts, SQL basics and a learning roadmap into a free 9 page cheat sheet. Keep it next to your keyboard:\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+      "cta": "I put the formulas, shortcuts, SQL basics and a learning roadmap into a free 9 page cheat sheet. Keep it next to your keyboard:\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet",
+      "published_ids": [
+        "18121510724283966",
+        "18111267572209890",
+        "17969845518208773",
+        "18132613378833692",
+        "18656478586046630",
+        "18021429245969774"
+      ],
+      "cta_id": "18003520659017891",
+      "cta_used": "link",
+      "published_at": "2026-11-27T08:25:16+00:00"
     },
     {
       "id": "t004",
