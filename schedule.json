@@ -134,7 +134,7 @@
     {
       "id": "t006",
       "publish_at": "2026-11-28T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A PATTERN I HAVE NOTICED IN PEOPLE WHO ALWAYS SEEM ORGANISED:\n\n1. They write everything down immediately",
         "Not at the end of the day, in the moment. They trust a note more than their memory and they've stopped feeling clever about remembering things. The thought is out of their head in five seconds.",
@@ -143,7 +143,18 @@
         "4. They plan tomorrow before closing the laptop\n\nThree tasks, written down, two minutes. They start the morning working instead of deciding where to start. Mornings stop being a negotiation.",
         "5. They leave slack\n\nTheir calendar is never packed to the minute. A buffer between things is why they seem calm when something runs late. The calm is scheduled."
       ],
-      "cta": "I post templates, guides and tools that make everyday life easier, every day. Follow along if you'd rather have a system than another app."
+      "cta": "I post templates, guides and tools that make everyday life easier, every day. Follow along if you'd rather have a system than another app.",
+      "published_ids": [
+        "18180115270458493",
+        "18124833169980858",
+        "17904117393678955",
+        "18001275429013477",
+        "18120110597589185",
+        "17906184606371938"
+      ],
+      "cta_id": "18023307461951896",
+      "cta_used": "fallback",
+      "published_at": "2026-11-28T08:10:58+00:00"
     },
     {
       "id": "t007",
