@@ -159,7 +159,7 @@
     {
       "id": "t007",
       "publish_at": "2026-11-28T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "5 SIGNS YOUR CV IS GETTING REJECTED BEFORE A HUMAN READS IT\n\n(And the reason you'd never notice.)\n\n1. It's built in columns or text boxes",
         "Fancy templates with two columns, icons and text boxes can scramble when software reads them, so your job history comes out in the wrong order. You'll never see it happen. Single column, standard fonts and plain headings is the safest layout.",
@@ -168,7 +168,18 @@
         "4. Duties instead of results\n\nResponsible for reports tells them nothing. A line like cut weekly reporting from 6 hours to 40 minutes tells them everything. Use your own real numbers, even rough ones.",
         "5. The file itself\n\nSend a PDF named Firstname_Lastname_CV, not Final_v7_NEW. Unless they ask for Word, keep the formatting locked. It sounds small, but it's the first thing they see."
       ],
-      "cta": "I put a clean CV template, a writing guide and interview prep into one pack. Fill it in once and send it anywhere:\nhttps://aashik22.gumroad.com/l/cvtemplate"
+      "cta": "I put a clean CV template, a writing guide and interview prep into one pack. Fill it in once and send it anywhere:\nhttps://aashik22.gumroad.com/l/cvtemplate",
+      "published_ids": [
+        "18135574621704539",
+        "18401799658166758",
+        "18131371420893632",
+        "18006017882809123",
+        "18206102152327609",
+        "18363553021175809"
+      ],
+      "cta_id": "18359794528268398",
+      "cta_used": "link",
+      "published_at": "2026-11-28T12:48:56+00:00"
     },
     {
       "id": "t008",
