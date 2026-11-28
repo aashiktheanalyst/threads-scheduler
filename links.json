@@ -13,5 +13,29 @@
     "name": "Everyday Systems Bundle",
     "url": "https://aashik22.gumroad.com/l/everydaybundle",
     "live": false
+  },
+  "CV": {
+    "url": "https://aashik22.gumroad.com/l/cvtemplate",
+    "live": true
+  },
+  "ERP": {
+    "url": "https://aashik22.gumroad.com/l/smallbusinessexcelerp",
+    "live": true
+  },
+  "SURVIVAL": {
+    "url": "https://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet",
+    "live": true
+  },
+  "BUDGET": {
+    "url": "https://aashik22.gumroad.com/l/BudgetPlanner",
+    "live": true
+  },
+  "ATTEND": {
+    "url": "https://aashik22.gumroad.com/l/monthly-employee-attendance-tracker",
+    "live": true
+  },
+  "INVOICE": {
+    "url": "https://aashik22.gumroad.com/l/wuwycy",
+    "live": true
   }
 }

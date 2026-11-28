@@ -29,9 +29,18 @@ CTA_DELAY = float(os.environ.get("CTA_DELAY", "60"))           # follow-up CTA g
 MAX_LATE_HOURS = float(os.environ.get("MAX_LATE_HOURS", "6"))  # older than this and never started = missed
 MAX_PER_RUN = int(os.environ.get("MAX_PER_RUN", "3"))
 MAX_LEN = 500
+ASSET_BASE = os.environ.get("ASSET_BASE", "https://raw.githubusercontent.com/aashiktheanalyst/threads-scheduler/main").rstrip("/")
+CAROUSEL_POLL = float(os.environ.get("CAROUSEL_POLL", "3"))
 
 
 # ---------- file helpers ----------
+def hook(t):
+    """First line a reader sees, for any post type."""
+    if t.get("type") == "carousel":
+        return (t.get("caption") or "carousel").splitlines()[0]
+    return t["posts"][0].splitlines()[0]
+
+
 def load():
     return json.loads(FILE.read_text(encoding="utf-8"))
 
@@ -81,6 +90,31 @@ def resolve_cta(t):
 # ---------- your writing rules ----------
 def problems(t):
     out = []
+    kind = t.get("type", "thread")
+    if kind in ("single", "carousel"):
+        texts = []
+        if kind == "single":
+            if len(t.get("posts", [])) != 1:
+                out.append("single post must have exactly 1 post")
+            texts += [("post", x) for x in t.get("posts", [])]
+        else:
+            imgs = t.get("images", [])
+            if not 2 <= len(imgs) <= 10:
+                out.append(f"carousel has {len(imgs)} images (want 2 to 10)")
+            for im in imgs:
+                if not im.startswith("http") and not Path(im).exists():
+                    out.append(f"image missing: {im}")
+            texts.append(("caption", t.get("caption", "")))
+        if t.get("cta"):
+            texts.append(("cta", t["cta"]))
+        for name, x in texts:
+            if len(x) > MAX_LEN:
+                out.append(f"{name} is {len(x)} chars (limit {MAX_LEN})")
+            if "\u2014" in x:
+                out.append(f"{name} has an em dash")
+            if name != "cta" and ("http" in x.lower() or "gumroad" in x.lower() or "{{" in x):
+                out.append(f"{name} has a link (links go in the cta)")
+        return out
     posts = t.get("posts", [])
     if not 2 <= len(posts) <= 6:
         out.append(f"has {len(posts)} posts (want 2 to 6)")
@@ -154,6 +188,33 @@ def publish_text(user_id, token, text, reply_to=None):
     return call("POST", f"{user_id}/threads_publish", token, {"creation_id": container["id"]})["id"]
 
 
+def wait_ready(token, cid, tries=30):
+    for _ in range(tries):
+        r = call("GET", cid, token, {"fields": "status,error_message"})
+        s = r.get("status")
+        if s == "FINISHED":
+            return
+        if s in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"container {cid} {s}: {r.get('error_message', '')}")
+        time.sleep(CAROUSEL_POLL)
+    raise RuntimeError(f"container {cid} not ready in time")
+
+
+def publish_carousel(user_id, token, images, caption):
+    kids = []
+    for img in images:
+        url = img if img.startswith("http") else f"{ASSET_BASE}/{img}"
+        c = call("POST", f"{user_id}/threads", token,
+                 {"media_type": "IMAGE", "image_url": url, "is_carousel_item": "true"})
+        kids.append(c["id"])
+    for k in kids:
+        wait_ready(token, k)
+    c = call("POST", f"{user_id}/threads", token,
+             {"media_type": "CAROUSEL", "children": ",".join(kids), "text": caption})
+    wait_ready(token, c["id"])
+    return call("POST", f"{user_id}/threads_publish", token, {"creation_id": c["id"]})["id"]
+
+
 # ---------- commands ----------
 def run(dry=False):
     d = load()
@@ -184,18 +245,24 @@ def run(dry=False):
             print(f"{t['id']}: gave up after 24h")
             continue
         if dry:
-            print(f"[dry] would publish {t['id']} ({len(t['posts'])} posts + cta={bool(t.get('cta'))})")
+            print(f"[dry] would publish {t['id']} ({t.get('type', 'thread')}, cta={bool(t.get('cta'))})")
             continue
         try:
             if user_id is None:
                 user_id = call("GET", "me", token, {"fields": "id"})["id"]
             ids = t.setdefault("published_ids", [])
-            while len(ids) < len(t["posts"]):
-                reply_to = ids[-1] if ids else None
-                new_id = publish_text(user_id, token, t["posts"][len(ids)], reply_to)
-                ids.append(new_id)
-                t["status"] = "partial"
-                save(d)
+            if t.get("type") == "carousel":
+                if not ids:
+                    ids.append(publish_carousel(user_id, token, t["images"], t.get("caption", "")))
+                    t["status"] = "partial"
+                    save(d)
+            else:
+                while len(ids) < len(t["posts"]):
+                    reply_to = ids[-1] if ids else None
+                    new_id = publish_text(user_id, token, t["posts"][len(ids)], reply_to)
+                    ids.append(new_id)
+                    t["status"] = "partial"
+                    save(d)
             cta = resolve_cta(t)
             if cta and not t.get("cta_id"):
                 time.sleep(CTA_DELAY)
@@ -274,7 +341,7 @@ def status():
     upcoming = sorted((t for t in d["threads"] if t["status"] in ("pending", "partial")),
                       key=lambda t: t["publish_at"])
     for t in upcoming[:8]:
-        print(f"  {t['id']}  {t['publish_at']}  {t['posts'][0].splitlines()[0][:50]}")
+        print(f"  {t['id']}  {t['publish_at']}  {hook(t)[:50]}")
     for t in d["threads"]:
         if t.get("last_error"):
             print(f"  {t['id']} last error: {t['last_error']}")
@@ -309,14 +376,14 @@ def calendar():
 
     def row(t):
         ts = parse_ts(t["publish_at"]).astimezone(tz)
-        hook = t["posts"][0].splitlines()[0].replace("|", "/")[:70]
+        hk = hook(t).replace("|", "/")[:70]
         c = t.get("cta", "")
         cta = "link (live)" if "http" in c else ("link (waits for product)" if "{{" in c else ("text" if c else "none"))
         if "{{" in c and all(load_links().get(k, {}).get("live") for k in PLACEHOLDER.findall(c)):
             cta = "link (live)"
-        return f"| {ts:%a %d %b %H:%M} | {t['id']} | {t['status']} | {hook} | {cta} |"
+        return f"| {ts:%a %d %b %H:%M} | {t['id']} | {t.get('type', 'thread')} | {t['status']} | {hk} | {cta} |"
 
-    head = ["| When | ID | Status | Hook | Follow-up |", "|---|---|---|---|---|"]
+    head = ["| When | ID | Type | Status | Hook | Follow-up |", "|---|---|---|---|---|---|"]
     up = sorted((t for t in d["threads"] if t["status"] in ("pending", "partial")), key=lambda t: t["publish_at"])
     done = sorted((t for t in d["threads"] if t["status"] not in ("pending", "partial")),
                   key=lambda t: t["publish_at"], reverse=True)
