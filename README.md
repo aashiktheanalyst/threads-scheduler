@@ -29,13 +29,13 @@ Send me the topic or the month, I write a batch file like `batch_001.json`. Then
     git add . && git commit -m "new batch" && git push
 
 You can also do it in the GitHub website: upload the batch, and paste the new `schedule.json` I give you.
-`assign` fills the next free 09:00, 13:00 and 18:00 slots (Colombo time) and refuses anything that breaks your rules: over 500 characters, em dashes, bullets in children, links in the body.
+`assign` fills the next free 09:00, 13:00 and 18:00 slots (threads). 21:00 carousels and 23:00 single posts are added as entries with "type": "carousel" (images, caption) or "single" (Colombo time) and refuses anything that breaks your rules: over 500 characters, em dashes, bullets in children, links in the body.
 
 ## Every ~50 days
 Tokens last 60 days. Run `THREADS_ACCESS_TOKEN=old python publisher.py refresh`, then paste the new token into the GitHub secret. If a run fails, GitHub emails you.
 
 ## Notes
-- Slots run at 03:30, 07:30 and 12:30 UTC. GitHub cron can be a few minutes late. Posts up to 6 hours late still go out, after that they are marked `missed`.
+- Slots run at 03:30, 07:30, 12:30, 15:30 and 17:30 UTC. GitHub cron can be a few minutes late. Posts up to 6 hours late still go out, after that they are marked `missed`.
 - A thread cut off halfway resumes where it stopped on the next run.
 - If you change the slot times in `schedule.json`, change the cron hours in `.github/workflows/publish.yml` to match.
 - `python publisher.py status` shows what is pending, published or failed.
