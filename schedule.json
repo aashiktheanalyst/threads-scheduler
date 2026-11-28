@@ -109,7 +109,7 @@
     {
       "id": "t005",
       "publish_at": "2026-11-28T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "how to track staff attendance without the WhatsApp mess:\n\n1. One sheet, one row per person",
         "Names down the side, days of the month across the top. Anyone can read it in five seconds and nothing hides in a chat. Keep one tab per month so old data never gets touched.",
@@ -118,7 +118,18 @@
         "4. Let formulas count\n\nPresent days, absences and leave balance should calculate themselves. If you're adding on a calculator you'll slip in month three. Show the leave balance where the employee can see it.",
         "5. Lock the month once it's closed\n\nProtect the tab after payroll runs. Corrections go in the next month with a note. It protects you and the employee from silent edits."
       ],
-      "cta": "If you'd rather not build this yourself, this is the Excel attendance tracker I made, with monthly sheets and leave totals already set up. Here it is:\nhttps://aashik22.gumroad.com/l/monthly-employee-attendance-tracker"
+      "cta": "If you'd rather not build this yourself, this is the Excel attendance tracker I made, with monthly sheets and leave totals already set up. Here it is:\nhttps://aashik22.gumroad.com/l/monthly-employee-attendance-tracker",
+      "published_ids": [
+        "18019872599751256",
+        "18108795317333058",
+        "18417110875090221",
+        "18113219456257611",
+        "17894885529622648",
+        "17982538884169163"
+      ],
+      "cta_id": "18110813333619294",
+      "cta_used": "link",
+      "published_at": "2026-11-28T03:49:32+00:00"
     },
     {
       "id": "t006",

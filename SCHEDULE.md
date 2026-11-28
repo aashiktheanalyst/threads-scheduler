@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**84 pending, 4 published**
+**83 pending, 5 published**
 
 ## Upcoming
 
 | When | ID | Status | Hook | Follow-up |
 |---|---|---|---|---|
-| Sat 28 Nov 09:00 | t005 | pending | how to track staff attendance without the WhatsApp mess: | link (live) |
 | Sat 28 Nov 13:00 | t006 | pending | A PATTERN I HAVE NOTICED IN PEOPLE WHO ALWAYS SEEM ORGANISED: | text |
 | Sat 28 Nov 18:00 | t007 | pending | 5 SIGNS YOUR CV IS GETTING REJECTED BEFORE A HUMAN READS IT | link (live) |
 | Sun 29 Nov 09:00 | t008 | pending | if you can't send a clean invoice, you won't get paid on the big proje | link (live) |
@@ -97,6 +96,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Status | Hook | Follow-up |
 |---|---|---|---|---|
+| Sat 28 Nov 09:00 | t005 | published | how to track staff attendance without the WhatsApp mess: | link (live) |
 | Fri 27 Nov 18:00 | t004 | published | OLD WAY VS NEW WAY OF RUNNING A SMALL BUSINESS (5 SWAPS): | link (live) |
 | Fri 27 Nov 13:00 | t003 | published | 5 reasons your Excel file takes forever to open, and the fix: | link (live) |
 | Fri 27 Nov 09:00 | t002 | published | how to stay broke without trying (works every time): | link (live) |
