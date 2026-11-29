@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**135 pending, 7 published**
+**134 pending, 8 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sun 29 Nov 09:00 | t008 | thread | pending | if you can't send a clean invoice, you won't get paid on the big proje | link (live) |
 | Sun 29 Nov 13:00 | t009 | thread | pending | if you know Excel, you already know SQL. 5 Excel moves and their SQL t | link (live) |
 | Sun 29 Nov 18:00 | t010 | thread | pending | you don't need to cancel every coffee, stop going out or live on rice. | link (live) |
 | Sun 29 Nov 21:00 | c02 | carousel | pending | most people don't have a money problem, they have a visibility problem | link (live) |
@@ -148,6 +147,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sun 29 Nov 09:00 | t008 | thread | published | if you can't send a clean invoice, you won't get paid on the big proje | link (live) |
 | Sat 28 Nov 18:00 | t007 | thread | published | 5 SIGNS YOUR CV IS GETTING REJECTED BEFORE A HUMAN READS IT | link (live) |
 | Sat 28 Nov 13:00 | t006 | thread | published | A PATTERN I HAVE NOTICED IN PEOPLE WHO ALWAYS SEEM ORGANISED: | text |
 | Sat 28 Nov 09:00 | t005 | thread | published | how to track staff attendance without the WhatsApp mess: | link (live) |
