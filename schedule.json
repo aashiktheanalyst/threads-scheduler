@@ -1851,12 +1851,18 @@
       "id": "s02",
       "type": "single",
       "publish_at": "2026-11-29T23:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "hey. payday was 9 days ago and your account already looks like a crime scene. you don't know where it went, it just went. tonight: scroll your bank app for the last 10 days and write one word next to each spend. food, transport, random. no judging. 8 minutes. the pattern shows itself."
       ],
       "cta": "if you want somewhere to put those numbers, i made a budget tracker in Excel. simple, no setup headache. {{KEY}}",
-      "cta_fallback": "Do you know where your money went last week?"
+      "cta_fallback": "Do you know where your money went last week?",
+      "published_ids": [
+        "17932603767182518"
+      ],
+      "cta_id": "17939759793407829",
+      "cta_used": "fallback",
+      "published_at": "2026-11-29T17:54:42+00:00"
     },
     {
       "id": "s03",
