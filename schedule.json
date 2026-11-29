@@ -211,7 +211,7 @@
     {
       "id": "t009",
       "publish_at": "2026-11-29T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "if you know Excel, you already know SQL. 5 Excel moves and their SQL twin:\n\n1. Filter → WHERE",
         "In Excel you filter a column to show only Dubai. In SQL it's WHERE city = 'Dubai'. Same idea, you just type it instead of clicking.",
@@ -220,7 +220,18 @@
         "4. VLOOKUP → JOIN\n\nPulling a price from another sheet by matching an ID is a JOIN on that ID. SQL does it for the whole table at once, with no formulas to copy down.",
         "5. Remove Duplicates → DISTINCT\n\nSELECT DISTINCT city gives you each city once, without destroying your original data. Practise on a small table before you touch anything real."
       ],
-      "cta": "My free 9 page cheat sheet has the formulas, the SQL basics and a roadmap for going from Excel user to analyst. Grab it here:\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+      "cta": "My free 9 page cheat sheet has the formulas, the SQL basics and a roadmap for going from Excel user to analyst. Grab it here:\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet",
+      "published_ids": [
+        "17994873413858364",
+        "18101773610426606",
+        "18137733211784530",
+        "18233629678332504",
+        "18139502521641068",
+        "18113242175350295"
+      ],
+      "cta_id": "18131770657858188",
+      "cta_used": "link",
+      "published_at": "2026-11-29T08:12:13+00:00"
     },
     {
       "id": "t010",
