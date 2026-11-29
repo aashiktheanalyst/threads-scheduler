@@ -1367,7 +1367,7 @@
       "id": "c02",
       "type": "carousel",
       "publish_at": "2026-11-29T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/c02/1.jpg",
         "carousels/c02/2.jpg",
@@ -1379,7 +1379,13 @@
       ],
       "caption": "most people don't have a money problem, they have a visibility problem. once you can see where it goes, the month stops surprising you.",
       "cta": "Want this already built? My annual and monthly Excel planner has the categories, formulas and monthly view ready. Open it, type your numbers, done: {{BUDGET}}",
-      "cta_fallback": "What category eats your month without you noticing?"
+      "cta_fallback": "What category eats your month without you noticing?",
+      "published_ids": [
+        "17995402515110517"
+      ],
+      "cta_id": "18124450906948841",
+      "cta_used": "link",
+      "published_at": "2026-11-29T16:17:58+00:00"
     },
     {
       "id": "c03",

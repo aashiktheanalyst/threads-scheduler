@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**132 pending, 10 published**
+**131 pending, 11 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sun 29 Nov 21:00 | c02 | carousel | pending | most people don't have a money problem, they have a visibility problem | link (live) |
 | Sun 29 Nov 23:00 | s02 | single | pending | hey. payday was 9 days ago and your account already looks like a crime | link (waits for product) |
 | Mon 30 Nov 09:00 | t011 | thread | pending | the one page life admin sheet that stops things falling through the cr | link (live) |
 | Mon 30 Nov 13:00 | t012 | thread | pending | STOP SAYING "I'M A HARD WORKER" IN INTERVIEWS. | link (live) |
@@ -145,6 +144,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sun 29 Nov 21:00 | c02 | carousel | published | most people don't have a money problem, they have a visibility problem | link (live) |
 | Sun 29 Nov 18:00 | t010 | thread | published | you don't need to cancel every coffee, stop going out or live on rice. | link (live) |
 | Sun 29 Nov 13:00 | t009 | thread | published | if you know Excel, you already know SQL. 5 Excel moves and their SQL t | link (live) |
 | Sun 29 Nov 09:00 | t008 | thread | published | if you can't send a clean invoice, you won't get paid on the big proje | link (live) |
