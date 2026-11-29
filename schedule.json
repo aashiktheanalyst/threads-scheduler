@@ -236,7 +236,7 @@
     {
       "id": "t010",
       "publish_at": "2026-11-29T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "you don't need to cancel every coffee, stop going out or live on rice.\n\nyou need to see where the money goes. 5 steps, 30 days:\n\n1. Log every amount",
         "Date, amount, what it was. Same day, one place. Don't judge it and don't change your behaviour yet, you're collecting evidence. A month of honest data beats a year of guessing.",
@@ -245,7 +245,18 @@
         "4. Set one cap per leak\n\nA number you can actually keep, not a fantasy. If you spend 400 on takeaway, aim for 300, not 0. Smaller cuts stick.",
         "5. Review on the 1st\n\nTen minutes, same day every month. Did the caps hold, what moved, what's next. Doing this twelve times beats any single big resolution."
       ],
-      "cta": "If you want all of this already built, here's my annual and monthly budget planner in Excel. You type the numbers in and it does the totals:\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
+      "cta": "If you want all of this already built, here's my annual and monthly budget planner in Excel. You type the numbers in and it does the totals:\nhttps://aashik22.gumroad.com/l/BudgetPlanner",
+      "published_ids": [
+        "18118556945586350",
+        "18079343762758697",
+        "18110111045634122",
+        "17932509453183223",
+        "17884048602543807",
+        "17997447864098459"
+      ],
+      "cta_id": "17872280889662689",
+      "cta_used": "link",
+      "published_at": "2026-11-29T12:50:27+00:00"
     },
     {
       "id": "t011",
