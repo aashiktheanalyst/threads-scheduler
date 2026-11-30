@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**130 pending, 12 published**
+**129 pending, 13 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 30 Nov 09:00 | t011 | thread | pending | the one page life admin sheet that stops things falling through the cr | link (live) |
 | Mon 30 Nov 13:00 | t012 | thread | pending | STOP SAYING "I'M A HARD WORKER" IN INTERVIEWS. | link (live) |
 | Mon 30 Nov 18:00 | t013 | thread | pending | you're paying for at least 3 things you forgot you signed up for. here | link (live) |
 | Mon 30 Nov 21:00 | c03 | carousel | pending | recruiters skim a CV in about 10 seconds. these 3 parts make those sec | none |
@@ -143,6 +142,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 30 Nov 09:00 | t011 | thread | published | the one page life admin sheet that stops things falling through the cr | link (live) |
 | Sun 29 Nov 23:00 | s02 | single | published | hey. payday was 9 days ago and your account already looks like a crime | link (waits for product) |
 | Sun 29 Nov 21:00 | c02 | carousel | published | most people don't have a money problem, they have a visibility problem | link (live) |
 | Sun 29 Nov 18:00 | t010 | thread | published | you don't need to cancel every coffee, stop going out or live on rice. | link (live) |
