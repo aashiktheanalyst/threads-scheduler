@@ -1424,7 +1424,7 @@
       "id": "c03",
       "type": "carousel",
       "publish_at": "2026-11-30T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/c03/1.jpg",
         "carousels/c03/2.jpg",
@@ -1435,7 +1435,11 @@
         "carousels/c03/7.jpg"
       ],
       "caption": "recruiters skim a CV in about 10 seconds. these 3 parts make those seconds count. go fix your top 3 bullets tonight.",
-      "cta": ""
+      "cta": "",
+      "published_ids": [
+        "18151214017603899"
+      ],
+      "published_at": "2026-11-30T15:39:53+00:00"
     },
     {
       "id": "c04",
