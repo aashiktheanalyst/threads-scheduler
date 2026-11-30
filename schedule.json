@@ -287,7 +287,7 @@
     {
       "id": "t012",
       "publish_at": "2026-11-30T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "STOP SAYING \"I'M A HARD WORKER\" IN INTERVIEWS.\n\nThe interviewer has heard it from every candidate this week.\n\nSwap it for one of these 5 instead:\n\n1. A specific result",
         "Say what changed because of you. For example: I rebuilt the monthly report and it went from half a day to an hour. That beats any adjective. Pick the story before the interview and put a real number in it.",
@@ -296,7 +296,18 @@
         "4. Something you learned fast\n\nA tool, a process, a new role. Say how long it took and how you did it. It answers can you pick this up without them having to ask.",
         "5. A question about their problem\n\nAsk what the first three months should look like. It tells them you're thinking about the work, not just the job. Write two questions down before you walk in."
       ],
-      "cta": "The CV Pack I made also has interview prep, so you walk in with stories ready instead of improvising. Here it is:\nhttps://aashik22.gumroad.com/l/cvtemplate"
+      "cta": "The CV Pack I made also has interview prep, so you walk in with stories ready instead of improvising. Here it is:\nhttps://aashik22.gumroad.com/l/cvtemplate",
+      "published_ids": [
+        "18140011189634312",
+        "18030955442704210",
+        "18141270685640202",
+        "17968120647231761",
+        "18025885853724226",
+        "18360579340250477"
+      ],
+      "cta_id": "17979695361155641",
+      "cta_used": "link",
+      "published_at": "2026-11-30T08:36:49+00:00"
     },
     {
       "id": "t013",
