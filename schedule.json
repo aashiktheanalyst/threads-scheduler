@@ -312,7 +312,7 @@
     {
       "id": "t013",
       "publish_at": "2026-11-30T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "you're paying for at least 3 things you forgot you signed up for. here's the 20 minute fix:\n\n1. Pull 3 months of statements",
         "Open your bank and card statements for the last 3 months. Highlight every charge that repeats. Monthly ones are easy to spot, but yearly ones only show up if you go back 12 months, so scan the whole year once.",
@@ -321,7 +321,18 @@
         "4. Cancel before you feel ready\n\nCancel the unused ones right now, on the same day, while the list is open. Take a screenshot of the confirmation page. Check the next statement to make sure the charge stopped.",
         "5. Put the list somewhere you'll see it\n\nKeep it in one sheet with renewal dates and add a reminder 7 days before each yearly one. Redo the audit every 6 months, it takes 10 minutes the second time."
       ],
-      "cta": "you know that feeling when a charge hits and you have no idea what it's for? that's the gap. the Annual & Monthly Budget Planner is an automated Excel money tracker where your subscriptions and fixed costs sit in one place, month by month.\n\nhttps://aashik22.gumroad.com/l/BudgetPlanner"
+      "cta": "you know that feeling when a charge hits and you have no idea what it's for? that's the gap. the Annual & Monthly Budget Planner is an automated Excel money tracker where your subscriptions and fixed costs sit in one place, month by month.\n\nhttps://aashik22.gumroad.com/l/BudgetPlanner",
+      "published_ids": [
+        "18079872821745886",
+        "18657581140034141",
+        "18652284259051179",
+        "18428494000152935",
+        "18137954911787761",
+        "17987987205125863"
+      ],
+      "cta_id": "18348552994254323",
+      "cta_used": "link",
+      "published_at": "2026-11-30T13:00:58+00:00"
     },
     {
       "id": "t014",

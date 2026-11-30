@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**128 pending, 14 published**
+**127 pending, 15 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 30 Nov 18:00 | t013 | thread | pending | you're paying for at least 3 things you forgot you signed up for. here | link (live) |
 | Mon 30 Nov 21:00 | c03 | carousel | pending | recruiters skim a CV in about 10 seconds. these 3 parts make those sec | none |
 | Mon 30 Nov 23:00 | s03 | single | pending | hey. you need your passport copy or that contract and it's somewhere.  | none |
 | Tue 01 Dec 09:00 | t014 | thread | pending | VLOOKUP is not the default anymore. XLOOKUP fixes its 4 worst habits: | link (live) |
@@ -141,6 +140,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 30 Nov 18:00 | t013 | thread | published | you're paying for at least 3 things you forgot you signed up for. here | link (live) |
 | Mon 30 Nov 13:00 | t012 | thread | published | STOP SAYING "I'M A HARD WORKER" IN INTERVIEWS. | link (live) |
 | Mon 30 Nov 09:00 | t011 | thread | published | the one page life admin sheet that stops things falling through the cr | link (live) |
 | Sun 29 Nov 23:00 | s02 | single | published | hey. payday was 9 days ago and your account already looks like a crime | link (waits for product) |
