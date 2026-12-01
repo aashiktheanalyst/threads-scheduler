@@ -1478,7 +1478,7 @@
       "id": "c04",
       "type": "carousel",
       "publish_at": "2026-12-01T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/c04/1.jpg",
         "carousels/c04/2.jpg",
@@ -1489,7 +1489,11 @@
         "carousels/c04/7.jpg"
       ],
       "caption": "cleaning data is 80% of the job and nobody teaches it. flag duplicates before you delete anything, always.",
-      "cta": ""
+      "cta": "",
+      "published_ids": [
+        "18121730321012354"
+      ],
+      "published_at": "2026-12-01T16:00:43+00:00"
     },
     {
       "id": "c05",
