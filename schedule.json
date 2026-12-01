@@ -387,7 +387,7 @@
     {
       "id": "t016",
       "publish_at": "2026-12-01T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Reorder when stock hits a number, not when the shelf looks empty. By then you are already a week late.\nThe 5 rules for a reorder point:\n\n1. Write one number per item",
         "Next to each item in your stock sheet add a column called Reorder At. A fast seller might be 20, a slow one 3. When the count drops to that number, you order. No debate, no guessing.",
@@ -396,7 +396,18 @@
         "4. Make low stock turn red\n\nAdd one conditional format on the stock column: red when Stock is at or below Reorder At. You scan the sheet in 10 seconds instead of reading every row.",
         "5. Re-check the numbers every 3 months\n\nSales change with seasons. Every quarter, raise the number for items that hit zero and lower it for items that sat untouched."
       ],
-      "cta": "Finding out you're out of stock only when a customer asks? The Complete Excel ERP Business System is a 14-sheet all-in-one Excel workbook for small business, no macros, so your records live in one file instead of your head.\n\nhttps://aashik22.gumroad.com/l/smallbusinessexcelerp"
+      "cta": "Finding out you're out of stock only when a customer asks? The Complete Excel ERP Business System is a 14-sheet all-in-one Excel workbook for small business, no macros, so your records live in one file instead of your head.\n\nhttps://aashik22.gumroad.com/l/smallbusinessexcelerp",
+      "published_ids": [
+        "17998242236848107",
+        "18132172966872942",
+        "17914283322593696",
+        "18446331973181707",
+        "18122252129519028",
+        "18082010870427614"
+      ],
+      "cta_id": "17917245039555450",
+      "cta_used": "link",
+      "published_at": "2026-12-01T13:56:58+00:00"
     },
     {
       "id": "t017",
