@@ -362,7 +362,7 @@
     {
       "id": "t015",
       "publish_at": "2026-12-01T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "The one page rule that keeps your CV from turning into a wall of text:\n\n1. Cut roles older than 10 years to one line",
         "Old jobs get a title, company and dates, nothing else. Recruiters care about what you did recently, not a first job from long ago. If a role has nothing to do with the one you want, one line is plenty.",
@@ -371,7 +371,18 @@
         "4. Delete the filler lines\n\nRemove the objective paragraph, \"References available on request\" and your full street address. City and country is enough. Those lines eat space and say nothing.",
         "5. Export to PDF and check it is exactly one page\n\nWord and Google Docs shift layouts between devices. Export to PDF and open it on your phone. Two pages is fine for a long career, but page 2 should never hold just 3 lines."
       ],
-      "cta": "Rewriting your CV every weekend and still unsure what belongs on that one page? The CV Pack gives you a professional CV template, a writing guide and interview prep in one download, so you start from a layout that already works.\n\nhttps://aashik22.gumroad.com/l/cvtemplate"
+      "cta": "Rewriting your CV every weekend and still unsure what belongs on that one page? The CV Pack gives you a professional CV template, a writing guide and interview prep in one download, so you start from a layout that already works.\n\nhttps://aashik22.gumroad.com/l/cvtemplate",
+      "published_ids": [
+        "17997397167073530",
+        "18149239837719814",
+        "18112906361463875",
+        "18121653461015616",
+        "18152536009486187",
+        "18104700593546457"
+      ],
+      "cta_id": "18136720184478989",
+      "cta_used": "link",
+      "published_at": "2026-12-01T09:47:03+00:00"
     },
     {
       "id": "t016",
