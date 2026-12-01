@@ -337,7 +337,7 @@
     {
       "id": "t014",
       "publish_at": "2026-12-01T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "VLOOKUP is not the default anymore. XLOOKUP fixes its 4 worst habits:\n\n1. Syntax you can actually read",
         "=XLOOKUP(what to find, where to look, what to return). Example: =XLOOKUP(A2,Products[ID],Products[Price]). Three boxes, no column numbers to count.",
@@ -346,7 +346,18 @@
         "4. Built in not found message\n\nThe 4th argument replaces IFERROR: =XLOOKUP(A2,B:B,C:C,\"Missing\"). No wrapping, no nesting.",
         "5. Inserting a column won't break it\n\nVLOOKUP's column number 3 turns into the wrong column when someone inserts one. XLOOKUP points at the column itself, so it moves with it. Needs Excel 2021 or Microsoft 365."
       ],
-      "cta": "Still unsure which lookup to use?\n\nThe Excel & Data Analyst Survival Sheet is free: a 9 page cheat sheet with the formulas, SQL and a learning roadmap in one place.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet"
+      "cta": "Still unsure which lookup to use?\n\nThe Excel & Data Analyst Survival Sheet is free: a 9 page cheat sheet with the formulas, SQL and a learning roadmap in one place.\n\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet",
+      "published_ids": [
+        "18137292298688705",
+        "18117367225841664",
+        "18103964951438819",
+        "18004480995013322",
+        "18054860408818716",
+        "18119653361617777"
+      ],
+      "cta_id": "18098421194674898",
+      "cta_used": "link",
+      "published_at": "2026-12-01T04:51:58+00:00"
     },
     {
       "id": "t015",
