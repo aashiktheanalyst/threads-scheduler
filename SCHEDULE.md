@@ -8,126 +8,126 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 02 Dec 09:00 | t017 | thread | pending | The 24 hour rule that kills most impulse buys: | link (live) |
-| Wed 02 Dec 13:00 | t018 | thread | pending | i watched someone click 40 times for something 3 keys do. 5 shortcuts  | link (live) |
-| Wed 02 Dec 18:00 | t019 | thread | pending | you rewrote your CV 6 times and still got silence. you never changed t | link (live) |
-| Wed 02 Dec 21:00 | c05 | carousel | pending | 20 minutes today saves you a panic later. some renewals take weeks, so | none |
-| Wed 02 Dec 23:00 | s05 | single | pending | hey. it's late and your life admin is a pile. unopened letters, someth | link (waits for product) |
-| Thu 03 Dec 09:00 | t020 | thread | pending | you made 40 sales today and still can't say which day was your best. t | link (live) |
-| Thu 03 Dec 13:00 | t021 | thread | pending | what nobody tells you about annual bills: | link (live) |
-| Thu 03 Dec 18:00 | t022 | thread | pending | How to clean a messy export in 5 steps without writing a macro: | link (live) |
-| Thu 03 Dec 21:00 | c06 | carousel | pending | getting paid is part of the job. most late payments are just unclear i | none |
-| Thu 03 Dec 23:00 | s06 | single | pending | hey. locked out again. 'forgot password', reset link, new password you | none |
-| Fri 04 Dec 09:00 | t023 | thread | pending | How to follow up after an interview without sounding desperate: | link (live) |
-| Fri 04 Dec 13:00 | t024 | thread | pending | WHAT NOBODY TELLS YOU ABOUT SUPPLIERS: THE PHONE NUMBER IS THE LEAST U | link (live) |
-| Fri 04 Dec 18:00 | t025 | thread | pending | A DISCLAIMER BEFORE YOU THROW AWAY ANOTHER BOX: THE MOST EXPENSIVE PAR | text |
-| Fri 04 Dec 21:00 | c07 | carousel | pending | if you build monthly reports by hand, you're doing it the hard way. a  | none |
-| Fri 04 Dec 23:00 | s07 | single | pending | hey. you've sent 40 applications and heard nothing. not even a no. it' | link (waits for product) |
-| Sat 05 Dec 09:00 | t026 | thread | pending | you checked your passport date only after you booked the flight. | link (live) |
-| Sat 05 Dec 13:00 | t027 | thread | pending | THE 30 MINUTE CHECKLIST FOR THE NIGHT BEFORE ANY INTERVIEW: | link (live) |
-| Sat 05 Dec 18:00 | t028 | thread | pending | the most common leave dispute isn't about leave. it's about the starti | link (live) |
-| Sat 05 Dec 21:00 | c08 | carousel | pending | most 'unexpected' expenses are not unexpected. they just come once a y | none |
-| Sat 05 Dec 23:00 | s08 | single | pending | hey. you open your sheet and it's 14 tabs, colours that mean nothing,  | none |
-| Sun 06 Dec 09:00 | t029 | thread | pending | you're not forgetful. you've just stored every renewal date in your he | link (live) |
-| Sun 06 Dec 13:00 | t030 | thread | pending | Taking a week off to fix your life admin is how you fix nothing. | link (live) |
-| Sun 06 Dec 18:00 | t031 | thread | pending | what nobody tells you about negotiating a job offer: | text |
-| Sun 06 Dec 21:00 | c09 | carousel | pending | running out of your best seller costs more than most people realise. a | none |
-| Sun 06 Dec 23:00 | s09 | single | pending | hey. you finished the work two weeks ago and the client still hasn't p | link (waits for product) |
-| Mon 07 Dec 09:00 | t032 | thread | pending | How to handle late arrivals without a fight every week: | link (live) |
-| Mon 07 Dec 13:00 | t033 | thread | pending | Saving what's left at the end of the month doesn't work. there's never | link (live) |
-| Mon 07 Dec 18:00 | t034 | thread | pending | The 3 question protocol that decides which subscriptions stay: | link (live) |
-| Mon 07 Dec 21:00 | c10 | carousel | pending | SQL looks scary until you see it's the same thinking as a pivot table. | none |
-| Mon 07 Dec 23:00 | s10 | single | pending | hey. your VLOOKUP says #N/A and you've been glaring at it for twenty m | link (waits for product) |
-| Tue 08 Dec 09:00 | t035 | thread | pending | you're carrying 10 tiny unfinished jobs in your head right now. get th | link (live) |
-| Tue 08 Dec 13:00 | t036 | thread | pending | THE MONTH-END ATTENDANCE CHECKLIST THAT STOPS LAST MINUTE PAYROLL FIXE | link (live) |
-| Tue 08 Dec 18:00 | t037 | thread | pending | THE 10 MINUTE SUNDAY MONEY CHECK THAT STOPS SURPRISES: | link (live) |
-| Tue 08 Dec 21:00 | c11 | carousel | pending | most CVs don't get rejected for being bad. they get skipped for being  | none |
-| Tue 08 Dec 23:00 | s11 | single | pending | hey. 'storage full' popped up right when you tried to take the photo.  | none |
-| Wed 09 Dec 09:00 | t038 | thread | pending | What nobody tells you about pivot tables: | link (live) |
-| Wed 09 Dec 13:00 | t039 | thread | pending | AUTOPAY IS NOT A BILLS SYSTEM. IT JUST STOPS YOU LOOKING. | link (live) |
-| Wed 09 Dec 18:00 | t040 | thread | pending | shift swaps are fine. unlogged shift swaps are what cost you money. 5  | link (live) |
-| Wed 09 Dec 21:00 | c12 | carousel | pending | nobody feels a small monthly charge. everyone feels the yearly total.  | none |
-| Wed 09 Dec 23:00 | s12 | single | pending | hey. it's the 26th and you're doing mental maths in bed. rent is sorte | link (waits for product) |
-| Thu 10 Dec 09:00 | t041 | thread | pending | how to never pay a late fee without setting 12 different reminders: | link (live) |
-| Thu 10 Dec 13:00 | t042 | thread | pending | WHAT NOBODY TELLS YOU ABOUT PASSWORDS: THE WEAK SPOT IS YOUR RECOVERY  | link (live) |
-| Thu 10 Dec 18:00 | t043 | thread | pending | THE LATE PAYMENT STARTED THE DAY YOU SAID YES. 5 PAYMENT TERMS THAT PR | link (live) |
-| Thu 10 Dec 21:00 | c13 | carousel | pending | attendance by hand is where payroll mistakes start. standard codes and | none |
-| Thu 10 Dec 23:00 | s13 | single | pending | hey. 200 unread emails and you're scared of the one that matters. toni | none |
-| Fri 11 Dec 09:00 | t044 | thread | pending | 5 things that sound petty but win you repairs and refunds: | text |
-| Fri 11 Dec 13:00 | t045 | thread | pending | 5 THINGS THAT FEEL CHEEKY BUT ARE ACTUALLY SMART WITH YOUR BILLS: | link (live) |
-| Fri 11 Dec 18:00 | t046 | thread | pending | you're not bad at Excel. you've just never been told what these 5 erro | link (live) |
-| Fri 11 Dec 21:00 | c14 | carousel | pending | errors aren't failures, they're hints. learn what each one means and y | none |
-| Fri 11 Dec 23:00 | s14 | single | pending | hey. appointment tomorrow and you can't remember the time or where the | link (waits for product) |
-| Sat 12 Dec 09:00 | t047 | thread | pending | The 5 step protocol that gets late invoices paid without a fight: | link (live) |
-| Sat 12 Dec 13:00 | t048 | thread | pending | The backup rule that survives a dropped phone, a dead laptop and a spi | link (live) |
-| Sat 12 Dec 18:00 | t049 | thread | pending | Your first emergency fund isn't 6 months of expenses. It's one bad wee | link (live) |
-| Sat 12 Dec 21:00 | c15 | carousel | pending | the bills that wreck your month are never the monthly ones. it's the y | none |
-| Sat 12 Dec 23:00 | s15 | single | pending | hey. you run a small team and someone says 'i was here Tuesday' and yo | link (waits for product) |
-| Sun 13 Dec 09:00 | t050 | thread | pending | What nobody tells you about important documents: owning them is not th | link (live) |
-| Sun 13 Dec 13:00 | t051 | thread | pending | what nobody tells you about invoices: the boring details decide how fa | link (live) |
-| Sun 13 Dec 18:00 | t052 | thread | pending | you're not lazy about check-ups. you've just never written down when e | link (live) |
-| Sun 13 Dec 21:00 | c16 | carousel | pending | deleting duplicates blindly is how you lose the one row that mattered. | none |
-| Sun 13 Dec 23:00 | s16 | single | pending | hey. a client keeps adding 'one small thing' and you're now working fo | none |
-| Mon 14 Dec 09:00 | t053 | thread | pending | you have 3 folders called 'new folder' and one of them has your lease  | text |
-| Mon 14 Dec 13:00 | t054 | thread | pending | THE 13 WEEK ORDER TO LEARN EXCEL IN, SO YOU'RE USEFUL BY WEEK 4: | link (live) |
-| Mon 14 Dec 18:00 | t055 | thread | pending | You're not bad at getting paid. You've just got no list of who owes yo | link (live) |
-| Mon 14 Dec 21:00 | c17 | carousel | pending | most small shops find out they're out of stock when a customer asks. a | none |
-| Mon 14 Dec 23:00 | s17 | single | pending | hey. you got a sheet with duplicate names, mixed capitals and dates th | link (waits for product) |
-| Tue 15 Dec 09:00 | t056 | thread | pending | you're not undisciplined. you've just got 12 habits on a tracker built | text |
-| Tue 15 Dec 13:00 | t057 | thread | pending | FREE TRIALS ARE NOT FREE. THEY COST YOU ONE CALENDAR REMINDER YOU DIDN | link (live) |
-| Tue 15 Dec 18:00 | t058 | thread | pending | you're copying numbers out of a filter and adding them by hand. SUMIFS | link (live) |
-| Tue 15 Dec 21:00 | c18 | carousel | pending | your CV isn't getting ignored because you're not good. it's usually on | none |
-| Tue 15 Dec 23:00 | s18 | single | pending | hey. the job ad says 'tailored application' and you sent the same CV t | link (waits for product) |
-| Wed 16 Dec 09:00 | t059 | thread | pending | DO NOT END AN INTERVIEW WITH "NO, I THINK YOU COVERED EVERYTHING." ASK | link (live) |
-| Wed 16 Dec 13:00 | t060 | thread | pending | The best file name starts with the date, not the content. 5 file namin | text |
-| Wed 16 Dec 18:00 | t061 | thread | pending | The rule that stops most bad purchases: cost per use. | link (live) |
-| Wed 16 Dec 21:00 | c19 | carousel | pending | nobody remembers their passport expires in 3 months until the flight i | none |
-| Wed 16 Dec 23:00 | s19 | single | pending | hey. you can't sleep because the task list is running in your head. to | none |
-| Thu 17 Dec 09:00 | t062 | thread | pending | you're not unprepared. you've just never written it down for someone e | link (live) |
-| Thu 17 Dec 13:00 | t063 | thread | pending | the 60 second formula for "tell me about yourself" that stops you ramb | link (live) |
-| Thu 17 Dec 18:00 | t064 | thread | pending | A FOLDER SYSTEM WITH 40 TOP LEVEL FOLDERS IS JUST A MESS WITH LABELS.  | text |
-| Thu 17 Dec 21:00 | c20 | carousel | pending | if you still build summaries by hand with SUM, a pivot table will save | none |
-| Thu 17 Dec 23:00 | s20 | single | pending | hey. a bank text just told you about a subscription you forgot you had | link (waits for product) |
-| Fri 18 Dec 09:00 | t065 | thread | pending | what nobody tells you about splitting bills with flatmates: | link (live) |
-| Fri 18 Dec 13:00 | t066 | thread | pending | THE SUNDAY RESET IS 20 MINUTES. IF IT TAKES 2 HOURS, YOU'RE DOING THE  | link (live) |
-| Fri 18 Dec 18:00 | t067 | thread | pending | Your CV does not need more experience. It needs better bullets. 5 rewr | link (live) |
-| Fri 18 Dec 21:00 | c21 | carousel | pending | you don't need a complicated budget to start. count the days you spent | none |
-| Fri 18 Dec 23:00 | s21 | single | pending | hey. orders in WhatsApp, stock in a notebook, expenses in your head. y | link (waits for product) |
-| Sat 19 Dec 09:00 | t068 | thread | pending | you pack the same 12 things every trip and still forget your charger.  | text |
-| Sat 19 Dec 13:00 | t069 | thread | pending | You spend more on groceries than you think because you shop 4 times a  | link (live) |
-| Sat 19 Dec 18:00 | t070 | thread | pending | THE 5 QUERIES THAT TELL YOU EVERYTHING ABOUT A TABLE YOU'VE NEVER SEEN | link (live) |
-| Sat 19 Dec 21:00 | c22 | carousel | pending | getting paid late is rarely about the client being bad. it's usually y | none |
-| Sat 19 Dec 23:00 | s22 | single | pending | hey. you're about to send an important message and you're not sure abo | none |
-| Sun 20 Dec 09:00 | t071 | thread | pending | 5 job hunt habits that look lazy but are actually smart: | link (live) |
-| Sun 20 Dec 13:00 | t072 | thread | pending | How to move house without losing a single box: | text |
-| Sun 20 Dec 18:00 | t073 | thread | pending | how to budget with irregular income without guessing: | link (live) |
-| Sun 20 Dec 21:00 | c23 | carousel | pending | you don't need a pivot for monthly totals. one SUMIFS and EOMONTH and  | none |
-| Sun 20 Dec 23:00 | s23 | single | pending | hey. three things expire this month and you have no idea which. tonigh | link (waits for product) |
-| Mon 21 Dec 09:00 | t074 | thread | pending | THE MOST EXPENSIVE HOME REPAIRS START AS A 5 MINUTE JOB YOU SKIPPED. | text |
-| Mon 21 Dec 13:00 | t075 | thread | pending | what nobody tells you about organised people: they use fewer tools, no | link (live) |
-| Mon 21 Dec 18:00 | t076 | thread | pending | WHAT NOBODY TELLS YOU ABOUT WARRANTIES: YOU NEED THE RECEIPT AND THE D | text |
-| Mon 21 Dec 21:00 | c24 | carousel | pending | attendance sheets break because people type P, p, Present, and 'P '. a | none |
-| Mon 21 Dec 23:00 | s24 | single | pending | hey. you keep losing files because they're named 'final', 'final2', 'f | none |
-| Tue 22 Dec 09:00 | t077 | thread | pending | THIS ISN'T FINANCIAL ADVICE, BUT READ YOUR CARD STATEMENT LINE BY LINE | link (live) |
-| Tue 22 Dec 13:00 | t078 | thread | pending | The 15 minute monthly check that catches money problems while they are | link (live) |
-| Tue 22 Dec 18:00 | t079 | thread | pending | YOU ARE NOT UNHIREABLE. YOU HAVE JUST EXPLAINED THE GAP BADLY. | link (live) |
-| Tue 22 Dec 21:00 | c25 | carousel | pending | sending the same CV to 100 jobs is the slowest way to job hunt. ten mi | none |
-| Tue 22 Dec 23:00 | s25 | single | pending | hey. your boss wants a chart by morning and you've never made one. ton | link (waits for product) |
-| Wed 23 Dec 09:00 | t080 | thread | pending | How to run your life without five apps and a notes app full of half li | link (live) |
-| Wed 23 Dec 13:00 | t081 | thread | pending | the December protocol that sets up next year's money in 45 minutes: | link (live) |
-| Wed 23 Dec 18:00 | t082 | thread | pending | Most January stress is December admin you skipped. The 5 year-end chec | link (live) |
-| Wed 23 Dec 21:00 | c26 | carousel | pending | most people find at least one thing they forgot they were paying for.  | none |
-| Wed 23 Dec 23:00 | s26 | single | pending | hey. your CV is two pages of tasks. 'responsible for' everywhere. toni | link (waits for product) |
-| Thu 24 Dec 09:00 | t083 | thread | pending | The checklist to finish before December 31 so January starts clean: | text |
-| Thu 24 Dec 13:00 | t084 | thread | pending | you know your best seller, your slowest payer and your next delivery d | link (live) |
-| Thu 24 Dec 18:00 | t085 | thread | pending | 5 money habits that sound lazy but are actually smart: | link (live) |
-| Thu 24 Dec 21:00 | c27 | carousel | pending | budgeting monthly is too slow. by the time you notice you overspent, t | none |
-| Thu 24 Dec 23:00 | s27 | single | pending | hey. you hate chasing a client for money. it makes your stomach drop.  | none |
-| Fri 25 Dec 09:00 | t086 | thread | pending | How to travel over the holidays without a passport panic or a missed b | text |
-| Fri 25 Dec 13:00 | t087 | thread | pending | 5 THINGS THAT SOUND SELFISH BUT ARE SMART TO DO BEFORE THE YEAR ENDS: | text |
-| Fri 25 Dec 18:00 | t088 | thread | pending | 5 things that sound lazy but make your week easier: | text |
-| Fri 25 Dec 21:00 | c28 | carousel | pending | a lot of small businesses are profitable on paper and short on cash be | none |
-| Fri 25 Dec 23:00 | s28 | single | pending | hey. new month, empty account in sight, and you're telling yourself ne | link (waits for product) |
+| Wed 02 Dec 09:00 | v01a | thread | pending | YOUR CV GETS SKIMMED, NOT READ. SO MAKE THE FIRST LINE OF EVERY JOB CO | link (live) |
+| Wed 02 Dec 13:00 | v01b | thread | pending | THINGS THAT SOUND LAZY BUT ARE ACTUALLY SMART | none |
+| Wed 02 Dec 18:00 | v01c | thread | pending | 4 EXCEL HABITS THAT MAKE YOU LOOK JUNIOR IN FRONT OF YOUR BOSS | link (live) |
+| Wed 02 Dec 21:00 | v01d | carousel | pending | Most budgets die because they're too complicated. Four columns and one | none |
+| Wed 02 Dec 23:00 | v01e | single | pending | NOBODY FEELS RICH FROM A BIGGER SALARY. They feel calm from knowing wh | link (live) |
+| Thu 03 Dec 09:00 | v02a | thread | pending | vlookup breaks the second someone inserts a column. xlookup doesn't. w | link (live) |
+| Thu 03 Dec 13:00 | v02b | thread | pending | you're not disorganized. you've just never had a system. | link (live) |
+| Thu 03 Dec 18:00 | v02c | thread | pending | your budget doesn't have a discipline problem. it has too many categor | link (live) |
+| Thu 03 Dec 21:00 | v02d | carousel | pending | I live in Excel all day and XLOOKUP is the formula I'd teach first. Sh | none |
+| Thu 03 Dec 23:00 | v02e | single | pending | you don't have a motivation problem. you have a tired problem. They ge | none |
+| Fri 04 Dec 09:00 | v03a | thread | pending | Your budget has 25 categories. That's why it died in week two. | link (live) |
+| Fri 04 Dec 13:00 | v03b | thread | pending | What nobody tells you about being good at your job | none |
+| Fri 04 Dec 18:00 | v03c | thread | pending | A small shop doesn't need software. It needs five sheets that talk to  | link (live) |
+| Fri 04 Dec 21:00 | v03d | carousel | pending | Nobody thinks about paperwork until something breaks. Spend one hour o | none |
+| Fri 04 Dec 23:00 | v03e | single | pending | A SIMPLE TEST: if you vanished for a week, could someone find your pas | link (live) |
+| Sat 05 Dec 09:00 | v04a | thread | pending | YOUR BUSINESS DOESN'T NEED SOFTWARE. IT NEEDS ONE PLACE WHERE EVERYTHI | link (live) |
+| Sat 05 Dec 13:00 | v04b | thread | pending | A CV with "hard working" on it is a CV nobody remembers. | link (live) |
+| Sat 05 Dec 18:00 | v04c | thread | pending | YOUR CV CAN BE REJECTED BEFORE A HUMAN OPENS IT. 4 BORING REASONS. | link (live) |
+| Sat 05 Dec 21:00 | v04d | carousel | pending | Hiring people skim. Your CV has maybe six seconds to pass. Fix the top | none |
+| Sat 05 Dec 23:00 | v04e | single | pending | Contrarian take: "no" is a complete sentence and you're overexplaining | none |
+| Sun 06 Dec 09:00 | v05a | thread | pending | you're probably paying for at least three things you forgot about. che | link (live) |
+| Sun 06 Dec 13:00 | v05b | thread | pending | Hot take: rest is not a reward. It's part of the work. | none |
+| Sun 06 Dec 18:00 | v05c | thread | pending | excel does these 5 things in seconds. most people still do them by han | link (live) |
+| Sun 06 Dec 21:00 | v05d | carousel | pending | Running out of your best seller is the most expensive mistake a small  | none |
+| Sun 06 Dec 23:00 | v05e | single | pending | YOUR CV GETS A QUICK SKIM, NOT A READ. People say recruiters spend sec | link (live) |
+| Mon 07 Dec 09:00 | v06a | thread | pending | The objective statement at the top of your CV is wasting your best spa | link (live) |
+| Mon 07 Dec 13:00 | v06b | thread | pending | MONEY CALM IS NOT ABOUT EARNING MORE | link (live) |
+| Mon 07 Dec 18:00 | v06c | thread | pending | If your phone fell in a river tonight, how long until life is normal a | link (live) |
+| Mon 07 Dec 21:00 | v06d | carousel | pending | SQL looks scary until you realise most queries use the same five comma | none |
+| Mon 07 Dec 23:00 | v06e | single | pending | late-night honesty: most of us aren't scared of failing. We're scared  | none |
+| Tue 08 Dec 09:00 | v07a | thread | pending | YOUR DATA ISN'T WRONG. IT'S DIRTY. FOUR FORMULAS FIX MOST OF IT. | link (live) |
+| Tue 08 Dec 13:00 | v07b | thread | pending | Why do we apologise for being busy and brag about being tired? | none |
+| Tue 08 Dec 18:00 | v07c | thread | pending | YOU DECIDE WHAT HAPPENS TO YOUR SALARY IN THE FIRST 48 HOURS. AFTER TH | link (live) |
+| Tue 08 Dec 21:00 | v07d | carousel | pending | A messy invoice gets pushed to the bottom of the pile. These seven fie | none |
+| Tue 08 Dec 23:00 | v07e | single | pending | SPOILER: nobody remembers every formula. The people who look fast at w | link (live) |
+| Wed 09 Dec 09:00 | v08a | thread | pending | if your clients pay late, look at your invoice first. it's usually the | link (live) |
+| Wed 09 Dec 13:00 | v08b | thread | pending | THE 10 MINUTES THAT MAKE LIFE FEEL LIGHTER | link (live) |
+| Wed 09 Dec 18:00 | v08c | thread | pending | cv bullets, old way vs new way. same job, completely different read. | link (live) |
+| Wed 09 Dec 21:00 | v08d | carousel | pending | The best budget is the one you don't have to think about. Pay yourself | none |
+| Wed 09 Dec 23:00 | v08e | single | pending | A rested average person beats an exhausted brilliant one over a year.  | none |
+| Thu 10 Dec 09:00 | v09a | thread | pending | YOUR SALARY ISN'T DISAPPEARING. IT'S LEAKING IN SMALL PIECES. | link (live) |
+| Thu 10 Dec 13:00 | v09b | thread | pending | you don't need a morning routine. you need one boring habit you actual | none |
+| Thu 10 Dec 18:00 | v09c | thread | pending | Four SQL lines cover most of what a junior analyst gets asked. If you  | link (live) |
+| Thu 10 Dec 21:00 | v09d | carousel | pending | Most CV bullets describe duties. Recruiters want results. Use the verb | none |
+| Thu 10 Dec 23:00 | v09e | single | pending | the 3 a.m. bank balance check is not a plan. It's anxiety with a scree | link (live) |
+| Fri 11 Dec 09:00 | v10a | thread | pending | Attendance sheets turn into arguments when they're messy. A clean one  | link (live) |
+| Fri 11 Dec 13:00 | v10b | thread | pending | Career anxiety is mostly comparison with the wrong people. | none |
+| Fri 11 Dec 18:00 | v10c | thread | pending | YOUR BUSINESS ISN'T NECESSARILY BROKE. YOUR RECORDS MIGHT JUST BE LYIN | link (live) |
+| Fri 11 Dec 21:00 | v10d | carousel | pending | I use these every single day. You don't need to memorise all ten at on | none |
+| Fri 11 Dec 23:00 | v10e | single | pending | Career anxiety in one line: everyone's LinkedIn is a highlight reel, a | none |
+| Sat 12 Dec 09:00 | v11a | thread | pending | your cv is saved as final_final2.pdf. that's the first thing they see. | link (live) |
+| Sat 12 Dec 13:00 | v11b | thread | pending | THE JOB SEARCH TRUTH NOBODY SAYS OUT LOUD | link (live) |
+| Sat 12 Dec 18:00 | v11c | thread | pending | freelance income is a rollercoaster. budgeting like it's a salary is w | link (live) |
+| Sat 12 Dec 21:00 | v11d | carousel | pending | Attendance sheets go wrong because of typos. A dropdown and a COUNTIF  | none |
+| Sat 12 Dec 23:00 | v11e | single | pending | you've got a few subscriptions you forgot, no backup, and a notes app  | link (live) |
+| Sun 13 Dec 09:00 | v12a | thread | pending | SQL isn't hard. You're just learning it in the wrong order. Everyone s | link (live) |
+| Sun 13 Dec 13:00 | v12b | thread | pending | Small habits that make you look calmer than you feel | none |
+| Sun 13 Dec 18:00 | v12c | thread | pending | Late payment is usually an invoice problem, not a client problem. | link (live) |
+| Sun 13 Dec 21:00 | v12d | carousel | pending | Small recurring payments are easy to forget because they're small. Add | none |
+| Sun 13 Dec 23:00 | v12e | single | pending | Weekends aren't for catching up on work you couldn't finish. If Monday | none |
+| Mon 14 Dec 09:00 | v13a | thread | pending | IF YOUR PHONE WAS STOLEN TONIGHT, COULD YOU GET BACK INTO YOUR LIFE? | link (live) |
+| Mon 14 Dec 13:00 | v13b | thread | pending | I'd rather you check your bank balance on a Tuesday than at 3 a.m. | link (live) |
+| Mon 14 Dec 18:00 | v13c | thread | pending | EXCEL ERRORS ARE NOT INSULTS. EACH ONE IS TELLING YOU EXACTLY WHAT'S W | link (live) |
+| Mon 14 Dec 21:00 | v13d | carousel | pending | If your lookup says it can't find something that's clearly there, it's | none |
+| Mon 14 Dec 23:00 | v13e | single | pending | STOP WRITING "RESPONSIBLE FOR". Responsible for what, and did it work? | link (live) |
+| Tue 15 Dec 09:00 | v14a | thread | pending | the expenses that wreck your month are the ones that only show up once | link (live) |
+| Tue 15 Dec 13:00 | v14b | thread | pending | Stop saying "I'm so behind." Behind who? | none |
+| Tue 15 Dec 18:00 | v14c | thread | pending | "tell me about yourself" is not an invitation to tell your life story. | link (live) |
+| Tue 15 Dec 21:00 | v14d | carousel | pending | A good budget shows the gap between plan and reality, not just a total | none |
+| Tue 15 Dec 23:00 | v14e | single | pending | SMALL HABIT: keys, wallet, charger. Same spot, every time. Feels silly | none |
+| Wed 16 Dec 09:00 | v15a | thread | pending | Your bank balance isn't your profit. Plenty of small business owners m | link (live) |
+| Wed 16 Dec 13:00 | v15b | thread | pending | End of year question: if you vanished for a week, could someone find y | link (live) |
+| Wed 16 Dec 18:00 | v15c | thread | pending | If you track attendance from memory, you will end up arguing about it. | link (live) |
+| Wed 16 Dec 21:00 | v15d | carousel | pending | Pretty CVs with graphics often fail in applicant tracking systems. Pla | none |
+| Wed 16 Dec 23:00 | v15e | single | pending | unpopular: you don't need to love your job. You need it to pay fairly, | none |
+| Thu 17 Dec 09:00 | v16a | thread | pending | STOP SENDING THE SAME CV TO EVERY JOB. | link (live) |
+| Thu 17 Dec 13:00 | v16b | thread | pending | Freelancers: your rate is a boundary, not just a number. | none |
+| Thu 17 Dec 18:00 | v16c | thread | pending | 5 CHECKS BEFORE YOU SEND ANY EXCEL FILE TO ANYONE | link (live) |
+| Thu 17 Dec 21:00 | v16d | carousel | pending | Margin and markup sound the same but give very different numbers. Mix  | none |
+| Thu 17 Dec 23:00 | v16e | single | pending | THE EXCEL SKILL NOBODY LISTS: staying calm when the file breaks ten mi | link (live) |
+| Fri 18 Dec 09:00 | v17a | thread | pending | you don't need a pivot table for every question. half the time sumifs  | link (live) |
+| Fri 18 Dec 13:00 | v17b | thread | pending | 3 sentences worth practising until they feel normal | none |
+| Fri 18 Dec 18:00 | v17c | thread | pending | you're probably paying for something you forgot you signed up for. 15  | link (live) |
+| Fri 18 Dec 21:00 | v17d | carousel | pending | These three do most of the heavy lifting in everyday reports. Learn th | none |
+| Fri 18 Dec 23:00 | v17e | single | pending | you can be proud of someone and still be jealous. you can love your wo | none |
+| Sat 19 Dec 09:00 | v18a | thread | pending | Savings is what's left over after spending. That's why most people hav | link (live) |
+| Sat 19 Dec 13:00 | v18b | thread | pending | Interview nerves don't mean you're unqualified. | link (live) |
+| Sat 19 Dec 18:00 | v18c | thread | pending | Delete the first line of your CV. If it says "hard-working team player | link (live) |
+| Sat 19 Dec 21:00 | v18d | carousel | pending | Most people only think about backups after losing something. Ten minut | none |
+| Sat 19 Dec 23:00 | v18e | single | pending | SAVING 10% BEATS PLANNING TO SAVE 30%. The 30% plan lasts three weeks. | link (live) |
+| Sun 20 Dec 09:00 | v19a | thread | pending | STOP CHASING PAYMENTS THROUGH YOUR INBOX. YOUR SHEET SHOULD CHASE FOR  | link (live) |
+| Sun 20 Dec 13:00 | v19b | thread | pending | Ten minutes on Sunday evening can change your whole Monday. | none |
+| Sun 20 Dec 18:00 | v19c | thread | pending | THE EXPENSES THAT WRECK YOUR MONTH ONLY HAPPEN ONCE A YEAR. | link (live) |
+| Sun 20 Dec 21:00 | v19d | carousel | pending | Interviews go badly when you ramble. STAR keeps you on track and gives | none |
+| Sun 20 Dec 23:00 | v19e | single | pending | Your inbox is not your to-do list. It's other people's priorities walk | none |
+| Mon 21 Dec 09:00 | v20a | thread | pending | check the expiry date on your passport right now. i'll wait. | link (live) |
+| Mon 21 Dec 13:00 | v20b | thread | pending | Hate budgeting? Good. You're probably doing the wrong kind. | link (live) |
+| Mon 21 Dec 18:00 | v20c | thread | pending | before you analyse anything, clean it. my order of operations for mess | link (live) |
+| Mon 21 Dec 21:00 | v20d | carousel | pending | Freelancers need a bigger cushion because income comes in waves. Work  | none |
+| Mon 21 Dec 23:00 | v20e | single | pending | sunday evening dread is often unfinished admin, not a bad job. The bil | link (live) |
+| Tue 22 Dec 09:00 | v21a | thread | pending | Memorising 20 interview answers is a waste of a weekend. The question  | link (live) |
+| Tue 22 Dec 13:00 | v21b | thread | pending | Self-respect is boring. That's why it works. | none |
+| Tue 22 Dec 18:00 | v21c | thread | pending | Your small business sheet should answer three questions in under ten s | link (live) |
+| Tue 22 Dec 21:00 | v21d | carousel | pending | Pivot tables sound advanced but they're just drag and drop. Five steps | none |
+| Tue 22 Dec 23:00 | v21e | single | pending | Behind who? There's no race. Just people leaving at different times fr | none |
+| Wed 23 Dec 09:00 | v22a | thread | pending | ALT + EQUALS SUMS A WHOLE COLUMN IN ONE KEYSTROKE. MOST PEOPLE STILL T | link (live) |
+| Wed 23 Dec 13:00 | v22b | thread | pending | Your 2,000 unnamed screenshots are not a personality. | link (live) |
+| Wed 23 Dec 18:00 | v22c | thread | pending | YEAR-END SPENDING DOESN'T WRECK YOUR BUDGET. HAVING NO CEILING DOES. | link (live) |
+| Wed 23 Dec 21:00 | v22d | carousel | pending | Most late payments aren't bad clients, they're forgotten invoices. A s | none |
+| Wed 23 Dec 23:00 | v22e | single | pending | applying to 50 jobs with one CV is a numbers game you lose slowly. Cha | link (live) |
+| Thu 24 Dec 09:00 | v23a | thread | pending | tomorrow's the 25th. your january self is already a bit stressed. be n | link (live) |
+| Thu 24 Dec 13:00 | v23b | thread | pending | Dec 31 is not a verdict on your year. | none |
+| Thu 24 Dec 18:00 | v23c | thread | pending | you don't need a new cv for every job. you need 10 minutes per job. he | link (live) |
+| Thu 24 Dec 21:00 | v23d | carousel | pending | Many small businesses chase new customers and ignore the ones who alre | none |
+| Thu 24 Dec 23:00 | v23e | single | pending | Rest isn't a reward you earn after finishing everything. You never fin | none |
+| Fri 25 Dec 09:00 | v24a | thread | pending | It's the 25th and half the world is offline. Use the quiet to set up y | link (live) |
+| Fri 25 Dec 13:00 | v24b | thread | pending | New year, new job? Update your CV in December, not in a panic in Janua | link (live) |
+| Fri 25 Dec 18:00 | v24c | thread | pending | If you want to be better at Excel in 2027, skip the 40-hour course. | link (live) |
+| Fri 25 Dec 21:00 | v24d | carousel | pending | Small mistakes kill good applications. Run this check before every sen | none |
+| Fri 25 Dec 23:00 | v24e | single | pending | year-end honesty: you don't need a new year, new you. You need to know | link (live) |
 
 ## Published and past
 
