@@ -1930,12 +1930,18 @@
       "id": "s04",
       "type": "single",
       "publish_at": "2026-12-01T23:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "hey. your boss said 'just pull a quick report' and you're staring at the sheet pretending you know what to click. everyone fakes it a bit. tonight learn only three things on a dummy file: filter, sort, one SUMIF. that covers a shocking amount of real work. 10 minutes."
       ],
       "cta": "i put the stuff i use daily into a free Excel & Data Analyst Survival Sheet. no fluff, just what works. {{KEY}}",
-      "cta_fallback": "What Excel task makes you panic the most?"
+      "cta_fallback": "What Excel task makes you panic the most?",
+      "published_ids": [
+        "18111940361253009"
+      ],
+      "cta_id": "18133215757858476",
+      "cta_used": "fallback",
+      "published_at": "2026-12-01T17:57:32+00:00"
     },
     {
       "id": "s05",

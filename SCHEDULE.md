@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**121 pending, 21 published**
+**120 pending, 22 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 01 Dec 23:00 | s04 | single | pending | hey. your boss said 'just pull a quick report' and you're staring at t | link (waits for product) |
 | Wed 02 Dec 09:00 | t017 | thread | pending | The 24 hour rule that kills most impulse buys: | link (live) |
 | Wed 02 Dec 13:00 | t018 | thread | pending | i watched someone click 40 times for something 3 keys do. 5 shortcuts  | link (live) |
 | Wed 02 Dec 18:00 | t019 | thread | pending | you rewrote your CV 6 times and still got silence. you never changed t | link (live) |
@@ -134,6 +133,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 01 Dec 23:00 | s04 | single | published | hey. your boss said 'just pull a quick report' and you're staring at t | link (waits for product) |
 | Tue 01 Dec 21:00 | c04 | carousel | published | cleaning data is 80% of the job and nobody teaches it. flag duplicates | none |
 | Tue 01 Dec 18:00 | t016 | thread | published | Reorder when stock hits a number, not when the shelf looks empty. By t | link (live) |
 | Tue 01 Dec 13:00 | t015 | thread | published | The one page rule that keeps your CV from turning into a wall of text: | link (live) |
