@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**120 pending, 22 published**
+**119 pending, 23 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 02 Dec 09:00 | v01a | thread | pending | YOUR CV GETS SKIMMED, NOT READ. SO MAKE THE FIRST LINE OF EVERY JOB CO | link (live) |
 | Wed 02 Dec 13:00 | v01b | thread | pending | THINGS THAT SOUND LAZY BUT ARE ACTUALLY SMART | none |
 | Wed 02 Dec 18:00 | v01c | thread | pending | 4 EXCEL HABITS THAT MAKE YOU LOOK JUNIOR IN FRONT OF YOUR BOSS | link (live) |
 | Wed 02 Dec 21:00 | v01d | carousel | pending | Most budgets die because they're too complicated. Four columns and one | none |
@@ -133,6 +132,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Wed 02 Dec 09:00 | v01a | thread | published | YOUR CV GETS SKIMMED, NOT READ. SO MAKE THE FIRST LINE OF EVERY JOB CO | link (live) |
 | Tue 01 Dec 23:00 | s04 | single | published | hey. your boss said 'just pull a quick report' and you're staring at t | link (waits for product) |
 | Tue 01 Dec 21:00 | c04 | carousel | published | cleaning data is 80% of the job and nobody teaches it. flag duplicates | none |
 | Tue 01 Dec 18:00 | t016 | thread | published | Reorder when stock hits a number, not when the shelf looks empty. By t | link (live) |
