@@ -550,7 +550,7 @@
     {
       "id": "v01b",
       "publish_at": "2026-12-02T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "",
       "posts": [
         "THINGS THAT SOUND LAZY BUT ARE ACTUALLY SMART\n\n1. Leaving your inbox at 6 p.m.",
@@ -559,7 +559,16 @@
         "3. Doing one thing at a time\n\nMultitasking is just switching badly. One task finished properly beats five half-done tabs. Your brain isn't a browser.",
         "4. Taking the actual lunch break\n\nEating at your desk doesn't make you look dedicated. It makes you look like you can't plan a day. Twenty minutes away from the screen is allowed.",
         "5. Stopping at good enough\n\nPerfect is a deadline that keeps moving. Ship the 90% version and get your evening back. Almost nobody notices the last 10%."
-      ]
+      ],
+      "published_ids": [
+        "17941319802127441",
+        "17986258149129065",
+        "18111616316254960",
+        "17999134890102161",
+        "18123360347050951",
+        "18018579179972798"
+      ],
+      "published_at": "2026-12-02T09:43:49+00:00"
     },
     {
       "id": "v01c",
