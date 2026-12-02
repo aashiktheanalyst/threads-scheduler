@@ -573,7 +573,7 @@
     {
       "id": "v01c",
       "publish_at": "2026-12-02T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "I put the shortcuts and formulas I actually use into a 9-page Excel and SQL cheat sheet. It's free if you want it: {{SURVIVAL}}",
       "posts": [
         "4 EXCEL HABITS THAT MAKE YOU LOOK JUNIOR IN FRONT OF YOUR BOSS\n\n1. Merged cells everywhere",
@@ -582,7 +582,17 @@
         "3. Colour as the only data\n\nRed means overdue, green means paid. Then the file goes to someone who can't see inside your head. Formulas can't read colour either. Put the word in a Status column and let conditional formatting do the painting.",
         "4. A file called final_v3_REAL\n\nIf the filename needs a suffix to explain which copy is correct, the process is the problem. One file, the date at the end like 2026-12-02, old versions in an Archive folder. Boring. Works."
       ],
-      "cta_fallback": "Which of these four have you caught yourself doing? Be honest."
+      "cta_fallback": "Which of these four have you caught yourself doing? Be honest.",
+      "published_ids": [
+        "18137214877600331",
+        "18128676001807723",
+        "18082436012473167",
+        "18101916932103627",
+        "18079403678726806"
+      ],
+      "cta_id": "18149990515578169",
+      "cta_used": "link",
+      "published_at": "2026-12-02T14:07:38+00:00"
     },
     {
       "id": "v01e",
