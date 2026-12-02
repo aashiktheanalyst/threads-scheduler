@@ -609,7 +609,7 @@
       "id": "v01d",
       "type": "carousel",
       "publish_at": "2026-12-02T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_01/1.jpg",
         "carousels/v2_01/2.jpg",
@@ -620,7 +620,11 @@
         "carousels/v2_01/7.jpg"
       ],
       "caption": "Most budgets die because they're too complicated. Four columns and one SUMIFS is enough to see where your money actually goes. Save it for payday and try it for one month.",
-      "cta": ""
+      "cta": "",
+      "published_ids": [
+        "18102435143406279"
+      ],
+      "published_at": "2026-12-02T16:25:23+00:00"
     },
     {
       "id": "v02a",
