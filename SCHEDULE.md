@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**116 pending, 26 published**
+**115 pending, 27 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 02 Dec 23:00 | v01e | single | pending | NOBODY FEELS RICH FROM A BIGGER SALARY. They feel calm from knowing wh | link (live) |
 | Thu 03 Dec 09:00 | v02a | thread | pending | vlookup breaks the second someone inserts a column. xlookup doesn't. w | link (live) |
 | Thu 03 Dec 13:00 | v02b | thread | pending | you're not disorganized. you've just never had a system. | link (live) |
 | Thu 03 Dec 18:00 | v02c | thread | pending | your budget doesn't have a discipline problem. it has too many categor | link (live) |
@@ -129,6 +128,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Wed 02 Dec 23:00 | v01e | single | published | NOBODY FEELS RICH FROM A BIGGER SALARY. They feel calm from knowing wh | link (live) |
 | Wed 02 Dec 21:00 | v01d | carousel | published | Most budgets die because they're too complicated. Four columns and one | none |
 | Wed 02 Dec 18:00 | v01c | thread | published | 4 EXCEL HABITS THAT MAKE YOU LOOK JUNIOR IN FRONT OF YOUR BOSS | link (live) |
 | Wed 02 Dec 13:00 | v01b | thread | published | THINGS THAT SOUND LAZY BUT ARE ACTUALLY SMART | none |

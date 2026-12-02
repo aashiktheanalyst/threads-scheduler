@@ -597,13 +597,19 @@
     {
       "id": "v01e",
       "publish_at": "2026-12-02T23:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "If the flinch sounds familiar, I built a monthly and yearly budget planner in Excel to make the numbers boring. Boring is the goal. {{BUDGET}}",
       "type": "single",
       "posts": [
         "NOBODY FEELS RICH FROM A BIGGER SALARY. They feel calm from knowing where it went. Most money stress isn't about earning too little. It's about opening your banking app and flinching. Fix the flinch first. Income can wait a month."
       ],
-      "cta_fallback": "Do you check your balance with confidence or with one eye closed?"
+      "cta_fallback": "Do you check your balance with confidence or with one eye closed?",
+      "published_ids": [
+        "17921678268521935"
+      ],
+      "cta_id": "18137465576495199",
+      "cta_used": "link",
+      "published_at": "2026-12-02T18:24:59+00:00"
     },
     {
       "id": "v01d",
