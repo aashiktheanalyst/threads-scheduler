@@ -635,7 +635,7 @@
     {
       "id": "v02a",
       "publish_at": "2026-12-03T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "I made a free 9-page Excel and SQL cheat sheet with XLOOKUP and the rest of the usual suspects: {{SURVIVAL}}. Grab it if it's useful.",
       "posts": [
         "vlookup breaks the second someone inserts a column. xlookup doesn't. why are you still using it?\n\n1. the column number problem",
@@ -644,7 +644,17 @@
         "3. it looks left too\n\nVLOOKUP only returns stuff to the right of your lookup column. XLOOKUP doesn't care. No more helper columns or copying the ID column to the front.",
         "4. add a fallback inside the formula\n\n=XLOOKUP(A2,Sheet2!A:A,Sheet2!C:C,\"not found\"). No IFERROR wrapper needed. On Excel 2016 or older you don't have it, and that's the one fair reason to stay on VLOOKUP."
       ],
-      "cta_fallback": "Still on VLOOKUP, or have you switched to XLOOKUP? Curious which one wins."
+      "cta_fallback": "Still on VLOOKUP, or have you switched to XLOOKUP? Curious which one wins.",
+      "published_ids": [
+        "18122276966009446",
+        "18017561820004853",
+        "18092278223270213",
+        "18112930142190988",
+        "18006376172809667"
+      ],
+      "cta_id": "18087157460708221",
+      "cta_used": "link",
+      "published_at": "2026-12-03T05:02:31+00:00"
     },
     {
       "id": "v02b",
