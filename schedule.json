@@ -709,18 +709,22 @@
     {
       "id": "v02e",
       "publish_at": "2026-12-03T23:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "",
       "type": "single",
       "posts": [
         "you don't have a motivation problem. you have a tired problem. They get fixed differently. One needs a pep talk. The other needs a Tuesday night where you do absolutely nothing and feel zero guilt about it."
-      ]
+      ],
+      "published_ids": [
+        "18155281693555691"
+      ],
+      "published_at": "2026-12-03T17:40:12+00:00"
     },
     {
       "id": "v02d",
       "type": "carousel",
       "publish_at": "2026-12-03T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_02/1.jpg",
         "carousels/v2_02/2.jpg",
@@ -731,7 +735,11 @@
         "carousels/v2_02/7.jpg"
       ],
       "caption": "I live in Excel all day and XLOOKUP is the formula I'd teach first. Shorter, safer, and it won't break when someone adds a column. Save this for your next messy lookup.",
-      "cta": ""
+      "cta": "",
+      "published_ids": [
+        "17923624899533407"
+      ],
+      "published_at": "2026-12-03T17:40:02+00:00"
     },
     {
       "id": "v03a",
