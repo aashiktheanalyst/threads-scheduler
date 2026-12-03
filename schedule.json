@@ -659,7 +659,7 @@
     {
       "id": "v02b",
       "publish_at": "2026-12-03T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "I turned this into a 7-day workbook: documents, subscriptions, backups and an emergency sheet. One small job a day. If your life feels scattered, it might be useful: {{RESET}}",
       "posts": [
         "you're not disorganized. you've just never had a system.\n\n1. Your life lives in 14 places",
@@ -669,7 +669,18 @@
         "4. Do it in small bites\n\nNobody has a free weekend to sort their whole life. One corner a day for a week is enough. Small and boring wins.",
         "5. Order is quiet\n\nA tidy life isn't impressive. It just stops interrupting you. That's the whole point."
       ],
-      "cta_fallback": "Where does your life admin pile up the most: documents, subscriptions or old files?"
+      "cta_fallback": "Where does your life admin pile up the most: documents, subscriptions or old files?",
+      "published_ids": [
+        "18140238928677468",
+        "18135247681819266",
+        "18098108930280223",
+        "18351972955285904",
+        "18444409504194957",
+        "17959617858289645"
+      ],
+      "cta_id": "18124338314076725",
+      "cta_used": "link",
+      "published_at": "2026-12-03T10:16:27+00:00"
     },
     {
       "id": "v02c",
