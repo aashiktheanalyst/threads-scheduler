@@ -685,7 +685,7 @@
     {
       "id": "v02c",
       "publish_at": "2026-12-03T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "I built a monthly and annual Excel budget planner if you'd rather not build the buckets from scratch: {{BUDGET}}",
       "posts": [
         "your budget doesn't have a discipline problem. it has too many categories.\n\n1. the old way: 14 categories",
@@ -694,7 +694,17 @@
         "3. one formula runs it\n\ntag every row in your log Fixed, Flexible or Future. then =SUMIF(B:B,\"Fixed\",C:C) for each bucket. that's the whole engine. no macros, no dashboard.",
         "4. a split to start from\n\nrule of thumb, not a law: roughly half fixed, 30 flexible, 20 future. your city and income will bend it. if fixed is above 60, that's your real problem. not the coffee."
       ],
-      "cta_fallback": "what does your fixed bucket come to, roughly? half of income or more?"
+      "cta_fallback": "what does your fixed bucket come to, roughly? half of income or more?",
+      "published_ids": [
+        "18018363374994924",
+        "18135361951703750",
+        "17878636539638111",
+        "17917628562490157",
+        "18042492371893671"
+      ],
+      "cta_id": "18649213036007047",
+      "cta_used": "link",
+      "published_at": "2026-12-03T13:55:40+00:00"
     },
     {
       "id": "v02e",

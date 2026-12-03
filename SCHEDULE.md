@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**113 pending, 29 published**
+**112 pending, 30 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Thu 03 Dec 18:00 | v02c | thread | pending | your budget doesn't have a discipline problem. it has too many categor | link (live) |
 | Thu 03 Dec 21:00 | v02d | carousel | pending | I live in Excel all day and XLOOKUP is the formula I'd teach first. Sh | none |
 | Thu 03 Dec 23:00 | v02e | single | pending | you don't have a motivation problem. you have a tired problem. They ge | none |
 | Fri 04 Dec 09:00 | v03a | thread | pending | Your budget has 25 categories. That's why it died in week two. | link (live) |
@@ -126,6 +125,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Thu 03 Dec 18:00 | v02c | thread | published | your budget doesn't have a discipline problem. it has too many categor | link (live) |
 | Thu 03 Dec 13:00 | v02b | thread | published | you're not disorganized. you've just never had a system. | link (live) |
 | Thu 03 Dec 09:00 | v02a | thread | published | vlookup breaks the second someone inserts a column. xlookup doesn't. w | link (live) |
 | Wed 02 Dec 23:00 | v01e | single | published | NOBODY FEELS RICH FROM A BIGGER SALARY. They feel calm from knowing wh | link (live) |
