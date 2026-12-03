@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**264 pending, 32 published**
+**263 pending, 33 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 04 Dec 03:00 | ai26-4-1 | thread | pending | AI REPLIES THAT SOUND ROBOTIC. | link (live) |
 | Fri 04 Dec 05:00 | ai26-4-2 | thread | pending | CUSTOMER ENQUIRIES DISAPPEARING IN DMS. | link (live) |
 | Fri 04 Dec 09:00 | v03a | thread | pending | Your budget has 25 categories. That's why it died in week two. | link (live) |
 | Fri 04 Dec 11:30 | ai26-4-q1 | single | pending | What everyday task would you happily never do manually again? | none |
@@ -277,6 +276,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 04 Dec 03:00 | ai26-4-1 | thread | published | AI REPLIES THAT SOUND ROBOTIC. | link (live) |
 | Thu 03 Dec 23:00 | v02e | single | published | you don't have a motivation problem. you have a tired problem. They ge | none |
 | Thu 03 Dec 21:00 | v02d | carousel | published | I live in Excel all day and XLOOKUP is the formula I'd teach first. Sh | none |
 | Thu 03 Dec 18:00 | v02c | thread | published | your budget doesn't have a discipline problem. it has too many categor | link (live) |

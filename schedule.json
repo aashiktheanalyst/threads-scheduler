@@ -2292,13 +2292,21 @@
     {
       "id": "ai26-4-1",
       "publish_at": "2026-12-04T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "AI REPLIES THAT SOUND ROBOTIC.\n\n3 things to try:\n\n1. Give the recipient and purpose.",
         "2. Supply approved facts and forbid invented promises.",
         "3. Read the draft aloud before sending."
       ],
-      "cta": "Want to turn this into a repeatable workflow instead of starting from scratch every time? I put the basics into a starter kit with five learning modules. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "Want to turn this into a repeatable workflow instead of starting from scratch every time? I put the basics into a starter kit with five learning modules. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18357935773281281",
+        "18155896060536458",
+        "18126033668314835"
+      ],
+      "cta_id": "17891174808688452",
+      "cta_used": "link",
+      "published_at": "2026-12-03T22:36:54+00:00"
     },
     {
       "id": "ai26-4-2",
