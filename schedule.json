@@ -817,13 +817,19 @@
     {
       "id": "v03e",
       "publish_at": "2026-12-04T23:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "I put together a 7-day life admin workbook for exactly this: documents, subscriptions, backups, one emergency sheet. A little each day. {{RESET}}",
       "type": "single",
       "posts": [
         "A SIMPLE TEST: if you vanished for a week, could someone find your passport, the rent login and your emergency contact in under 10 minutes? Most of us can't. Life admin is boring right up until the day it's urgent. Sort it on a calm Sunday, not in a panic."
       ],
-      "cta_fallback": "Where's your passport right now? Do you actually know?"
+      "cta_fallback": "Where's your passport right now? Do you actually know?",
+      "published_ids": [
+        "18030635387865439"
+      ],
+      "cta_id": "18224535424355969",
+      "cta_used": "link",
+      "published_at": "2026-12-04T17:38:07+00:00"
     },
     {
       "id": "v03d",

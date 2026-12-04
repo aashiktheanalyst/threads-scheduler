@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**253 pending, 43 published**
+**252 pending, 44 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 04 Dec 23:00 | v03e | single | pending | A SIMPLE TEST: if you vanished for a week, could someone find your pas | link (live) |
 | Sat 05 Dec 03:00 | ai26-5-1 | thread | pending | AI prompts that waste your time. | link (live) |
 | Sat 05 Dec 05:00 | ai26-5-2 | thread | pending | Invoices that get forgotten. | link (live) |
 | Sat 05 Dec 09:00 | v04a | thread | pending | YOUR BUSINESS DOESN'T NEED SOFTWARE. IT NEEDS ONE PLACE WHERE EVERYTHI | link (live) |
@@ -266,6 +265,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 04 Dec 23:00 | v03e | single | published | A SIMPLE TEST: if you vanished for a week, could someone find your pas | link (live) |
 | Fri 04 Dec 22:00 | ai26-4-5 | thread | published | BUSINESS REPORTS THAT TAKE ALL MORNING. | link (live) |
 | Fri 04 Dec 21:00 | v03d | carousel | published | Nobody thinks about paperwork until something breaks. Spend one hour o | none |
 | Fri 04 Dec 20:30 | ai26-4-4 | thread | published | YOUR FIRST NO CODE WORKFLOW. | link (live) |
