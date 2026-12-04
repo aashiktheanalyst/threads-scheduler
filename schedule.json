@@ -2373,11 +2373,15 @@
     {
       "id": "ai26-4-q1",
       "publish_at": "2026-12-04T11:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "What everyday task would you happily never do manually again?"
-      ]
+      ],
+      "published_ids": [
+        "17909175060349811"
+      ],
+      "published_at": "2026-12-04T06:29:00+00:00"
     },
     {
       "id": "ai26-4-q2",

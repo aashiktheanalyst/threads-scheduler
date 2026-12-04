@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**261 pending, 35 published**
+**260 pending, 36 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 04 Dec 11:30 | ai26-4-q1 | single | pending | What everyday task would you happily never do manually again? | none |
 | Fri 04 Dec 12:00 | ai26-4-3 | thread | pending | YOUR NOTES APP IS NOT A TASK SYSTEM. | link (live) |
 | Fri 04 Dec 13:00 | v03b | thread | pending | What nobody tells you about being good at your job | none |
 | Fri 04 Dec 14:00 | ai26-4-q2 | single | pending | Business owners, what task eats your time but never grows your busines | none |
@@ -274,6 +273,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 04 Dec 11:30 | ai26-4-q1 | single | published | What everyday task would you happily never do manually again? | none |
 | Fri 04 Dec 09:00 | v03a | thread | published | Your budget has 25 categories. That's why it died in week two. | link (live) |
 | Fri 04 Dec 05:00 | ai26-4-2 | thread | published | CUSTOMER ENQUIRIES DISAPPEARING IN DMS. | link (live) |
 | Fri 04 Dec 03:00 | ai26-4-1 | thread | published | AI REPLIES THAT SOUND ROBOTIC. | link (live) |
