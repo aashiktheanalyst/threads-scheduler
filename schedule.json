@@ -791,7 +791,7 @@
     {
       "id": "v03c",
       "publish_at": "2026-12-04T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "I built a 14-sheet small business system in Excel along these lines, if you'd rather start from a working one: {{ERP}}",
       "posts": [
         "A small shop doesn't need software. It needs five sheets that talk to each other.\n\n1. Products",
@@ -801,7 +801,18 @@
         "4. Alerts\n\n=IF(E2<=F2,\"Reorder\",\"OK\"). Filter that column on Monday morning. That's your entire purchasing meeting.",
         "5. Expenses\n\nRent, wages, delivery, packaging. One row each, with a category. Without this sheet you know your sales, not your profit. They're different numbers and the gap is usually bigger than people expect."
       ],
-      "cta_fallback": "What do you sell? Curious how you track stock right now."
+      "cta_fallback": "What do you sell? Curious how you track stock right now.",
+      "published_ids": [
+        "18047453591837294",
+        "17921640192502943",
+        "18421714396088967",
+        "18069385772716946",
+        "18148254817580936",
+        "18121182890612744"
+      ],
+      "cta_id": "18119745011621609",
+      "cta_used": "link",
+      "published_at": "2026-12-04T13:09:44+00:00"
     },
     {
       "id": "v03e",
