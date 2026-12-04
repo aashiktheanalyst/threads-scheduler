@@ -829,7 +829,7 @@
       "id": "v03d",
       "type": "carousel",
       "publish_at": "2026-12-04T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_03/1.jpg",
         "carousels/v2_03/2.jpg",
@@ -840,7 +840,11 @@
         "carousels/v2_03/7.jpg"
       ],
       "caption": "Nobody thinks about paperwork until something breaks. Spend one hour on these seven and you'll thank yourself later. Save this and do it Saturday morning.",
-      "cta": ""
+      "cta": "",
+      "published_ids": [
+        "18185452459432330"
+      ],
+      "published_at": "2026-12-04T15:38:07+00:00"
     },
     {
       "id": "v04a",
@@ -2379,13 +2383,21 @@
     {
       "id": "ai26-4-4",
       "publish_at": "2026-12-04T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "YOUR FIRST NO CODE WORKFLOW.\n\n3 things to try:\n\n1. Create a form with three required fields.",
         "2. Link responses to a spreadsheet.",
         "3. Submit a fictional request and inspect the row."
       ],
-      "cta": "If you're curious how to build simple workflows without coding, I put together a starter kit to help you practise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you're curious how to build simple workflows without coding, I put together a starter kit to help you practise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18107267864032236",
+        "18118497575148442",
+        "18129972451929056"
+      ],
+      "cta_id": "17992938729093088",
+      "cta_used": "link",
+      "published_at": "2026-12-04T15:37:27+00:00"
     },
     {
       "id": "ai26-4-5",
