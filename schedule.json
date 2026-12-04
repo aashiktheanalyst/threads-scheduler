@@ -768,7 +768,7 @@
     {
       "id": "v03b",
       "publish_at": "2026-12-04T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "",
       "posts": [
         "What nobody tells you about being good at your job\n\n1. The reward for good work is more work",
@@ -777,7 +777,16 @@
         "3. Boundaries are a skill, not a mood\n\nYou don't wait until you feel brave. You practise with small ones. \"I can do that Thursday\" is a full sentence.",
         "4. Nobody will protect your time for you\n\nNot your manager, not your clients. They're busy protecting theirs. Your calendar is your job.",
         "5. Reliable beats available\n\nBeing on call at all hours makes you easy to use, not easy to respect. Be dependable inside your hours and people adjust. They really do."
-      ]
+      ],
+      "published_ids": [
+        "17958310839335242",
+        "18196186027408550",
+        "18363153274217753",
+        "18170755351490925",
+        "18138857677774657",
+        "18101987060114282"
+      ],
+      "published_at": "2026-12-04T08:02:01+00:00"
     },
     {
       "id": "v03c",
@@ -2340,13 +2349,21 @@
     {
       "id": "ai26-4-3",
       "publish_at": "2026-12-04T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "YOUR NOTES APP IS NOT A TASK SYSTEM.\n\n3 things to try:\n\n1. Move deadlines into reminders.",
         "2. Keep reference notes searchable.",
         "3. Review unfinished commitments each evening."
       ],
-      "cta": "If you want to apply the same thinking to your work or business, my AI automation starter kit walks through the basics. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you want to apply the same thinking to your work or business, my AI automation starter kit walks through the basics. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18087138821339266",
+        "18067143833528916",
+        "17985199224130855"
+      ],
+      "cta_id": "18122627591005379",
+      "cta_used": "link",
+      "published_at": "2026-12-04T08:00:57+00:00"
     },
     {
       "id": "ai26-4-4",
