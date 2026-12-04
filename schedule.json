@@ -2402,13 +2402,21 @@
     {
       "id": "ai26-4-5",
       "publish_at": "2026-12-04T22:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "BUSINESS REPORTS THAT TAKE ALL MORNING.\n\n3 things to try:\n\n1. Standardise source headers.",
         "2. Save cleanup steps in Power Query.",
         "3. Reconcile totals before sharing."
       ],
-      "cta": "If you recognise this problem in your own work, start by mapping the repetitive tasks. My starter kit includes an audit tracker to help. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you recognise this problem in your own work, start by mapping the repetitive tasks. My starter kit includes an audit tracker to help. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "17881234803573855",
+        "17883343440632774",
+        "18401113963161926"
+      ],
+      "cta_id": "17917253859483911",
+      "cta_used": "link",
+      "published_at": "2026-12-04T16:39:03+00:00"
     },
     {
       "id": "ai26-4-q1",
