@@ -744,7 +744,7 @@
     {
       "id": "v03a",
       "publish_at": "2026-12-04T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "If you'd rather not build it from scratch, I made an Excel budget planner with an annual and a monthly view: {{BUDGET}}. Six simple categories, easy to change.",
       "posts": [
         "Your budget has 25 categories. That's why it died in week two.\n\n1. Use six buckets",
@@ -753,7 +753,17 @@
         "3. Set it monthly, look at it weekly\n\nSet the budget once a month. Check it for five minutes every Sunday. Checking monthly is too late, you find out about the damage after it's done.",
         "4. Know your one number\n\n=Income-SUM(Fixed costs). That's what you actually have to live on. Everything else on the sheet is detail. Most people have never worked it out once."
       ],
-      "cta_fallback": "How many categories is your budget at right now? Be honest."
+      "cta_fallback": "How many categories is your budget at right now? Be honest.",
+      "published_ids": [
+        "18141321196629081",
+        "18102924326666145",
+        "18136218079686000",
+        "17893552524686399",
+        "18102932951678435"
+      ],
+      "cta_id": "17974182879191498",
+      "cta_used": "link",
+      "published_at": "2026-12-04T04:11:56+00:00"
     },
     {
       "id": "v03b",
