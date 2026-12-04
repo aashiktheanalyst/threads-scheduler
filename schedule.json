@@ -2472,13 +2472,21 @@
     {
       "id": "ai26-5-2",
       "publish_at": "2026-12-05T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Invoices that get forgotten.\n\n3 things to try:\n\n1. Record invoice number and due date.",
         "2. Calculate remaining balance after partial payments.",
         "3. Check payment records before reminders."
       ],
-      "cta": "If this is the kind of work you want to simplify, I made a beginner starter kit with practical exercises and trackers. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If this is the kind of work you want to simplify, I made a beginner starter kit with practical exercises and trackers. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18394507015230539",
+        "18110678492367896",
+        "17942001810124892"
+      ],
+      "cta_id": "18085995593360889",
+      "cta_used": "link",
+      "published_at": "2026-12-04T23:43:23+00:00"
     },
     {
       "id": "ai26-5-3",
