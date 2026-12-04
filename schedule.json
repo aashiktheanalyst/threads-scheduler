@@ -2311,13 +2311,21 @@
     {
       "id": "ai26-4-2",
       "publish_at": "2026-12-04T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "CUSTOMER ENQUIRIES DISAPPEARING IN DMS.\n\n3 things to try:\n\n1. Record each request in one table.",
         "2. Add owner and next action date.",
         "3. Filter unanswered records every morning."
       ],
-      "cta": "If this is the kind of work you want to simplify, I made a beginner starter kit with practical exercises and trackers. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If this is the kind of work you want to simplify, I made a beginner starter kit with practical exercises and trackers. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18244477159323334",
+        "18027030173873658",
+        "17957425890319108"
+      ],
+      "cta_id": "18136440565798449",
+      "cta_used": "link",
+      "published_at": "2026-12-04T00:24:30+00:00"
     },
     {
       "id": "ai26-4-3",
