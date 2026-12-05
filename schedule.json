@@ -905,7 +905,7 @@
     {
       "id": "v04c",
       "publish_at": "2026-12-05T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "My CV template, writing guide and interview prep sit in one pack, built around a clean one-column layout: {{CV}}",
       "posts": [
         "YOUR CV CAN BE REJECTED BEFORE A HUMAN OPENS IT. 4 BORING REASONS.\n\n1. The layout is too clever",
@@ -914,7 +914,17 @@
         "3. The filename is a mess\n\nCV_final_FINAL2.pdf says disorganised before line one. Use Firstname_Lastname_CV.pdf. Nothing else. It's also findable in a recruiter's downloads folder, which matters more than you'd think.",
         "4. Skills are a picture\n\nA screenshot of a skills chart is invisible to a parser and useless to a tired human. Type the words: Excel, SQL, Power BI. And what does 4 out of 5 stars in Excel even mean?"
       ],
-      "cta_fallback": "Is your CV one column or two right now? Be honest."
+      "cta_fallback": "Is your CV one column or two right now? Be honest.",
+      "published_ids": [
+        "17884406391632239",
+        "17921087043259827",
+        "18420354190095216",
+        "18029382887931245",
+        "17913869634597678"
+      ],
+      "cta_id": "18124776509000387",
+      "cta_used": "link",
+      "published_at": "2026-12-05T12:52:12+00:00"
     },
     {
       "id": "v04e",
