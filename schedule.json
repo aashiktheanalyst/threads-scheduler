@@ -2501,13 +2501,21 @@
     {
       "id": "ai26-5-3",
       "publish_at": "2026-12-05T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "The calendar mistake that ruins your week.\n\n3 things to try:\n\n1. Block time for actual tasks.",
         "2. Add preparation alerts.",
         "3. Move unfinished blocks deliberately."
       ],
-      "cta": "If you want to apply the same thinking to your work or business, my AI automation starter kit walks through the basics. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you want to apply the same thinking to your work or business, my AI automation starter kit walks through the basics. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18121496747025182",
+        "18199286461397736",
+        "18116689759882172"
+      ],
+      "cta_id": "17998147289847456",
+      "cta_used": "link",
+      "published_at": "2026-12-05T06:59:16+00:00"
     },
     {
       "id": "ai26-5-4",
@@ -2534,11 +2542,15 @@
     {
       "id": "ai26-5-q1",
       "publish_at": "2026-12-05T11:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "What is the one thing you always forget until it becomes urgent?"
-      ]
+      ],
+      "published_ids": [
+        "18074745431505756"
+      ],
+      "published_at": "2026-12-05T06:57:32+00:00"
     },
     {
       "id": "ai26-5-q2",
