@@ -2564,13 +2564,21 @@
     {
       "id": "ai26-5-5",
       "publish_at": "2026-12-05T22:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Stock tracking mistakes that cause panic.\n\n3 things to try:\n\n1. Log each stock movement.",
         "2. Set reorder thresholds using lead time.",
         "3. Investigate negative balances."
       ],
-      "cta": "If you recognise this problem in your own work, start by mapping the repetitive tasks. My starter kit includes an audit tracker to help. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you recognise this problem in your own work, start by mapping the repetitive tasks. My starter kit includes an audit tracker to help. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18119912084033024",
+        "18136776748741564",
+        "18138016172498225"
+      ],
+      "cta_id": "18083304491399228",
+      "cta_used": "link",
+      "published_at": "2026-12-05T17:17:49+00:00"
     },
     {
       "id": "ai26-5-q1",
