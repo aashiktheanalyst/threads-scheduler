@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**240 pending, 56 published**
+**239 pending, 57 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sun 06 Dec 03:00 | ai26-6-1 | thread | pending | AI summaries you cannot trust. | link (live) |
 | Sun 06 Dec 05:00 | ai26-6-2 | thread | pending | Why sales quotes take forever. | link (live) |
 | Sun 06 Dec 09:00 | v05a | thread | pending | you're probably paying for at least three things you forgot about. che | link (live) |
 | Sun 06 Dec 11:30 | ai26-6-q1 | single | pending | Which part of adult life feels unnecessarily complicated? | none |
@@ -253,6 +252,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sun 06 Dec 03:00 | ai26-6-1 | thread | published | AI summaries you cannot trust. | link (live) |
 | Sat 05 Dec 23:00 | v04e | single | published | Contrarian take: "no" is a complete sentence and you're overexplaining | none |
 | Sat 05 Dec 22:00 | ai26-5-5 | thread | published | Stock tracking mistakes that cause panic. | link (live) |
 | Sat 05 Dec 21:00 | v04d | carousel | published | Hiring people skim. Your CV has maybe six seconds to pass. Fix the top | none |

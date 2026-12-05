@@ -2613,13 +2613,21 @@
     {
       "id": "ai26-6-1",
       "publish_at": "2026-12-06T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "AI summaries you cannot trust.\n\n3 things to try:\n\n1. Give approved source text.",
         "2. Request facts separately from unknowns.",
         "3. Compare each decision against the source."
       ],
-      "cta": "Want to turn this into a repeatable workflow instead of starting from scratch every time? I put the basics into a starter kit with five learning modules. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "Want to turn this into a repeatable workflow instead of starting from scratch every time? I put the basics into a starter kit with five learning modules. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18025872830739973",
+        "18111936632217259",
+        "18119813654522143"
+      ],
+      "cta_id": "18062445419593772",
+      "cta_used": "link",
+      "published_at": "2026-12-05T21:41:40+00:00"
     },
     {
       "id": "ai26-6-2",
