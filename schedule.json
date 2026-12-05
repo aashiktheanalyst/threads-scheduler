@@ -879,7 +879,7 @@
     {
       "id": "v04b",
       "publish_at": "2026-12-05T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "I built a CV template with a writing guide and interview prep, mostly for the days you can't see your own worth on paper: {{CV}}",
       "posts": [
         "A CV with \"hard working\" on it is a CV nobody remembers.\n\n1. Everyone is hard working",
@@ -889,7 +889,18 @@
         "4. Your job title is flatter than your work\n\nTitles are short and boring. Your actual week wasn't. The CV is where the real job gets to show up.",
         "5. Doubt is normal, so keep proof\n\nOn bad days you'll forget what you're good at. A strong CV is a document that remembers for you."
       ],
-      "cta_fallback": "What's the one thing you've done at work that you never put on your CV?"
+      "cta_fallback": "What's the one thing you've done at work that you never put on your CV?",
+      "published_ids": [
+        "18090224423711938",
+        "17943533289405446",
+        "18120414350035844",
+        "18161146426515253",
+        "18095538434509932",
+        "18091897364298435"
+      ],
+      "cta_id": "17985928323124864",
+      "cta_used": "link",
+      "published_at": "2026-12-05T08:19:58+00:00"
     },
     {
       "id": "v04c",

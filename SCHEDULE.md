@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**247 pending, 49 published**
+**246 pending, 50 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sat 05 Dec 13:00 | v04b | thread | pending | A CV with "hard working" on it is a CV nobody remembers. | link (live) |
 | Sat 05 Dec 14:00 | ai26-5-q2 | single | pending | What part of running your business still depends entirely on your memo | none |
 | Sat 05 Dec 18:00 | v04c | thread | pending | YOUR CV CAN BE REJECTED BEFORE A HUMAN OPENS IT. 4 BORING REASONS. | link (live) |
 | Sat 05 Dec 20:30 | ai26-5-4 | thread | pending | Stop buying AI tools before doing this. | link (live) |
@@ -260,6 +259,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sat 05 Dec 13:00 | v04b | thread | published | A CV with "hard working" on it is a CV nobody remembers. | link (live) |
 | Sat 05 Dec 12:00 | ai26-5-3 | thread | published | The calendar mistake that ruins your week. | link (live) |
 | Sat 05 Dec 11:30 | ai26-5-q1 | single | published | What is the one thing you always forget until it becomes urgent? | none |
 | Sat 05 Dec 09:00 | v04a | thread | published | YOUR BUSINESS DOESN'T NEED SOFTWARE. IT NEEDS ONE PLACE WHERE EVERYTHI | link (live) |
