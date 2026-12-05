@@ -929,12 +929,16 @@
     {
       "id": "v04e",
       "publish_at": "2026-12-05T23:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "",
       "type": "single",
       "posts": [
         "Contrarian take: \"no\" is a complete sentence and you're overexplaining it. Three paragraphs of reasons just hand people something to negotiate with. \"I can't take that on right now.\" Done. Say it, then stop typing."
-      ]
+      ],
+      "published_ids": [
+        "17914960812566827"
+      ],
+      "published_at": "2026-12-05T18:02:35+00:00"
     },
     {
       "id": "v04d",
