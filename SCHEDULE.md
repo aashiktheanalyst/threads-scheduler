@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**244 pending, 52 published**
+**243 pending, 53 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sat 05 Dec 20:30 | ai26-5-4 | thread | pending | Stop buying AI tools before doing this. | link (live) |
 | Sat 05 Dec 21:00 | v04d | carousel | pending | Hiring people skim. Your CV has maybe six seconds to pass. Fix the top | none |
 | Sat 05 Dec 22:00 | ai26-5-5 | thread | pending | Stock tracking mistakes that cause panic. | link (live) |
 | Sat 05 Dec 23:00 | v04e | single | pending | Contrarian take: "no" is a complete sentence and you're overexplaining | none |
@@ -257,6 +256,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sat 05 Dec 20:30 | ai26-5-4 | thread | published | Stop buying AI tools before doing this. | link (live) |
 | Sat 05 Dec 18:00 | v04c | thread | published | YOUR CV CAN BE REJECTED BEFORE A HUMAN OPENS IT. 4 BORING REASONS. | link (live) |
 | Sat 05 Dec 14:00 | ai26-5-q2 | single | published | What part of running your business still depends entirely on your memo | none |
 | Sat 05 Dec 13:00 | v04b | thread | published | A CV with "hard working" on it is a CV nobody remembers. | link (live) |

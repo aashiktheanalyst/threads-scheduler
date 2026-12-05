@@ -2541,13 +2541,21 @@
     {
       "id": "ai26-5-4",
       "publish_at": "2026-12-05T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Stop buying AI tools before doing this.\n\n3 things to try:\n\n1. Time a recurring task.",
         "2. Map its inputs and outputs.",
         "3. Test a free or existing tool first."
       ],
-      "cta": "If you're curious how to build simple workflows without coding, I put together a starter kit to help you practise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you're curious how to build simple workflows without coding, I put together a starter kit to help you practise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18112383764218288",
+        "18073697453789366",
+        "18103061756536533"
+      ],
+      "cta_id": "18206370049524504",
+      "cta_used": "link",
+      "published_at": "2026-12-05T15:30:49+00:00"
     },
     {
       "id": "ai26-5-5",
