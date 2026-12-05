@@ -940,7 +940,7 @@
       "id": "v04d",
       "type": "carousel",
       "publish_at": "2026-12-05T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_04/1.jpg",
         "carousels/v2_04/2.jpg",
@@ -951,7 +951,11 @@
         "carousels/v2_04/7.jpg"
       ],
       "caption": "Hiring people skim. Your CV has maybe six seconds to pass. Fix the top third first, because that's the part that gets read. Save this and check your own CV tonight.",
-      "cta": ""
+      "cta": "",
+      "published_ids": [
+        "18356137372271512"
+      ],
+      "published_at": "2026-12-05T16:23:27+00:00"
     },
     {
       "id": "v05a",
