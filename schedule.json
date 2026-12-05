@@ -855,7 +855,7 @@
     {
       "id": "v04a",
       "publish_at": "2026-12-05T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "I built a 14-sheet Excel system for small businesses with sales, stock and expenses wired together: {{ERP}}. Take a look if your records live in chat threads.",
       "posts": [
         "YOUR BUSINESS DOESN'T NEED SOFTWARE. IT NEEDS ONE PLACE WHERE EVERYTHING LIVES.\n\n1. STOP SCATTERING YOUR RECORDS",
@@ -864,7 +864,17 @@
         "3. Let stock count itself\n\n=SUMIF(Stock!A:A,A2,Stock!C:C)-SUMIF(Sales!B:B,A2,Sales!D:D). Items in minus items sold, per product. No more counting shelves to find out your best seller ran out.",
         "4. Add one summary tab\n\nSUMIFS by month from the sales and expense tabs. Profit is sales minus expenses. Seeing that number every month changes how you price things."
       ],
-      "cta_fallback": "Where do your business records live right now? WhatsApp, a notebook, Excel?"
+      "cta_fallback": "Where do your business records live right now? WhatsApp, a notebook, Excel?",
+      "published_ids": [
+        "18021329102745028",
+        "18139688431738965",
+        "18133389175889347",
+        "18136528294750004",
+        "18025802786974259"
+      ],
+      "cta_id": "18136526344816865",
+      "cta_used": "link",
+      "published_at": "2026-12-05T03:55:15+00:00"
     },
     {
       "id": "v04b",

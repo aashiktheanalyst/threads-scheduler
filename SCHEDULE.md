@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**250 pending, 46 published**
+**249 pending, 47 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sat 05 Dec 09:00 | v04a | thread | pending | YOUR BUSINESS DOESN'T NEED SOFTWARE. IT NEEDS ONE PLACE WHERE EVERYTHI | link (live) |
 | Sat 05 Dec 11:30 | ai26-5-q1 | single | pending | What is the one thing you always forget until it becomes urgent? | none |
 | Sat 05 Dec 12:00 | ai26-5-3 | thread | pending | The calendar mistake that ruins your week. | link (live) |
 | Sat 05 Dec 13:00 | v04b | thread | pending | A CV with "hard working" on it is a CV nobody remembers. | link (live) |
@@ -263,6 +262,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sat 05 Dec 09:00 | v04a | thread | published | YOUR BUSINESS DOESN'T NEED SOFTWARE. IT NEEDS ONE PLACE WHERE EVERYTHI | link (live) |
 | Sat 05 Dec 05:00 | ai26-5-2 | thread | published | Invoices that get forgotten. | link (live) |
 | Sat 05 Dec 03:00 | ai26-5-1 | thread | published | AI prompts that waste your time. | link (live) |
 | Fri 04 Dec 23:00 | v03e | single | published | A SIMPLE TEST: if you vanished for a week, could someone find your pas | link (live) |
