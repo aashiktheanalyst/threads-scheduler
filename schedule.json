@@ -2616,13 +2616,21 @@
     {
       "id": "ai26-6-5",
       "publish_at": "2026-12-06T22:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Why your team keeps asking for updates.\n\n3 things to try:\n\n1. Choose one shared status table.",
         "2. Give each task an owner.",
         "3. Create a view of overdue work."
       ],
-      "cta": "If you recognise this problem in your own work, start by mapping the repetitive tasks. My starter kit includes an audit tracker to help. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you recognise this problem in your own work, start by mapping the repetitive tasks. My starter kit includes an audit tracker to help. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18024579269728187",
+        "17898685263654339",
+        "18131789680916129"
+      ],
+      "cta_id": "18124321351998282",
+      "cta_used": "link",
+      "published_at": "2026-12-06T16:32:24+00:00"
     },
     {
       "id": "ai26-6-q1",
