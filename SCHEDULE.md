@@ -22,7 +22,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 | Mon 07 Dec 13:00 | v06b | thread | pending | More money won't automatically remove the stress of not knowing where  | none |
 | Mon 07 Dec 14:00 | ai26-7-q2 | single | pending | When a customer messages you, where do you track their next follow-up? | none |
 | Mon 07 Dec 18:00 | v06c | thread | pending | Imagine losing your phone tonight. What would be hardest to recover? | none |
-| Mon 07 Dec 20:30 | ai26-7-4 | thread | pending | I built a Threads scheduler because publishing every post manually is  | link (live) |
+| Mon 07 Dec 20:30 | ai26-7-4 | thread | pending | A scheduling tool offered me 15 posts a month for free. I wanted to pu | link (live) |
 | Mon 07 Dec 21:00 | v06d | carousel | pending | SQL is less about memorising commands than knowing what question to as | none |
 | Mon 07 Dec 22:00 | ai26-7-5 | thread | pending | Don't buy an AI tool until you've done this 10-minute audit. | link (live) |
 | Mon 07 Dec 23:00 | v06e | single | pending | Being a beginner in public feels uncomfortable. Staying in the same pl | none |
@@ -58,7 +58,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 | Thu 10 Dec 13:00 | v09b | thread | pending | One boring habit you keep is worth more than five impressive habits yo | none |
 | Thu 10 Dec 14:00 | ai26-10-q2 | single | pending | What AI output have you found hardest to trust? | none |
 | Thu 10 Dec 18:00 | v09c | thread | pending | SQL starts making sense when you stop studying syntax and start asking | link (live) |
-| Thu 10 Dec 20:30 | ai26-10-4 | thread | pending | One of the quickest automation demos doesn't need AI at all. | none |
+| Thu 10 Dec 20:30 | ai26-10-4 | thread | pending | Most beginners don't need more tutorials. They need someone to show th | link (live) |
 | Thu 10 Dec 21:00 | v09d | carousel | pending | A CV bullet is stronger when it shows the result and the method, not o | none |
 | Thu 10 Dec 22:00 | ai26-10-5 | thread | pending | If your business relies on you to explain every report, the report is  | link (live) |
 | Thu 10 Dec 23:00 | v09e | single | pending | Checking a balance at 3 a.m. doesn't make a plan. Give your money a ca | none |
@@ -150,7 +150,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 | Fri 18 Dec 05:00 | ai26-18-2 | thread | pending | Your content calendar needs more than a list of post ideas. | none |
 | Fri 18 Dec 09:00 | v17a | thread | pending | If you keep filtering and adding the same numbers manually, learn what | link (live) |
 | Fri 18 Dec 11:30 | ai26-18-q1 | single | pending | What kind of advice do you actually stop scrolling to read? | none |
-| Fri 18 Dec 12:00 | ai26-18-3 | thread | pending | One of my free resources reached more than 20,000 views. It taught me  | none |
+| Fri 18 Dec 12:00 | ai26-18-3 | thread | pending | One thing creating free technical resources taught me: complexity is n | none |
 | Fri 18 Dec 13:00 | v17b | thread | pending | A calendar full of other people's priorities can leave no time for you | none |
 | Fri 18 Dec 14:00 | ai26-18-q2 | single | pending | What part of creating content do you wish was easier? | none |
 | Fri 18 Dec 18:00 | v17c | thread | pending | A subscription earns its place by being useful, not by being easy to f | text |
@@ -210,7 +210,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 | Wed 23 Dec 05:00 | ai26-23-2 | thread | pending | Three records are worth reviewing before the new year. | link (live) |
 | Wed 23 Dec 09:00 | v22a | thread | pending | If you still type SUM every time you add a column, try this shortcut. | link (live) |
 | Wed 23 Dec 11:30 | ai26-23-q1 | single | pending | What repeated problem do you want to leave behind this year? | none |
-| Wed 23 Dec 12:00 | ai26-23-3 | thread | pending | Creating learning resources has made me rethink how I explain technolo | none |
+| Wed 23 Dec 12:00 | ai26-23-3 | thread | pending | Before paying for another piece of software, ask yourself one question | none |
 | Wed 23 Dec 13:00 | v22b | thread | pending | A screenshot is helpful only if you can find it when you need it. | none |
 | Wed 23 Dec 14:00 | ai26-23-q2 | single | pending | Which workflow would make next January less stressful? | none |
 | Wed 23 Dec 18:00 | v22c | thread | pending | A spending limit is easier to follow when you choose it before the dec | none |
