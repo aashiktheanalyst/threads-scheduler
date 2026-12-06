@@ -2617,11 +2617,15 @@
     {
       "id": "ai26-6-q2",
       "publish_at": "2026-12-06T14:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "What business task do you dread opening your laptop for?"
-      ]
+      ],
+      "published_ids": [
+        "18657598981007656"
+      ],
+      "published_at": "2026-12-06T09:11:50+00:00"
     },
     {
       "id": "ai26-7-1",

@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**234 pending, 62 published**
+**233 pending, 63 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sun 06 Dec 14:00 | ai26-6-q2 | single | pending | What business task do you dread opening your laptop for? | none |
 | Sun 06 Dec 18:00 | v05c | thread | pending | excel does these 5 things in seconds. most people still do them by han | link (live) |
 | Sun 06 Dec 20:30 | ai26-6-4 | thread | pending | How to test your first automation. | link (live) |
 | Sun 06 Dec 21:00 | v05d | carousel | pending | Running out of your best seller is the most expensive mistake a small  | none |
@@ -247,6 +246,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sun 06 Dec 14:00 | ai26-6-q2 | single | published | What business task do you dread opening your laptop for? | none |
 | Sun 06 Dec 13:00 | v05b | thread | published | Hot take: rest is not a reward. It's part of the work. | none |
 | Sun 06 Dec 12:00 | ai26-6-3 | thread | published | Three things to stop remembering manually. | link (live) |
 | Sun 06 Dec 11:30 | ai26-6-q1 | single | published | Which part of adult life feels unnecessarily complicated? | none |
