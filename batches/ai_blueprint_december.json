@@ -259,7 +259,7 @@
     "posts": [
       "A scheduling tool offered me 15 posts a month for free. I wanted to publish more than that in two days.",
       "Instead of immediately paying for another subscription, I looked at the process itself. I needed to store content, publish it at the right time and record whether it had been sent.",
-      "I built a GitHub repository to handle those steps. My current workflow schedules 12 posts a day without paying for that scheduling service. That's a real example from my own work.",
+      "I built a GitHub repository to handle those steps. My current workflow schedules 15 content slots a day without paying for that scheduling service. That's a real example from my own work.",
       "The important part isn't GitHub. It's the ability to look at a recurring expense, identify what you actually need and decide whether a simpler system can do the job.",
       "Try the same exercise in your business: choose one repetitive task, write down its trigger, action and expected result. Then compare the cost of doing it manually, buying a tool and building a workflow."
     ],
@@ -1654,5 +1654,642 @@
     "posts": [
       "What would count as a genuinely useful automation result for your business?"
     ]
+  },
+  {
+    "id": "ai26-7-x1",
+    "publish_at": "2026-12-07T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "If you copy the same email address into three different tools, count the copies before buying software.",
+      "Start by choosing one record as the original. Every other place should either read from it or receive a clearly defined update.",
+      "On a test record, change the address and inspect each destination. If an old address remains, the process has a gap.",
+      "You don't have to connect everything today. Fix one point where information is duplicated, then measure how many corrections it prevents."
+    ]
+  },
+  {
+    "id": "ai26-7-x2",
+    "publish_at": "2026-12-07T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "The feeling of always being behind can come from an invisible list of unfinished tasks.",
+      "When a request arrives, give it a place. When a decision is made, record it. Don't ask yourself to remember both for the next seven days.",
+      "Pick three unfinished things that are taking up space in your head. Write down the next action for each, not the whole project.",
+      "The aim isn't to turn your life into a dashboard. It's to finish work without carrying it into every quiet moment."
+    ]
+  },
+  {
+    "id": "ai26-7-x3",
+    "publish_at": "2026-12-07T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "A quote request doesn't have to become a ten-message conversation.",
+      "Example: a customer asks for a price. Start with a simple form asking for the service, quantity and delivery date. Use only the details actually needed.",
+      "Record the request with a reference. Prepare a draft quote from your approved prices, and leave unusual requests for human review.",
+      "Test it with a missing delivery date and an unexpected quantity. The workflow should ask for clarification, not invent an answer."
+    ],
+    "cta": "If you want to practise mapping a real business task, my Quick-Start Kit has a guided exercise and practical prompts. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+  },
+  {
+    "id": "ai26-8-x1",
+    "publish_at": "2026-12-08T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Want a cleaner spreadsheet? Start with what people are allowed to enter.",
+      "A date column should contain dates. A status column should use a short set of labels. A quantity column should contain numbers.",
+      "Use validation or a dropdown to reject common mistakes, and give the sheet a short instruction at the top.",
+      "When the input is consistent, the formulas and charts become much easier to trust. That's the simplest kind of business automation."
+    ]
+  },
+  {
+    "id": "ai26-8-x2",
+    "publish_at": "2026-12-08T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "You shouldn't have to apologetically ask for time to finish focused work.",
+      "If your day is broken into hundreds of little requests, decide when they actually need a response. Some can wait until a planned check-in.",
+      "Set expectations with your team or clients and keep a list of genuinely urgent situations. Don't disappear when somebody needs you.",
+      "The real aim is to give people a dependable response without allowing every notification to dictate your entire day."
+    ]
+  },
+  {
+    "id": "ai26-8-x3",
+    "publish_at": "2026-12-08T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Here's an example of a simple appointment confirmation flow.",
+      "A booking is accepted only when the date, time and contact are available. The workflow records it and prepares a confirmation using approved wording.",
+      "A reminder goes out before the appointment; a cancellation changes the booking status so the old reminder isn't sent.",
+      "Test a duplicate request and a cancellation before using it. A reminder that ignores changes creates more work than it saves."
+    ]
+  },
+  {
+    "id": "ai26-9-x1",
+    "publish_at": "2026-12-09T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Your invoice number should not require a detective investigation.",
+      "Keep a register with a unique reference, issue date, customer, amount and payment status. Avoid reusing numbers when drafts are deleted.",
+      "Use the same reference in the file name and any payment notes. Then compare payments with the register instead of guessing by amount alone.",
+      "Start with the last five invoices. If each one can be followed from issue to payment, you have the foundation for a reliable workflow."
+    ]
+  },
+  {
+    "id": "ai26-9-x2",
+    "publish_at": "2026-12-09T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Stop judging your working day by how exhausted you are at the end of it.",
+      "A good day might mean fixing one recurring problem that used to bother you every week, even if the rest of the list isn't impressive.",
+      "Choose a small repair: a missing template, a filing rule or a recurring reminder. Give it a clear finish rather than endlessly improving it.",
+      "When tomorrow becomes easier because of a decision you made today, that's progress. You don't need to look busy for it to count."
+    ]
+  },
+  {
+    "id": "ai26-9-x3",
+    "publish_at": "2026-12-09T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Here's a simple way to spot invoices that need attention without reading every email.",
+      "In a sample register, mark one invoice paid, one overdue and one due next week. Give each a clear due date and a separate status.",
+      "Use a rule that shows only unpaid invoices whose date has passed. A paid invoice should disappear from the follow-up list even if its due date is old.",
+      "If a workflow drafts a reminder, check the amount and payment record first. Automation can prepare the work without treating every customer like a late payer."
+    ],
+    "cta": "If you want to learn how to map your own invoicing and follow-up workflow, start with the free Quick-Start Kit. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+  },
+  {
+    "id": "ai26-10-x1",
+    "publish_at": "2026-12-10T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Don't let your dashboard hide missing data behind a nice-looking total.",
+      "Use a small sample export and count its rows before summarising it. Check whether blank categories or missing dates were excluded.",
+      "Add a visible note that tells the reader the reporting period and when the source was last updated.",
+      "A dashboard can look good and still omit important records. Make the checks part of the report, not a separate memory task."
+    ]
+  },
+  {
+    "id": "ai26-10-x2",
+    "publish_at": "2026-12-10T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "You don't need to be a technical person to learn how technical work is organised.",
+      "Think of a recurring household task. Something starts it, you do a few actions and you recognise when it's finished.",
+      "A workflow uses the same idea. The unfamiliar words are often describing things you already do.",
+      "Learn one example with an outcome you recognise. Once you understand the sequence, the terminology becomes much less intimidating."
+    ]
+  },
+  {
+    "id": "ai26-10-x3",
+    "publish_at": "2026-12-10T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "A useful AI assistant can tell you what it doesn't know.",
+      "Example: give it a fictional sales table with one missing price and ask for a summary. Tell it to mark missing information rather than estimate it.",
+      "Expect totals only from complete records and a separate list of exceptions. Check the total yourself against the table.",
+      "If it invents a value, fix the instruction or move the calculation into a spreadsheet. Use AI where it helps, not where exact arithmetic must be dependable."
+    ]
+  },
+  {
+    "id": "ai26-11-x1",
+    "publish_at": "2026-12-11T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "If your team asks which version of a file to use, your filing system needs a rule.",
+      "Name the source file consistently and keep it in a known folder. Separate drafts from approved outputs.",
+      "Use a date or version in delivered copies, and write down who can update the source. Don't rely on whoever opened the newest email.",
+      "When someone new joins, they should be able to find the approved file without asking three colleagues."
+    ]
+  },
+  {
+    "id": "ai26-11-x2",
+    "publish_at": "2026-12-11T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Being the only person who knows how a task works is not job security. It's a heavy responsibility.",
+      "Document the routine work so another person can cover it if you're unavailable. Keep enough detail to prevent common errors.",
+      "Your value is in your judgement and the improvements you can make, not in hiding the steps from everyone else.",
+      "A simple handover is one of the kindest things you can do for your future self."
+    ]
+  },
+  {
+    "id": "ai26-11-x3",
+    "publish_at": "2026-12-11T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Try this inventory example before deciding you need an expensive stock system.",
+      "Imagine opening stock of 20 items. Record a sale of three and a return of one using separate transaction types.",
+      "The expected quantity is 18. Check that the stock report matches the movement log and doesn't count a cancelled sale.",
+      "If you can't trace the quantity on a small example, a bigger system won't make it more understandable. Start with the movement rules."
+    ]
+  },
+  {
+    "id": "ai26-12-x1",
+    "publish_at": "2026-12-12T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "The first useful thing to teach an AI assistant is where your approved information comes from.",
+      "Make a small reference document containing your services, hours, policies and approved wording. Keep it current and avoid private customer records.",
+      "Ask for a draft response using only those facts. If the question falls outside them, ask it to flag the gap.",
+      "A good assistant helps you answer consistently. It shouldn't create a new policy every time someone asks a question."
+    ]
+  },
+  {
+    "id": "ai26-12-x2",
+    "publish_at": "2026-12-12T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "A weekend can disappear into a list you never decided to do.",
+      "When you finish work, write down the loose ends and choose which ones truly need attention before Monday. Give those a slot.",
+      "The rest can wait in a list. Not every small concern needs to be solved the moment you remember it.",
+      "A useful system gives you room to be off duty without abandoning your responsibilities."
+    ]
+  },
+  {
+    "id": "ai26-12-x3",
+    "publish_at": "2026-12-12T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "You can learn conditional logic with a fictional order form.",
+      "If a required field is missing, ask the person to complete it. If all details are present, prepare the order for review.",
+      "If the requested quantity exceeds the stock figure, flag it rather than promising delivery. Each branch has a different expected outcome.",
+      "Draw the branches on paper before connecting any tools. This is how a simple business rule becomes a workflow."
+    ],
+    "cta": "If you want a beginner-friendly place to learn workflow logic, try the AI Business Automation Quick-Start Kit. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+  },
+  {
+    "id": "ai26-13-x1",
+    "publish_at": "2026-12-13T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "The quickest way to make customer replies inconsistent is to start each one from a blank page.",
+      "Collect common questions and draft a response for each using accurate policies. Keep the answers short and easy to update.",
+      "When a new request comes in, choose the right response and personalise it with the relevant facts. Escalate anything outside the standard cases.",
+      "You're not trying to sound like a robot. You're removing the need to remember the same information every time."
+    ]
+  },
+  {
+    "id": "ai26-13-x2",
+    "publish_at": "2026-12-13T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "You can be ambitious without making every hour of your day available to work.",
+      "If a process fails the moment you take a break, try to find the part that depends on your presence. Is it an approval, a reminder or a missing record?",
+      "Create a way for routine items to wait safely until your next working window. Keep real emergencies clearly defined.",
+      "A better business should give you more control over your time, not just more ways to fill it."
+    ]
+  },
+  {
+    "id": "ai26-13-x3",
+    "publish_at": "2026-12-13T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "A simple customer feedback workflow can make complaints easier to handle.",
+      "Use a fictional feedback form that records order reference, issue and preferred contact method. Keep unnecessary personal details out of it.",
+      "Separate routine suggestions from issues requiring a response. Give each issue an owner and a target review date.",
+      "Test it with an empty message and a duplicate submission. The aim is to see what needs attention, not to let AI decide how a customer feels."
+    ]
+  },
+  {
+    "id": "ai26-14-x1",
+    "publish_at": "2026-12-14T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Your reminders are not useful if you don't know which ones you've already handled.",
+      "Put renewals or follow-ups into a list with due date, owner and completed date. A recurring reminder should create a new task for the new period.",
+      "Mark an item complete only after the action is done. Keep the prior date as a record rather than overwriting it silently.",
+      "Try it on three renewals first. You'll know what is coming next and what has actually been handled."
+    ]
+  },
+  {
+    "id": "ai26-14-x2",
+    "publish_at": "2026-12-14T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "The more complicated a topic sounds, the easier it is to postpone learning it.",
+      "Pick one useful outcome: organise customer requests, prepare a report, or keep track of renewals. Learn only enough to make that example work.",
+      "Write down what surprised you and what still needs checking. Repeating one simple exercise can teach more than watching five unrelated videos.",
+      "You don't need permission to start as a beginner. You need an example small enough to finish."
+    ]
+  },
+  {
+    "id": "ai26-14-x3",
+    "publish_at": "2026-12-14T19:00:00+05:30",
+    "status": "pending",
+    "type": "carousel",
+    "images": [
+      "carousels/resource-proof-dec2026/01-views-and-transactions.jpg",
+      "carousels/resource-proof-dec2026/02-revenue-and-transactions.jpg"
+    ],
+    "caption": "A free resource helped me see what beginners value.\n\nMy store recorded 542 transactions (including free downloads), 2.3K views and $8.15 revenue over one month. Those aren't 542 paid customers or Blueprint sales.\n\nI created that Excel and data analysis resource to simplify technical learning. The response encouraged me to take the same approach with business automation: clear steps, familiar tasks and practical exercises.\n\nStart by learning one workflow you can use, not ten new tools.",
+    "cta": "The new AI Business Automation Quick-Start Kit includes five modules, prompts, trackers and a guided first exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+  },
+  {
+    "id": "ai26-15-x1",
+    "publish_at": "2026-12-15T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "When you send a file every Monday, make the output predictable before automating it.",
+      "Decide the reporting period, source folder and approved file name. Keep a copy of one correct report as a comparison.",
+      "When new data arrives, check its row count and required columns. If something is missing, stop and ask rather than sending a partial report.",
+      "A repeatable report is a sequence of small checks. Automation can help once those checks are clear."
+    ]
+  },
+  {
+    "id": "ai26-15-x2",
+    "publish_at": "2026-12-15T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "I prefer a small improvement that survives a busy week to an elaborate productivity plan that only works on a calm day.",
+      "If a routine requires an hour every morning, it will probably be skipped when life gets messy. Identify the one step that matters most.",
+      "Make that step easy to do and visible when it's missed. Add the rest only if it genuinely helps.",
+      "A system does its best work on the days you don't feel motivated enough to maintain it."
+    ]
+  },
+  {
+    "id": "ai26-15-x3",
+    "publish_at": "2026-12-15T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Here's one way to test a spreadsheet-based expense workflow without real financial information.",
+      "Create four fictional records: two complete, one missing a category and one duplicated. Calculate the total of complete unique records.",
+      "Assign the missing category to a review list. Keep the duplicate out of the total until someone checks whether it is a different transaction.",
+      "A small test like this reveals whether your process protects the numbers before it sends a report or creates an alert."
+    ],
+    "cta": "The Quick-Start Kit includes a guided first exercise and trackers to help you practise on your own task. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+  },
+  {
+    "id": "ai26-16-x1",
+    "publish_at": "2026-12-16T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "If an AI output sounds impressive but you can't use it, change the format of the request.",
+      "Say who will read the output and what action it supports. Give the relevant facts and a limit on its length.",
+      "Ask for the exact output you need, such as a table with issue, owner and next step. Tell it to identify missing information.",
+      "Review the draft against the original request. The best prompt is the one that produces something useful enough to check."
+    ]
+  },
+  {
+    "id": "ai26-16-x2",
+    "publish_at": "2026-12-16T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "You don't have to call yourself an expert before sharing what you've learned.",
+      "Explain one task that you genuinely understand, show the process and be honest about the part you still need to practise.",
+      "People don't need you to know everything. They need to know what they can safely take from your explanation.",
+      "The same applies to learning AI: confidence comes from checking real work, not from learning the most impressive words."
+    ]
+  },
+  {
+    "id": "ai26-16-x3",
+    "publish_at": "2026-12-16T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "A reusable prompt can make repeated summaries less frustrating.",
+      "Example: use a fictional meeting note. Ask for decisions, tasks, owners and deadlines, and forbid adding names or dates that weren't stated.",
+      "Read the output alongside the note. Anything with no owner should say 'not assigned' instead of appearing as a complete task.",
+      "Once it behaves reliably, save the instruction for the next meeting and keep a person responsible for confirming the actions."
+    ]
+  },
+  {
+    "id": "ai26-17-x1",
+    "publish_at": "2026-12-17T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "A lost sales enquiry often starts as a perfectly ordinary message.",
+      "Create a place to record each enquiry, the last response, the next action and whether a decision has been made.",
+      "At the start of your review, filter open requests whose next-action date is due. Close those that are resolved rather than letting them clutter the list.",
+      "The first sales improvement may be knowing who is waiting, not finding ten more people to contact."
+    ]
+  },
+  {
+    "id": "ai26-17-x2",
+    "publish_at": "2026-12-17T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "A business doesn't become less personal when the admin gets simpler.",
+      "A template can help you remember the questions to ask, but you should still listen when a customer's situation is different.",
+      "Automate gathering routine details and preparing the background. Leave judgment, promises and sensitive decisions with people.",
+      "The goal isn't fewer human conversations. It's making the conversations you do have more helpful."
+    ]
+  },
+  {
+    "id": "ai26-17-x3",
+    "publish_at": "2026-12-17T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Try a quotation approval workflow with fictional prices.",
+      "A standard request with complete details can produce a draft from an approved table. A custom request or discount should go to a person for review.",
+      "Record the current version and whether it was approved. When a quote is revised, make the old version clearly inactive.",
+      "This prevents the system from sending a draft as if it were a confirmed offer. Test both a standard and an unusual request."
+    ],
+    "cta": "The starter kit teaches the basics of mapping and testing a workflow before choosing tools. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+  },
+  {
+    "id": "ai26-18-x1",
+    "publish_at": "2026-12-18T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "If you need to search old conversations to answer a routine question, make a better reference.",
+      "Write down your most common internal questions and the current answers. Add the date and the person responsible for keeping each answer current.",
+      "Store the reference where the team can find it. If a policy changes, update the reference before changing any automated draft.",
+      "This is a small way to improve consistency without buying another platform."
+    ]
+  },
+  {
+    "id": "ai26-18-x2",
+    "publish_at": "2026-12-18T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Not every improvement deserves a new app on your phone.",
+      "Before installing one, ask whether a tool you already use can handle the task with a template or a reminder. Keep it easy to find.",
+      "If the existing tool is unreliable or creates extra work, compare alternatives against the actual requirement rather than the feature list.",
+      "The right system is often the one you'll still use three months from now."
+    ]
+  },
+  {
+    "id": "ai26-18-x3",
+    "publish_at": "2026-12-18T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Here's a test for a simple document sorting workflow.",
+      "Make sample files with clear names and one with no useful name. Define the categories and where the files should end up.",
+      "A known document can move to its category. The ambiguous file should go to a review folder, not a random location.",
+      "Check that the original files remain recoverable. Automating organisation should not make important documents harder to find."
+    ]
+  },
+  {
+    "id": "ai26-19-x1",
+    "publish_at": "2026-12-19T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "A checklist is more than a list of things you hope to remember.",
+      "For each item, say what counts as done. 'Check report' is vague; 'compare the total with the approved source' is something you can verify.",
+      "If a step fails, write down what to do next and who can resolve it. Don't simply continue because the item exists.",
+      "Try the checklist on a small task with someone unfamiliar with it. The unclear steps become obvious."
+    ]
+  },
+  {
+    "id": "ai26-19-x2",
+    "publish_at": "2026-12-19T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "There is no shame in needing a reference while you work.",
+      "People forget shortcuts, formulas and exact instructions. A useful note can return that knowledge in a few seconds.",
+      "Write your references around actual tasks, not around the entire tool. Include what the output should look like and where mistakes tend to happen.",
+      "The better your reference, the less energy you waste pretending to remember everything."
+    ]
+  },
+  {
+    "id": "ai26-19-x3",
+    "publish_at": "2026-12-19T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "A completed status should mean something real, not just a checked box.",
+      "In a fictional order tracker, move an order from received to prepared to dispatched. Require a reference for the dispatch step.",
+      "An exception, such as missing stock, gets its own status and owner. It shouldn't appear as dispatched simply because time has passed.",
+      "Compare the transaction log and the final status. A dependable workflow can explain why the item is where it is."
+    ]
+  },
+  {
+    "id": "ai26-20-x1",
+    "publish_at": "2026-12-20T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Before merging two lists, decide how you'll know two records refer to the same thing.",
+      "Names can be spelled differently. Use a reliable identifier where one exists, and keep a separate review list for uncertain matches.",
+      "On a sample, check the unmatched records as well as the successful matches. Don't assume a large join is correct because it returned rows.",
+      "A clean join saves repeated correction, but a wrong join can spread errors across every report using it."
+    ]
+  },
+  {
+    "id": "ai26-20-x2",
+    "publish_at": "2026-12-20T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "It's normal for a new system to feel slower on day one.",
+      "You have to learn the steps, test the outcome and fix what doesn't work. That's part of the setup, not a sign that you've failed.",
+      "Give a small improvement a fair trial. Compare its results and effort against the old approach instead of assuming it is better.",
+      "Keep what genuinely helps. A system is a tool for your work, not something you owe loyalty to."
+    ]
+  },
+  {
+    "id": "ai26-20-x3",
+    "publish_at": "2026-12-20T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Here's a small way to handle repeated form submissions.",
+      "Give each fictional submission a unique reference. When the same reference appears again, flag it as a possible repeat.",
+      "Check whether the second submission changed any information before rejecting it. Sometimes it is a legitimate correction.",
+      "Test a new record, a duplicate and a corrected record. A workflow should know the difference or ask a person to decide."
+    ],
+    "cta": "If you want to try the same style of exercise with your own repetitive tasks, the Quick-Start Kit gives you a structured beginning. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+  },
+  {
+    "id": "ai26-21-x1",
+    "publish_at": "2026-12-21T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "If your AI summary is used to make a decision, ask where every important number came from.",
+      "Give the tool a clearly labelled source with the period and metric definitions. Ask it to quote the relevant figures without inventing explanations.",
+      "Check any percentage or change with a separate calculation. If it lacks data, make that absence visible.",
+      "A good report can say 'not enough information'. That is more useful than a confident answer that isn't supported."
+    ]
+  },
+  {
+    "id": "ai26-21-x2",
+    "publish_at": "2026-12-21T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "You can learn a whole new skill by solving one tiny problem at a time.",
+      "Start with something familiar enough that you can recognise a good answer. A simple tracker or a repeatable email is enough.",
+      "Write down which part you did manually and which part a tool handled. That distinction will help you understand how to improve the process.",
+      "Learning becomes less overwhelming when each step produces something you can actually see."
+    ]
+  },
+  {
+    "id": "ai26-21-x3",
+    "publish_at": "2026-12-21T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "A sample customer request can teach you more than a long list of automation tool names.",
+      "Take an imaginary request asking for a service and a date. Write the first action, the data required and the desired response.",
+      "Use separate steps for checking availability, preparing a reply and getting approval if needed. Never promise availability you haven't confirmed.",
+      "Test an unavailable date and a missing detail. You now have a small, observable workflow rather than an abstract idea."
+    ]
+  },
+  {
+    "id": "ai26-22-x1",
+    "publish_at": "2026-12-22T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "A task passed between two people should not disappear into an inbox.",
+      "Give the handoff a clear reference, the work completed so far, and the action the next person needs to take.",
+      "Include a date and a way to flag problems. The receiving person should be able to see what is expected without digging through old messages.",
+      "Try this on one regular handoff first. If it works, use the same structure for other recurring tasks."
+    ]
+  },
+  {
+    "id": "ai26-22-x2",
+    "publish_at": "2026-12-22T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "If you always say yes to every new request, even your best system will eventually fill up.",
+      "Write down what you're responsible for, what needs someone else's decision and what can wait. Check capacity before promising a date.",
+      "A simple system can show the workload, but it cannot make an impossible deadline reasonable.",
+      "Good boundaries are part of good operations. They protect the people doing the work and the people waiting for it."
+    ]
+  },
+  {
+    "id": "ai26-22-x3",
+    "publish_at": "2026-12-22T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Try a small example of an automated handover notification.",
+      "When a fictional order is ready, prepare a message with the order reference, collection details and the next action.",
+      "Send or queue it only after the readiness status is confirmed. If the order is cancelled, remove it from the notification list.",
+      "Test all three outcomes before using real orders. A message sent at the wrong time is not a successful automation."
+    ],
+    "cta": "If you're not sure how to turn a manual sequence into a workflow, the Quick-Start Kit gives you a guided place to begin. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+  },
+  {
+    "id": "ai26-23-x1",
+    "publish_at": "2026-12-23T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "A year-end review shouldn't require digging through twelve months of messages.",
+      "Pick one record that matters, such as invoices or stock movements. Gather the entries and identify missing periods or unclear statuses.",
+      "Make a copy before cleaning anything. Compare the cleaned totals with the originals and record unresolved differences.",
+      "Once you understand this year's records, you can create a simpler way to collect the next year's information."
+    ]
+  },
+  {
+    "id": "ai26-23-x2",
+    "publish_at": "2026-12-23T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Don't choose a January productivity goal because it sounds good on paper.",
+      "Choose one recurring frustration you actually experienced this year. Write down what happened the last time it caused a problem.",
+      "Decide what would count as an improvement: fewer corrections, faster replies, or a clearer record of what is waiting.",
+      "A specific problem gives you a better goal than promising to become a completely different person on January 1."
+    ]
+  },
+  {
+    "id": "ai26-23-x3",
+    "publish_at": "2026-12-23T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Here's a way to prepare a repeated task for the new year.",
+      "Take a fictional monthly report and list its sources, checks, output and reviewer. Put them in the order they actually happen.",
+      "Test the instructions with sample data before introducing automatic refresh or delivery. Capture what needs fixing.",
+      "The finished workflow should be easy to describe and easy to verify. That is something you can build on in January."
+    ]
+  },
+  {
+    "id": "ai26-24-x1",
+    "publish_at": "2026-12-24T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "Don't compare automation tools by how many features their websites list.",
+      "Write the task you need to solve, the data it uses and the constraints you cannot ignore. Set a budget you can afford.",
+      "Try the free or trial option using fictional records. Check whether its output meets your requirements and whether you can recover from errors.",
+      "A tool earns its place by solving the problem, not by claiming it can solve a hundred others."
+    ]
+  },
+  {
+    "id": "ai26-24-x2",
+    "publish_at": "2026-12-24T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "You don't need a huge workspace makeover to feel organised.",
+      "Start with the place where work gets lost. Maybe that is one folder, one inbox or a list that hasn't been updated.",
+      "Agree on what belongs there, when you will review it and where completed items go. Keep the structure short enough to remember.",
+      "A small change that makes tomorrow less frustrating is worth more than a perfect setup you never use."
+    ]
+  },
+  {
+    "id": "ai26-24-x3",
+    "publish_at": "2026-12-24T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "You can evaluate a learning resource before buying the full version.",
+      "Choose one exercise. Check whether it explains the problem, gives clear steps and helps you verify what you produced.",
+      "The free automation starter kit includes five learning modules, ten prompts, two trackers and a guided exercise so you can try its approach.",
+      "The full Blueprint extends that into 15 modules and ten guided workflow builds. Choose the learning path that fits the problem you want to solve."
+    ],
+    "cta": "Try the starter resource first and see how the learning style fits your needs. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+  },
+  {
+    "id": "ai26-25-x1",
+    "publish_at": "2026-12-25T07:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "The first thing I'd simplify next year is any task that always starts with 'where did I save that?'",
+      "Choose one category of recurring work and give its records a clear location. Use consistent names and record who is responsible for updates.",
+      "Try finding three records without relying on memory or searching old messages. Fix the parts that still take too long.",
+      "Once the information has a reliable home, you can decide whether reminders, reporting or other actions should be automated."
+    ]
+  },
+  {
+    "id": "ai26-25-x2",
+    "publish_at": "2026-12-25T16:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "You can't plan a calmer year by pretending last year's problems didn't exist.",
+      "Choose one routine that genuinely made work harder. Think about what you could change without doing more hours.",
+      "Write the smallest improvement you can start now, and decide when you will check whether it worked.",
+      "A better year doesn't require a perfect plan. It requires a few honest decisions that you can keep."
+    ]
+  },
+  {
+    "id": "ai26-25-x3",
+    "publish_at": "2026-12-25T19:00:00+05:30",
+    "status": "pending",
+    "posts": [
+      "A realistic first automation project can be described on one page.",
+      "Write the current process, the repetitive step you want to improve, the expected result and a test case. Use made-up data until it works.",
+      "Check the output manually and identify which exceptions still require your attention. Keep a record of the steps and the result.",
+      "Then decide if the workflow deserves more time. One finished improvement gives you evidence for your next decision."
+    ],
+    "cta": "If this is a skill you want to build next year, the starter kit gives you five modules and a guided first exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
   }
 ]

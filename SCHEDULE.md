@@ -2,7 +2,7 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**233 pending, 63 published**
+**290 pending, 63 published**
 
 ## Upcoming
 
@@ -15,228 +15,285 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 | Sun 06 Dec 23:00 | v05e | single | pending | YOUR CV GETS A QUICK SKIM, NOT A READ. People say recruiters spend sec | link (live) |
 | Mon 07 Dec 03:00 | ai26-7-1 | thread | pending | AI won't fix a messy business. | none |
 | Mon 07 Dec 05:00 | ai26-7-2 | thread | pending | Your next customer might already be hiding in yesterday's messages. | link (live) |
+| Mon 07 Dec 07:00 | ai26-7-x1 | thread | pending | If you copy the same email address into three different tools, count t | none |
 | Mon 07 Dec 09:00 | v06a | thread | pending | Your CV has one job: make the reader want to know more. The objective  | link (live) |
 | Mon 07 Dec 11:30 | ai26-7-q1 | single | pending | What is the one everyday task you wish somebody would take off your pl | none |
 | Mon 07 Dec 12:00 | ai26-7-3 | thread | pending | I learned more about automation from messy reports than from watching  | none |
 | Mon 07 Dec 13:00 | v06b | thread | pending | More money won't automatically remove the stress of not knowing where  | none |
 | Mon 07 Dec 14:00 | ai26-7-q2 | single | pending | When a customer messages you, where do you track their next follow-up? | none |
+| Mon 07 Dec 16:00 | ai26-7-x2 | thread | pending | The feeling of always being behind can come from an invisible list of  | none |
 | Mon 07 Dec 18:00 | v06c | thread | pending | Imagine losing your phone tonight. What would be hardest to recover? | none |
+| Mon 07 Dec 19:00 | ai26-7-x3 | thread | pending | A quote request doesn't have to become a ten-message conversation. | link (live) |
 | Mon 07 Dec 20:30 | ai26-7-4 | thread | pending | A scheduling tool offered me 15 posts a month for free. I wanted to pu | link (live) |
 | Mon 07 Dec 21:00 | v06d | carousel | pending | SQL is less about memorising commands than knowing what question to as | none |
 | Mon 07 Dec 22:00 | ai26-7-5 | thread | pending | Don't buy an AI tool until you've done this 10-minute audit. | link (live) |
 | Mon 07 Dec 23:00 | v06e | single | pending | Being a beginner in public feels uncomfortable. Staying in the same pl | none |
 | Tue 08 Dec 03:00 | ai26-8-1 | thread | pending | Being busy is not the same as running a good system. | none |
 | Tue 08 Dec 05:00 | ai26-8-2 | thread | pending | Before you paste another email into AI, do this. | none |
+| Tue 08 Dec 07:00 | ai26-8-x1 | thread | pending | Want a cleaner spreadsheet? Start with what people are allowed to ente | none |
 | Tue 08 Dec 09:00 | v07a | thread | pending | If your Excel lookup fails even though the value is right there, the d | link (live) |
 | Tue 08 Dec 11:30 | ai26-8-q1 | single | pending | Which small task keeps following you into your evenings? | none |
 | Tue 08 Dec 12:00 | ai26-8-3 | thread | pending | Data cleaning taught me why most automation problems start before the  | none |
 | Tue 08 Dec 13:00 | v07b | thread | pending | Busy isn't a personality. A full calendar can hide a week without mean | none |
 | Tue 08 Dec 14:00 | ai26-8-q2 | single | pending | What is the one process your business could not run without you? | none |
+| Tue 08 Dec 16:00 | ai26-8-x2 | thread | pending | You shouldn't have to apologetically ask for time to finish focused wo | none |
 | Tue 08 Dec 18:00 | v07c | thread | pending | The first 48 hours after payday can shape the rest of the month. | none |
+| Tue 08 Dec 19:00 | ai26-8-x3 | thread | pending | Here's an example of a simple appointment confirmation flow. | none |
 | Tue 08 Dec 20:30 | ai26-8-4 | thread | pending | Here's a tiny workflow you can test without sharing real customer info | text |
 | Tue 08 Dec 21:00 | v07d | carousel | pending | An invoice should make it easy for the customer to understand exactly  | none |
 | Tue 08 Dec 22:00 | ai26-8-5 | thread | pending | If you want AI to write better replies, stop giving it vague instructi | link (live) |
 | Tue 08 Dec 23:00 | v07e | single | pending | You don't need to remember every Excel formula. You need to know what  | none |
 | Wed 09 Dec 03:00 | ai26-9-1 | thread | pending | The problem with a messy invoice isn't how it looks. It's what happens | none |
 | Wed 09 Dec 05:00 | ai26-9-2 | thread | pending | An unpaid invoice should never depend on your memory. | link (live) |
+| Wed 09 Dec 07:00 | ai26-9-x1 | thread | pending | Your invoice number should not require a detective investigation. | none |
 | Wed 09 Dec 09:00 | v08a | thread | pending | A late invoice can be a workflow problem, not just a customer problem. | link (live) |
 | Wed 09 Dec 11:30 | ai26-9-q1 | single | pending | What's one thing you keep forgetting until it becomes urgent? | none |
 | Wed 09 Dec 12:00 | ai26-9-3 | thread | pending | I used to work with reporting tasks that required many sources to agre | none |
 | Wed 09 Dec 13:00 | v08b | thread | pending | Ten minutes of unfinished life admin can occupy your mind for an entir | none |
 | Wed 09 Dec 14:00 | ai26-9-q2 | single | pending | What would make sending invoices easier for you: creation, tracking, o | none |
+| Wed 09 Dec 16:00 | ai26-9-x2 | thread | pending | Stop judging your working day by how exhausted you are at the end of i | none |
 | Wed 09 Dec 18:00 | v08c | thread | pending | Your CV bullet should answer a question the hiring manager actually ca | text |
+| Wed 09 Dec 19:00 | ai26-9-x3 | thread | pending | Here's a simple way to spot invoices that need attention without readi | link (live) |
 | Wed 09 Dec 20:30 | ai26-9-4 | thread | pending | Here's what a simple payment tracker can reveal, using fictional numbe | link (live) |
 | Wed 09 Dec 21:00 | v08d | carousel | pending | A budget should fit your actual income and essential costs. Use this l | none |
 | Wed 09 Dec 22:00 | ai26-9-5 | thread | pending | The most useful automation is often a boring spreadsheet. | link (live) |
 | Wed 09 Dec 23:00 | v08e | single | pending | Rest is not lost productivity. An exhausted brain can turn a simple de | none |
 | Thu 10 Dec 03:00 | ai26-10-1 | thread | pending | Don't confuse knowing AI terms with knowing how to automate work. | none |
 | Thu 10 Dec 05:00 | ai26-10-2 | thread | pending | Three checks make an AI summary far more useful. | none |
+| Thu 10 Dec 07:00 | ai26-10-x1 | thread | pending | Don't let your dashboard hide missing data behind a nice-looking total | none |
 | Thu 10 Dec 09:00 | v09a | thread | pending | The spending you barely notice can be harder to manage than the big bi | none |
 | Thu 10 Dec 11:30 | ai26-10-q1 | single | pending | What part of your workday makes you feel busy without making progress? | none |
 | Thu 10 Dec 12:00 | ai26-10-3 | thread | pending | Power Query was one of the most useful lessons from my analyst work. | none |
 | Thu 10 Dec 13:00 | v09b | thread | pending | One boring habit you keep is worth more than five impressive habits yo | none |
 | Thu 10 Dec 14:00 | ai26-10-q2 | single | pending | What AI output have you found hardest to trust? | none |
+| Thu 10 Dec 16:00 | ai26-10-x2 | thread | pending | You don't need to be a technical person to learn how technical work is | none |
 | Thu 10 Dec 18:00 | v09c | thread | pending | SQL starts making sense when you stop studying syntax and start asking | link (live) |
+| Thu 10 Dec 19:00 | ai26-10-x3 | thread | pending | A useful AI assistant can tell you what it doesn't know. | none |
 | Thu 10 Dec 20:30 | ai26-10-4 | thread | pending | Most beginners don't need more tutorials. They need someone to show th | link (live) |
 | Thu 10 Dec 21:00 | v09d | carousel | pending | A CV bullet is stronger when it shows the result and the method, not o | none |
 | Thu 10 Dec 22:00 | ai26-10-5 | thread | pending | If your business relies on you to explain every report, the report is  | link (live) |
 | Thu 10 Dec 23:00 | v09e | single | pending | Checking a balance at 3 a.m. doesn't make a plan. Give your money a ca | none |
 | Fri 11 Dec 03:00 | ai26-11-1 | thread | pending | More apps won't make your business more organized. | none |
 | Fri 11 Dec 05:00 | ai26-11-2 | thread | pending | Stop checking every stock item manually before you order. | link (live) |
+| Fri 11 Dec 07:00 | ai26-11-x1 | thread | pending | If your team asks which version of a file to use, your filing system n | none |
 | Fri 11 Dec 09:00 | v10a | thread | pending | If your attendance report takes hours to prepare, look at how the data | none |
 | Fri 11 Dec 11:30 | ai26-11-q1 | single | pending | What do you spend too much time looking for? | none |
 | Fri 11 Dec 12:00 | ai26-11-3 | thread | pending | Building dashboards made me appreciate something that sounds boring: c | none |
 | Fri 11 Dec 13:00 | v10b | thread | pending | You're comparing your entire career to a few seconds of somebody else' | none |
 | Fri 11 Dec 14:00 | ai26-11-q2 | single | pending | Which business records would you want connected in one place? | none |
+| Fri 11 Dec 16:00 | ai26-11-x2 | thread | pending | Being the only person who knows how a task works is not job security.  | none |
 | Fri 11 Dec 18:00 | v10c | thread | pending | A growing sales number doesn't tell you whether your business is actua | link (live) |
+| Fri 11 Dec 19:00 | ai26-11-x3 | thread | pending | Try this inventory example before deciding you need an expensive stock | none |
 | Fri 11 Dec 20:30 | ai26-11-4 | thread | pending | I built a small business Excel system around sales, inventory and clie | none |
 | Fri 11 Dec 21:00 | v10d | carousel | pending | The best Excel shortcut is the one you will use again tomorrow. Pick o | none |
 | Fri 11 Dec 22:00 | ai26-11-5 | thread | pending | Inventory automation cannot rescue an inventory record that nobody upd | link (live) |
 | Fri 11 Dec 23:00 | v10e | single | pending | Someone else's career milestone is not evidence that you're falling be | none |
 | Sat 12 Dec 03:00 | ai26-12-1 | thread | pending | Most beginners don't need an AI agent. They need their first finished  | none |
 | Sat 12 Dec 05:00 | ai26-12-2 | thread | pending | Your business needs a way to find the next action, not another task li | none |
+| Sat 12 Dec 07:00 | ai26-12-x1 | thread | pending | The first useful thing to teach an AI assistant is where your approved | none |
 | Sat 12 Dec 09:00 | v11a | thread | pending | The filename on your CV is a tiny detail that can make a recruiter's w | link (live) |
 | Sat 12 Dec 11:30 | ai26-12-q1 | single | pending | What skill have you been wanting to learn but keep postponing? | none |
 | Sat 12 Dec 12:00 | ai26-12-3 | thread | pending | I've worked with Excel, Power BI and SQL, but I don't think everyone n | none |
 | Sat 12 Dec 13:00 | v11b | thread | pending | A rejection can tell you what didn't work this time. It doesn't tell y | none |
 | Sat 12 Dec 14:00 | ai26-12-q2 | single | pending | Would you rather have a step-by-step guide or a ready-made workflow to | none |
+| Sat 12 Dec 16:00 | ai26-12-x2 | thread | pending | A weekend can disappear into a list you never decided to do. | none |
 | Sat 12 Dec 18:00 | v11c | thread | pending | Freelance income is unpredictable. Your system for tracking it doesn't | text |
+| Sat 12 Dec 19:00 | ai26-12-x3 | thread | pending | You can learn conditional logic with a fictional order form. | link (live) |
 | Sat 12 Dec 20:30 | ai26-12-4 | thread | pending | Look inside the free kit before spending anything on a course. | link (live) |
 | Sat 12 Dec 21:00 | v11d | carousel | pending | A dropdown can prevent inconsistent attendance labels before they ente | none |
 | Sat 12 Dec 22:00 | ai26-12-5 | thread | pending | Here is how I'd spend the first 30 minutes learning business automatio | link (live) |
 | Sat 12 Dec 23:00 | v11e | single | pending | One afternoon organising subscriptions, files and account recovery can | none |
 | Sun 13 Dec 03:00 | ai26-13-1 | thread | pending | Don't automate a customer relationship. Automate the admin around it. | none |
 | Sun 13 Dec 05:00 | ai26-13-2 | thread | pending | A support inbox feels chaotic when every message looks equally urgent. | link (live) |
+| Sun 13 Dec 07:00 | ai26-13-x1 | thread | pending | The quickest way to make customer replies inconsistent is to start eac | none |
 | Sun 13 Dec 09:00 | v12a | thread | pending | You don't need a database theory degree to start learning SQL. | none |
 | Sun 13 Dec 11:30 | ai26-13-q1 | single | pending | Which notification would you happily never receive again? | none |
 | Sun 13 Dec 12:00 | ai26-13-3 | thread | pending | One important lesson from my reporting background: being fast is not t | none |
 | Sun 13 Dec 13:00 | v12b | thread | pending | When life feels complicated, a few repeatable decisions can be more us | none |
 | Sun 13 Dec 14:00 | ai26-13-q2 | single | pending | What part of customer support would you never let AI handle alone? | none |
+| Sun 13 Dec 16:00 | ai26-13-x2 | thread | pending | You can be ambitious without making every hour of your day available t | none |
 | Sun 13 Dec 18:00 | v12c | thread | pending | If an invoice is overdue, the first useful question is whether the fol | link (live) |
+| Sun 13 Dec 19:00 | ai26-13-x3 | thread | pending | A simple customer feedback workflow can make complaints easier to hand | none |
 | Sun 13 Dec 20:30 | ai26-13-4 | thread | pending | Try this before and after comparison with a fictional customer questio | text |
 | Sun 13 Dec 21:00 | v12d | carousel | pending | A recurring payment is easy to miss precisely because it is small. Use | none |
 | Sun 13 Dec 22:00 | ai26-13-5 | thread | pending | An AI prompt is only useful when it fits the work around it. | link (live) |
 | Sun 13 Dec 23:00 | v12e | single | pending | If Saturday keeps absorbing work that didn't fit into Monday to Friday | none |
 | Mon 14 Dec 03:00 | ai26-14-1 | thread | pending | Your brain should not be your company's reminder app. | none |
 | Mon 14 Dec 05:00 | ai26-14-2 | thread | pending | Your calendar is not useful if the event has no context. | none |
+| Mon 14 Dec 07:00 | ai26-14-x1 | thread | pending | Your reminders are not useful if you don't know which ones you've alre | none |
 | Mon 14 Dec 09:00 | v13a | thread | pending | Losing your phone should not mean losing access to your whole life. | none |
 | Mon 14 Dec 11:30 | ai26-14-q1 | single | pending | What personal deadline do you keep remembering at the last minute? | none |
 | Mon 14 Dec 12:00 | ai26-14-3 | thread | pending | My job as an analyst was not simply making charts look nice. | none |
 | Mon 14 Dec 13:00 | v13b | thread | pending | Avoiding your bank balance can make the uncertainty feel bigger than t | none |
 | Mon 14 Dec 14:00 | ai26-14-q2 | single | pending | Which booking or scheduling issue wastes the most time in your busines | none |
+| Mon 14 Dec 16:00 | ai26-14-x2 | thread | pending | The more complicated a topic sounds, the easier it is to postpone lear | none |
 | Mon 14 Dec 18:00 | v13c | thread | pending | When Excel breaks, don't start rewriting the whole workbook. Ask which | link (live) |
+| Mon 14 Dec 19:00 | ai26-14-x3 | carousel | pending | A free resource helped me see what beginners value. | link (live) |
 | Mon 14 Dec 20:30 | ai26-14-4 | thread | pending | Here's a real feature of the premium Blueprint that I find important:  | link (live) |
 | Mon 14 Dec 21:00 | v13d | carousel | pending | A lookup can fail because of one invisible space. Here are five useful | none |
 | Mon 14 Dec 22:00 | ai26-14-5 | thread | pending | Before automating appointments, define the rules you actually follow. | link (live) |
 | Mon 14 Dec 23:00 | v13e | single | pending | Instead of 'responsible for customer emails', describe what you did, h | none |
 | Tue 15 Dec 03:00 | ai26-15-1 | thread | pending | An automated process that fails silently is worse than a manual proces | none |
 | Tue 15 Dec 05:00 | ai26-15-2 | thread | pending | How do you know if your automation actually saves time? | link (live) |
+| Tue 15 Dec 07:00 | ai26-15-x1 | thread | pending | When you send a file every Monday, make the output predictable before  | none |
 | Tue 15 Dec 09:00 | v14a | thread | pending | A yearly expense is not a surprise just because it arrives once a year | link (live) |
 | Tue 15 Dec 11:30 | ai26-15-q1 | single | pending | If you could reclaim an hour of your day, what would you do with it? | none |
 | Tue 15 Dec 12:00 | ai26-15-3 | thread | pending | I know the frustration of generating reports from inconsistent files. | none |
 | Tue 15 Dec 13:00 | v14b | thread | pending | Feeling behind is not the same thing as being behind. | none |
 | Tue 15 Dec 14:00 | ai26-15-q2 | single | pending | If you could reclaim one hour of your working day, what would you do w | none |
+| Tue 15 Dec 16:00 | ai26-15-x2 | thread | pending | I prefer a small improvement that survives a busy week to an elaborate | none |
 | Tue 15 Dec 18:00 | v14c | thread | pending | The first interview question is not an invitation to narrate your whol | text |
+| Tue 15 Dec 19:00 | ai26-15-x3 | thread | pending | Here's one way to test a spreadsheet-based expense workflow without re | link (live) |
 | Tue 15 Dec 20:30 | ai26-15-4 | thread | pending | Here's a simple way to put a number on repetitive work, using an examp | link (live) |
 | Tue 15 Dec 21:00 | v14d | carousel | pending | A budget is more useful when it shows the difference between the plan  | none |
 | Tue 15 Dec 22:00 | ai26-15-5 | thread | pending | Choose the first task to automate based on evidence, not excitement. | link (live) |
 | Tue 15 Dec 23:00 | v14e | single | pending | Put the things you reach for every morning in the same place. Fewer sm | none |
 | Wed 16 Dec 03:00 | ai26-16-1 | thread | pending | Don't let AI turn an unclear business problem into a very detailed wro | none |
 | Wed 16 Dec 05:00 | ai26-16-2 | thread | pending | Use this prompt when you want to improve a repetitive task. | none |
+| Wed 16 Dec 07:00 | ai26-16-x1 | thread | pending | If an AI output sounds impressive but you can't use it, change the for | none |
 | Wed 16 Dec 09:00 | v15a | thread | pending | Your bank balance is not your profit statement. | link (live) |
 | Wed 16 Dec 11:30 | ai26-16-q1 | single | pending | What's one routine you still do the hard way? | none |
 | Wed 16 Dec 12:00 | ai26-16-3 | thread | pending | Learning SQL helped me become more comfortable with asking specific qu | none |
 | Wed 16 Dec 13:00 | v15b | thread | pending | The important things in life are often quiet until something goes wron | none |
 | Wed 16 Dec 14:00 | ai26-16-q2 | single | pending | Which feels harder to you: writing good prompts or connecting tools? | none |
+| Wed 16 Dec 16:00 | ai26-16-x2 | thread | pending | You don't have to call yourself an expert before sharing what you've l | none |
 | Wed 16 Dec 18:00 | v15c | thread | pending | A payroll mistake can start with one inconsistent attendance entry. | none |
+| Wed 16 Dec 19:00 | ai26-16-x3 | thread | pending | A reusable prompt can make repeated summaries less frustrating. | none |
 | Wed 16 Dec 20:30 | ai26-16-4 | thread | pending | The paid Blueprint includes 50 individually structured AI prompts. Her | link (live) |
 | Wed 16 Dec 21:00 | v15d | carousel | pending | A readable CV is worth more than an elaborate layout that makes key in | none |
 | Wed 16 Dec 22:00 | ai26-16-5 | thread | pending | If you use AI for the same job every week, stop starting with a blank  | link (live) |
 | Wed 16 Dec 23:00 | v15e | single | pending | It's reasonable to want work that pays fairly and leaves you with a li | none |
 | Thu 17 Dec 03:00 | ai26-17-1 | thread | pending | You can run a business on simple systems. Complicated is not automatic | none |
 | Thu 17 Dec 05:00 | ai26-17-2 | thread | pending | A weekly sales review needs three useful questions. | link (live) |
+| Thu 17 Dec 07:00 | ai26-17-x1 | thread | pending | A lost sales enquiry often starts as a perfectly ordinary message. | none |
 | Thu 17 Dec 09:00 | v16a | thread | pending | You can tailor a CV without inventing a single new achievement. | none |
 | Thu 17 Dec 11:30 | ai26-17-q1 | single | pending | What is one thing you wish you had organised a year ago? | none |
 | Thu 17 Dec 12:00 | ai26-17-3 | thread | pending | I started creating digital products because I enjoy making complicated | none |
 | Thu 17 Dec 13:00 | v16b | thread | pending | A boundary around your rate protects your time as well as your income. | none |
 | Thu 17 Dec 14:00 | ai26-17-q2 | single | pending | What is one sales step you would like to make repeatable? | none |
+| Thu 17 Dec 16:00 | ai26-17-x2 | thread | pending | A business doesn't become less personal when the admin gets simpler. | none |
 | Thu 17 Dec 18:00 | v16c | thread | pending | Before trusting a spreadsheet total, check how the result was produced | link (live) |
+| Thu 17 Dec 19:00 | ai26-17-x3 | thread | pending | Try a quotation approval workflow with fictional prices. | link (live) |
 | Thu 17 Dec 20:30 | ai26-17-4 | thread | pending | Here's a demo of a basic sales pipeline using fictional leads. | text |
 | Thu 17 Dec 21:00 | v16d | carousel | pending | Margin and markup answer different questions. Compare these formulas o | none |
 | Thu 17 Dec 22:00 | ai26-17-5 | thread | pending | Your sales process shouldn't depend on remembering who sounded interes | link (live) |
 | Thu 17 Dec 23:00 | v16e | single | pending | Excel confidence isn't knowing every formula. It's knowing how to inve | none |
 | Fri 18 Dec 03:00 | ai26-18-1 | thread | pending | Productivity isn't about filling every empty space in your day. | none |
 | Fri 18 Dec 05:00 | ai26-18-2 | thread | pending | Your content calendar needs more than a list of post ideas. | none |
+| Fri 18 Dec 07:00 | ai26-18-x1 | thread | pending | If you need to search old conversations to answer a routine question,  | none |
 | Fri 18 Dec 09:00 | v17a | thread | pending | If you keep filtering and adding the same numbers manually, learn what | link (live) |
 | Fri 18 Dec 11:30 | ai26-18-q1 | single | pending | What kind of advice do you actually stop scrolling to read? | none |
 | Fri 18 Dec 12:00 | ai26-18-3 | thread | pending | One thing creating free technical resources taught me: complexity is n | none |
 | Fri 18 Dec 13:00 | v17b | thread | pending | A calendar full of other people's priorities can leave no time for you | none |
 | Fri 18 Dec 14:00 | ai26-18-q2 | single | pending | What part of creating content do you wish was easier? | none |
+| Fri 18 Dec 16:00 | ai26-18-x2 | thread | pending | Not every improvement deserves a new app on your phone. | none |
 | Fri 18 Dec 18:00 | v17c | thread | pending | A subscription earns its place by being useful, not by being easy to f | text |
+| Fri 18 Dec 19:00 | ai26-18-x3 | thread | pending | Here's a test for a simple document sorting workflow. | none |
 | Fri 18 Dec 20:30 | ai26-18-4 | thread | pending | Here's what my scheduled content system genuinely demonstrates. | link (live) |
 | Fri 18 Dec 21:00 | v17d | carousel | pending | These three formulas can turn repeated manual report work into somethi | none |
 | Fri 18 Dec 22:00 | ai26-18-5 | thread | pending | Want to automate content without losing the human part? | link (live) |
 | Fri 18 Dec 23:00 | v17e | single | pending | You can love your work and need a break from it. Both can be true with | none |
 | Sat 19 Dec 03:00 | ai26-19-1 | thread | pending | Your work should not be a collection of emergencies. | none |
 | Sat 19 Dec 05:00 | ai26-19-2 | thread | pending | Three simple rules for a business checklist people will actually use. | link (live) |
+| Sat 19 Dec 07:00 | ai26-19-x1 | thread | pending | A checklist is more than a list of things you hope to remember. | none |
 | Sat 19 Dec 09:00 | v18a | thread | pending | Saving is easier to plan when you know the money you actually have ava | none |
 | Sat 19 Dec 11:30 | ai26-19-q1 | single | pending | What task do you put off because it feels more complicated than it is? | none |
 | Sat 19 Dec 12:00 | ai26-19-3 | thread | pending | Working across different sources taught me the value of written defini | none |
 | Sat 19 Dec 13:00 | v18b | thread | pending | Interview nerves often get worse when you're trying to remember a perf | none |
 | Sat 19 Dec 14:00 | ai26-19-q2 | single | pending | Which part of your daily work would be difficult for someone else to t | none |
+| Sat 19 Dec 16:00 | ai26-19-x2 | thread | pending | There is no shame in needing a reference while you work. | none |
 | Sat 19 Dec 18:00 | v18c | thread | pending | Your CV introduction should make one thing clear: why you're relevant  | link (live) |
+| Sat 19 Dec 19:00 | ai26-19-x3 | thread | pending | A completed status should mean something real, not just a checked box. | none |
 | Sat 19 Dec 20:30 | ai26-19-4 | thread | pending | Seven interactive Notion business trackers are included in the full Bl | link (live) |
 | Sat 19 Dec 21:00 | v18d | carousel | pending | Backing up files is only half the job. Try restoring one file so you k | none |
 | Sat 19 Dec 22:00 | ai26-19-5 | thread | pending | Writing a process down is an automation skill most people overlook. | link (live) |
 | Sat 19 Dec 23:00 | v18e | single | pending | A saving habit you can afford and sustain is more useful than an ambit | none |
 | Sun 20 Dec 03:00 | ai26-20-1 | thread | pending | Don't automate something simply because it annoys you. | none |
 | Sun 20 Dec 05:00 | ai26-20-2 | thread | pending | Here's a better way to deal with duplicate data entry. | none |
+| Sun 20 Dec 07:00 | ai26-20-x1 | thread | pending | Before merging two lists, decide how you'll know two records refer to  | none |
 | Sun 20 Dec 09:00 | v19a | thread | pending | Sending an invoice is not the same as tracking whether it gets paid. | link (live) |
 | Sun 20 Dec 11:30 | ai26-20-q1 | single | pending | What is the smallest habit that makes your week easier? | none |
 | Sun 20 Dec 12:00 | ai26-20-3 | thread | pending | Excel and database work made me notice how frustrating duplicate recor | none |
 | Sun 20 Dec 13:00 | v19b | thread | pending | A weekly review shouldn't feel like a second job. Its purpose is to pr | none |
 | Sun 20 Dec 14:00 | ai26-20-q2 | single | pending | What's the most annoying error that keeps returning in your workflow? | none |
+| Sun 20 Dec 16:00 | ai26-20-x2 | thread | pending | It's normal for a new system to feel slower on day one. | none |
 | Sun 20 Dec 18:00 | v19c | thread | pending | Some of the most frustrating bills are the ones we could have planned  | none |
+| Sun 20 Dec 19:00 | ai26-20-x3 | thread | pending | Here's a small way to handle repeated form submissions. | link (live) |
 | Sun 20 Dec 20:30 | ai26-20-4 | thread | pending | One of the most practical exercises in automation is testing failures. | none |
 | Sun 20 Dec 21:00 | v19d | carousel | pending | If your interview answer wanders, give it a structure. STAR helps you  | none |
 | Sun 20 Dec 22:00 | ai26-20-5 | thread | pending | Before connecting two tools, decide what the connection is allowed to  | link (live) |
 | Sun 20 Dec 23:00 | v19e | single | pending | Your inbox is a collection of requests, not a ranking of what matters  | none |
 | Mon 21 Dec 03:00 | ai26-21-1 | thread | pending | Your first automation should be boring enough to understand. | none |
 | Mon 21 Dec 05:00 | ai26-21-2 | thread | pending | An AI report explanation needs a clear boundary between facts and gues | link (live) |
+| Mon 21 Dec 07:00 | ai26-21-x1 | thread | pending | If your AI summary is used to make a decision, ask where every importa | none |
 | Mon 21 Dec 09:00 | v20a | thread | pending | The worst time to discover your passport has expired is when you actua | text |
 | Mon 21 Dec 11:30 | ai26-21-q1 | single | pending | What did you learn recently that you still haven't been able to apply? | none |
 | Mon 21 Dec 12:00 | ai26-21-3 | thread | pending | Forecasting and trend analysis are part of my background, and they tau | none |
 | Mon 21 Dec 13:00 | v20b | thread | pending | The simplest budget you use beats a sophisticated one you never open. | none |
 | Mon 21 Dec 14:00 | ai26-21-q2 | single | pending | Would you pay for more AI information, or for help actually implementi | none |
+| Mon 21 Dec 16:00 | ai26-21-x2 | thread | pending | You can learn a whole new skill by solving one tiny problem at a time. | none |
 | Mon 21 Dec 18:00 | v20c | thread | pending | A spreadsheet error often begins before you write the first formula. | link (live) |
+| Mon 21 Dec 19:00 | ai26-21-x3 | thread | pending | A sample customer request can teach you more than a long list of autom | none |
 | Mon 21 Dec 20:30 | ai26-21-4 | thread | pending | The 30-day interactive action and evidence tracker is an actual compon | link (live) |
 | Mon 21 Dec 21:00 | v20d | carousel | pending | Irregular income is easier to navigate when you know your essential mo | none |
 | Mon 21 Dec 22:00 | ai26-21-5 | thread | pending | The best test of an AI course is whether you can do something after th | link (live) |
 | Mon 21 Dec 23:00 | v20e | single | pending | Sometimes Sunday dread is one unfinished task taking up far too much m | none |
 | Tue 22 Dec 03:00 | ai26-22-1 | thread | pending | Busy work is not a badge of honor. | none |
 | Tue 22 Dec 05:00 | ai26-22-2 | thread | pending | Three fields can make a handoff much clearer. | none |
+| Tue 22 Dec 07:00 | ai26-22-x1 | thread | pending | A task passed between two people should not disappear into an inbox. | none |
 | Tue 22 Dec 09:00 | v21a | thread | pending | The best interview stories are specific enough to remember without mem | none |
 | Tue 22 Dec 11:30 | ai26-22-q1 | single | pending | What's a small boundary that would make your day better? | none |
 | Tue 22 Dec 12:00 | ai26-22-3 | thread | pending | In my old reporting work, fresh data was not enough if the next step w | none |
 | Tue 22 Dec 13:00 | v21b | thread | pending | Self-respect includes saying no to work that costs more than it gives  | none |
 | Tue 22 Dec 14:00 | ai26-22-q2 | single | pending | Which step do you always double-check before handing work over? | none |
+| Tue 22 Dec 16:00 | ai26-22-x2 | thread | pending | If you always say yes to every new request, even your best system will | none |
 | Tue 22 Dec 18:00 | v21c | thread | pending | Your business records should answer useful questions, not just store t | link (live) |
+| Tue 22 Dec 19:00 | ai26-22-x3 | thread | pending | Try a small example of an automated handover notification. | link (live) |
 | Tue 22 Dec 20:30 | ai26-22-4 | thread | pending | Here's how a simple handoff can be tested using a fictional order. | text |
 | Tue 22 Dec 21:00 | v21d | carousel | pending | A pivot table turns rows of transactions into a useful summary. Follow | none |
 | Tue 22 Dec 22:00 | ai26-22-5 | thread | pending | Before building an AI agent, learn triggers, actions and conditions. | link (live) |
 | Tue 22 Dec 23:00 | v21e | single | pending | Your timeline and somebody else's timeline have different starting poi | none |
 | Wed 23 Dec 03:00 | ai26-23-1 | thread | pending | Don't enter 2027 with a workflow you already know is broken. | none |
 | Wed 23 Dec 05:00 | ai26-23-2 | thread | pending | Three records are worth reviewing before the new year. | link (live) |
+| Wed 23 Dec 07:00 | ai26-23-x1 | thread | pending | A year-end review shouldn't require digging through twelve months of m | none |
 | Wed 23 Dec 09:00 | v22a | thread | pending | If you still type SUM every time you add a column, try this shortcut. | link (live) |
 | Wed 23 Dec 11:30 | ai26-23-q1 | single | pending | What repeated problem do you want to leave behind this year? | none |
 | Wed 23 Dec 12:00 | ai26-23-3 | thread | pending | Before paying for another piece of software, ask yourself one question | none |
 | Wed 23 Dec 13:00 | v22b | thread | pending | A screenshot is helpful only if you can find it when you need it. | none |
 | Wed 23 Dec 14:00 | ai26-23-q2 | single | pending | Which workflow would make next January less stressful? | none |
+| Wed 23 Dec 16:00 | ai26-23-x2 | thread | pending | Don't choose a January productivity goal because it sounds good on pap | none |
 | Wed 23 Dec 18:00 | v22c | thread | pending | A spending limit is easier to follow when you choose it before the dec | none |
+| Wed 23 Dec 19:00 | ai26-23-x3 | thread | pending | Here's a way to prepare a repeated task for the new year. | none |
 | Wed 23 Dec 20:30 | ai26-23-4 | thread | pending | The Blueprint teaches 15 modules, but the important part is what they  | link (live) |
 | Wed 23 Dec 21:00 | v22d | carousel | pending | A reminder system can keep overdue invoices visible without relying on | none |
 | Wed 23 Dec 22:00 | ai26-23-5 | thread | pending | If your January goal is 'learn AI', make it more specific today. | link (live) |
 | Wed 23 Dec 23:00 | v22e | single | pending | Tailoring a CV is not changing your history. It's putting the most rel | none |
 | Thu 24 Dec 03:00 | ai26-24-1 | thread | pending | You don't need the perfect productivity setup for the new year. | none |
 | Thu 24 Dec 05:00 | ai26-24-2 | thread | pending | How to choose an AI or automation tool without wasting money. | none |
+| Thu 24 Dec 07:00 | ai26-24-x1 | thread | pending | Don't compare automation tools by how many features their websites lis | none |
 | Thu 24 Dec 09:00 | v23a | thread | pending | Don't wait for January to discover which expenses will arrive in Janua | text |
 | Thu 24 Dec 11:30 | ai26-24-q1 | single | pending | What tool do you already use but wish you understood better? | none |
 | Thu 24 Dec 12:00 | ai26-24-3 | thread | pending | My analyst experience shaped how I think about tools. | none |
 | Thu 24 Dec 13:00 | v23b | thread | pending | December 31 is a date, not a verdict on the person you've been all yea | none |
 | Thu 24 Dec 14:00 | ai26-24-q2 | single | pending | What would make you confident enough to pay for an automation learning | none |
+| Thu 24 Dec 16:00 | ai26-24-x2 | thread | pending | You don't need a huge workspace makeover to feel organised. | none |
 | Thu 24 Dec 18:00 | v23c | thread | pending | Ten minutes spent clarifying your CV can be more useful than ten more  | link (live) |
+| Thu 24 Dec 19:00 | ai26-24-x3 | thread | pending | You can evaluate a learning resource before buying the full version. | link (live) |
 | Thu 24 Dec 20:30 | ai26-24-4 | thread | pending | The Blueprint's free and paid versions have different jobs. | link (live) |
 | Thu 24 Dec 21:00 | v23d | carousel | pending | Your repeat customers are already in your sales data. This Excel layou | none |
 | Thu 24 Dec 22:00 | ai26-24-5 | thread | pending | Don't pay for a course just because it has a big list of lessons. | link (live) |
 | Thu 24 Dec 23:00 | v23e | single | pending | Rest isn't something you unlock when your list reaches zero. The list  | none |
 | Fri 25 Dec 03:00 | ai26-25-1 | thread | pending | Your 2027 advantage is not learning every new AI tool. | none |
 | Fri 25 Dec 05:00 | ai26-25-2 | thread | pending | A simple roadmap for your first automation project in 2027. | link (live) |
+| Fri 25 Dec 07:00 | ai26-25-x1 | thread | pending | The first thing I'd simplify next year is any task that always starts  | none |
 | Fri 25 Dec 09:00 | v24a | thread | pending | Before planning next year's growth, make sure you can answer the basic | link (live) |
 | Fri 25 Dec 11:30 | ai26-25-q1 | single | pending | What is the first everyday routine you want to simplify in 2027? | none |
 | Fri 25 Dec 12:00 | ai26-25-3 | thread | pending | One thing I want to carry forward from my work as a data analyst is th | none |
 | Fri 25 Dec 13:00 | v24b | thread | pending | A quieter week can be a useful chance to prepare your next career move | none |
 | Fri 25 Dec 14:00 | ai26-25-q2 | single | pending | What would count as a genuinely useful automation result for your busi | none |
+| Fri 25 Dec 16:00 | ai26-25-x2 | thread | pending | You can't plan a calmer year by pretending last year's problems didn't | none |
 | Fri 25 Dec 18:00 | v24c | thread | pending | Excel is easier to learn when every new skill solves one problem you r | none |
+| Fri 25 Dec 19:00 | ai26-25-x3 | thread | pending | A realistic first automation project can be described on one page. | link (live) |
 | Fri 25 Dec 20:30 | ai26-25-4 | thread | pending | Here's what I actually built the Blueprint to contain. | link (live) |
 | Fri 25 Dec 21:00 | v24d | carousel | pending | Before sending an application, run this short check. Clear information | none |
 | Fri 25 Dec 22:00 | ai26-25-5 | thread | pending | Your next year doesn't have to be another year of manually repeating t | link (live) |
