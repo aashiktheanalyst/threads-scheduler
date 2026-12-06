@@ -2632,13 +2632,21 @@
     {
       "id": "ai26-6-2",
       "publish_at": "2026-12-06T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Why sales quotes take forever.\n\n3 things to try:\n\n1. Save standard scope sections.",
         "2. Keep approved service descriptions.",
         "3. Verify price and validity before sending."
       ],
-      "cta": "If this is the kind of work you want to simplify, I made a beginner starter kit with practical exercises and trackers. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If this is the kind of work you want to simplify, I made a beginner starter kit with practical exercises and trackers. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18112230008312750",
+        "18119642291029904",
+        "18651953503037802"
+      ],
+      "cta_id": "17900792748415289",
+      "cta_used": "link",
+      "published_at": "2026-12-06T00:00:36+00:00"
     },
     {
       "id": "ai26-6-3",
