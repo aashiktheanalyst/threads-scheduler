@@ -988,7 +988,7 @@
     {
       "id": "v05b",
       "publish_at": "2026-12-06T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "",
       "posts": [
         "Hot take: rest is not a reward. It's part of the work.\n\n1. You don't earn it",
@@ -997,7 +997,16 @@
         "3. Guilt is a bad manager\n\nIt makes you work slower and enjoy nothing. A guilty break gives you neither the rest nor the output.",
         "4. Put it in the calendar\n\nIf it isn't booked, it doesn't happen. Block an hour like it's a meeting with someone important. It is.",
         "5. Slow weeks aren't failures\n\nNot every week is a push. Some are for holding steady. That's a plan, not a lack of one."
-      ]
+      ],
+      "published_ids": [
+        "18081369980780037",
+        "18114582635192009",
+        "17996476511995461",
+        "18182096803444833",
+        "18106588436172281",
+        "18121997899801503"
+      ],
+      "published_at": "2026-12-06T08:15:05+00:00"
     },
     {
       "id": "v05c",
