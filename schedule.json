@@ -2667,13 +2667,20 @@
     {
       "id": "ai26-7-1",
       "publish_at": "2026-12-07T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "AI won't fix a messy business.",
         "If every customer request is recorded differently, adding AI just gives you another way to lose information.",
         "Before picking a tool, write the exact input, what happens next, and what a correct result looks like.",
         "A plain form with clean fields can outperform a complicated AI workflow. Fix the process before you automate it."
-      ]
+      ],
+      "published_ids": [
+        "17915717748589175",
+        "18105078704452125",
+        "17900334423416438",
+        "18083604275398588"
+      ],
+      "published_at": "2026-12-06T21:43:02+00:00"
     },
     {
       "id": "ai26-7-2",

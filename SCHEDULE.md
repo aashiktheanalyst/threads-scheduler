@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**285 pending, 68 published**
+**284 pending, 69 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 07 Dec 03:00 | ai26-7-1 | thread | pending | AI won't fix a messy business. | none |
 | Mon 07 Dec 05:00 | ai26-7-2 | thread | pending | Your next customer might already be hiding in yesterday's messages. | link (live) |
 | Mon 07 Dec 07:00 | ai26-7-x1 | thread | pending | If you copy the same email address into three different tools, count t | none |
 | Mon 07 Dec 09:00 | v06a | thread | pending | Your CV has one job: make the reader want to know more. The objective  | link (live) |
@@ -298,6 +297,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 07 Dec 03:00 | ai26-7-1 | thread | published | AI won't fix a messy business. | none |
 | Sun 06 Dec 23:00 | v05e | single | published | YOUR CV GETS A QUICK SKIM, NOT A READ. People say recruiters spend sec | link (live) |
 | Sun 06 Dec 22:00 | ai26-6-5 | thread | published | Why your team keeps asking for updates. | link (live) |
 | Sun 06 Dec 21:00 | v05d | carousel | published | Running out of your best seller is the most expensive mistake a small  | none |
