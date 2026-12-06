@@ -1037,13 +1037,19 @@
     {
       "id": "v05e",
       "publish_at": "2026-12-06T23:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "I made a CV template with a writing guide and interview prep, so you're not staring at a blank page at midnight. {{CV}}",
       "type": "single",
       "posts": [
         "YOUR CV GETS A QUICK SKIM, NOT A READ. People say recruiters spend seconds on it. \"Hard working team player\" tells them nothing. A number does. Cut the adjectives, keep the proof. If a line could sit on anyone's CV, delete it."
       ],
-      "cta_fallback": "What's the one line on your CV you're least sure about?"
+      "cta_fallback": "What's the one line on your CV you're least sure about?",
+      "published_ids": [
+        "18405560701166451"
+      ],
+      "cta_id": "18118939385155151",
+      "cta_used": "link",
+      "published_at": "2026-12-06T18:18:18+00:00"
     },
     {
       "id": "v05d",
