@@ -1049,7 +1049,7 @@
       "id": "v05d",
       "type": "carousel",
       "publish_at": "2026-12-06T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_05/1.jpg",
         "carousels/v2_05/2.jpg",
@@ -1060,7 +1060,11 @@
         "carousels/v2_05/7.jpg"
       ],
       "caption": "Running out of your best seller is the most expensive mistake a small shop makes. A reorder point formula fixes it with one extra column. Save it and try it on your top 10 items.",
-      "cta": ""
+      "cta": "",
+      "published_ids": [
+        "18363499819220947"
+      ],
+      "published_at": "2026-12-06T15:49:10+00:00"
     },
     {
       "id": "v06a",
@@ -2593,13 +2597,21 @@
     {
       "id": "ai26-6-4",
       "publish_at": "2026-12-06T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "How to test your first automation.\n\n3 things to try:\n\n1. Use fictional records.",
         "2. Try missing fields and duplicates.",
         "3. Check the result and document recovery."
       ],
-      "cta": "If you're curious how to build simple workflows without coding, I put together a starter kit to help you practise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you're curious how to build simple workflows without coding, I put together a starter kit to help you practise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18126402523936575",
+        "18093681125308991",
+        "18463419232193450"
+      ],
+      "cta_id": "18145082194618210",
+      "cta_used": "link",
+      "published_at": "2026-12-06T15:48:35+00:00"
     },
     {
       "id": "ai26-6-5",

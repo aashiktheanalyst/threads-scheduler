@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**289 pending, 64 published**
+**287 pending, 66 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sun 06 Dec 20:30 | ai26-6-4 | thread | pending | How to test your first automation. | link (live) |
-| Sun 06 Dec 21:00 | v05d | carousel | pending | Running out of your best seller is the most expensive mistake a small  | none |
 | Sun 06 Dec 22:00 | ai26-6-5 | thread | pending | Why your team keeps asking for updates. | link (live) |
 | Sun 06 Dec 23:00 | v05e | single | pending | YOUR CV GETS A QUICK SKIM, NOT A READ. People say recruiters spend sec | link (live) |
 | Mon 07 Dec 03:00 | ai26-7-1 | thread | pending | AI won't fix a messy business. | none |
@@ -302,6 +300,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sun 06 Dec 21:00 | v05d | carousel | published | Running out of your best seller is the most expensive mistake a small  | none |
+| Sun 06 Dec 20:30 | ai26-6-4 | thread | published | How to test your first automation. | link (live) |
 | Sun 06 Dec 18:00 | v05c | thread | published | excel does these 5 things in seconds. most people still do them by han | link (live) |
 | Sun 06 Dec 14:00 | ai26-6-q2 | single | published | What business task do you dread opening your laptop for? | none |
 | Sun 06 Dec 13:00 | v05b | thread | published | Hot take: rest is not a reward. It's part of the work. | none |
