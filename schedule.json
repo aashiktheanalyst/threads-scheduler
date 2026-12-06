@@ -1011,7 +1011,7 @@
     {
       "id": "v05c",
       "publish_at": "2026-12-06T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "these and a lot more are on a 9-page excel and sql cheat sheet i made. it's free: {{SURVIVAL}}",
       "posts": [
         "excel does these 5 things in seconds. most people still do them by hand.\n\n1. remove duplicates",
@@ -1021,7 +1021,18 @@
         "4. turn the range into a table\n\nCtrl+T. formulas fill down by themselves, headers stay visible, new rows join the table. half of the \"my formula didn't copy down\" problems just vanish.",
         "5. total in one keystroke\n\nAlt+= under a column drops in a SUM and picks the range for you. tiny, but you'll use it a hundred times a month."
       ],
-      "cta_fallback": "which of these did you not know? no judgement."
+      "cta_fallback": "which of these did you not know? no judgement.",
+      "published_ids": [
+        "18135224014829248",
+        "17923648248460984",
+        "18132454804880070",
+        "17879301330638460",
+        "18257322286313710",
+        "18123614081005449"
+      ],
+      "cta_id": "18047578322841903",
+      "cta_used": "link",
+      "published_at": "2026-12-06T13:08:06+00:00"
     },
     {
       "id": "v05e",
