@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**237 pending, 59 published**
+**235 pending, 61 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sun 06 Dec 11:30 | ai26-6-q1 | single | pending | Which part of adult life feels unnecessarily complicated? | none |
-| Sun 06 Dec 12:00 | ai26-6-3 | thread | pending | Three things to stop remembering manually. | link (live) |
 | Sun 06 Dec 13:00 | v05b | thread | pending | Hot take: rest is not a reward. It's part of the work. | none |
 | Sun 06 Dec 14:00 | ai26-6-q2 | single | pending | What business task do you dread opening your laptop for? | none |
 | Sun 06 Dec 18:00 | v05c | thread | pending | excel does these 5 things in seconds. most people still do them by han | link (live) |
@@ -250,6 +248,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sun 06 Dec 12:00 | ai26-6-3 | thread | published | Three things to stop remembering manually. | link (live) |
+| Sun 06 Dec 11:30 | ai26-6-q1 | single | published | Which part of adult life feels unnecessarily complicated? | none |
 | Sun 06 Dec 09:00 | v05a | thread | published | you're probably paying for at least three things you forgot about. che | link (live) |
 | Sun 06 Dec 05:00 | ai26-6-2 | thread | published | Why sales quotes take forever. | link (live) |
 | Sun 06 Dec 03:00 | ai26-6-1 | thread | published | AI summaries you cannot trust. | link (live) |

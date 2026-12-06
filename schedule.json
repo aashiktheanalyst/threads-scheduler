@@ -2661,13 +2661,21 @@
     {
       "id": "ai26-6-3",
       "publish_at": "2026-12-06T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Three things to stop remembering manually.\n\n3 things to try:\n\n1. Set document expiry reminders.",
         "2. Capture promises with dates.",
         "3. Save repeat chores as checklists."
       ],
-      "cta": "If you want to apply the same thinking to your work or business, my AI automation starter kit walks through the basics. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you want to apply the same thinking to your work or business, my AI automation starter kit walks through the basics. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18448351813198281",
+        "18140188255661410",
+        "18135320473691671"
+      ],
+      "cta_id": "18193941412410661",
+      "cta_used": "link",
+      "published_at": "2026-12-06T06:58:34+00:00"
     },
     {
       "id": "ai26-6-4",
@@ -2694,11 +2702,15 @@
     {
       "id": "ai26-6-q1",
       "publish_at": "2026-12-06T11:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "Which part of adult life feels unnecessarily complicated?"
-      ]
+      ],
+      "published_ids": [
+        "18120469658117613"
+      ],
+      "published_at": "2026-12-06T06:56:55+00:00"
     },
     {
       "id": "ai26-6-q2",
