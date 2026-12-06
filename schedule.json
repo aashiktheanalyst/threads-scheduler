@@ -964,7 +964,7 @@
     {
       "id": "v05a",
       "publish_at": "2026-12-06T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "I put together a 7-Day Life Admin Reset workbook that covers subscriptions, documents and backups, one small task per day: {{RESET}}. Worth a look if your admin's a mess.",
       "posts": [
         "you're probably paying for at least three things you forgot about. check your bank app tonight.\n\n1. scroll back three months",
@@ -973,7 +973,17 @@
         "3. cancel the ones you'd forget again\n\nIf you didn't use it this month, cancel it. You can always sign back up. Re-subscribing costs two minutes. Forgetting it for another year costs the full price.",
         "4. add the yearly number\n\n=SUM(B2:B20)*12. A 9 a month thing doesn't feel like much. 108 a year for something you never open does. Then set a phone reminder for 3 months from now to check again."
       ],
-      "cta_fallback": "How many subscriptions do you think you have? Guess first, then check."
+      "cta_fallback": "How many subscriptions do you think you have? Guess first, then check.",
+      "published_ids": [
+        "18106882649037167",
+        "18116577071231552",
+        "17901300855412471",
+        "18078808820769196",
+        "17998743021080313"
+      ],
+      "cta_id": "18441961762195002",
+      "cta_used": "link",
+      "published_at": "2026-12-06T03:52:45+00:00"
     },
     {
       "id": "v05b",
