@@ -2855,13 +2855,20 @@
     {
       "id": "ai26-8-1",
       "publish_at": "2026-12-08T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Being busy is not the same as running a good system.",
         "If a task keeps returning to you because nobody knows the next step, your effort is hiding a broken process.",
         "Make ownership and the next action visible. When someone opens the shared tracker, they should understand what needs to happen without asking.",
         "The goal isn't to look busy. It's to make routine decisions easier and reserve your attention for the work that needs you."
-      ]
+      ],
+      "published_ids": [
+        "17938642053141715",
+        "18111492803116992",
+        "17924534478526672",
+        "17916050763576331"
+      ],
+      "published_at": "2026-12-07T21:53:53+00:00"
     },
     {
       "id": "ai26-8-2",

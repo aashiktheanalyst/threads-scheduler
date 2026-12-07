@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**270 pending, 83 published**
+**269 pending, 84 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 08 Dec 03:00 | ai26-8-1 | thread | pending | Being busy is not the same as running a good system. | none |
 | Tue 08 Dec 05:00 | ai26-8-2 | thread | pending | Before you paste another email into AI, do this. | none |
 | Tue 08 Dec 07:00 | ai26-8-x1 | thread | pending | Want a cleaner spreadsheet? Start with what people are allowed to ente | none |
 | Tue 08 Dec 09:00 | v07a | thread | pending | If your Excel lookup fails even though the value is right there, the d | link (live) |
@@ -283,6 +282,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 08 Dec 03:00 | ai26-8-1 | thread | published | Being busy is not the same as running a good system. | none |
 | Mon 07 Dec 23:00 | v06e | single | published | Being a beginner in public feels uncomfortable. Staying in the same pl | none |
 | Mon 07 Dec 22:00 | ai26-7-5 | thread | published | Don't buy an AI tool until you've done this 10-minute audit. | link (live) |
 | Mon 07 Dec 21:00 | v06d | carousel | published | SQL is less about memorising commands than knowing what question to as | none |
