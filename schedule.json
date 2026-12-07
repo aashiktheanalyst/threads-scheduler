@@ -4120,13 +4120,20 @@
     {
       "id": "ai26-7-x1",
       "publish_at": "2026-12-07T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "If you copy the same email address into three different tools, count the copies before buying software.",
         "Start by choosing one record as the original. Every other place should either read from it or receive a clearly defined update.",
         "On a test record, change the address and inspect each destination. If an old address remains, the process has a gap.",
         "You don't have to connect everything today. Fix one point where information is duplicated, then measure how many corrections it prevents."
-      ]
+      ],
+      "published_ids": [
+        "18085305857343659",
+        "18138611869779267",
+        "17919190773557602",
+        "17947649637093897"
+      ],
+      "published_at": "2026-12-07T01:45:47+00:00"
     },
     {
       "id": "ai26-7-x2",
