@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**277 pending, 76 published**
+**276 pending, 77 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 07 Dec 16:00 | ai26-7-x2 | thread | pending | The feeling of always being behind can come from an invisible list of  | none |
 | Mon 07 Dec 18:00 | v06c | thread | pending | Imagine losing your phone tonight. What would be hardest to recover? | none |
 | Mon 07 Dec 19:00 | ai26-7-x3 | thread | pending | A quote request doesn't have to become a ten-message conversation. | link (live) |
 | Mon 07 Dec 20:30 | ai26-7-4 | thread | pending | A scheduling tool offered me 15 posts a month for free. I wanted to pu | link (live) |
@@ -290,6 +289,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 07 Dec 16:00 | ai26-7-x2 | thread | published | The feeling of always being behind can come from an invisible list of  | none |
 | Mon 07 Dec 14:00 | ai26-7-q2 | single | published | When a customer messages you, where do you track their next follow-up? | none |
 | Mon 07 Dec 13:00 | v06b | thread | published | More money won't automatically remove the stress of not knowing where  | none |
 | Mon 07 Dec 12:00 | ai26-7-3 | thread | published | I learned more about automation from messy reports than from watching  | none |

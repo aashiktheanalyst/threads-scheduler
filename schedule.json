@@ -4198,13 +4198,20 @@
     {
       "id": "ai26-7-x2",
       "publish_at": "2026-12-07T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "The feeling of always being behind can come from an invisible list of unfinished tasks.",
         "When a request arrives, give it a place. When a decision is made, record it. Don't ask yourself to remember both for the next seven days.",
         "Pick three unfinished things that are taking up space in your head. Write down the next action for each, not the whole project.",
         "The aim isn't to turn your life into a dashboard. It's to finish work without carrying it into every quiet moment."
-      ]
+      ],
+      "published_ids": [
+        "18439080733150108",
+        "17884751661549133",
+        "17915262174577371",
+        "18089444177650769"
+      ],
+      "published_at": "2026-12-07T11:09:38+00:00"
     },
     {
       "id": "ai26-7-x3",
