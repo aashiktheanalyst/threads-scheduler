@@ -2742,13 +2742,20 @@
     {
       "id": "ai26-7-3",
       "publish_at": "2026-12-07T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "I learned more about automation from messy reports than from watching AI tutorials.",
         "As a BI analyst, I worked with data coming from spreadsheets, CRM and other systems. The difficult part was getting consistent inputs.",
         "Once the data was clean, repeatable transformations and dashboards made much more sense. The same applies to a tiny business.",
         "If the same report requires the same five manual steps each week, document those steps. That's where a workflow starts."
-      ]
+      ],
+      "published_ids": [
+        "18213418522373260",
+        "18038648591883678",
+        "18204864817379001",
+        "17984936841131493"
+      ],
+      "published_at": "2026-12-07T06:51:18+00:00"
     },
     {
       "id": "ai26-7-4",
@@ -2778,11 +2785,15 @@
     {
       "id": "ai26-7-q1",
       "publish_at": "2026-12-07T11:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "What is the one everyday task you wish somebody would take off your plate?"
-      ]
+      ],
+      "published_ids": [
+        "18140320171646444"
+      ],
+      "published_at": "2026-12-07T06:50:33+00:00"
     },
     {
       "id": "ai26-7-q2",
