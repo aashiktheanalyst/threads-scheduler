@@ -1121,14 +1121,22 @@
     {
       "id": "v06c",
       "publish_at": "2026-12-07T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Imagine losing your phone tonight. What would be hardest to recover?\n\n1. Logins",
         "Not a list of passwords in a notes app. A password manager, plus a recovery method for the accounts that matter: email, bank, phone number. If your email falls, everything else falls with it. Protect that one first.",
         "2. Documents you can't re-make\n\nPassport, ID, contracts, certificates. Do you know where each one is right now? Scan them once, keep them in one folder with a boring name, and keep a second copy that isn't on the same laptop.",
         "3. Backups\n\nPhotos, work files, that one important spreadsheet. If it exists in one place, it barely exists. Two copies, one off the device. And open the backup once. An untested backup is a hope, not a backup.",
         "4. One page for emergencies\n\nA single sheet: who to call, where the documents are, what's due this month. Keep it somewhere a family member can find. Nobody reads that page until they badly need it, then it's the best page you ever wrote."
-      ]
+      ],
+      "published_ids": [
+        "18161456791519043",
+        "18105259304549527",
+        "17907501975366576",
+        "18135138769703072",
+        "18114293057237434"
+      ],
+      "published_at": "2026-12-07T13:46:54+00:00"
     },
     {
       "id": "v06e",
@@ -4216,14 +4224,23 @@
     {
       "id": "ai26-7-x3",
       "publish_at": "2026-12-07T19:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A quote request doesn't have to become a ten-message conversation.",
         "Example: a customer asks for a price. Start with a simple form asking for the service, quantity and delivery date. Use only the details actually needed.",
         "Record the request with a reference. Prepare a draft quote from your approved prices, and leave unusual requests for human review.",
         "Test it with a missing delivery date and an unexpected quantity. The workflow should ask for clarification, not invent an answer."
       ],
-      "cta": "If you want to practise mapping a real business task, my Quick-Start Kit has a guided exercise and practical prompts. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you want to practise mapping a real business task, my Quick-Start Kit has a guided exercise and practical prompts. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18419798404085727",
+        "18382646053212800",
+        "18124325851950079",
+        "18108673655528968"
+      ],
+      "cta_id": "18121035467018750",
+      "cta_used": "link",
+      "published_at": "2026-12-07T13:48:55+00:00"
     },
     {
       "id": "ai26-8-x1",
