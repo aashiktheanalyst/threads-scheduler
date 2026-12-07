@@ -2685,14 +2685,23 @@
     {
       "id": "ai26-7-2",
       "publish_at": "2026-12-07T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Your next customer might already be hiding in yesterday's messages.",
         "Create a lead register with name, enquiry date, contact method, status and next action. A message inbox is not a pipeline.",
         "Every unanswered enquiry needs a follow-up date. Filter today's dates each morning instead of scrolling your entire inbox.",
         "Close the loop: record whether the lead bought, declined or needs more time. Now you know which actions actually deserve attention."
       ],
-      "cta": "If you're not sure where to begin, I made a free starter kit for exactly that first step. Try the lessons and make up your own mind. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you're not sure where to begin, I made a free starter kit for exactly that first step. Try the lessons and make up your own mind. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18139668844640069",
+        "18137022443496767",
+        "17906595099377623",
+        "18324656590303564"
+      ],
+      "cta_id": "18139300558740537",
+      "cta_used": "link",
+      "published_at": "2026-12-07T00:17:13+00:00"
     },
     {
       "id": "ai26-7-3",
