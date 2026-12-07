@@ -1099,7 +1099,7 @@
     {
       "id": "v06b",
       "publish_at": "2026-12-07T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "More money won't automatically remove the stress of not knowing where it goes.\n\n1. Calm comes from knowing the number",
         "Not the dream number. Your actual number: what came in, what went out, what's left. Fear gets smaller when it has a figure.",
@@ -1107,7 +1107,16 @@
         "3. Check on a boring day\n\nSame day each month, with a drink of water and no drama. Don't check at 3 a.m. when everything looks like a disaster.",
         "4. Spending isn't shameful\n\nA budget isn't a diet. It's a map. You're allowed to spend on things you love, as long as you chose it on purpose.",
         "5. Plan the year once\n\nBig costs shouldn't ambush you in March. Write them down in December and they stop being surprises."
-      ]
+      ],
+      "published_ids": [
+        "18028902038934058",
+        "18123738817980259",
+        "18032002451933064",
+        "17958258774339684",
+        "18108108089023493",
+        "18127216232516288"
+      ],
+      "published_at": "2026-12-07T08:38:50+00:00"
     },
     {
       "id": "v06c",
@@ -2798,11 +2807,15 @@
     {
       "id": "ai26-7-q2",
       "publish_at": "2026-12-07T14:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "When a customer messages you, where do you track their next follow-up?"
-      ]
+      ],
+      "published_ids": [
+        "18134038576885692"
+      ],
+      "published_at": "2026-12-07T08:39:00+00:00"
     },
     {
       "id": "ai26-8-1",

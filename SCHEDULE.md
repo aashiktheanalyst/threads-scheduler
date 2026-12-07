@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**279 pending, 74 published**
+**277 pending, 76 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 07 Dec 13:00 | v06b | thread | pending | More money won't automatically remove the stress of not knowing where  | none |
-| Mon 07 Dec 14:00 | ai26-7-q2 | single | pending | When a customer messages you, where do you track their next follow-up? | none |
 | Mon 07 Dec 16:00 | ai26-7-x2 | thread | pending | The feeling of always being behind can come from an invisible list of  | none |
 | Mon 07 Dec 18:00 | v06c | thread | pending | Imagine losing your phone tonight. What would be hardest to recover? | none |
 | Mon 07 Dec 19:00 | ai26-7-x3 | thread | pending | A quote request doesn't have to become a ten-message conversation. | link (live) |
@@ -292,6 +290,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 07 Dec 14:00 | ai26-7-q2 | single | published | When a customer messages you, where do you track their next follow-up? | none |
+| Mon 07 Dec 13:00 | v06b | thread | published | More money won't automatically remove the stress of not knowing where  | none |
 | Mon 07 Dec 12:00 | ai26-7-3 | thread | published | I learned more about automation from messy reports than from watching  | none |
 | Mon 07 Dec 11:30 | ai26-7-q1 | single | published | What is the one everyday task you wish somebody would take off your pl | none |
 | Mon 07 Dec 09:00 | v06a | thread | published | Your CV has one job: make the reader want to know more. The objective  | link (live) |
