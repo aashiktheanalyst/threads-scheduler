@@ -1151,7 +1151,7 @@
       "id": "v06d",
       "type": "carousel",
       "publish_at": "2026-12-07T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_06/1.jpg",
         "carousels/v2_06/2.jpg",
@@ -1161,7 +1161,11 @@
         "carousels/v2_06/6.jpg",
         "carousels/v2_06/7.jpg"
       ],
-      "caption": "SQL is less about memorising commands than knowing what question to ask. These five commands are a useful starting point. Save the sequence and try them on a sample table."
+      "caption": "SQL is less about memorising commands than knowing what question to ask. These five commands are a useful starting point. Save the sequence and try them on a sample table.",
+      "published_ids": [
+        "17959531869321572"
+      ],
+      "published_at": "2026-12-07T16:02:04+00:00"
     },
     {
       "id": "v07a",
@@ -2777,7 +2781,7 @@
     {
       "id": "ai26-7-4",
       "publish_at": "2026-12-07T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A scheduling tool offered me 15 posts a month for free. I wanted to publish more than that in two days.",
         "Instead of immediately paying for another subscription, I looked at the process itself. I needed to store content, publish it at the right time and record whether it had been sent.",
@@ -2785,7 +2789,17 @@
         "The important part isn't GitHub. It's the ability to look at a recurring expense, identify what you actually need and decide whether a simpler system can do the job.",
         "Try the same exercise in your business: choose one repetitive task, write down its trigger, action and expected result. Then compare the cost of doing it manually, buying a tool and building a workflow."
       ],
-      "cta": "If you want to learn that process from the beginning, I created a practical AI Business Automation Quick-Start Kit. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you want to learn that process from the beginning, I created a practical AI Business Automation Quick-Start Kit. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "17994984585116734",
+        "18125721545469703",
+        "18099847208152185",
+        "18003550611020513",
+        "17920405938508536"
+      ],
+      "cta_id": "18052880690825100",
+      "cta_used": "link",
+      "published_at": "2026-12-07T16:01:31+00:00"
     },
     {
       "id": "ai26-7-5",
