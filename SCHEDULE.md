@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**272 pending, 81 published**
+**271 pending, 82 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 07 Dec 22:00 | ai26-7-5 | thread | pending | Don't buy an AI tool until you've done this 10-minute audit. | link (live) |
 | Mon 07 Dec 23:00 | v06e | single | pending | Being a beginner in public feels uncomfortable. Staying in the same pl | none |
 | Tue 08 Dec 03:00 | ai26-8-1 | thread | pending | Being busy is not the same as running a good system. | none |
 | Tue 08 Dec 05:00 | ai26-8-2 | thread | pending | Before you paste another email into AI, do this. | none |
@@ -285,6 +284,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 07 Dec 22:00 | ai26-7-5 | thread | published | Don't buy an AI tool until you've done this 10-minute audit. | link (live) |
 | Mon 07 Dec 21:00 | v06d | carousel | published | SQL is less about memorising commands than knowing what question to as | none |
 | Mon 07 Dec 20:30 | ai26-7-4 | thread | published | A scheduling tool offered me 15 posts a month for free. I wanted to pu | link (live) |
 | Mon 07 Dec 19:00 | ai26-7-x3 | thread | published | A quote request doesn't have to become a ten-message conversation. | link (live) |

@@ -2804,14 +2804,23 @@
     {
       "id": "ai26-7-5",
       "publish_at": "2026-12-07T22:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Don't buy an AI tool until you've done this 10-minute audit.",
         "Write down three jobs you do repeatedly: replying to enquiries, preparing reports or sending invoices. Note what starts each task.",
         "Pick the one with the clearest rules. Sketch the input, action and expected result. Do not try to automate all three.",
         "The premium Blueprint teaches this process through guided workflow builds and a 30-day implementation tracker. Start with one useful outcome, not a stack of apps."
       ],
-      "cta": "Start with one workflow, not a whole business. My free Quick-Start Kit includes a task audit and a guided first exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "Start with one workflow, not a whole business. My free Quick-Start Kit includes a task audit and a guided first exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18098997239404676",
+        "17948053941387674",
+        "18109181531377557",
+        "18100923473128614"
+      ],
+      "cta_id": "18649957192052778",
+      "cta_used": "link",
+      "published_at": "2026-12-07T17:06:16+00:00"
     },
     {
       "id": "ai26-7-q1",
