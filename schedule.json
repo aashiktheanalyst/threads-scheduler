@@ -1075,7 +1075,7 @@
     {
       "id": "v06a",
       "publish_at": "2026-12-07T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "I built a CV template with a short summary section already laid out, plus a writing guide and interview prep: {{CV}}. Might save you an evening.",
       "posts": [
         "Your CV has one job: make the reader want to know more. The objective statement often does the opposite.\n\n1. Nobody cares what you want",
@@ -1084,7 +1084,17 @@
         "3. Put it first\n\nContact details, then the summary, then experience. If you've got work history, education can sit near the bottom. Don't make people scroll past a degree to find out who you are.",
         "4. Stop at three lines\n\nIf your summary needs a paragraph, you're not sure what you're selling yet. Figure that out first. The sharper the summary, the easier everything below it gets."
       ],
-      "cta_fallback": "Does your CV open with an objective or a summary right now? Honest answers welcome."
+      "cta_fallback": "Does your CV open with an objective or a summary right now? Honest answers welcome.",
+      "published_ids": [
+        "18667430938012794",
+        "18225553255344910",
+        "18504331981106623",
+        "18026632721942779",
+        "18128740976316051"
+      ],
+      "cta_id": "18023043371957889",
+      "cta_used": "link",
+      "published_at": "2026-12-07T04:02:50+00:00"
     },
     {
       "id": "v06b",
