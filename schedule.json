@@ -2873,13 +2873,20 @@
     {
       "id": "ai26-8-2",
       "publish_at": "2026-12-08T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Before you paste another email into AI, do this.",
         "Remove names, account numbers, private details and anything the tool does not need. Use placeholders for identifying information.",
         "Then provide the purpose, relevant approved facts and the desired tone. Ask it to flag uncertainty rather than invent details.",
         "Read every draft before sending. Restore sensitive details locally. A useful workflow saves typing without giving away your judgment."
-      ]
+      ],
+      "published_ids": [
+        "18124546687960005",
+        "18081948209565483",
+        "18207953842331048",
+        "17957288880305920"
+      ],
+      "published_at": "2026-12-07T23:54:23+00:00"
     },
     {
       "id": "ai26-8-3",
