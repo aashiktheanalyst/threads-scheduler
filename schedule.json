@@ -1141,11 +1141,15 @@
     {
       "id": "v06e",
       "publish_at": "2026-12-07T23:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "Being a beginner in public feels uncomfortable. Staying in the same place because you're afraid of that feeling can cost you more."
-      ]
+      ],
+      "published_ids": [
+        "18115349825274819"
+      ],
+      "published_at": "2026-12-07T18:08:38+00:00"
     },
     {
       "id": "v06d",
