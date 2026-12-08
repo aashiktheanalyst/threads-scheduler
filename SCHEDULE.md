@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**259 pending, 94 published**
+**257 pending, 96 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 08 Dec 20:30 | ai26-8-4 | thread | pending | Here's a tiny workflow you can test without sharing real customer info | text |
-| Tue 08 Dec 21:00 | v07d | carousel | pending | An invoice should make it easy for the customer to understand exactly  | none |
 | Tue 08 Dec 22:00 | ai26-8-5 | thread | pending | If you want AI to write better replies, stop giving it vague instructi | link (live) |
 | Tue 08 Dec 23:00 | v07e | single | pending | You don't need to remember every Excel formula. You need to know what  | none |
 | Wed 09 Dec 03:00 | ai26-9-1 | thread | pending | The problem with a messy invoice isn't how it looks. It's what happens | none |
@@ -272,6 +270,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 08 Dec 21:00 | v07d | carousel | published | An invoice should make it easy for the customer to understand exactly  | none |
+| Tue 08 Dec 20:30 | ai26-8-4 | thread | published | Here's a tiny workflow you can test without sharing real customer info | text |
 | Tue 08 Dec 19:00 | ai26-8-x3 | thread | published | Here's an example of a simple appointment confirmation flow. | none |
 | Tue 08 Dec 18:00 | v07c | thread | published | Watching Excel tutorials can make you feel productive without making y | link (live) |
 | Tue 08 Dec 16:00 | ai26-8-x2 | thread | published | You shouldn't have to apologetically ask for time to finish focused wo | none |

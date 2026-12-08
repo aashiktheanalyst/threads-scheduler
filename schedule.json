@@ -1254,7 +1254,7 @@
       "id": "v07d",
       "type": "carousel",
       "publish_at": "2026-12-08T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_07/1.jpg",
         "carousels/v2_07/2.jpg",
@@ -1264,7 +1264,11 @@
         "carousels/v2_07/6.jpg",
         "carousels/v2_07/7.jpg"
       ],
-      "caption": "An invoice should make it easy for the customer to understand exactly what to pay. Check these seven fields against your next invoice."
+      "caption": "An invoice should make it easy for the customer to understand exactly what to pay. Check these seven fields against your next invoice.",
+      "published_ids": [
+        "18115285679614052"
+      ],
+      "published_at": "2026-12-08T15:42:51+00:00"
     },
     {
       "id": "v08a",
@@ -2938,14 +2942,23 @@
     {
       "id": "ai26-8-4",
       "publish_at": "2026-12-08T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Here's a tiny workflow you can test without sharing real customer information.",
         "Make a form with fictional name, email and service request fields. Send responses into a spreadsheet.",
         "Submit a complete test response, then a blank one and another with the same email. Check what the response table actually contains.",
         "You now have a repeatable way to test the workflow. This is a sample exercise, not a promised client result. Build small before connecting real data."
       ],
-      "cta": "Try this with a fictional example first. What would you add to the test?"
+      "cta": "Try this with a fictional example first. What would you add to the test?",
+      "published_ids": [
+        "18037205144884412",
+        "18151560571497200",
+        "18654510505022433",
+        "17918029662573466"
+      ],
+      "cta_id": "17920423842494054",
+      "cta_used": "fallback",
+      "published_at": "2026-12-08T15:42:14+00:00"
     },
     {
       "id": "ai26-8-5",
