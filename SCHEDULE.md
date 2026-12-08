@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**266 pending, 87 published**
+**265 pending, 88 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 08 Dec 11:30 | ai26-8-q1 | single | pending | Which small task keeps following you into your evenings? | none |
 | Tue 08 Dec 12:00 | ai26-8-3 | thread | pending | Data cleaning taught me why most automation problems start before the  | none |
 | Tue 08 Dec 13:00 | v07b | thread | pending | Busy isn't a personality. A full calendar can hide a week without mean | none |
 | Tue 08 Dec 14:00 | ai26-8-q2 | single | pending | What is the one process your business could not run without you? | none |
@@ -279,6 +278,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 08 Dec 11:30 | ai26-8-q1 | single | published | Which small task keeps following you into your evenings? | none |
 | Tue 08 Dec 09:00 | v07a | thread | published | If your Excel lookup fails even though the value is right there, the d | link (live) |
 | Tue 08 Dec 07:00 | ai26-8-x1 | thread | published | Want a cleaner spreadsheet? Start with what people are allowed to ente | none |
 | Tue 08 Dec 05:00 | ai26-8-2 | thread | published | Before you paste another email into AI, do this. | none |
