@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**256 pending, 97 published**
+**255 pending, 98 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 08 Dec 23:00 | v07e | single | pending | You don't need to remember every Excel formula. You need to know what  | none |
 | Wed 09 Dec 03:00 | ai26-9-1 | thread | pending | The problem with a messy invoice isn't how it looks. It's what happens | none |
 | Wed 09 Dec 05:00 | ai26-9-2 | thread | pending | An unpaid invoice should never depend on your memory. | link (live) |
 | Wed 09 Dec 07:00 | ai26-9-x1 | thread | pending | Your invoice number should not require a detective investigation. | none |
@@ -269,6 +268,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 08 Dec 23:00 | v07e | single | published | You don't need to remember every Excel formula. You need to know what  | none |
 | Tue 08 Dec 22:00 | ai26-8-5 | thread | published | If you want AI to write better replies, stop giving it vague instructi | link (live) |
 | Tue 08 Dec 21:00 | v07d | carousel | published | An invoice should make it easy for the customer to understand exactly  | none |
 | Tue 08 Dec 20:30 | ai26-8-4 | thread | published | Here's a tiny workflow you can test without sharing real customer info | text |

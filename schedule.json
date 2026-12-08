@@ -1244,11 +1244,15 @@
     {
       "id": "v07e",
       "publish_at": "2026-12-08T23:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "You don't need to remember every Excel formula. You need to know what problem you're solving and where to find the right tool."
-      ]
+      ],
+      "published_ids": [
+        "17895388338455122"
+      ],
+      "published_at": "2026-12-08T17:52:01+00:00"
     },
     {
       "id": "v07d",
