@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**268 pending, 85 published**
+**267 pending, 86 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 08 Dec 07:00 | ai26-8-x1 | thread | pending | Want a cleaner spreadsheet? Start with what people are allowed to ente | none |
 | Tue 08 Dec 09:00 | v07a | thread | pending | If your Excel lookup fails even though the value is right there, the d | link (live) |
 | Tue 08 Dec 11:30 | ai26-8-q1 | single | pending | Which small task keeps following you into your evenings? | none |
 | Tue 08 Dec 12:00 | ai26-8-3 | thread | pending | Data cleaning taught me why most automation problems start before the  | none |
@@ -281,6 +280,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 08 Dec 07:00 | ai26-8-x1 | thread | published | Want a cleaner spreadsheet? Start with what people are allowed to ente | none |
 | Tue 08 Dec 05:00 | ai26-8-2 | thread | published | Before you paste another email into AI, do this. | none |
 | Tue 08 Dec 03:00 | ai26-8-1 | thread | published | Being busy is not the same as running a good system. | none |
 | Mon 07 Dec 23:00 | v06e | single | published | Being a beginner in public feels uncomfortable. Staying in the same pl | none |

@@ -4286,13 +4286,20 @@
     {
       "id": "ai26-8-x1",
       "publish_at": "2026-12-08T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Want a cleaner spreadsheet? Start with what people are allowed to enter.",
         "A date column should contain dates. A status column should use a short set of labels. A quantity column should contain numbers.",
         "Use validation or a dropdown to reject common mistakes, and give the sheet a short instruction at the top.",
         "When the input is consistent, the formulas and charts become much easier to trust. That's the simplest kind of business automation."
-      ]
+      ],
+      "published_ids": [
+        "18105961760537328",
+        "18440814205199655",
+        "17981741862174895",
+        "18100521851143919"
+      ],
+      "published_at": "2026-12-08T02:25:25+00:00"
     },
     {
       "id": "ai26-8-x2",
