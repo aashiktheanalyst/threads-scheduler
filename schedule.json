@@ -4338,13 +4338,20 @@
     {
       "id": "ai26-8-x2",
       "publish_at": "2026-12-08T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "You shouldn't have to apologetically ask for time to finish focused work.",
         "If your day is broken into hundreds of little requests, decide when they actually need a response. Some can wait until a planned check-in.",
         "Set expectations with your team or clients and keep a list of genuinely urgent situations. Don't disappear when somebody needs you.",
         "The real aim is to give people a dependable response without allowing every notification to dictate your entire day."
-      ]
+      ],
+      "published_ids": [
+        "18024800687972067",
+        "18041869673903147",
+        "18111058097209473",
+        "18080346803755181"
+      ],
+      "published_at": "2026-12-08T10:55:01+00:00"
     },
     {
       "id": "ai26-8-x3",
