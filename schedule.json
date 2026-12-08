@@ -2963,14 +2963,23 @@
     {
       "id": "ai26-8-5",
       "publish_at": "2026-12-08T22:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "If you want AI to write better replies, stop giving it vague instructions.",
         "Try this: Draft a polite response to a fictional customer asking about delivery. Use only these approved delivery details. Ask one question if information is missing.",
         "Compare the draft with the original request. Remove promises that aren't supported and make the next action clear.",
         "The free Quick-Start Kit contains 10 copyable prompts and a first guided automation exercise. Use them to build a real habit rather than collecting random prompts."
       ],
-      "cta": "If you're not sure where to begin, I made a free starter kit for exactly that first step. Try the lessons and make up your own mind. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you're not sure where to begin, I made a free starter kit for exactly that first step. Try the lessons and make up your own mind. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18124844431948173",
+        "18661948012050595",
+        "18149362207585354",
+        "18035236229876185"
+      ],
+      "cta_id": "18085099337375156",
+      "cta_used": "link",
+      "published_at": "2026-12-08T16:53:13+00:00"
     },
     {
       "id": "ai26-8-q1",
