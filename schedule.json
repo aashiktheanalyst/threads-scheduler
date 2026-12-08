@@ -1174,7 +1174,7 @@
     {
       "id": "v07a",
       "publish_at": "2026-12-08T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "The cleaning formulas are in my free 9-page Excel and SQL cheat sheet, along with other stuff that saves time: {{SURVIVAL}}. Take it if it helps.",
       "posts": [
         "If your Excel lookup fails even though the value is right there, the data may be the problem.\n\n1. TRIM KILLS HIDDEN SPACES",
@@ -1183,7 +1183,17 @@
         "3. SUBSTITUTE swaps junk out\n\n=SUBSTITUTE(A2,\"-\",\"\") strips dashes from phone numbers or IDs. Nest it to remove more: =SUBSTITUTE(SUBSTITUTE(A2,\"-\",\"\"),\" \",\"\").",
         "4. VALUE turns text into real numbers\n\nNumbers that left-align and won't sum are text. =VALUE(TRIM(A2)) fixes it. Then paste as values over the original so the formulas don't follow you around."
       ],
-      "cta_fallback": "What's the messiest thing you've had to clean in Excel? Phone numbers? Names?"
+      "cta_fallback": "What's the messiest thing you've had to clean in Excel? Phone numbers? Names?",
+      "published_ids": [
+        "18132307606669616",
+        "18128262286943348",
+        "18113852261244434",
+        "18504633445105661",
+        "18194570299406459"
+      ],
+      "cta_id": "18165138052572352",
+      "cta_used": "link",
+      "published_at": "2026-12-08T03:58:32+00:00"
     },
     {
       "id": "v07b",
