@@ -4366,13 +4366,20 @@
     {
       "id": "ai26-8-x3",
       "publish_at": "2026-12-08T19:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Here's an example of a simple appointment confirmation flow.",
         "A booking is accepted only when the date, time and contact are available. The workflow records it and prepares a confirmation using approved wording.",
         "A reminder goes out before the appointment; a cancellation changes the booking status so the old reminder isn't sent.",
         "Test a duplicate request and a cancellation before using it. A reminder that ignores changes creates more work than it saves."
-      ]
+      ],
+      "published_ids": [
+        "17995235739119863",
+        "18384512521240945",
+        "18010443644801669",
+        "17965514805254011"
+      ],
+      "published_at": "2026-12-08T14:36:19+00:00"
     },
     {
       "id": "ai26-9-x1",
