@@ -3032,14 +3032,23 @@
     {
       "id": "ai26-9-2",
       "publish_at": "2026-12-09T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "An unpaid invoice should never depend on your memory.",
         "Build a table with invoice number, client, total, paid amount and due date. Calculate the outstanding balance from total minus paid.",
         "Filter rows with a positive balance and a past due date. Check that payment wasn't received through another channel before chasing anyone.",
         "Review the list at a regular time. If the same review is repeated, record the steps before automating any notification."
       ],
-      "cta": "Want to map a repetitive task in your own business? The Quick-Start Kit gives you a practical starting point, including prompts and trackers. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "Want to map a repetitive task in your own business? The Quick-Start Kit gives you a practical starting point, including prompts and trackers. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "17959464714305432",
+        "18098735876692485",
+        "17943298005404752",
+        "18337693741263290"
+      ],
+      "cta_id": "17886534846534751",
+      "cta_used": "link",
+      "published_at": "2026-12-08T23:56:02+00:00"
     },
     {
       "id": "ai26-9-3",
