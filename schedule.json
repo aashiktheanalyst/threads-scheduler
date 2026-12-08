@@ -3014,13 +3014,20 @@
     {
       "id": "ai26-9-1",
       "publish_at": "2026-12-09T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "The problem with a messy invoice isn't how it looks. It's what happens next.",
         "When a customer has to ask for the amount, payment details or due date, both sides do unnecessary work.",
         "A reliable invoice has a unique number, clear due date, correct balance and a payment status. Keep those values in one record.",
         "A business system should make the next action obvious. Good automation starts with making the right thing easy."
-      ]
+      ],
+      "published_ids": [
+        "18133523131874676",
+        "18027093755948606",
+        "18204546115391319",
+        "17881510779634458"
+      ],
+      "published_at": "2026-12-08T21:51:27+00:00"
     },
     {
       "id": "ai26-9-2",
