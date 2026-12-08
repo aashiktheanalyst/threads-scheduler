@@ -1220,7 +1220,7 @@
     {
       "id": "v07c",
       "publish_at": "2026-12-08T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Watching Excel tutorials can make you feel productive without making you better at Excel.",
         "Open a blank workbook and create a list of ten fictional orders with date, product and amount.",
@@ -1229,7 +1229,17 @@
         "Now write one sentence explaining which product needs attention. That is the difference between learning a formula and learning analysis."
       ],
       "cta": "If you want exercises already organised for you, my $4.99 Excel & Data Analyst Starter Kit includes 100 practice questions and 50 formula examples.\nhttps://aashik22.gumroad.com/l/DataanalystStarterKit",
-      "cta_fallback": "Which part of this would you find hardest to do on your own?"
+      "cta_fallback": "Which part of this would you find hardest to do on your own?",
+      "published_ids": [
+        "18080044607612465",
+        "18085713119377523",
+        "18184498870433560",
+        "18183137194449722",
+        "17903511882611237"
+      ],
+      "cta_id": "18121320791124738",
+      "cta_used": "link",
+      "published_at": "2026-12-08T13:14:16+00:00"
     },
     {
       "id": "v07e",
