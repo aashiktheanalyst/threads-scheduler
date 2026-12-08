@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**265 pending, 88 published**
+**263 pending, 90 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 08 Dec 12:00 | ai26-8-3 | thread | pending | Data cleaning taught me why most automation problems start before the  | none |
-| Tue 08 Dec 13:00 | v07b | thread | pending | Busy isn't a personality. A full calendar can hide a week without mean | none |
 | Tue 08 Dec 14:00 | ai26-8-q2 | single | pending | What is the one process your business could not run without you? | none |
 | Tue 08 Dec 16:00 | ai26-8-x2 | thread | pending | You shouldn't have to apologetically ask for time to finish focused wo | none |
 | Tue 08 Dec 18:00 | v07c | thread | pending | Watching Excel tutorials can make you feel productive without making y | link (live) |
@@ -278,6 +276,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 08 Dec 13:00 | v07b | thread | published | Busy isn't a personality. A full calendar can hide a week without mean | none |
+| Tue 08 Dec 12:00 | ai26-8-3 | thread | published | Data cleaning taught me why most automation problems start before the  | none |
 | Tue 08 Dec 11:30 | ai26-8-q1 | single | published | Which small task keeps following you into your evenings? | none |
 | Tue 08 Dec 09:00 | v07a | thread | published | If your Excel lookup fails even though the value is right there, the d | link (live) |
 | Tue 08 Dec 07:00 | ai26-8-x1 | thread | published | Want a cleaner spreadsheet? Start with what people are allowed to ente | none |

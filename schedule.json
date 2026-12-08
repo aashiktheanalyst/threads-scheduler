@@ -1198,7 +1198,7 @@
     {
       "id": "v07b",
       "publish_at": "2026-12-08T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Busy isn't a personality. A full calendar can hide a week without meaningful progress.\n\n1. Busy became a personality",
         "Ask someone how they are and the answer is \"so busy\". Like it's a score. It's not a score. It's often just a calendar nobody edited.",
@@ -1206,7 +1206,16 @@
         "3. Ask a better question\n\nInstead of \"how busy are you?\", try \"what's worth your time right now?\" It changes the conversation fast.",
         "4. Leave room on purpose\n\nA packed week has no space for the surprise, the good idea or the friend who needs you. Empty slots aren't waste. They're slack in the rope.",
         "5. Be a little less available\n\nNot cold. Just not instantly reachable for everything. You'll be surprised how little breaks."
-      ]
+      ],
+      "published_ids": [
+        "17916741528481909",
+        "18003382809023436",
+        "18169173643548888",
+        "18423939691087199",
+        "18136217413687227",
+        "18083387411557865"
+      ],
+      "published_at": "2026-12-08T07:31:55+00:00"
     },
     {
       "id": "v07c",
@@ -2901,13 +2910,20 @@
     {
       "id": "ai26-8-3",
       "publish_at": "2026-12-08T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Data cleaning taught me why most automation problems start before the automation.",
         "In reporting work, inconsistent date formats and column names can turn a simple refresh into a manual repair job.",
         "The solution isn't a smarter chart. Agree on the source format, transform it consistently and compare totals after each refresh.",
         "That's why I build practical systems around reliable inputs. A business owner doesn't need to learn every AI tool to understand this."
-      ]
+      ],
+      "published_ids": [
+        "18065621825574475",
+        "18137757733704656",
+        "18064350836801292",
+        "18131614523302385"
+      ],
+      "published_at": "2026-12-08T07:30:54+00:00"
     },
     {
       "id": "ai26-8-4",
