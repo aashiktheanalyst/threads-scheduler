@@ -1277,7 +1277,7 @@
     {
       "id": "v08a",
       "publish_at": "2026-12-09T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "I built an Excel invoice generator with a payment tracker, so numbering and due dates take care of themselves: {{INVOICE}}. Maybe useful if invoicing feels like a chore.",
       "posts": [
         "A late invoice can be a workflow problem, not just a customer problem.\n\n1. a vague due date",
@@ -1286,7 +1286,17 @@
         "3. one way to pay, spelled out\n\nBank name, account name, number, reference. Not three options and a paragraph. Every extra choice is a reason to put it off until tomorrow.",
         "4. number them in order\n\nINV-001, INV-002. It looks professional and stops you billing the same job twice. In row 2: =\"INV-\"&TEXT(ROW()-1,\"000\") and drag it down. Numbering sorted."
       ],
-      "cta_fallback": "What's the longest you've waited on an invoice? Curious how bad it gets."
+      "cta_fallback": "What's the longest you've waited on an invoice? Curious how bad it gets.",
+      "published_ids": [
+        "18175777867463689",
+        "18188838178372905",
+        "17986910361133111",
+        "18031428776703022",
+        "18163364572510690"
+      ],
+      "cta_id": "18039585827902918",
+      "cta_used": "link",
+      "published_at": "2026-12-09T04:23:34+00:00"
     },
     {
       "id": "v08b",
