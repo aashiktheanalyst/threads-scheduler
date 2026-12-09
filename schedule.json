@@ -1301,7 +1301,7 @@
     {
       "id": "v08b",
       "publish_at": "2026-12-09T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Ten minutes of unfinished life admin can occupy your mind for an entire day.\n\n1. Cancel one subscription you forgot",
         "Open your bank app and find the charge you can't explain. Cancel it. It takes 3 minutes and you'll feel oddly proud.",
@@ -1309,7 +1309,16 @@
         "3. Back up your phone\n\nPhotos and chats you'd cry over losing deserve a second home. Do it tonight while you remember.",
         "4. Write one emergency page\n\nWho to call, where things are, which accounts matter. A single page someone else could follow if you couldn't.",
         "5. None of this is exciting\n\nThat's exactly why it works. Boring admin done once gives you quiet for months."
-      ]
+      ],
+      "published_ids": [
+        "18348720874256827",
+        "18139032029505849",
+        "18113003705348998",
+        "18133420966922535",
+        "17958664083281602",
+        "18151532767571771"
+      ],
+      "published_at": "2026-12-09T07:56:45+00:00"
     },
     {
       "id": "v08c",
@@ -3063,13 +3072,20 @@
     {
       "id": "ai26-9-3",
       "publish_at": "2026-12-09T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "I used to work with reporting tasks that required many sources to agree.",
         "When figures live in several different files, it is easy to spend your day proving what is right instead of using the numbers.",
         "Having a defined source and a repeatable reconciliation process gives you a better chance of catching an error before presenting the report.",
         "For small business owners, the same principle applies: one trustworthy record is worth more than five disconnected dashboards."
-      ]
+      ],
+      "published_ids": [
+        "18106491632424859",
+        "18085481408549892",
+        "18083666240741792",
+        "18135908893688177"
+      ],
+      "published_at": "2026-12-09T07:55:39+00:00"
     },
     {
       "id": "ai26-9-4",

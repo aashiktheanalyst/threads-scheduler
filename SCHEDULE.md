@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**250 pending, 103 published**
+**248 pending, 105 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 09 Dec 12:00 | ai26-9-3 | thread | pending | I used to work with reporting tasks that required many sources to agre | none |
-| Wed 09 Dec 13:00 | v08b | thread | pending | Ten minutes of unfinished life admin can occupy your mind for an entir | none |
 | Wed 09 Dec 14:00 | ai26-9-q2 | single | pending | What would make sending invoices easier for you: creation, tracking, o | none |
 | Wed 09 Dec 16:00 | ai26-9-x2 | thread | pending | Stop judging your working day by how exhausted you are at the end of i | none |
 | Wed 09 Dec 18:00 | v08c | thread | pending | A data analyst portfolio should show how you think, not how many chart | link (live) |
@@ -263,6 +261,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Wed 09 Dec 13:00 | v08b | thread | published | Ten minutes of unfinished life admin can occupy your mind for an entir | none |
+| Wed 09 Dec 12:00 | ai26-9-3 | thread | published | I used to work with reporting tasks that required many sources to agre | none |
 | Wed 09 Dec 11:30 | ai26-9-q1 | single | published | What's one thing you keep forgetting until it becomes urgent? | none |
 | Wed 09 Dec 09:00 | v08a | thread | published | A late invoice can be a workflow problem, not just a customer problem. | link (live) |
 | Wed 09 Dec 07:00 | ai26-9-x1 | thread | published | Your invoice number should not require a detective investigation. | none |
