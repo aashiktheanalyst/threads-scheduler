@@ -3127,11 +3127,15 @@
     {
       "id": "ai26-9-q2",
       "publish_at": "2026-12-09T14:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "What would make sending invoices easier for you: creation, tracking, or follow-ups?"
-      ]
+      ],
+      "published_ids": [
+        "18134575847512399"
+      ],
+      "published_at": "2026-12-09T09:49:46+00:00"
     },
     {
       "id": "ai26-10-1",
