@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**253 pending, 100 published**
+**252 pending, 101 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 09 Dec 07:00 | ai26-9-x1 | thread | pending | Your invoice number should not require a detective investigation. | none |
 | Wed 09 Dec 09:00 | v08a | thread | pending | A late invoice can be a workflow problem, not just a customer problem. | link (live) |
 | Wed 09 Dec 11:30 | ai26-9-q1 | single | pending | What's one thing you keep forgetting until it becomes urgent? | none |
 | Wed 09 Dec 12:00 | ai26-9-3 | thread | pending | I used to work with reporting tasks that required many sources to agre | none |
@@ -266,6 +265,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Wed 09 Dec 07:00 | ai26-9-x1 | thread | published | Your invoice number should not require a detective investigation. | none |
 | Wed 09 Dec 05:00 | ai26-9-2 | thread | published | An unpaid invoice should never depend on your memory. | link (live) |
 | Wed 09 Dec 03:00 | ai26-9-1 | thread | published | The problem with a messy invoice isn't how it looks. It's what happens | none |
 | Tue 08 Dec 23:00 | v07e | single | published | You don't need to remember every Excel formula. You need to know what  | none |

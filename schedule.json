@@ -4426,13 +4426,20 @@
     {
       "id": "ai26-9-x1",
       "publish_at": "2026-12-09T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Your invoice number should not require a detective investigation.",
         "Keep a register with a unique reference, issue date, customer, amount and payment status. Avoid reusing numbers when drafts are deleted.",
         "Use the same reference in the file name and any payment notes. Then compare payments with the register instead of guessing by amount alone.",
         "Start with the last five invoices. If each one can be followed from issue to payment, you have the foundation for a reliable workflow."
-      ]
+      ],
+      "published_ids": [
+        "18287256892306416",
+        "18062416550567390",
+        "17928685581446407",
+        "18100010270475651"
+      ],
+      "published_at": "2026-12-09T02:26:24+00:00"
     },
     {
       "id": "ai26-9-x2",
