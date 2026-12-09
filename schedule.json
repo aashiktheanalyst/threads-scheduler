@@ -1347,11 +1347,15 @@
     {
       "id": "v08e",
       "publish_at": "2026-12-09T23:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "Rest is not lost productivity. An exhausted brain can turn a simple decision into a whole afternoon."
-      ]
+      ],
+      "published_ids": [
+        "18124696787473909"
+      ],
+      "published_at": "2026-12-09T18:15:12+00:00"
     },
     {
       "id": "v08d",

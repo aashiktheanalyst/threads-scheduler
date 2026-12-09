@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**241 pending, 112 published**
+**240 pending, 113 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 09 Dec 23:00 | v08e | single | pending | Rest is not lost productivity. An exhausted brain can turn a simple de | none |
 | Thu 10 Dec 03:00 | ai26-10-1 | thread | pending | Don't confuse knowing AI terms with knowing how to automate work. | none |
 | Thu 10 Dec 05:00 | ai26-10-2 | thread | pending | Three checks make an AI summary far more useful. | none |
 | Thu 10 Dec 07:00 | ai26-10-x1 | thread | pending | Don't let your dashboard hide missing data behind a nice-looking total | none |
@@ -254,6 +253,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Wed 09 Dec 23:00 | v08e | single | published | Rest is not lost productivity. An exhausted brain can turn a simple de | none |
 | Wed 09 Dec 22:00 | ai26-9-5 | thread | published | The most useful automation is often a boring spreadsheet. | link (live) |
 | Wed 09 Dec 21:00 | v08d | carousel | published | A budget should fit your actual income and essential costs. Use this l | none |
 | Wed 09 Dec 20:30 | ai26-9-4 | thread | published | Here's what a simple payment tracker can reveal, using fictional numbe | link (live) |
