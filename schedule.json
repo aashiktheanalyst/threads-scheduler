@@ -3100,14 +3100,23 @@
     {
       "id": "ai26-9-4",
       "publish_at": "2026-12-09T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Here's what a simple payment tracker can reveal, using fictional numbers.",
         "Invoice 101: total 200, paid 100. Invoice 102: total 300, paid 300. Invoice 103: total 150, paid 0.",
         "The outstanding balances are 100, 0 and 150. Total receivables: 250. Now check the due dates before deciding which client to contact.",
         "This is the difference between a list and useful business information. A rule can surface the exception without treating every customer the same."
       ],
-      "cta": "No need to commit to the full Blueprint yet. Work through the starter material first and see if it suits you. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "No need to commit to the full Blueprint yet. Work through the starter material first and see if it suits you. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "17900214930614931",
+        "18157721950541428",
+        "18149178577591586",
+        "18077655341767469"
+      ],
+      "cta_id": "18157929850531306",
+      "cta_used": "link",
+      "published_at": "2026-12-09T15:04:21+00:00"
     },
     {
       "id": "ai26-9-5",
@@ -4506,14 +4515,23 @@
     {
       "id": "ai26-9-x3",
       "publish_at": "2026-12-09T19:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Here's a simple way to spot invoices that need attention without reading every email.",
         "In a sample register, mark one invoice paid, one overdue and one due next week. Give each a clear due date and a separate status.",
         "Use a rule that shows only unpaid invoices whose date has passed. A paid invoice should disappear from the follow-up list even if its due date is old.",
         "If a workflow drafts a reminder, check the amount and payment record first. Automation can prepare the work without treating every customer like a late payer."
       ],
-      "cta": "If you want to learn how to map your own invoicing and follow-up workflow, start with the free Quick-Start Kit. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you want to learn how to map your own invoicing and follow-up workflow, start with the free Quick-Start Kit. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18422113327083681",
+        "18007531200043557",
+        "18400978927207680",
+        "17920419561470156"
+      ],
+      "cta_id": "18125231344947056",
+      "cta_used": "link",
+      "published_at": "2026-12-09T15:02:30+00:00"
     },
     {
       "id": "ai26-10-x1",
