@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**247 pending, 106 published**
+**246 pending, 107 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 09 Dec 16:00 | ai26-9-x2 | thread | pending | Stop judging your working day by how exhausted you are at the end of i | none |
 | Wed 09 Dec 18:00 | v08c | thread | pending | A data analyst portfolio should show how you think, not how many chart | link (live) |
 | Wed 09 Dec 19:00 | ai26-9-x3 | thread | pending | Here's a simple way to spot invoices that need attention without readi | link (live) |
 | Wed 09 Dec 20:30 | ai26-9-4 | thread | pending | Here's what a simple payment tracker can reveal, using fictional numbe | link (live) |
@@ -260,6 +259,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Wed 09 Dec 16:00 | ai26-9-x2 | thread | published | Stop judging your working day by how exhausted you are at the end of i | none |
 | Wed 09 Dec 14:00 | ai26-9-q2 | single | published | What would make sending invoices easier for you: creation, tracking, o | none |
 | Wed 09 Dec 13:00 | v08b | thread | published | Ten minutes of unfinished life admin can occupy your mind for an entir | none |
 | Wed 09 Dec 12:00 | ai26-9-3 | thread | published | I used to work with reporting tasks that required many sources to agre | none |

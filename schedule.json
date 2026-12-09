@@ -4478,13 +4478,20 @@
     {
       "id": "ai26-9-x2",
       "publish_at": "2026-12-09T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Stop judging your working day by how exhausted you are at the end of it.",
         "A good day might mean fixing one recurring problem that used to bother you every week, even if the rest of the list isn't impressive.",
         "Choose a small repair: a missing template, a filing rule or a recurring reminder. Give it a clear finish rather than endlessly improving it.",
         "When tomorrow becomes easier because of a decision you made today, that's progress. You don't need to look busy for it to count."
-      ]
+      ],
+      "published_ids": [
+        "18020852768988713",
+        "18102626408387425",
+        "17983338717134077",
+        "18080556830755802"
+      ],
+      "published_at": "2026-12-09T11:30:56+00:00"
     },
     {
       "id": "ai26-9-x3",
