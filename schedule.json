@@ -3176,13 +3176,20 @@
     {
       "id": "ai26-10-1",
       "publish_at": "2026-12-10T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Don't confuse knowing AI terms with knowing how to automate work.",
         "You can explain agents and models perfectly and still spend Friday copying the same cells into another sheet.",
         "The skill is spotting a repeatable action, choosing a reliable input and testing the result. Those ideas transfer between tools.",
         "Learn the process behind the tool. When the next shiny platform arrives, you won't have to start from zero."
-      ]
+      ],
+      "published_ids": [
+        "18151326418606439",
+        "17930241279200541",
+        "18361049683170313",
+        "18137142175738879"
+      ],
+      "published_at": "2026-12-09T22:03:45+00:00"
     },
     {
       "id": "ai26-10-2",
