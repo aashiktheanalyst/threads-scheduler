@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**243 pending, 110 published**
+**241 pending, 112 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 09 Dec 21:00 | v08d | carousel | pending | A budget should fit your actual income and essential costs. Use this l | none |
-| Wed 09 Dec 22:00 | ai26-9-5 | thread | pending | The most useful automation is often a boring spreadsheet. | link (live) |
 | Wed 09 Dec 23:00 | v08e | single | pending | Rest is not lost productivity. An exhausted brain can turn a simple de | none |
 | Thu 10 Dec 03:00 | ai26-10-1 | thread | pending | Don't confuse knowing AI terms with knowing how to automate work. | none |
 | Thu 10 Dec 05:00 | ai26-10-2 | thread | pending | Three checks make an AI summary far more useful. | none |
@@ -256,6 +254,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Wed 09 Dec 22:00 | ai26-9-5 | thread | published | The most useful automation is often a boring spreadsheet. | link (live) |
+| Wed 09 Dec 21:00 | v08d | carousel | published | A budget should fit your actual income and essential costs. Use this l | none |
 | Wed 09 Dec 20:30 | ai26-9-4 | thread | published | Here's what a simple payment tracker can reveal, using fictional numbe | link (live) |
 | Wed 09 Dec 19:00 | ai26-9-x3 | thread | published | Here's a simple way to spot invoices that need attention without readi | link (live) |
 | Wed 09 Dec 18:00 | v08c | thread | published | A data analyst portfolio should show how you think, not how many chart | link (live) |

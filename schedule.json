@@ -1357,7 +1357,7 @@
       "id": "v08d",
       "type": "carousel",
       "publish_at": "2026-12-09T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_08/1.jpg",
         "carousels/v2_08/2.jpg",
@@ -1367,7 +1367,11 @@
         "carousels/v2_08/6.jpg",
         "carousels/v2_08/7.jpg"
       ],
-      "caption": "A budget should fit your actual income and essential costs. Use this layout to choose what you can set aside, rather than guessing at month end."
+      "caption": "A budget should fit your actual income and essential costs. Use this layout to choose what you can set aside, rather than guessing at month end.",
+      "published_ids": [
+        "18409411255201364"
+      ],
+      "published_at": "2026-12-09T16:52:57+00:00"
     },
     {
       "id": "v09a",
@@ -3121,14 +3125,23 @@
     {
       "id": "ai26-9-5",
       "publish_at": "2026-12-09T22:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "The most useful automation is often a boring spreadsheet.",
         "A tracker does three jobs: stores consistent information, calculates what you need, and exposes the rows needing action.",
         "Use that model for leads, invoices, orders or support. Only add notifications once the data and rules are reliable.",
         "If you want structured practice across invoicing, sales and other business workflows, the paid Blueprint includes 15 modules and seven interactive trackers."
       ],
-      "cta": "Try the approach before investing in anything. The Quick-Start Kit includes five learning modules and a guided exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "Try the approach before investing in anything. The Quick-Start Kit includes five learning modules and a guided exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18485519587113154",
+        "18354552289250280",
+        "17958976035036410",
+        "18092028167303550"
+      ],
+      "cta_id": "18068137397550022",
+      "cta_used": "link",
+      "published_at": "2026-12-09T16:54:52+00:00"
     },
     {
       "id": "ai26-9-q1",
