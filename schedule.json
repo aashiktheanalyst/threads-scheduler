@@ -3098,11 +3098,15 @@
     {
       "id": "ai26-9-q1",
       "publish_at": "2026-12-09T11:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "What's one thing you keep forgetting until it becomes urgent?"
-      ]
+      ],
+      "published_ids": [
+        "17932386126184842"
+      ],
+      "published_at": "2026-12-09T06:07:00+00:00"
     },
     {
       "id": "ai26-9-q2",
