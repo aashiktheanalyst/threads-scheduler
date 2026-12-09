@@ -1323,7 +1323,7 @@
     {
       "id": "v08c",
       "publish_at": "2026-12-09T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A data analyst portfolio should show how you think, not how many charts you can fit on a page.",
         "Start with a fictional sales dataset and define one question: which products contribute most to revenue?",
@@ -1332,7 +1332,17 @@
         "Finish with a recommendation and a limitation. A dashboard without an interpretation is only half a project."
       ],
       "cta": "I included three portfolio projects covering Sales, Inventory and HR Analytics in my $4.99 Starter Kit. If you need somewhere to practise, it's here:\nhttps://aashik22.gumroad.com/l/DataanalystStarterKit",
-      "cta_fallback": "Which part of this would you find hardest to do on your own?"
+      "cta_fallback": "Which part of this would you find hardest to do on your own?",
+      "published_ids": [
+        "18122384449792729",
+        "18461119870125783",
+        "18028564400935382",
+        "18122277485601368",
+        "18351970390281594"
+      ],
+      "cta_id": "17917264155576908",
+      "cta_used": "link",
+      "published_at": "2026-12-09T13:06:34+00:00"
     },
     {
       "id": "v08e",
