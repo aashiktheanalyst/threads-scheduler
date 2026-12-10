@@ -3194,13 +3194,20 @@
     {
       "id": "ai26-10-2",
       "publish_at": "2026-12-10T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Three checks make an AI summary far more useful.",
         "Give it the approved notes and ask it to separate facts, proposed decisions and unknowns. A confident sentence is not proof.",
         "Ask for each action with an owner and due date. If the notes don't name a person or date, leave that field blank.",
         "Compare the output with the source before circulating it. You can save drafting time without creating commitments nobody agreed to."
-      ]
+      ],
+      "published_ids": [
+        "18172844515476963",
+        "17926782378454190",
+        "18012278436006136",
+        "18258001309312061"
+      ],
+      "published_at": "2026-12-10T00:29:07+00:00"
     },
     {
       "id": "ai26-10-3",
