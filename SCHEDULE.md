@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**234 pending, 119 published**
+**232 pending, 121 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Thu 10 Dec 13:00 | v09b | thread | pending | One boring habit you keep is worth more than five impressive habits yo | none |
-| Thu 10 Dec 14:00 | ai26-10-q2 | single | pending | What AI output have you found hardest to trust? | none |
 | Thu 10 Dec 16:00 | ai26-10-x2 | thread | pending | You don't need to be a technical person to learn how technical work is | none |
 | Thu 10 Dec 18:00 | v09c | thread | pending | SQL starts making sense when you stop studying syntax and start asking | link (live) |
 | Thu 10 Dec 19:00 | ai26-10-x3 | thread | pending | A useful AI assistant can tell you what it doesn't know. | none |
@@ -247,6 +245,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Thu 10 Dec 14:00 | ai26-10-q2 | single | published | What AI output have you found hardest to trust? | none |
+| Thu 10 Dec 13:00 | v09b | thread | published | One boring habit you keep is worth more than five impressive habits yo | none |
 | Thu 10 Dec 12:00 | ai26-10-3 | thread | published | Power Query was one of the most useful lessons from my analyst work. | none |
 | Thu 10 Dec 11:30 | ai26-10-q1 | single | published | What part of your workday makes you feel busy without making progress? | none |
 | Thu 10 Dec 09:00 | v09a | thread | published | If you can follow an Excel tutorial but freeze when someone gives you  | link (live) |

@@ -1404,7 +1404,7 @@
     {
       "id": "v09b",
       "publish_at": "2026-12-10T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "One boring habit you keep is worth more than five impressive habits you abandon.\n\n1. Routines are fragile",
         "Wake at 5, journal, cold shower, read 20 pages. It works until one bad night and then it all collapses and you feel like a failure.",
@@ -1412,7 +1412,16 @@
         "3. Attach it to something you already do\n\nAfter coffee, you do the thing. Don't rely on motivation. Rely on the coffee.",
         "4. Don't track it perfectly\n\nMissing a day isn't a reset. Missing two is the only rule worth caring about. Just return.",
         "5. Boring is the point\n\nNobody posts about the habit that quietly changed their month. That's usually the one that matters."
-      ]
+      ],
+      "published_ids": [
+        "17878524249639313",
+        "17897962353654215",
+        "17917364067588796",
+        "17971925085206577",
+        "18111264800263274",
+        "18432458212159431"
+      ],
+      "published_at": "2026-12-10T08:55:13+00:00"
     },
     {
       "id": "v09c",
@@ -3278,11 +3287,15 @@
     {
       "id": "ai26-10-q2",
       "publish_at": "2026-12-10T14:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "What AI output have you found hardest to trust?"
-      ]
+      ],
+      "published_ids": [
+        "18656651632047321"
+      ],
+      "published_at": "2026-12-10T08:55:21+00:00"
     },
     {
       "id": "ai26-11-1",
