@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**238 pending, 115 published**
+**237 pending, 116 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Thu 10 Dec 07:00 | ai26-10-x1 | thread | pending | Don't let your dashboard hide missing data behind a nice-looking total | none |
 | Thu 10 Dec 09:00 | v09a | thread | pending | If you can follow an Excel tutorial but freeze when someone gives you  | link (live) |
 | Thu 10 Dec 11:30 | ai26-10-q1 | single | pending | What part of your workday makes you feel busy without making progress? | none |
 | Thu 10 Dec 12:00 | ai26-10-3 | thread | pending | Power Query was one of the most useful lessons from my analyst work. | none |
@@ -251,6 +250,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Thu 10 Dec 07:00 | ai26-10-x1 | thread | published | Don't let your dashboard hide missing data behind a nice-looking total | none |
 | Thu 10 Dec 05:00 | ai26-10-2 | thread | published | Three checks make an AI summary far more useful. | none |
 | Thu 10 Dec 03:00 | ai26-10-1 | thread | published | Don't confuse knowing AI terms with knowing how to automate work. | none |
 | Wed 09 Dec 23:00 | v08e | single | published | Rest is not lost productivity. An exhausted brain can turn a simple de | none |

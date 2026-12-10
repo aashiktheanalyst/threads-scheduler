@@ -4567,13 +4567,20 @@
     {
       "id": "ai26-10-x1",
       "publish_at": "2026-12-10T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Don't let your dashboard hide missing data behind a nice-looking total.",
         "Use a small sample export and count its rows before summarising it. Check whether blank categories or missing dates were excluded.",
         "Add a visible note that tells the reader the reporting period and when the source was last updated.",
         "A dashboard can look good and still omit important records. Make the checks part of the report, not a separate memory task."
-      ]
+      ],
+      "published_ids": [
+        "17959769502321463",
+        "18100509938442096",
+        "18404396050200963",
+        "17870375079675365"
+      ],
+      "published_at": "2026-12-10T02:26:32+00:00"
     },
     {
       "id": "ai26-10-x2",
