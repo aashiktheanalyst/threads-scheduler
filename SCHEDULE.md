@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**225 pending, 128 published**
+**224 pending, 129 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 11 Dec 03:00 | ai26-11-1 | thread | pending | More apps won't make your business more organized. | none |
 | Fri 11 Dec 05:00 | ai26-11-2 | thread | pending | Stop checking every stock item manually before you order. | link (live) |
 | Fri 11 Dec 07:00 | ai26-11-x1 | thread | pending | If your team asks which version of a file to use, your filing system n | none |
 | Fri 11 Dec 09:00 | v10a | thread | pending | An HR dashboard can look perfectly fine and still tell the wrong story | link (live) |
@@ -238,6 +237,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 11 Dec 03:00 | ai26-11-1 | thread | published | More apps won't make your business more organized. | none |
 | Thu 10 Dec 23:00 | v09e | single | published | Checking a balance at 3 a.m. doesn't make a plan. Give your money a ca | none |
 | Thu 10 Dec 22:00 | ai26-10-5 | thread | published | If your business relies on you to explain every report, the report is  | link (live) |
 | Thu 10 Dec 21:00 | v09d | carousel | published | A CV bullet is stronger when it shows the result and the method, not o | none |

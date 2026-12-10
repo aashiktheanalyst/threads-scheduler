@@ -3337,13 +3337,20 @@
     {
       "id": "ai26-11-1",
       "publish_at": "2026-12-11T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "More apps won't make your business more organized.",
         "If you have three lists for the same work, you're spending time checking which list is right.",
         "Choose one home for each record. Notes can hold ideas, a calendar can hold appointments, and a tracker can show work status.",
         "When the information is reliable, automation can move it between tools. Until then, adding apps just moves the confusion around."
-      ]
+      ],
+      "published_ids": [
+        "18399127108160270",
+        "18105406403410125",
+        "18084765776384587",
+        "18379460485246934"
+      ],
+      "published_at": "2026-12-10T22:13:07+00:00"
     },
     {
       "id": "ai26-11-2",
