@@ -3355,14 +3355,23 @@
     {
       "id": "ai26-11-2",
       "publish_at": "2026-12-11T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Stop checking every stock item manually before you order.",
         "Record each product with a consistent ID and track receipts, sales, returns and adjustments separately.",
         "Calculate on-hand stock from movements. Set a reorder level based on actual usage and supplier lead time, then view items below it.",
         "Check counts against the shelf regularly. A formula is useful only when its inputs reflect what is really happening."
       ],
-      "cta": "No need to commit to the full Blueprint yet. Work through the starter material first and see if it suits you. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "No need to commit to the full Blueprint yet. Work through the starter material first and see if it suits you. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "17973980916191938",
+        "18039382106905085",
+        "18140309875639493",
+        "18644263195027507"
+      ],
+      "cta_id": "17909538495353542",
+      "cta_used": "link",
+      "published_at": "2026-12-10T23:43:04+00:00"
     },
     {
       "id": "ai26-11-3",

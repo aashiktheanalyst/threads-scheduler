@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**224 pending, 129 published**
+**223 pending, 130 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 11 Dec 05:00 | ai26-11-2 | thread | pending | Stop checking every stock item manually before you order. | link (live) |
 | Fri 11 Dec 07:00 | ai26-11-x1 | thread | pending | If your team asks which version of a file to use, your filing system n | none |
 | Fri 11 Dec 09:00 | v10a | thread | pending | An HR dashboard can look perfectly fine and still tell the wrong story | link (live) |
 | Fri 11 Dec 11:30 | ai26-11-q1 | single | pending | What do you spend too much time looking for? | none |
@@ -237,6 +236,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 11 Dec 05:00 | ai26-11-2 | thread | published | Stop checking every stock item manually before you order. | link (live) |
 | Fri 11 Dec 03:00 | ai26-11-1 | thread | published | More apps won't make your business more organized. | none |
 | Thu 10 Dec 23:00 | v09e | single | published | Checking a balance at 3 a.m. doesn't make a plan. Give your money a ca | none |
 | Thu 10 Dec 22:00 | ai26-10-5 | thread | published | If your business relies on you to explain every report, the report is  | link (live) |
