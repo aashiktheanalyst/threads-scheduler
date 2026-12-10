@@ -1450,11 +1450,15 @@
     {
       "id": "v09e",
       "publish_at": "2026-12-10T23:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "Checking a balance at 3 a.m. doesn't make a plan. Give your money a calm, regular review instead."
-      ]
+      ],
+      "published_ids": [
+        "18140150024494017"
+      ],
+      "published_at": "2026-12-10T17:52:18+00:00"
     },
     {
       "id": "v09d",
@@ -3286,14 +3290,23 @@
     {
       "id": "ai26-10-5",
       "publish_at": "2026-12-10T22:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "If your business relies on you to explain every report, the report is not finished.",
         "Decide what question the report answers. Set definitions for the metrics, and use one reliable source for each number.",
         "Add a clear exception view: what changed, what needs checking, and who should act. Remove decorative charts no one uses.",
         "The free Quick-Start Kit helps you identify routine work and start with an automation exercise. It is completely free to begin."
       ],
-      "cta": "Want to map a repetitive task in your own business? The Quick-Start Kit gives you a practical starting point, including prompts and trackers. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "Want to map a repetitive task in your own business? The Quick-Start Kit gives you a practical starting point, including prompts and trackers. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "17970826727979561",
+        "18320885470303621",
+        "17972674002078090",
+        "18095269328695397"
+      ],
+      "cta_id": "18127699922294487",
+      "cta_used": "link",
+      "published_at": "2026-12-10T17:52:06+00:00"
     },
     {
       "id": "ai26-10-q1",

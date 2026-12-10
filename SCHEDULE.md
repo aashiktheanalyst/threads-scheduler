@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**227 pending, 126 published**
+**225 pending, 128 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Thu 10 Dec 22:00 | ai26-10-5 | thread | pending | If your business relies on you to explain every report, the report is  | link (live) |
-| Thu 10 Dec 23:00 | v09e | single | pending | Checking a balance at 3 a.m. doesn't make a plan. Give your money a ca | none |
 | Fri 11 Dec 03:00 | ai26-11-1 | thread | pending | More apps won't make your business more organized. | none |
 | Fri 11 Dec 05:00 | ai26-11-2 | thread | pending | Stop checking every stock item manually before you order. | link (live) |
 | Fri 11 Dec 07:00 | ai26-11-x1 | thread | pending | If your team asks which version of a file to use, your filing system n | none |
@@ -240,6 +238,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Thu 10 Dec 23:00 | v09e | single | published | Checking a balance at 3 a.m. doesn't make a plan. Give your money a ca | none |
+| Thu 10 Dec 22:00 | ai26-10-5 | thread | published | If your business relies on you to explain every report, the report is  | link (live) |
 | Thu 10 Dec 21:00 | v09d | carousel | published | A CV bullet is stronger when it shows the result and the method, not o | none |
 | Thu 10 Dec 20:30 | ai26-10-4 | thread | published | Most beginners don't need more tutorials. They need someone to show th | link (live) |
 | Thu 10 Dec 19:00 | ai26-10-x3 | thread | published | A useful AI assistant can tell you what it doesn't know. | none |
