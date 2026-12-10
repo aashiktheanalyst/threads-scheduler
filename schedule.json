@@ -4619,13 +4619,20 @@
     {
       "id": "ai26-10-x2",
       "publish_at": "2026-12-10T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "You don't need to be a technical person to learn how technical work is organised.",
         "Think of a recurring household task. Something starts it, you do a few actions and you recognise when it's finished.",
         "A workflow uses the same idea. The unfamiliar words are often describing things you already do.",
         "Learn one example with an outcome you recognise. Once you understand the sequence, the terminology becomes much less intimidating."
-      ]
+      ],
+      "published_ids": [
+        "18442474285178339",
+        "18141568396634774",
+        "18123393569007706",
+        "18227669017337745"
+      ],
+      "published_at": "2026-12-10T10:42:34+00:00"
     },
     {
       "id": "ai26-10-x3",
