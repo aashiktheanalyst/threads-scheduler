@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**231 pending, 122 published**
+**229 pending, 124 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Thu 10 Dec 18:00 | v09c | thread | pending | SQL starts making sense when you stop studying syntax and start asking | link (live) |
-| Thu 10 Dec 19:00 | ai26-10-x3 | thread | pending | A useful AI assistant can tell you what it doesn't know. | none |
 | Thu 10 Dec 20:30 | ai26-10-4 | thread | pending | Most beginners don't need more tutorials. They need someone to show th | link (live) |
 | Thu 10 Dec 21:00 | v09d | carousel | pending | A CV bullet is stronger when it shows the result and the method, not o | none |
 | Thu 10 Dec 22:00 | ai26-10-5 | thread | pending | If your business relies on you to explain every report, the report is  | link (live) |
@@ -244,6 +242,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Thu 10 Dec 19:00 | ai26-10-x3 | thread | published | A useful AI assistant can tell you what it doesn't know. | none |
+| Thu 10 Dec 18:00 | v09c | thread | published | SQL starts making sense when you stop studying syntax and start asking | link (live) |
 | Thu 10 Dec 16:00 | ai26-10-x2 | thread | published | You don't need to be a technical person to learn how technical work is | none |
 | Thu 10 Dec 14:00 | ai26-10-q2 | single | published | What AI output have you found hardest to trust? | none |
 | Thu 10 Dec 13:00 | v09b | thread | published | One boring habit you keep is worth more than five impressive habits yo | none |

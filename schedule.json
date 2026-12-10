@@ -1426,7 +1426,7 @@
     {
       "id": "v09c",
       "publish_at": "2026-12-10T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "The 9-page Excel and SQL cheat sheet I made covers these side by side. It's free: {{SURVIVAL}}",
       "posts": [
         "SQL starts making sense when you stop studying syntax and start asking a real question.\n\n1. SELECT picks columns",
@@ -1435,7 +1435,17 @@
         "3. GROUP BY is a pivot table\n\nSELECT city, COUNT(*) FROM customers GROUP BY city; Rows are city, values are the count. A pivot table you can save and rerun, which is the real upgrade.",
         "4. JOIN is VLOOKUP's grown-up cousin\n\nSELECT o.id, c.name FROM orders o JOIN customers c ON o.customer_id = c.id; Match two tables on a shared ID. No dragging a formula down 50,000 rows."
       ],
-      "cta_fallback": "Excel or SQL first, which did you learn and which scared you more?"
+      "cta_fallback": "Excel or SQL first, which did you learn and which scared you more?",
+      "published_ids": [
+        "18082128458441933",
+        "18476674429187267",
+        "17898561348616679",
+        "17995481453858915",
+        "17960279025292422"
+      ],
+      "cta_id": "18098761397701885",
+      "cta_used": "link",
+      "published_at": "2026-12-10T14:28:50+00:00"
     },
     {
       "id": "v09e",
@@ -4637,13 +4647,20 @@
     {
       "id": "ai26-10-x3",
       "publish_at": "2026-12-10T19:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A useful AI assistant can tell you what it doesn't know.",
         "Example: give it a fictional sales table with one missing price and ask for a summary. Tell it to mark missing information rather than estimate it.",
         "Expect totals only from complete records and a separate list of exceptions. Check the total yourself against the table.",
         "If it invents a value, fix the instruction or move the calculation into a spreadsheet. Use AI where it helps, not where exact arithmetic must be dependable."
-      ]
+      ],
+      "published_ids": [
+        "18111449963214258",
+        "18119532758587780",
+        "18124355800961749",
+        "17923903545522331"
+      ],
+      "published_at": "2026-12-10T14:29:30+00:00"
     },
     {
       "id": "ai26-11-x1",
