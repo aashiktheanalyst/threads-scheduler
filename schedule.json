@@ -3222,13 +3222,20 @@
     {
       "id": "ai26-10-3",
       "publish_at": "2026-12-10T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Power Query was one of the most useful lessons from my analyst work.",
         "Instead of cleaning the same columns every time a new spreadsheet arrived, I could define transformations once and refresh them.",
         "That only worked when the input structure and validation were clear. An automated mistake is still a mistake.",
         "Start with a small file you understand. Clean it, change the source, refresh it, and compare the results. That's a practical learning path."
-      ]
+      ],
+      "published_ids": [
+        "17947552011395656",
+        "17982829374157616",
+        "18108318800346735",
+        "18064843208557892"
+      ],
+      "published_at": "2026-12-10T06:34:39+00:00"
     },
     {
       "id": "ai26-10-4",
@@ -3258,11 +3265,15 @@
     {
       "id": "ai26-10-q1",
       "publish_at": "2026-12-10T11:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "What part of your workday makes you feel busy without making progress?"
-      ]
+      ],
+      "published_ids": [
+        "18195264886404538"
+      ],
+      "published_at": "2026-12-10T06:33:57+00:00"
     },
     {
       "id": "ai26-10-q2",
