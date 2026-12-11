@@ -4788,13 +4788,20 @@
     {
       "id": "ai26-11-x3",
       "publish_at": "2026-12-11T19:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Try this inventory example before deciding you need an expensive stock system.",
         "Imagine opening stock of 20 items. Record a sale of three and a return of one using separate transaction types.",
         "The expected quantity is 18. Check that the stock report matches the movement log and doesn't count a cancelled sale.",
         "If you can't trace the quantity on a small example, a bigger system won't make it more understandable. Start with the movement rules."
-      ]
+      ],
+      "published_ids": [
+        "18125406797282337",
+        "17945264706390709",
+        "18125256860048472",
+        "17988443403066449"
+      ],
+      "published_at": "2026-12-11T14:54:28+00:00"
     },
     {
       "id": "ai26-12-x1",
