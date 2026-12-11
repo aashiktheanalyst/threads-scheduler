@@ -1563,7 +1563,7 @@
       "id": "v10d",
       "type": "carousel",
       "publish_at": "2026-12-11T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_10/1.jpg",
         "carousels/v2_10/2.jpg",
@@ -1573,7 +1573,11 @@
         "carousels/v2_10/6.jpg",
         "carousels/v2_10/7.jpg"
       ],
-      "caption": "The best Excel shortcut is the one you will use again tomorrow. Pick one of these, practise it on a real task, then add another."
+      "caption": "The best Excel shortcut is the one you will use again tomorrow. Pick one of these, practise it on a real task, then add another.",
+      "published_ids": [
+        "18114621635254498"
+      ],
+      "published_at": "2026-12-11T16:29:38+00:00"
     },
     {
       "id": "v11a",
@@ -3423,13 +3427,20 @@
     {
       "id": "ai26-11-4",
       "publish_at": "2026-12-11T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "I built a small business Excel system around sales, inventory and client records.",
         "The point is not to display as many sheets as possible. It is to keep the essential information connected so a business owner can see what needs attention.",
         "For a demo, use fictional orders: record a sale, check the item stock, then compare the summary with your original entries.",
         "That is how I would evaluate any business template. Can you follow one transaction from input to result?"
-      ]
+      ],
+      "published_ids": [
+        "18172618909485396",
+        "17922668613533038",
+        "17992283468880955",
+        "18144065494628039"
+      ],
+      "published_at": "2026-12-11T16:29:03+00:00"
     },
     {
       "id": "ai26-11-5",
