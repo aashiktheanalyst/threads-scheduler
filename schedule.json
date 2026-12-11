@@ -1483,7 +1483,7 @@
     {
       "id": "v10a",
       "publish_at": "2026-12-11T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "An HR dashboard can look perfectly fine and still tell the wrong story.",
         "Start with employee ID, department, date and status. Decide what each row represents.",
@@ -1492,7 +1492,17 @@
         "Write down one finding and one data quality issue before sharing the dashboard."
       ],
       "cta": "My Starter Kit includes an HR analytics project and interactive Excel dashboards so you can practise this kind of work. It's $4.99 for the bundle.\nhttps://aashik22.gumroad.com/l/DataanalystStarterKit",
-      "cta_fallback": "Which part of this would you find hardest to do on your own?"
+      "cta_fallback": "Which part of this would you find hardest to do on your own?",
+      "published_ids": [
+        "18184987894434345",
+        "18020829836961048",
+        "18114394259265362",
+        "18157829902497034",
+        "18129266359923185"
+      ],
+      "cta_id": "18148689145718364",
+      "cta_used": "link",
+      "published_at": "2026-12-11T04:37:00+00:00"
     },
     {
       "id": "v10b",
