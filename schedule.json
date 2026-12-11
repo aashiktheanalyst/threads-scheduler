@@ -3496,13 +3496,20 @@
     {
       "id": "ai26-12-1",
       "publish_at": "2026-12-12T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Most beginners don't need an AI agent. They need their first finished workflow.",
         "The word 'automation' makes people imagine complicated networks. Start with a task that has clear inputs and one predictable action.",
         "For example, collect a request through a form and record it automatically in a table. Then test an incomplete request.",
         "Once the first workflow behaves correctly, improve it. Ten unfinished experiments are worth less than one reliable process."
-      ]
+      ],
+      "published_ids": [
+        "18028934084717009",
+        "18018521205075768",
+        "17889318954512088",
+        "18235190662334465"
+      ],
+      "published_at": "2026-12-11T22:00:05+00:00"
     },
     {
       "id": "ai26-12-2",

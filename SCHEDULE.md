@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**210 pending, 143 published**
+**209 pending, 144 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sat 12 Dec 03:00 | ai26-12-1 | thread | pending | Most beginners don't need an AI agent. They need their first finished  | none |
 | Sat 12 Dec 05:00 | ai26-12-2 | thread | pending | Your business needs a way to find the next action, not another task li | none |
 | Sat 12 Dec 07:00 | ai26-12-x1 | thread | pending | The first useful thing to teach an AI assistant is where your approved | none |
 | Sat 12 Dec 09:00 | v11a | thread | pending | The filename on your CV is a tiny detail that can make a recruiter's w | link (live) |
@@ -223,6 +222,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sat 12 Dec 03:00 | ai26-12-1 | thread | published | Most beginners don't need an AI agent. They need their first finished  | none |
 | Fri 11 Dec 23:00 | v10e | single | published | Someone else's career milestone is not evidence that you're falling be | none |
 | Fri 11 Dec 22:00 | ai26-11-5 | thread | published | Inventory automation cannot rescue an inventory record that nobody upd | link (live) |
 | Fri 11 Dec 21:00 | v10d | carousel | published | The best Excel shortcut is the one you will use again tomorrow. Pick o | none |
