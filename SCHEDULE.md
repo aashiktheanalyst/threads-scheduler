@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**220 pending, 133 published**
+**218 pending, 135 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 11 Dec 12:00 | ai26-11-3 | thread | pending | Building dashboards made me appreciate something that sounds boring: c | none |
-| Fri 11 Dec 13:00 | v10b | thread | pending | You're comparing your entire career to a few seconds of somebody else' | none |
 | Fri 11 Dec 14:00 | ai26-11-q2 | single | pending | Which business records would you want connected in one place? | none |
 | Fri 11 Dec 16:00 | ai26-11-x2 | thread | pending | Being the only person who knows how a task works is not job security.  | none |
 | Fri 11 Dec 18:00 | v10c | thread | pending | A growing sales number doesn't tell you whether your business is actua | link (live) |
@@ -233,6 +231,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 11 Dec 13:00 | v10b | thread | published | You're comparing your entire career to a few seconds of somebody else' | none |
+| Fri 11 Dec 12:00 | ai26-11-3 | thread | published | Building dashboards made me appreciate something that sounds boring: c | none |
 | Fri 11 Dec 11:30 | ai26-11-q1 | single | published | What do you spend too much time looking for? | none |
 | Fri 11 Dec 09:00 | v10a | thread | published | An HR dashboard can look perfectly fine and still tell the wrong story | link (live) |
 | Fri 11 Dec 07:00 | ai26-11-x1 | thread | published | If your team asks which version of a file to use, your filing system n | none |

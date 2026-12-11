@@ -1507,7 +1507,7 @@
     {
       "id": "v10b",
       "publish_at": "2026-12-11T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "You're comparing your entire career to a few seconds of somebody else's good news.\n\n1. You compare your behind-the-scenes to their highlights",
         "Someone's promotion post doesn't show the 6 months of doubt before it. You're measuring your whole life against their announcement.",
@@ -1515,7 +1515,16 @@
         "3. Your timeline has no deadline\n\nNobody handed you a schedule saying promoted by 28. Someone made that up and everyone just agreed.",
         "4. Look at last year's version of you\n\nYou probably handle things now that scared you then. That's real progress. It's just boring and invisible day to day.",
         "5. Anxiety wants certainty\n\nIt won't get it. Pick the next small step instead, and take it, even while you're nervous."
-      ]
+      ],
+      "published_ids": [
+        "18653353963041536",
+        "18097097273666892",
+        "18107681405371385",
+        "18117994802149888",
+        "18223970614350306",
+        "18424017532153906"
+      ],
+      "published_at": "2026-12-11T08:20:43+00:00"
     },
     {
       "id": "v10c",
@@ -3386,13 +3395,20 @@
     {
       "id": "ai26-11-3",
       "publish_at": "2026-12-11T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Building dashboards made me appreciate something that sounds boring: consistent identifiers.",
         "When names, dates or references vary between systems, joining records becomes guesswork. The numbers can be correct separately and still wrong together.",
         "I learned to check duplicates and match using stable keys before visualizing the result.",
         "That applies to your customers, stock and invoices too. Give each item one identity before asking a tool to connect things."
-      ]
+      ],
+      "published_ids": [
+        "18015887852990770",
+        "18061339199584990",
+        "18222715225358730",
+        "18141263374651467"
+      ],
+      "published_at": "2026-12-11T08:19:42+00:00"
     },
     {
       "id": "ai26-11-4",
