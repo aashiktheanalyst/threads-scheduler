@@ -4708,13 +4708,20 @@
     {
       "id": "ai26-11-x1",
       "publish_at": "2026-12-11T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "If your team asks which version of a file to use, your filing system needs a rule.",
         "Name the source file consistently and keep it in a known folder. Separate drafts from approved outputs.",
         "Use a date or version in delivered copies, and write down who can update the source. Don't rely on whoever opened the newest email.",
         "When someone new joins, they should be able to find the approved file without asking three colleagues."
-      ]
+      ],
+      "published_ids": [
+        "18144394093624348",
+        "18472322026187632",
+        "17920143849514257",
+        "18115747343226510"
+      ],
+      "published_at": "2026-12-11T02:46:53+00:00"
     },
     {
       "id": "ai26-11-x2",
