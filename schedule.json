@@ -4760,13 +4760,20 @@
     {
       "id": "ai26-11-x2",
       "publish_at": "2026-12-11T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Being the only person who knows how a task works is not job security. It's a heavy responsibility.",
         "Document the routine work so another person can cover it if you're unavailable. Keep enough detail to prevent common errors.",
         "Your value is in your judgement and the improvements you can make, not in hiding the steps from everyone else.",
         "A simple handover is one of the kindest things you can do for your future self."
-      ]
+      ],
+      "published_ids": [
+        "18147025141719079",
+        "18001496631024162",
+        "18490806439112432",
+        "18111912410342167"
+      ],
+      "published_at": "2026-12-11T11:42:54+00:00"
     },
     {
       "id": "ai26-11-x3",

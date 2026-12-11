@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**217 pending, 136 published**
+**216 pending, 137 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 11 Dec 16:00 | ai26-11-x2 | thread | pending | Being the only person who knows how a task works is not job security.  | none |
 | Fri 11 Dec 18:00 | v10c | thread | pending | A growing sales number doesn't tell you whether your business is actua | link (live) |
 | Fri 11 Dec 19:00 | ai26-11-x3 | thread | pending | Try this inventory example before deciding you need an expensive stock | none |
 | Fri 11 Dec 20:30 | ai26-11-4 | thread | pending | I built a small business Excel system around sales, inventory and clie | none |
@@ -230,6 +229,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 11 Dec 16:00 | ai26-11-x2 | thread | published | Being the only person who knows how a task works is not job security.  | none |
 | Fri 11 Dec 14:00 | ai26-11-q2 | single | published | Which business records would you want connected in one place? | none |
 | Fri 11 Dec 13:00 | v10b | thread | published | You're comparing your entire career to a few seconds of somebody else' | none |
 | Fri 11 Dec 12:00 | ai26-11-3 | thread | published | Building dashboards made me appreciate something that sounds boring: c | none |
