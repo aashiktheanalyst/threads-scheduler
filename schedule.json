@@ -1529,7 +1529,7 @@
     {
       "id": "v10c",
       "publish_at": "2026-12-11T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "I built a 14-sheet Excel system for small businesses that tracks these numbers together: {{ERP}}",
       "posts": [
         "A growing sales number doesn't tell you whether your business is actually making money.\n\n1. Sales are not profit",
@@ -1538,7 +1538,17 @@
         "3. Who owes you\n\nMoney promised isn't money received. One column for Paid, one for Balance: =C2-D2. Filter balance above zero on Mondays. Chasing is easier when the list already exists.",
         "4. A fifteen-minute month end\n\nLast day of the month: total sales, total costs, cash in hand, what's owed to you, what you owe. Five numbers. If finding them takes longer than 15 minutes, the sheets are the problem."
       ],
-      "cta_fallback": "Do you know your profit on your best-selling item? Genuinely curious."
+      "cta_fallback": "Do you know your profit on your best-selling item? Genuinely curious.",
+      "published_ids": [
+        "18140238940662261",
+        "18061975067568098",
+        "18110314217458342",
+        "17891996724622280",
+        "18122787760999684"
+      ],
+      "cta_id": "18056707529816826",
+      "cta_used": "link",
+      "published_at": "2026-12-11T13:04:41+00:00"
     },
     {
       "id": "v10e",
