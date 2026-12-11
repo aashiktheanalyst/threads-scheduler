@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**1 partial, 210 pending, 142 published**
+**210 pending, 143 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 11 Dec 22:00 | ai26-11-5 | thread | partial | Inventory automation cannot rescue an inventory record that nobody upd | link (live) |
 | Sat 12 Dec 03:00 | ai26-12-1 | thread | pending | Most beginners don't need an AI agent. They need their first finished  | none |
 | Sat 12 Dec 05:00 | ai26-12-2 | thread | pending | Your business needs a way to find the next action, not another task li | none |
 | Sat 12 Dec 07:00 | ai26-12-x1 | thread | pending | The first useful thing to teach an AI assistant is where your approved | none |
@@ -225,6 +224,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
 | Fri 11 Dec 23:00 | v10e | single | published | Someone else's career milestone is not evidence that you're falling be | none |
+| Fri 11 Dec 22:00 | ai26-11-5 | thread | published | Inventory automation cannot rescue an inventory record that nobody upd | link (live) |
 | Fri 11 Dec 21:00 | v10d | carousel | published | The best Excel shortcut is the one you will use again tomorrow. Pick o | none |
 | Fri 11 Dec 20:30 | ai26-11-4 | thread | published | I built a small business Excel system around sales, inventory and clie | none |
 | Fri 11 Dec 19:00 | ai26-11-x3 | thread | published | Try this inventory example before deciding you need an expensive stock | none |

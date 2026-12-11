@@ -3449,7 +3449,7 @@
     {
       "id": "ai26-11-5",
       "publish_at": "2026-12-11T22:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "posts": [
         "Inventory automation cannot rescue an inventory record that nobody updates.",
         "Start with a product list, a movement log and a view for low stock. Test a purchase, sale and return using sample records.",
@@ -3463,7 +3463,9 @@
         "18114200651257453",
         "17920862691497553"
       ],
-      "last_error": "HTTP 500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AaGk4UVuatPiLK0W_euu0DE\"}}"
+      "cta_id": "17927455695450037",
+      "cta_used": "link",
+      "published_at": "2026-12-11T19:21:17+00:00"
     },
     {
       "id": "ai26-11-q1",
