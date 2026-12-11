@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**221 pending, 132 published**
+**220 pending, 133 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 11 Dec 11:30 | ai26-11-q1 | single | pending | What do you spend too much time looking for? | none |
 | Fri 11 Dec 12:00 | ai26-11-3 | thread | pending | Building dashboards made me appreciate something that sounds boring: c | none |
 | Fri 11 Dec 13:00 | v10b | thread | pending | You're comparing your entire career to a few seconds of somebody else' | none |
 | Fri 11 Dec 14:00 | ai26-11-q2 | single | pending | Which business records would you want connected in one place? | none |
@@ -234,6 +233,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 11 Dec 11:30 | ai26-11-q1 | single | published | What do you spend too much time looking for? | none |
 | Fri 11 Dec 09:00 | v10a | thread | published | An HR dashboard can look perfectly fine and still tell the wrong story | link (live) |
 | Fri 11 Dec 07:00 | ai26-11-x1 | thread | published | If your team asks which version of a file to use, your filing system n | none |
 | Fri 11 Dec 05:00 | ai26-11-2 | thread | published | Stop checking every stock item manually before you order. | link (live) |
