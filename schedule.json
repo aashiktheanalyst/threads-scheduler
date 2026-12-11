@@ -1553,11 +1553,15 @@
     {
       "id": "v10e",
       "publish_at": "2026-12-11T23:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "Someone else's career milestone is not evidence that you're falling behind. It tells you where they are, not what you should be doing."
-      ]
+      ],
+      "published_ids": [
+        "17950116984376264"
+      ],
+      "published_at": "2026-12-11T18:01:41+00:00"
     },
     {
       "id": "v10d",
@@ -3445,14 +3449,21 @@
     {
       "id": "ai26-11-5",
       "publish_at": "2026-12-11T22:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "posts": [
         "Inventory automation cannot rescue an inventory record that nobody updates.",
         "Start with a product list, a movement log and a view for low stock. Test a purchase, sale and return using sample records.",
         "Check that each movement affects the balance correctly. Decide who records damaged items and count differences.",
         "The premium Blueprint covers inventory management and guided practice builds alongside other workflows. It's a learning system, not a magic stock app."
       ],
-      "cta": "The next step is to practise on your own example. I created a beginner-friendly Quick-Start Kit for that. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "The next step is to practise on your own example. I created a beginner-friendly Quick-Start Kit for that. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "17978928171176876",
+        "18195003094411012",
+        "18114200651257453",
+        "17920862691497553"
+      ],
+      "last_error": "HTTP 500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AaGk4UVuatPiLK0W_euu0DE\"}}"
     },
     {
       "id": "ai26-11-q1",
