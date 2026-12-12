@@ -3606,11 +3606,15 @@
     {
       "id": "ai26-12-q2",
       "publish_at": "2026-12-12T14:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "Would you rather have a step-by-step guide or a ready-made workflow to understand first?"
-      ]
+      ],
+      "published_ids": [
+        "18148306807591991"
+      ],
+      "published_at": "2026-12-12T09:08:38+00:00"
     },
     {
       "id": "ai26-13-1",
