@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**205 pending, 148 published**
+**203 pending, 150 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sat 12 Dec 12:00 | ai26-12-3 | thread | pending | I've worked with Excel, Power BI and SQL, but I don't think everyone n | none |
-| Sat 12 Dec 13:00 | v11b | thread | pending | A rejection can tell you what didn't work this time. It doesn't tell y | none |
 | Sat 12 Dec 14:00 | ai26-12-q2 | single | pending | Would you rather have a step-by-step guide or a ready-made workflow to | none |
 | Sat 12 Dec 16:00 | ai26-12-x2 | thread | pending | A weekend can disappear into a list you never decided to do. | none |
 | Sat 12 Dec 18:00 | v11c | thread | pending | SQL becomes easier when you stop trying to memorise commands and start | link (live) |
@@ -218,6 +216,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sat 12 Dec 13:00 | v11b | thread | published | A rejection can tell you what didn't work this time. It doesn't tell y | none |
+| Sat 12 Dec 12:00 | ai26-12-3 | thread | published | I've worked with Excel, Power BI and SQL, but I don't think everyone n | none |
 | Sat 12 Dec 11:30 | ai26-12-q1 | single | published | What skill have you been wanting to learn but keep postponing? | none |
 | Sat 12 Dec 09:00 | v11a | thread | published | The filename on your CV is a tiny detail that can make a recruiter's w | link (live) |
 | Sat 12 Dec 07:00 | ai26-12-x1 | thread | published | The first useful thing to teach an AI assistant is where your approved | none |

@@ -1610,7 +1610,7 @@
     {
       "id": "v11b",
       "publish_at": "2026-12-12T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A rejection can tell you what didn't work this time. It doesn't tell you what you're capable of.\n\n1. Most rejections have nothing to do with you",
         "A recruiter may spend seconds on your CV. They might be filling the role from inside already. A \"no\" is often just timing.",
@@ -1618,7 +1618,16 @@
         "3. Stop sending the same CV everywhere\n\nChange the top third for each role. Mirror the words in the advert. It takes 10 minutes and removes most of the guessing.",
         "4. Rejection isn't a verdict\n\nIt's a data point. You're allowed to feel it for an evening, then update one thing and send the next one.",
         "5. Keep a \"wins\" list\n\nSmall notes on things you handled, fixed or finished. When it's time to write the CV, the material is already there."
-      ]
+      ],
+      "published_ids": [
+        "18083870717725156",
+        "17879319273594858",
+        "17923142019513930",
+        "17885277768630227",
+        "17946967404390866",
+        "18128285827934076"
+      ],
+      "published_at": "2026-12-12T07:47:39+00:00"
     },
     {
       "id": "v11c",
@@ -3542,13 +3551,20 @@
     {
       "id": "ai26-12-3",
       "publish_at": "2026-12-12T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "I've worked with Excel, Power BI and SQL, but I don't think everyone needs to learn them all.",
         "The reason I learned these tools was to solve specific reporting problems, not to collect certificates for their own sake.",
         "A small business owner may need a clean invoice register more than a complex dashboard. The tool should match the problem.",
         "When I design learning materials, I want someone to understand what they are building and why, then decide what tools fit them."
-      ]
+      ],
+      "published_ids": [
+        "18123109121276876",
+        "17915302092583105",
+        "18234903616330555",
+        "18459059218126183"
+      ],
+      "published_at": "2026-12-12T07:46:32+00:00"
     },
     {
       "id": "ai26-12-4",
