@@ -1632,7 +1632,7 @@
     {
       "id": "v11c",
       "publish_at": "2026-12-12T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "SQL becomes easier when you stop trying to memorise commands and start answering questions.",
         "Imagine a table of fictional orders with customer_id, order_date and amount. Select only the columns you need.",
@@ -1641,7 +1641,17 @@
         "Sort the result and explain what the top customers contribute. Check that the grouped total matches the ungrouped total."
       ],
       "cta": "If you need practice material, my Starter Kit includes SQL exercises with answers alongside Excel practice and portfolio projects. $4.99, one payment.\nhttps://aashik22.gumroad.com/l/DataanalystStarterKit",
-      "cta_fallback": "Which part of this would you find hardest to do on your own?"
+      "cta_fallback": "Which part of this would you find hardest to do on your own?",
+      "published_ids": [
+        "17906088060654912",
+        "18133409230845743",
+        "17891458200652616",
+        "17888001636629309",
+        "17879958123585038"
+      ],
+      "cta_id": "18106240451398719",
+      "cta_used": "link",
+      "published_at": "2026-12-12T12:45:23+00:00"
     },
     {
       "id": "v11e",
