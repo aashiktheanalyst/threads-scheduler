@@ -4844,13 +4844,20 @@
     {
       "id": "ai26-12-x1",
       "publish_at": "2026-12-12T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "The first useful thing to teach an AI assistant is where your approved information comes from.",
         "Make a small reference document containing your services, hours, policies and approved wording. Keep it current and avoid private customer records.",
         "Ask for a draft response using only those facts. If the question falls outside them, ask it to flag the gap.",
         "A good assistant helps you answer consistently. It shouldn't create a new policy every time someone asks a question."
-      ]
+      ],
+      "published_ids": [
+        "18122092618956127",
+        "18187017142428743",
+        "17901516750616708",
+        "18137231713787341"
+      ],
+      "published_at": "2026-12-12T02:03:23+00:00"
     },
     {
       "id": "ai26-12-x2",
