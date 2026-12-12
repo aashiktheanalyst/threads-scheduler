@@ -3514,13 +3514,20 @@
     {
       "id": "ai26-12-2",
       "publish_at": "2026-12-12T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Your business needs a way to find the next action, not another task list.",
         "Every new request should have one owner, a status, and an action that can actually be completed. 'Handle customer' is too vague.",
         "Replace vague tasks with verbs: send quote, confirm delivery date, request missing document. Give each a date when it matters.",
         "Filter by owner and due date. This creates an actionable queue rather than a growing list of things everybody hopes someone else will do."
-      ]
+      ],
+      "published_ids": [
+        "18133685947841585",
+        "18019497158994924",
+        "18124436803974656",
+        "18662611831061424"
+      ],
+      "published_at": "2026-12-12T00:12:33+00:00"
     },
     {
       "id": "ai26-12-3",
