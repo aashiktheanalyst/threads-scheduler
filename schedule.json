@@ -4924,14 +4924,23 @@
     {
       "id": "ai26-12-x3",
       "publish_at": "2026-12-12T19:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "You can learn conditional logic with a fictional order form.",
         "If a required field is missing, ask the person to complete it. If all details are present, prepare the order for review.",
         "If the requested quantity exceeds the stock figure, flag it rather than promising delivery. Each branch has a different expected outcome.",
         "Draw the branches on paper before connecting any tools. This is how a simple business rule becomes a workflow."
       ],
-      "cta": "If you want a beginner-friendly place to learn workflow logic, try the AI Business Automation Quick-Start Kit. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you want a beginner-friendly place to learn workflow logic, try the AI Business Automation Quick-Start Kit. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18638709928047592",
+        "18018906143983641",
+        "18151280434501255",
+        "18161054293521678"
+      ],
+      "cta_id": "18136325290808609",
+      "cta_used": "link",
+      "published_at": "2026-12-12T14:12:45+00:00"
     },
     {
       "id": "ai26-13-x1",
