@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**198 pending, 155 published**
+**196 pending, 157 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sat 12 Dec 21:00 | v11d | carousel | pending | A dropdown can prevent inconsistent attendance labels before they ente | none |
-| Sat 12 Dec 22:00 | ai26-12-5 | thread | pending | Here is how I'd spend the first 30 minutes learning business automatio | link (live) |
 | Sat 12 Dec 23:00 | v11e | single | pending | One afternoon organising subscriptions, files and account recovery can | none |
 | Sun 13 Dec 03:00 | ai26-13-1 | thread | pending | Don't automate a customer relationship. Automate the admin around it. | none |
 | Sun 13 Dec 05:00 | ai26-13-2 | thread | pending | A support inbox feels chaotic when every message looks equally urgent. | link (live) |
@@ -211,6 +209,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sat 12 Dec 22:00 | ai26-12-5 | thread | published | Here is how I'd spend the first 30 minutes learning business automatio | link (live) |
+| Sat 12 Dec 21:00 | v11d | carousel | published | A dropdown can prevent inconsistent attendance labels before they ente | none |
 | Sat 12 Dec 20:30 | ai26-12-4 | thread | published | Look inside the free kit before spending anything on a course. | link (live) |
 | Sat 12 Dec 19:00 | ai26-12-x3 | thread | published | You can learn conditional logic with a fictional order form. | link (live) |
 | Sat 12 Dec 18:00 | v11c | thread | published | SQL becomes easier when you stop trying to memorise commands and start | link (live) |
