@@ -3579,14 +3579,23 @@
     {
       "id": "ai26-12-4",
       "publish_at": "2026-12-12T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Look inside the free kit before spending anything on a course.",
         "It contains five modules, ten copyable AI prompts, two interactive Notion trackers and a guided first automation exercise.",
         "Use the task audit to identify one repetitive job. Work through the lessons and practice on fictional data before using real business records.",
         "These are actual included resources, not a claim that every learner will achieve the same results. You can decide whether the learning style suits you."
       ],
-      "cta": "If you're not sure where to begin, I made a free starter kit for exactly that first step. Try the lessons and make up your own mind. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you're not sure where to begin, I made a free starter kit for exactly that first step. Try the lessons and make up your own mind. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18135740260867447",
+        "17921283492261978",
+        "18080438156755790",
+        "18136135783864053"
+      ],
+      "cta_id": "17981675190161435",
+      "cta_used": "link",
+      "published_at": "2026-12-12T15:29:44+00:00"
     },
     {
       "id": "ai26-12-5",
