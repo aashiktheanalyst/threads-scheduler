@@ -1656,11 +1656,15 @@
     {
       "id": "v11e",
       "publish_at": "2026-12-12T23:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "One afternoon organising subscriptions, files and account recovery can remove a surprising amount of future uncertainty."
-      ]
+      ],
+      "published_ids": [
+        "18027558230717818"
+      ],
+      "published_at": "2026-12-12T17:41:13+00:00"
     },
     {
       "id": "v11d",
