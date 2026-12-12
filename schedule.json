@@ -4896,13 +4896,20 @@
     {
       "id": "ai26-12-x2",
       "publish_at": "2026-12-12T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A weekend can disappear into a list you never decided to do.",
         "When you finish work, write down the loose ends and choose which ones truly need attention before Monday. Give those a slot.",
         "The rest can wait in a list. Not every small concern needs to be solved the moment you remember it.",
         "A useful system gives you room to be off duty without abandoning your responsibilities."
-      ]
+      ],
+      "published_ids": [
+        "18124581724764083",
+        "17896113441686689",
+        "17970129657240640",
+        "17957436369303648"
+      ],
+      "published_at": "2026-12-12T10:30:49+00:00"
     },
     {
       "id": "ai26-12-x3",
