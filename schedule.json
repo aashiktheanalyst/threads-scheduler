@@ -1586,7 +1586,7 @@
     {
       "id": "v11a",
       "publish_at": "2026-12-12T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "The CV template, completed example, writing guide and interview prep are now included in my $4.99 Excel & Data Analyst Starter Kit, alongside practical Excel and SQL exercises.\nhttps://aashik22.gumroad.com/l/DataanalystStarterKit",
       "posts": [
         "The filename on your CV is a tiny detail that can make a recruiter's work easier.\n\n1. name it like an adult",
@@ -1595,7 +1595,17 @@
         "3. skip the fancy layout\n\nColumns, text boxes, icons and skill bars can scramble when screening software reads the file. A plain single column with clear headings is boring and reliable. Boring wins here.",
         "4. open it on your phone\n\nEmail the CV to yourself and open it on your phone. Readable? Does it fit? Plenty of people read your CV between meetings on a small screen. If they have to pinch and zoom, they won't."
       ],
-      "cta_fallback": "What's your CV file called right now? Be honest."
+      "cta_fallback": "What's your CV file called right now? Be honest.",
+      "published_ids": [
+        "18013834343782024",
+        "17917285149587348",
+        "18123192484972244",
+        "18048145235842469",
+        "18071607416637736"
+      ],
+      "cta_id": "18139688536578646",
+      "cta_used": "link",
+      "published_at": "2026-12-12T04:32:32+00:00"
     },
     {
       "id": "v11b",

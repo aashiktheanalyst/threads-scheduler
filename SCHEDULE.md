@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**207 pending, 146 published**
+**206 pending, 147 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sat 12 Dec 09:00 | v11a | thread | pending | The filename on your CV is a tiny detail that can make a recruiter's w | link (live) |
 | Sat 12 Dec 11:30 | ai26-12-q1 | single | pending | What skill have you been wanting to learn but keep postponing? | none |
 | Sat 12 Dec 12:00 | ai26-12-3 | thread | pending | I've worked with Excel, Power BI and SQL, but I don't think everyone n | none |
 | Sat 12 Dec 13:00 | v11b | thread | pending | A rejection can tell you what didn't work this time. It doesn't tell y | none |
@@ -220,6 +219,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sat 12 Dec 09:00 | v11a | thread | published | The filename on your CV is a tiny detail that can make a recruiter's w | link (live) |
 | Sat 12 Dec 07:00 | ai26-12-x1 | thread | published | The first useful thing to teach an AI assistant is where your approved | none |
 | Sat 12 Dec 05:00 | ai26-12-2 | thread | published | Your business needs a way to find the next action, not another task li | none |
 | Sat 12 Dec 03:00 | ai26-12-1 | thread | published | Most beginners don't need an AI agent. They need their first finished  | none |
