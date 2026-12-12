@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**195 pending, 158 published**
+**194 pending, 159 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sun 13 Dec 03:00 | ai26-13-1 | thread | pending | Don't automate a customer relationship. Automate the admin around it. | none |
 | Sun 13 Dec 05:00 | ai26-13-2 | thread | pending | A support inbox feels chaotic when every message looks equally urgent. | link (live) |
 | Sun 13 Dec 07:00 | ai26-13-x1 | thread | pending | The quickest way to make customer replies inconsistent is to start eac | none |
 | Sun 13 Dec 09:00 | v12a | thread | pending | The most underrated Excel skill is knowing when your answer is wrong. | link (live) |
@@ -208,6 +207,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sun 13 Dec 03:00 | ai26-13-1 | thread | published | Don't automate a customer relationship. Automate the admin around it. | none |
 | Sat 12 Dec 23:00 | v11e | single | published | One afternoon organising subscriptions, files and account recovery can | none |
 | Sat 12 Dec 22:00 | ai26-12-5 | thread | published | Here is how I'd spend the first 30 minutes learning business automatio | link (live) |
 | Sat 12 Dec 21:00 | v11d | carousel | published | A dropdown can prevent inconsistent attendance labels before they ente | none |

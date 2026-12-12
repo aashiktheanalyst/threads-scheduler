@@ -3655,13 +3655,20 @@
     {
       "id": "ai26-13-1",
       "publish_at": "2026-12-13T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Don't automate a customer relationship. Automate the admin around it.",
         "A reminder to follow up is helpful. A system that sends promises to customers without checking them is risky.",
         "Keep customer details and the next action in a reliable tracker. Use AI to draft a response from approved facts, not to make decisions on your behalf.",
         "You can make the routine work lighter while keeping the human part human."
-      ]
+      ],
+      "published_ids": [
+        "17888369775627537",
+        "18097828688497584",
+        "18121250899822874",
+        "17993721852089937"
+      ],
+      "published_at": "2026-12-12T22:01:19+00:00"
     },
     {
       "id": "ai26-13-2",
