@@ -3673,14 +3673,23 @@
     {
       "id": "ai26-13-2",
       "publish_at": "2026-12-13T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A support inbox feels chaotic when every message looks equally urgent.",
         "Start with a simple category: question, order issue, refund request or technical problem. Add an order reference where appropriate.",
         "Write approved answers for common questions. When the situation is sensitive or unfamiliar, mark it for human review.",
         "Check the queue daily and update the status. You're building an organized support process, not an unattended promise machine."
       ],
-      "cta": "Start with one workflow, not a whole business. My free Quick-Start Kit includes a task audit and a guided first exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "Start with one workflow, not a whole business. My free Quick-Start Kit includes a task audit and a guided first exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "17918213598477012",
+        "18083555147753168",
+        "18059030345811585",
+        "17929908792205334"
+      ],
+      "cta_id": "17961098520298360",
+      "cta_used": "link",
+      "published_at": "2026-12-13T00:13:20+00:00"
     },
     {
       "id": "ai26-13-3",
