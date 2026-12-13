@@ -1713,7 +1713,7 @@
     {
       "id": "v12b",
       "publish_at": "2026-12-13T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "When life feels complicated, a few repeatable decisions can be more useful than another productivity app.\n\n1. Pause before you answer",
         "Two seconds of silence reads as confidence. It also stops you saying something you'll replay at midnight.",
@@ -1721,7 +1721,16 @@
         "3. Arrive five minutes early\n\nNobody's ever panicked about being early. You get to settle in while everyone else rushes.",
         "4. Slow your speech by 10%\n\nFast talkers sound nervous. Slower sounds like you've thought it through, even if you're winging it.",
         "5. Leave the phone in another room\n\nNot for an hour. Just for the first one. Starting the day reactive makes you feel behind before you begin."
-      ]
+      ],
+      "published_ids": [
+        "17878555437649703",
+        "18020522843936487",
+        "18121791667803228",
+        "18418736386089533",
+        "18130134676702580",
+        "17902991514405232"
+      ],
+      "published_at": "2026-12-13T08:57:07+00:00"
     },
     {
       "id": "v12c",
@@ -3759,11 +3768,15 @@
     {
       "id": "ai26-13-q2",
       "publish_at": "2026-12-13T14:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "What part of customer support would you never let AI handle alone?"
-      ]
+      ],
+      "published_ids": [
+        "18110816702198016"
+      ],
+      "published_at": "2026-12-13T08:57:17+00:00"
     },
     {
       "id": "ai26-14-1",
