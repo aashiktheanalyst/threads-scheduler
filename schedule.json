@@ -5067,13 +5067,20 @@
     {
       "id": "ai26-13-x3",
       "publish_at": "2026-12-13T19:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A simple customer feedback workflow can make complaints easier to handle.",
         "Use a fictional feedback form that records order reference, issue and preferred contact method. Keep unnecessary personal details out of it.",
         "Separate routine suggestions from issues requiring a response. Give each issue an owner and a target review date.",
         "Test it with an empty message and a duplicate submission. The aim is to see what needs attention, not to let AI decide how a customer feels."
-      ]
+      ],
+      "published_ids": [
+        "17920112460508566",
+        "18204459466383141",
+        "17982175053153877",
+        "18103226624399398"
+      ],
+      "published_at": "2026-12-13T14:14:03+00:00"
     },
     {
       "id": "ai26-14-x1",
