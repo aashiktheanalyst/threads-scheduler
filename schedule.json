@@ -5039,13 +5039,20 @@
     {
       "id": "ai26-13-x2",
       "publish_at": "2026-12-13T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "You can be ambitious without making every hour of your day available to work.",
         "If a process fails the moment you take a break, try to find the part that depends on your presence. Is it an approval, a reminder or a missing record?",
         "Create a way for routine items to wait safely until your next working window. Keep real emergencies clearly defined.",
         "A better business should give you more control over your time, not just more ways to fill it."
-      ]
+      ],
+      "published_ids": [
+        "18138911761790221",
+        "18091982222305299",
+        "18124305343759056",
+        "18039596123855839"
+      ],
+      "published_at": "2026-12-13T11:45:48+00:00"
     },
     {
       "id": "ai26-13-x3",

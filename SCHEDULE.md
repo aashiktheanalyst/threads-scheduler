@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**187 pending, 166 published**
+**186 pending, 167 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sun 13 Dec 16:00 | ai26-13-x2 | thread | pending | You can be ambitious without making every hour of your day available t | none |
 | Sun 13 Dec 18:00 | v12c | thread | pending | If an invoice is overdue, the first useful question is whether the fol | link (live) |
 | Sun 13 Dec 19:00 | ai26-13-x3 | thread | pending | A simple customer feedback workflow can make complaints easier to hand | none |
 | Sun 13 Dec 20:30 | ai26-13-4 | thread | pending | Try this before and after comparison with a fictional customer questio | text |
@@ -200,6 +199,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sun 13 Dec 16:00 | ai26-13-x2 | thread | published | You can be ambitious without making every hour of your day available t | none |
 | Sun 13 Dec 14:00 | ai26-13-q2 | single | published | What part of customer support would you never let AI handle alone? | none |
 | Sun 13 Dec 13:00 | v12b | thread | published | When life feels complicated, a few repeatable decisions can be more us | none |
 | Sun 13 Dec 12:00 | ai26-13-3 | thread | published | One important lesson from my reporting background: being fast is not t | none |
