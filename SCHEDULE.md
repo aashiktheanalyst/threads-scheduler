@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**192 pending, 161 published**
+**191 pending, 162 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sun 13 Dec 09:00 | v12a | thread | pending | The most underrated Excel skill is knowing when your answer is wrong. | link (live) |
 | Sun 13 Dec 11:30 | ai26-13-q1 | single | pending | Which notification would you happily never receive again? | none |
 | Sun 13 Dec 12:00 | ai26-13-3 | thread | pending | One important lesson from my reporting background: being fast is not t | none |
 | Sun 13 Dec 13:00 | v12b | thread | pending | When life feels complicated, a few repeatable decisions can be more us | none |
@@ -205,6 +204,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sun 13 Dec 09:00 | v12a | thread | published | The most underrated Excel skill is knowing when your answer is wrong. | link (live) |
 | Sun 13 Dec 07:00 | ai26-13-x1 | thread | published | The quickest way to make customer replies inconsistent is to start eac | none |
 | Sun 13 Dec 05:00 | ai26-13-2 | thread | published | A support inbox feels chaotic when every message looks equally urgent. | link (live) |
 | Sun 13 Dec 03:00 | ai26-13-1 | thread | published | Don't automate a customer relationship. Automate the admin around it. | none |

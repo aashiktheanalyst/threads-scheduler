@@ -1689,7 +1689,7 @@
     {
       "id": "v12a",
       "publish_at": "2026-12-13T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "The most underrated Excel skill is knowing when your answer is wrong.",
         "Make a small test table where you already know the expected total.",
@@ -1698,7 +1698,17 @@
         "Write down which inputs the formula expects. Your future self will thank you when the real data arrives."
       ],
       "cta": "The free Survival Sheet is a starting point for Excel formulas and SQL. Download it completely free and try one example today.\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet",
-      "cta_fallback": "Which part of this would you find hardest to do on your own?"
+      "cta_fallback": "Which part of this would you find hardest to do on your own?",
+      "published_ids": [
+        "18136799951504024",
+        "18458650312126810",
+        "18139363228597215",
+        "18664533055044409",
+        "18124783489982318"
+      ],
+      "cta_id": "18478993693138492",
+      "cta_used": "link",
+      "published_at": "2026-12-13T04:45:46+00:00"
     },
     {
       "id": "v12b",
