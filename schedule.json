@@ -1769,7 +1769,7 @@
       "id": "v12d",
       "type": "carousel",
       "publish_at": "2026-12-13T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_12/1.jpg",
         "carousels/v2_12/2.jpg",
@@ -1779,7 +1779,11 @@
         "carousels/v2_12/6.jpg",
         "carousels/v2_12/7.jpg"
       ],
-      "caption": "A recurring payment is easy to miss precisely because it is small. Use this audit to decide which subscriptions still earn their place."
+      "caption": "A recurring payment is easy to miss precisely because it is small. Use this audit to decide which subscriptions still earn their place.",
+      "published_ids": [
+        "18106988975415020"
+      ],
+      "published_at": "2026-12-13T15:34:50+00:00"
     },
     {
       "id": "v13a",
@@ -3741,14 +3745,23 @@
     {
       "id": "ai26-13-4",
       "publish_at": "2026-12-13T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Try this before and after comparison with a fictional customer question.",
         "Without a process: 'Can you deliver tomorrow?' You search messages, type an answer and hope you remember to follow up.",
         "With a process: look up the approved delivery information, create a draft using that information, review it, and set a follow-up date.",
         "The workflow makes the next action visible and reduces guessing. That is a concrete improvement to test, not an invented customer success story."
       ],
-      "cta": "Try this with a fictional example first. What would you add to the test?"
+      "cta": "Try this with a fictional example first. What would you add to the test?",
+      "published_ids": [
+        "18120160139466336",
+        "18022959512970382",
+        "18096901976215378",
+        "18105308045544328"
+      ],
+      "cta_id": "18095302388227630",
+      "cta_used": "fallback",
+      "published_at": "2026-12-13T15:34:09+00:00"
     },
     {
       "id": "ai26-13-5",
