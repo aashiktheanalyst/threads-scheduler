@@ -4987,13 +4987,20 @@
     {
       "id": "ai26-13-x1",
       "publish_at": "2026-12-13T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "The quickest way to make customer replies inconsistent is to start each one from a blank page.",
         "Collect common questions and draft a response for each using accurate policies. Keep the answers short and easy to update.",
         "When a new request comes in, choose the right response and personalise it with the relevant facts. Escalate anything outside the standard cases.",
         "You're not trying to sound like a robot. You're removing the need to remember the same information every time."
-      ]
+      ],
+      "published_ids": [
+        "18661712446051245",
+        "18144517291728104",
+        "18176467837419611",
+        "17924362833532581"
+      ],
+      "published_at": "2026-12-13T02:08:03+00:00"
     },
     {
       "id": "ai26-13-x2",
