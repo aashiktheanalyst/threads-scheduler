@@ -3817,13 +3817,20 @@
     {
       "id": "ai26-14-1",
       "publish_at": "2026-12-14T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Your brain should not be your company's reminder app.",
         "If renewals, deadlines and follow-ups only exist in your head, the system breaks whenever you get distracted.",
         "Put each commitment in one place with a date and a clear next action. Set reminders when the deadline actually matters.",
         "This isn't about squeezing more productivity into your day. It's about having fewer things to remember at once."
-      ]
+      ],
+      "published_ids": [
+        "18124318261972000",
+        "17999793690061179",
+        "18197332063403962",
+        "18443343220180223"
+      ],
+      "published_at": "2026-12-13T21:58:05+00:00"
     },
     {
       "id": "ai26-14-2",
