@@ -1735,7 +1735,7 @@
     {
       "id": "v12c",
       "publish_at": "2026-12-13T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "I built an Excel invoice generator with a payment tracker, if you'd rather not rebuild this every month: {{INVOICE}}",
       "posts": [
         "If an invoice is overdue, the first useful question is whether the follow-up process worked.\n\n1. A real due date",
@@ -1744,7 +1744,17 @@
         "3. Payment details in one line\n\nAccount name, number, reference. Right on the invoice, not buried in an email three messages back. Make paying the easiest thing they do all day.",
         "4. Track it or chase blind\n\n=IF(AND(D2<TODAY(),E2=\"\"),\"Overdue\",\"\"). D is the due date, E is the date it was settled. Filter on Overdue and send the reminder. Polite, early, boring. Beats angry and late."
       ],
-      "cta_fallback": "How long does your slowest client usually take to pay?"
+      "cta_fallback": "How long does your slowest client usually take to pay?",
+      "published_ids": [
+        "17920001427502124",
+        "18131077054851333",
+        "18122186198103459",
+        "18122408890815188",
+        "17876516979648570"
+      ],
+      "cta_id": "18118190072162361",
+      "cta_used": "link",
+      "published_at": "2026-12-13T12:50:12+00:00"
     },
     {
       "id": "v12e",
