@@ -3766,14 +3766,23 @@
     {
       "id": "ai26-13-5",
       "publish_at": "2026-12-13T22:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "An AI prompt is only useful when it fits the work around it.",
         "For a customer email, tell AI the verified facts, desired tone, what it must not promise, and the next action you want the customer to take.",
         "Save the prompt beside your support process. Review responses and adjust instructions when a genuine issue appears.",
         "The paid Blueprint includes 50 structured prompts and guided workflows for email and support, so you can practice with context instead of random prompts."
       ],
-      "cta": "If you recognise this problem, start with the task audit and first workflow exercise in my Quick-Start Kit. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you recognise this problem, start with the task audit and first workflow exercise in my Quick-Start Kit. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18120704426023577",
+        "18131141656894754",
+        "17946780882385215",
+        "18382848406210126"
+      ],
+      "cta_id": "17877847110600464",
+      "cta_used": "link",
+      "published_at": "2026-12-13T16:42:47+00:00"
     },
     {
       "id": "ai26-13-q1",
