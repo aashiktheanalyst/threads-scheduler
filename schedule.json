@@ -3704,13 +3704,20 @@
     {
       "id": "ai26-13-3",
       "publish_at": "2026-12-13T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "One important lesson from my reporting background: being fast is not the same as being reliable.",
         "I worked with data validation and reporting, where a small inconsistency could affect what people understood from a dashboard.",
         "I learned to separate the calculation from its validation. Before sharing the number, reconcile it with the underlying records.",
         "I use that thinking when talking about AI too. Draft quickly if you can, but keep a deliberate review step."
-      ]
+      ],
+      "published_ids": [
+        "18141538900656345",
+        "18134087563877211",
+        "17917858362286744",
+        "18081528140726907"
+      ],
+      "published_at": "2026-12-13T06:54:22+00:00"
     },
     {
       "id": "ai26-13-4",
@@ -3739,11 +3746,15 @@
     {
       "id": "ai26-13-q1",
       "publish_at": "2026-12-13T11:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "Which notification would you happily never receive again?"
-      ]
+      ],
+      "published_ids": [
+        "18084169691765174"
+      ],
+      "published_at": "2026-12-13T06:53:39+00:00"
     },
     {
       "id": "ai26-13-q2",

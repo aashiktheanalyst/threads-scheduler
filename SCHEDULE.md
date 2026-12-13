@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**191 pending, 162 published**
+**189 pending, 164 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sun 13 Dec 11:30 | ai26-13-q1 | single | pending | Which notification would you happily never receive again? | none |
-| Sun 13 Dec 12:00 | ai26-13-3 | thread | pending | One important lesson from my reporting background: being fast is not t | none |
 | Sun 13 Dec 13:00 | v12b | thread | pending | When life feels complicated, a few repeatable decisions can be more us | none |
 | Sun 13 Dec 14:00 | ai26-13-q2 | single | pending | What part of customer support would you never let AI handle alone? | none |
 | Sun 13 Dec 16:00 | ai26-13-x2 | thread | pending | You can be ambitious without making every hour of your day available t | none |
@@ -204,6 +202,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sun 13 Dec 12:00 | ai26-13-3 | thread | published | One important lesson from my reporting background: being fast is not t | none |
+| Sun 13 Dec 11:30 | ai26-13-q1 | single | published | Which notification would you happily never receive again? | none |
 | Sun 13 Dec 09:00 | v12a | thread | published | The most underrated Excel skill is knowing when your answer is wrong. | link (live) |
 | Sun 13 Dec 07:00 | ai26-13-x1 | thread | published | The quickest way to make customer replies inconsistent is to start eac | none |
 | Sun 13 Dec 05:00 | ai26-13-2 | thread | published | A support inbox feels chaotic when every message looks equally urgent. | link (live) |
