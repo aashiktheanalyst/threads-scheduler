@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**181 pending, 172 published**
+**180 pending, 173 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sun 13 Dec 23:00 | v12e | single | pending | If Saturday keeps absorbing work that didn't fit into Monday to Friday | none |
 | Mon 14 Dec 03:00 | ai26-14-1 | thread | pending | Your brain should not be your company's reminder app. | none |
 | Mon 14 Dec 05:00 | ai26-14-2 | thread | pending | Your calendar is not useful if the event has no context. | none |
 | Mon 14 Dec 07:00 | ai26-14-x1 | thread | pending | Your reminders are not useful if you don't know which ones you've alre | none |
@@ -194,6 +193,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sun 13 Dec 23:00 | v12e | single | published | If Saturday keeps absorbing work that didn't fit into Monday to Friday | none |
 | Sun 13 Dec 22:00 | ai26-13-5 | thread | published | An AI prompt is only useful when it fits the work around it. | link (live) |
 | Sun 13 Dec 21:00 | v12d | carousel | published | A recurring payment is easy to miss precisely because it is small. Use | none |
 | Sun 13 Dec 20:30 | ai26-13-4 | thread | published | Try this before and after comparison with a fictional customer questio | text |
