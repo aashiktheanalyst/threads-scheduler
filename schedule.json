@@ -5125,13 +5125,20 @@
     {
       "id": "ai26-14-x1",
       "publish_at": "2026-12-14T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Your reminders are not useful if you don't know which ones you've already handled.",
         "Put renewals or follow-ups into a list with due date, owner and completed date. A recurring reminder should create a new task for the new period.",
         "Mark an item complete only after the action is done. Keep the prior date as a record rather than overwriting it silently.",
         "Try it on three renewals first. You'll know what is coming next and what has actually been handled."
-      ]
+      ],
+      "published_ids": [
+        "18064547243555843",
+        "17905131081418377",
+        "18081773573754522",
+        "18083482607752081"
+      ],
+      "published_at": "2026-12-14T01:46:46+00:00"
     },
     {
       "id": "ai26-14-x2",
