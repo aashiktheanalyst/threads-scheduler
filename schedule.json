@@ -5177,13 +5177,20 @@
     {
       "id": "ai26-14-x2",
       "publish_at": "2026-12-14T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "The more complicated a topic sounds, the easier it is to postpone learning it.",
         "Pick one useful outcome: organise customer requests, prepare a report, or keep track of renewals. Learn only enough to make that example work.",
         "Write down what surprised you and what still needs checking. Repeating one simple exercise can teach more than watching five unrelated videos.",
         "You don't need permission to start as a beginner. You need an example small enough to finish."
-      ]
+      ],
+      "published_ids": [
+        "18183928294441026",
+        "18081840557738480",
+        "18123893779780918",
+        "18461316367131560"
+      ],
+      "published_at": "2026-12-14T11:59:56+00:00"
     },
     {
       "id": "ai26-14-x3",
