@@ -1874,7 +1874,7 @@
       "id": "v13d",
       "type": "carousel",
       "publish_at": "2026-12-14T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_13/1.jpg",
         "carousels/v2_13/2.jpg",
@@ -1884,7 +1884,11 @@
         "carousels/v2_13/6.jpg",
         "carousels/v2_13/7.jpg"
       ],
-      "caption": "A lookup can fail because of one invisible space. Here are five useful ways to clean imported data before blaming the formula."
+      "caption": "A lookup can fail because of one invisible space. Here are five useful ways to clean imported data before blaming the formula.",
+      "published_ids": [
+        "18205399300378761"
+      ],
+      "published_at": "2026-12-14T15:52:26+00:00"
     },
     {
       "id": "v14a",
@@ -3901,14 +3905,23 @@
     {
       "id": "ai26-14-4",
       "publish_at": "2026-12-14T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Here's a real feature of the premium Blueprint that I find important: practice builds.",
         "There are ten guided workflow builds. Instead of only reading definitions, learners can work through a process and examine its result.",
         "Because the examples are educational, you can practice on fictional business data without exposing a customer's information.",
         "You can then record what worked in the action tracker and what still needs testing. That is a learning outcome you can inspect yourself."
       ],
-      "cta": "If you prefer to learn by building, the full Blueprint brings together 10 guided workflow builds and 15 learning modules. See the paid edition and decide whether the practice fits your needs.\n\nhttps://aashik22.gumroad.com/l/AIAutomationBlueprint"
+      "cta": "If you prefer to learn by building, the full Blueprint brings together 10 guided workflow builds and 15 learning modules. See the paid edition and decide whether the practice fits your needs.\n\nhttps://aashik22.gumroad.com/l/AIAutomationBlueprint",
+      "published_ids": [
+        "18246055483316591",
+        "17959363080314839",
+        "18093217832290351",
+        "17976019638237338"
+      ],
+      "cta_id": "17950586031369376",
+      "cta_used": "link",
+      "published_at": "2026-12-14T15:51:59+00:00"
     },
     {
       "id": "ai26-14-5",

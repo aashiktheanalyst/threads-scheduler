@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**169 pending, 184 published**
+**167 pending, 186 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 14 Dec 20:30 | ai26-14-4 | thread | pending | Here's a real feature of the premium Blueprint that I find important:  | link (live) |
-| Mon 14 Dec 21:00 | v13d | carousel | pending | A lookup can fail because of one invisible space. Here are five useful | none |
 | Mon 14 Dec 22:00 | ai26-14-5 | thread | pending | Before automating appointments, define the rules you actually follow. | link (live) |
 | Mon 14 Dec 23:00 | v13e | single | pending | Instead of 'responsible for customer emails', describe what you did, h | none |
 | Tue 15 Dec 03:00 | ai26-15-1 | thread | pending | An automated process that fails silently is worse than a manual proces | none |
@@ -182,6 +180,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 14 Dec 21:00 | v13d | carousel | published | A lookup can fail because of one invisible space. Here are five useful | none |
+| Mon 14 Dec 20:30 | ai26-14-4 | thread | published | Here's a real feature of the premium Blueprint that I find important:  | link (live) |
 | Mon 14 Dec 19:00 | ai26-14-x3 | carousel | published | A free resource helped me see what beginners value. | link (live) |
 | Mon 14 Dec 18:00 | v13c | thread | published | When Excel breaks, don't start rewriting the whole workbook. Ask which | link (live) |
 | Mon 14 Dec 16:00 | ai26-14-x2 | thread | published | The more complicated a topic sounds, the easier it is to postpone lear | none |
