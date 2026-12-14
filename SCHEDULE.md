@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**171 pending, 182 published**
+**169 pending, 184 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 14 Dec 18:00 | v13c | thread | pending | When Excel breaks, don't start rewriting the whole workbook. Ask which | link (live) |
-| Mon 14 Dec 19:00 | ai26-14-x3 | carousel | pending | A free resource helped me see what beginners value. | link (live) |
 | Mon 14 Dec 20:30 | ai26-14-4 | thread | pending | Here's a real feature of the premium Blueprint that I find important:  | link (live) |
 | Mon 14 Dec 21:00 | v13d | carousel | pending | A lookup can fail because of one invisible space. Here are five useful | none |
 | Mon 14 Dec 22:00 | ai26-14-5 | thread | pending | Before automating appointments, define the rules you actually follow. | link (live) |
@@ -184,6 +182,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 14 Dec 19:00 | ai26-14-x3 | carousel | published | A free resource helped me see what beginners value. | link (live) |
+| Mon 14 Dec 18:00 | v13c | thread | published | When Excel breaks, don't start rewriting the whole workbook. Ask which | link (live) |
 | Mon 14 Dec 16:00 | ai26-14-x2 | thread | published | The more complicated a topic sounds, the easier it is to postpone lear | none |
 | Mon 14 Dec 14:00 | ai26-14-q2 | single | published | Which booking or scheduling issue wastes the most time in your busines | none |
 | Mon 14 Dec 13:00 | v13b | thread | published | Avoiding your bank balance can make the uncertainty feel bigger than t | none |

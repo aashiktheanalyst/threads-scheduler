@@ -1838,7 +1838,7 @@
     {
       "id": "v13c",
       "publish_at": "2026-12-14T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "There's a section on exactly this in my 9-page Excel and SQL cheat sheet. It's free: {{SURVIVAL}}",
       "posts": [
         "When Excel breaks, don't start rewriting the whole workbook. Ask which assumption stopped being true.\n\n1. #N/A",
@@ -1848,7 +1848,18 @@
         "4. #VALUE!\n\nMath on text. A dash, a stray \"n/a\", or a number with a currency symbol typed as text. Check with =ISNUMBER(A2). FALSE means it's text pretending to be a number.",
         "5. IFERROR on everything\n\nThe lazy fix. =IFERROR(anything,0) hides errors, including the ones that matter. A wrong total that looks clean is worse than a loud red error. Use it on purpose, not as a blanket."
       ],
-      "cta_fallback": "Which error do you see most? Mine would be #N/A."
+      "cta_fallback": "Which error do you see most? Mine would be #N/A.",
+      "published_ids": [
+        "18359343019254130",
+        "17970186504215166",
+        "18177423568461245",
+        "18126094615958675",
+        "18128817035318244",
+        "18364083457171978"
+      ],
+      "cta_id": "17896438278685762",
+      "cta_used": "link",
+      "published_at": "2026-12-14T13:57:44+00:00"
     },
     {
       "id": "v13e",
@@ -5195,14 +5206,20 @@
     {
       "id": "ai26-14-x3",
       "publish_at": "2026-12-14T19:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "carousel",
       "images": [
         "carousels/resource-proof-dec2026/01-views-and-transactions.jpg",
         "carousels/resource-proof-dec2026/02-revenue-and-transactions.jpg"
       ],
       "caption": "A free resource helped me see what beginners value.\n\nMy store recorded 542 transactions (including free downloads), 2.3K views and $8.15 revenue over one month. Those aren't 542 paid customers or Blueprint sales.\n\nI created that Excel and data analysis resource to simplify technical learning. The response encouraged me to take the same approach with business automation: clear steps, familiar tasks and practical exercises.\n\nStart by learning one workflow you can use, not ten new tools.",
-      "cta": "The new AI Business Automation Quick-Start Kit includes five modules, prompts, trackers and a guided first exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "The new AI Business Automation Quick-Start Kit includes five modules, prompts, trackers and a guided first exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18031056278706912"
+      ],
+      "cta_id": "18111906367980306",
+      "cta_used": "link",
+      "published_at": "2026-12-14T13:59:13+00:00"
     },
     {
       "id": "ai26-15-x1",
