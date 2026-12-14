@@ -1864,11 +1864,15 @@
     {
       "id": "v13e",
       "publish_at": "2026-12-14T23:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "Instead of 'responsible for customer emails', describe what you did, how you did it, and the outcome you can honestly support."
-      ]
+      ],
+      "published_ids": [
+        "18087401306538826"
+      ],
+      "published_at": "2026-12-14T18:55:36+00:00"
     },
     {
       "id": "v13d",
