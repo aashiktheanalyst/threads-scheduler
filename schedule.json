@@ -1792,7 +1792,7 @@
     {
       "id": "v13a",
       "publish_at": "2026-12-14T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Over 500 people have downloaded my free Data Analyst Survival Sheet. Here's what I want them to do next.",
         "Pick one formula from the sheet and create a small example without copying the answer.",
@@ -1802,8 +1802,16 @@
       ],
       "cta": "That's why I made the $4.99 Starter Kit: 100 questions, 50 formula examples, three portfolio projects, SQL practice and career resources.\nhttps://aashik22.gumroad.com/l/DataanalystStarterKit",
       "cta_fallback": "Which part of this would you find hardest to do on your own?",
-      "published_ids": [],
-      "last_error": "HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AeS5FZyvj4xsFNXcES8GgLZ\"}}"
+      "published_ids": [
+        "18132936943852272",
+        "18130949431677323",
+        "17988043232898309",
+        "18119228411035876",
+        "18120314480034529"
+      ],
+      "cta_id": "18103470350429011",
+      "cta_used": "link",
+      "published_at": "2026-12-14T07:33:51+00:00"
     },
     {
       "id": "v13b",
@@ -3855,13 +3863,20 @@
     {
       "id": "ai26-14-3",
       "publish_at": "2026-12-14T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "My job as an analyst was not simply making charts look nice.",
         "A dashboard was useful when stakeholders could understand the numbers and take action. That required knowing their actual questions.",
         "I learned to start with the decision, then choose the right data and display. The same process helps when designing small business systems.",
         "Before building anything, ask what somebody should do differently when they see the result. That will save you a lot of unnecessary work."
-      ]
+      ],
+      "published_ids": [
+        "17890514268506029",
+        "18112847852253419",
+        "18090299180713738",
+        "18483299758189374"
+      ],
+      "published_at": "2026-12-14T07:34:41+00:00"
     },
     {
       "id": "ai26-14-4",
@@ -3890,11 +3905,15 @@
     {
       "id": "ai26-14-q1",
       "publish_at": "2026-12-14T11:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "What personal deadline do you keep remembering at the last minute?"
-      ]
+      ],
+      "published_ids": [
+        "18114606149337906"
+      ],
+      "published_at": "2026-12-14T07:34:00+00:00"
     },
     {
       "id": "ai26-14-q2",

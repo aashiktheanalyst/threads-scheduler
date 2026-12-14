@@ -2,15 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**177 pending, 176 published**
+**174 pending, 179 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 14 Dec 09:00 | v13a | thread | pending | Over 500 people have downloaded my free Data Analyst Survival Sheet. H | link (live) |
-| Mon 14 Dec 11:30 | ai26-14-q1 | single | pending | What personal deadline do you keep remembering at the last minute? | none |
-| Mon 14 Dec 12:00 | ai26-14-3 | thread | pending | My job as an analyst was not simply making charts look nice. | none |
 | Mon 14 Dec 13:00 | v13b | thread | pending | Avoiding your bank balance can make the uncertainty feel bigger than t | none |
 | Mon 14 Dec 14:00 | ai26-14-q2 | single | pending | Which booking or scheduling issue wastes the most time in your busines | none |
 | Mon 14 Dec 16:00 | ai26-14-x2 | thread | pending | The more complicated a topic sounds, the easier it is to postpone lear | none |
@@ -190,6 +187,9 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 14 Dec 12:00 | ai26-14-3 | thread | published | My job as an analyst was not simply making charts look nice. | none |
+| Mon 14 Dec 11:30 | ai26-14-q1 | single | published | What personal deadline do you keep remembering at the last minute? | none |
+| Mon 14 Dec 09:00 | v13a | thread | published | Over 500 people have downloaded my free Data Analyst Survival Sheet. H | link (live) |
 | Mon 14 Dec 07:00 | ai26-14-x1 | thread | published | Your reminders are not useful if you don't know which ones you've alre | none |
 | Mon 14 Dec 05:00 | ai26-14-2 | thread | published | Your calendar is not useful if the event has no context. | none |
 | Mon 14 Dec 03:00 | ai26-14-1 | thread | published | Your brain should not be your company's reminder app. | none |
