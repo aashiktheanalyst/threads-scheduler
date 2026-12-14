@@ -1816,7 +1816,7 @@
     {
       "id": "v13b",
       "publish_at": "2026-12-14T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Avoiding your bank balance can make the uncertainty feel bigger than the number itself.\n\n1. 3 a.m. money is always dramatic",
         "Everything feels worse in the dark. A small bill looks like a collapse. That's your tired brain, not your finances.",
@@ -1824,7 +1824,16 @@
         "3. Make a calm date with it\n\nTwenty minutes, once a month. Same chair, same drink. When it's routine, it stops being a verdict.",
         "4. Know three numbers\n\nWhat's coming in. What's fixed going out. What's left. If you know those, you're ahead of most people.",
         "5. Calm is a habit, not a salary\n\nPlenty of high earners panic. Plenty of modest earners feel fine. The difference is usually whether they look."
-      ]
+      ],
+      "published_ids": [
+        "18511178017099053",
+        "18122963096143571",
+        "17924281965522420",
+        "18658346032051078",
+        "17998950267106260",
+        "17920187337493036"
+      ],
+      "published_at": "2026-12-14T10:03:59+00:00"
     },
     {
       "id": "v13c",
@@ -3918,11 +3927,15 @@
     {
       "id": "ai26-14-q2",
       "publish_at": "2026-12-14T14:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "Which booking or scheduling issue wastes the most time in your business?"
-      ]
+      ],
+      "published_ids": [
+        "18148910299591134"
+      ],
+      "published_at": "2026-12-14T10:04:09+00:00"
     },
     {
       "id": "ai26-15-1",

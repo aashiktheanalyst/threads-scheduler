@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**174 pending, 179 published**
+**172 pending, 181 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 14 Dec 13:00 | v13b | thread | pending | Avoiding your bank balance can make the uncertainty feel bigger than t | none |
-| Mon 14 Dec 14:00 | ai26-14-q2 | single | pending | Which booking or scheduling issue wastes the most time in your busines | none |
 | Mon 14 Dec 16:00 | ai26-14-x2 | thread | pending | The more complicated a topic sounds, the easier it is to postpone lear | none |
 | Mon 14 Dec 18:00 | v13c | thread | pending | When Excel breaks, don't start rewriting the whole workbook. Ask which | link (live) |
 | Mon 14 Dec 19:00 | ai26-14-x3 | carousel | pending | A free resource helped me see what beginners value. | link (live) |
@@ -187,6 +185,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 14 Dec 14:00 | ai26-14-q2 | single | published | Which booking or scheduling issue wastes the most time in your busines | none |
+| Mon 14 Dec 13:00 | v13b | thread | published | Avoiding your bank balance can make the uncertainty feel bigger than t | none |
 | Mon 14 Dec 12:00 | ai26-14-3 | thread | published | My job as an analyst was not simply making charts look nice. | none |
 | Mon 14 Dec 11:30 | ai26-14-q1 | single | published | What personal deadline do you keep remembering at the last minute? | none |
 | Mon 14 Dec 09:00 | v13a | thread | published | Over 500 people have downloaded my free Data Analyst Survival Sheet. H | link (live) |
