@@ -3835,13 +3835,20 @@
     {
       "id": "ai26-14-2",
       "publish_at": "2026-12-14T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Your calendar is not useful if the event has no context.",
         "When an appointment is booked, record the time, location, reference and preparation needed. Include only the relevant information.",
         "Set an alert early enough to prepare, not just five minutes before. Add travel time or documents if necessary.",
         "Review upcoming commitments weekly. A reminder is only helpful when it tells you what to do next."
-      ]
+      ],
+      "published_ids": [
+        "18465514054132159",
+        "17992665351088664",
+        "18112009418372588",
+        "18119184149156466"
+      ],
+      "published_at": "2026-12-14T00:05:55+00:00"
     },
     {
       "id": "ai26-14-3",
