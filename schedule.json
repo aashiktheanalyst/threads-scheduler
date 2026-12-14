@@ -1801,7 +1801,9 @@
         "Then build a small dashboard or SQL query from those records. A reference sheet is a starting point, not the finish line."
       ],
       "cta": "That's why I made the $4.99 Starter Kit: 100 questions, 50 formula examples, three portfolio projects, SQL practice and career resources.\nhttps://aashik22.gumroad.com/l/DataanalystStarterKit",
-      "cta_fallback": "Which part of this would you find hardest to do on your own?"
+      "cta_fallback": "Which part of this would you find hardest to do on your own?",
+      "published_ids": [],
+      "last_error": "HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AeS5FZyvj4xsFNXcES8GgLZ\"}}"
     },
     {
       "id": "v13b",
