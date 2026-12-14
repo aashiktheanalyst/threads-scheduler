@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**165 pending, 188 published**
+**164 pending, 189 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 15 Dec 03:00 | ai26-15-1 | thread | pending | An automated process that fails silently is worse than a manual proces | none |
 | Tue 15 Dec 05:00 | ai26-15-2 | thread | pending | How do you know if your automation actually saves time? | link (live) |
 | Tue 15 Dec 07:00 | ai26-15-x1 | thread | pending | When you send a file every Monday, make the output predictable before  | none |
 | Tue 15 Dec 09:00 | v14a | thread | pending | Your first inventory analysis doesn't need thousands of rows to be use | link (live) |
@@ -178,6 +177,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 15 Dec 03:00 | ai26-15-1 | thread | published | An automated process that fails silently is worse than a manual proces | none |
 | Mon 14 Dec 23:00 | v13e | single | published | Instead of 'responsible for customer emails', describe what you did, h | none |
 | Mon 14 Dec 22:00 | ai26-14-5 | thread | published | Before automating appointments, define the rules you actually follow. | link (live) |
 | Mon 14 Dec 21:00 | v13d | carousel | published | A lookup can fail because of one invisible space. Here are five useful | none |

@@ -3977,13 +3977,20 @@
     {
       "id": "ai26-15-1",
       "publish_at": "2026-12-15T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "An automated process that fails silently is worse than a manual process you understand.",
         "Imagine when an invoice reminder is sent after a customer has already paid. That isn't just inconvenient; it damages trust.",
         "Add a verification step and make failures visible. If a record is incomplete, it should be reviewed rather than blindly processed.",
         "A reliable system doesn't have to be complicated. It has to tell you what happened and what needs attention."
-      ]
+      ],
+      "published_ids": [
+        "18422301784085694",
+        "18031100420923640",
+        "17904412986681258",
+        "18082979765408662"
+      ],
+      "published_at": "2026-12-14T21:56:04+00:00"
     },
     {
       "id": "ai26-15-2",
