@@ -3926,14 +3926,23 @@
     {
       "id": "ai26-14-5",
       "publish_at": "2026-12-14T22:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Before automating appointments, define the rules you actually follow.",
         "If someone books an appointment, capture their preferred time and the required contact information. Confirm availability before promising a slot.",
         "Add a reminder and a clear status for rescheduled or cancelled bookings. Test how the workflow behaves in both situations.",
         "The full Blueprint covers appointments, tasks and other routine workflows, with a 30-day action tracker to help organize implementation."
       ],
-      "cta": "Start with one workflow, not a whole business. My free Quick-Start Kit includes a task audit and a guided first exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "Start with one workflow, not a whole business. My free Quick-Start Kit includes a task audit and a guided first exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "17960021403337688",
+        "18162102562478005",
+        "18151895416598168",
+        "18459834334127810"
+      ],
+      "cta_id": "18114213758299280",
+      "cta_used": "link",
+      "published_at": "2026-12-14T17:22:57+00:00"
     },
     {
       "id": "ai26-14-q1",
