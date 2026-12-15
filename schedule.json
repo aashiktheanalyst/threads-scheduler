@@ -5266,13 +5266,20 @@
     {
       "id": "ai26-15-x1",
       "publish_at": "2026-12-15T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "When you send a file every Monday, make the output predictable before automating it.",
         "Decide the reporting period, source folder and approved file name. Keep a copy of one correct report as a comparison.",
         "When new data arrives, check its row count and required columns. If something is missing, stop and ask rather than sending a partial report.",
         "A repeatable report is a sequence of small checks. Automation can help once those checks are clear."
-      ]
+      ],
+      "published_ids": [
+        "18097509566200831",
+        "17992666272087113",
+        "17933551506429783",
+        "18237329617323513"
+      ],
+      "published_at": "2026-12-15T02:20:33+00:00"
     },
     {
       "id": "ai26-15-x2",
