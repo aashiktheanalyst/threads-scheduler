@@ -1943,7 +1943,7 @@
     {
       "id": "v14c",
       "publish_at": "2026-12-15T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "The first interview question is not an invitation to narrate your whole life.\n\n1. present",
         "start with what you do now. one sentence. \"i'm a data analyst working mostly in excel and sql, building reports for a retail team.\" title, tools, context. no childhood.",
@@ -1952,7 +1952,18 @@
         "4. time it\n\nsay it out loud with a timer. over 90 seconds, cut. under 45, add the win. writing it down doesn't count, your mouth has to do it.",
         "5. don't memorise it\n\nmemorise the three beats, not the sentences. a recited answer sounds like a hostage video. notes in your head, words in the moment."
       ],
-      "cta": "Which of these would you fix first?"
+      "cta": "Which of these would you fix first?",
+      "published_ids": [
+        "18164903584507350",
+        "18043079096653579",
+        "18022984589971018",
+        "18126544220000226",
+        "18047013752836919",
+        "17983790645925169"
+      ],
+      "cta_id": "18124577971972838",
+      "cta_used": "fallback",
+      "published_at": "2026-12-15T13:48:10+00:00"
     },
     {
       "id": "v14e",
@@ -5336,14 +5347,23 @@
     {
       "id": "ai26-15-x3",
       "publish_at": "2026-12-15T19:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Here's one way to test a spreadsheet-based expense workflow without real financial information.",
         "Create four fictional records: two complete, one missing a category and one duplicated. Calculate the total of complete unique records.",
         "Assign the missing category to a review list. Keep the duplicate out of the total until someone checks whether it is a different transaction.",
         "A small test like this reveals whether your process protects the numbers before it sends a report or creates an alert."
       ],
-      "cta": "The Quick-Start Kit includes a guided first exercise and trackers to help you practise on your own task. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "The Quick-Start Kit includes a guided first exercise and trackers to help you practise on your own task. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18107788400643736",
+        "18185800015444209",
+        "18125809225971171",
+        "18448804456180682"
+      ],
+      "cta_id": "17918573211473297",
+      "cta_used": "link",
+      "published_at": "2026-12-15T13:50:06+00:00"
     },
     {
       "id": "ai26-16-x1",
