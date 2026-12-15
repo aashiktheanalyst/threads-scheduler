@@ -4064,14 +4064,23 @@
     {
       "id": "ai26-15-4",
       "publish_at": "2026-12-15T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Here's a simple way to put a number on repetitive work, using an example.",
         "Suppose an email task takes 5 minutes and happens 5 times each working day. That is 25 minutes per day.",
         "At 260 working days, the manual time is 6,500 minutes, or roughly 108 hours a year. That is an estimate before accounting for setup and review.",
         "Now measure your own task. The number tells you whether it might be worth improving, not how much time automation will definitely save."
       ],
-      "cta": "The next step is to practise on your own example. I created a beginner-friendly Quick-Start Kit for that. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "The next step is to practise on your own example. I created a beginner-friendly Quick-Start Kit for that. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18362471761170540",
+        "18031948874873854",
+        "18226653475343860",
+        "18029007005936789"
+      ],
+      "cta_id": "17996186168860756",
+      "cta_used": "link",
+      "published_at": "2026-12-15T15:25:00+00:00"
     },
     {
       "id": "ai26-15-5",
