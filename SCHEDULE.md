@@ -2,15 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**160 pending, 193 published**
+**157 pending, 196 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 15 Dec 12:00 | ai26-15-3 | thread | pending | I know the frustration of generating reports from inconsistent files. | none |
-| Tue 15 Dec 13:00 | v14b | thread | pending | Feeling behind is not the same thing as being behind. | none |
-| Tue 15 Dec 14:00 | ai26-15-q2 | single | pending | If you could reclaim one hour of your working day, what would you do w | none |
 | Tue 15 Dec 16:00 | ai26-15-x2 | thread | pending | I prefer a small improvement that survives a busy week to an elaborate | none |
 | Tue 15 Dec 18:00 | v14c | thread | pending | The first interview question is not an invitation to narrate your whol | text |
 | Tue 15 Dec 19:00 | ai26-15-x3 | thread | pending | Here's one way to test a spreadsheet-based expense workflow without re | link (live) |
@@ -173,6 +170,9 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 15 Dec 14:00 | ai26-15-q2 | single | published | If you could reclaim one hour of your working day, what would you do w | none |
+| Tue 15 Dec 13:00 | v14b | thread | published | Feeling behind is not the same thing as being behind. | none |
+| Tue 15 Dec 12:00 | ai26-15-3 | thread | published | I know the frustration of generating reports from inconsistent files. | none |
 | Tue 15 Dec 11:30 | ai26-15-q1 | single | published | If you could reclaim an hour of your day, what would you do with it? | none |
 | Tue 15 Dec 09:00 | v14a | thread | published | Your first inventory analysis doesn't need thousands of rows to be use | link (live) |
 | Tue 15 Dec 07:00 | ai26-15-x1 | thread | published | When you send a file every Monday, make the output predictable before  | none |

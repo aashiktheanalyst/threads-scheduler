@@ -1921,7 +1921,7 @@
     {
       "id": "v14b",
       "publish_at": "2026-12-15T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Feeling behind is not the same thing as being behind.\n\n1. Behind is a made-up line",
         "There's no actual finish line with someone waiting at it. It's just a vague feeling that other people know something you don't.",
@@ -1929,7 +1929,16 @@
         "3. Compare yourself to a past you\n\nAre you better than last January? Calmer, more skilled, clearer on what you want? That's the only race with actual data.",
         "4. Late isn't wrong\n\nCareers that started at 30, 35 or 40 are not cautionary tales. They're just careers. Stop apologising for the timeline.",
         "5. Do one useful thing today\n\nNot ten. One. Behind feelings shrink quickly when something actually moves."
-      ]
+      ],
+      "published_ids": [
+        "17953514571085125",
+        "18107403368035195",
+        "18000853221048667",
+        "18183769873382352",
+        "18381218182214829",
+        "18139731406664647"
+      ],
+      "published_at": "2026-12-15T08:38:43+00:00"
     },
     {
       "id": "v14c",
@@ -4026,13 +4035,20 @@
     {
       "id": "ai26-15-3",
       "publish_at": "2026-12-15T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "I know the frustration of generating reports from inconsistent files.",
         "In analyst work, time can disappear in small repetitive repairs: formatting dates, matching records and checking totals.",
         "A saved transformation is useful because it turns a familiar correction into something you can repeat. Validation still matters.",
         "That's the part of automation I want beginners to see. You don't have to rebuild everything; you can make one annoying step easier."
-      ]
+      ],
+      "published_ids": [
+        "18089974751358224",
+        "18185041873440350",
+        "18137847158490131",
+        "18103456805666249"
+      ],
+      "published_at": "2026-12-15T08:37:34+00:00"
     },
     {
       "id": "ai26-15-4",
@@ -4074,11 +4090,15 @@
     {
       "id": "ai26-15-q2",
       "publish_at": "2026-12-15T14:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "If you could reclaim one hour of your working day, what would you do with it?"
-      ]
+      ],
+      "published_ids": [
+        "18114183374268229"
+      ],
+      "published_at": "2026-12-15T08:38:54+00:00"
     },
     {
       "id": "ai26-16-1",
