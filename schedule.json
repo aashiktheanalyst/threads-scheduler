@@ -5318,13 +5318,20 @@
     {
       "id": "ai26-15-x2",
       "publish_at": "2026-12-15T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "I prefer a small improvement that survives a busy week to an elaborate productivity plan that only works on a calm day.",
         "If a routine requires an hour every morning, it will probably be skipped when life gets messy. Identify the one step that matters most.",
         "Make that step easy to do and visible when it's missed. Add the rest only if it genuinely helps.",
         "A system does its best work on the days you don't feel motivated enough to maintain it."
-      ]
+      ],
+      "published_ids": [
+        "18162179584518833",
+        "18137549936481061",
+        "18224898772356030",
+        "18140867698563815"
+      ],
+      "published_at": "2026-12-15T12:01:32+00:00"
     },
     {
       "id": "ai26-15-x3",

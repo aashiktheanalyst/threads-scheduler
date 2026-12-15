@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**157 pending, 196 published**
+**156 pending, 197 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 15 Dec 16:00 | ai26-15-x2 | thread | pending | I prefer a small improvement that survives a busy week to an elaborate | none |
 | Tue 15 Dec 18:00 | v14c | thread | pending | The first interview question is not an invitation to narrate your whol | text |
 | Tue 15 Dec 19:00 | ai26-15-x3 | thread | pending | Here's one way to test a spreadsheet-based expense workflow without re | link (live) |
 | Tue 15 Dec 20:30 | ai26-15-4 | thread | pending | Here's a simple way to put a number on repetitive work, using an examp | link (live) |
@@ -170,6 +169,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 15 Dec 16:00 | ai26-15-x2 | thread | published | I prefer a small improvement that survives a busy week to an elaborate | none |
 | Tue 15 Dec 14:00 | ai26-15-q2 | single | published | If you could reclaim one hour of your working day, what would you do w | none |
 | Tue 15 Dec 13:00 | v14b | thread | published | Feeling behind is not the same thing as being behind. | none |
 | Tue 15 Dec 12:00 | ai26-15-3 | thread | published | I know the frustration of generating reports from inconsistent files. | none |
