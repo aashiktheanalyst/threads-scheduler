@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**151 pending, 202 published**
+**150 pending, 203 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 15 Dec 23:00 | v14e | single | pending | Put the things you reach for every morning in the same place. Fewer sm | none |
 | Wed 16 Dec 03:00 | ai26-16-1 | thread | pending | Don't let AI turn an unclear business problem into a very detailed wro | none |
 | Wed 16 Dec 05:00 | ai26-16-2 | thread | pending | Use this prompt when you want to improve a repetitive task. | none |
 | Wed 16 Dec 07:00 | ai26-16-x1 | thread | pending | If an AI output sounds impressive but you can't use it, change the for | none |
@@ -164,6 +163,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 15 Dec 23:00 | v14e | single | published | Put the things you reach for every morning in the same place. Fewer sm | none |
 | Tue 15 Dec 22:00 | ai26-15-5 | thread | published | Choose the first task to automate based on evidence, not excitement. | link (live) |
 | Tue 15 Dec 21:00 | v14d | carousel | published | A budget is more useful when it shows the difference between the plan  | none |
 | Tue 15 Dec 20:30 | ai26-15-4 | thread | published | Here's a simple way to put a number on repetitive work, using an examp | link (live) |
