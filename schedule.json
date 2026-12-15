@@ -1978,7 +1978,7 @@
       "id": "v14d",
       "type": "carousel",
       "publish_at": "2026-12-15T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_14/1.jpg",
         "carousels/v2_14/2.jpg",
@@ -1988,7 +1988,11 @@
         "carousels/v2_14/6.jpg",
         "carousels/v2_14/7.jpg"
       ],
-      "caption": "A budget is more useful when it shows the difference between the plan and reality. This three-cell layout gives you a practical starting point."
+      "caption": "A budget is more useful when it shows the difference between the plan and reality. This three-cell layout gives you a practical starting point.",
+      "published_ids": [
+        "18359648572283344"
+      ],
+      "published_at": "2026-12-15T17:00:23+00:00"
     },
     {
       "id": "v15a",
@@ -4085,14 +4089,23 @@
     {
       "id": "ai26-15-5",
       "publish_at": "2026-12-15T22:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Choose the first task to automate based on evidence, not excitement.",
         "List the jobs you repeat, their frequency and the typical time involved. Remove jobs that require a lot of judgment or sensitive decisions.",
         "Choose one small, frequent, predictable task. Define what success looks like and test the solution with sample records.",
         "The free starter kit includes an automation audit tracker to help you get started. It's completely free to use."
       ],
-      "cta": "If you're not sure where to begin, I made a free starter kit for exactly that first step. Try the lessons and make up your own mind. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you're not sure where to begin, I made a free starter kit for exactly that first step. Try the lessons and make up your own mind. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18105052238385956",
+        "18115639508244096",
+        "18128970442938579",
+        "18112586081370026"
+      ],
+      "cta_id": "18665764132003901",
+      "cta_used": "link",
+      "published_at": "2026-12-15T17:02:19+00:00"
     },
     {
       "id": "ai26-15-q1",
