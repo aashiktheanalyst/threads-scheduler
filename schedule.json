@@ -3995,14 +3995,23 @@
     {
       "id": "ai26-15-2",
       "publish_at": "2026-12-15T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "How do you know if your automation actually saves time?",
         "Time several normal examples of the manual process. Include the usual checking, correction and communication.",
         "Then test the new workflow with the same examples. Include the setup effort, review time and any manual exceptions.",
         "Compare the two over several runs. If the result isn't better, simplify it. A measured improvement matters more than a flashy demo."
       ],
-      "cta": "Try the approach before investing in anything. The Quick-Start Kit includes five learning modules and a guided exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "Try the approach before investing in anything. The Quick-Start Kit includes five learning modules and a guided exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "17958797361342967",
+        "18192362488420978",
+        "18182931709486121",
+        "18000150765057395"
+      ],
+      "cta_id": "17918277225472591",
+      "cta_used": "link",
+      "published_at": "2026-12-15T00:34:33+00:00"
     },
     {
       "id": "ai26-15-3",
