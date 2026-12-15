@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**162 pending, 191 published**
+**161 pending, 192 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 15 Dec 09:00 | v14a | thread | pending | Your first inventory analysis doesn't need thousands of rows to be use | link (live) |
 | Tue 15 Dec 11:30 | ai26-15-q1 | single | pending | If you could reclaim an hour of your day, what would you do with it? | none |
 | Tue 15 Dec 12:00 | ai26-15-3 | thread | pending | I know the frustration of generating reports from inconsistent files. | none |
 | Tue 15 Dec 13:00 | v14b | thread | pending | Feeling behind is not the same thing as being behind. | none |
@@ -175,6 +174,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 15 Dec 09:00 | v14a | thread | published | Your first inventory analysis doesn't need thousands of rows to be use | link (live) |
 | Tue 15 Dec 07:00 | ai26-15-x1 | thread | published | When you send a file every Monday, make the output predictable before  | none |
 | Tue 15 Dec 05:00 | ai26-15-2 | thread | published | How do you know if your automation actually saves time? | link (live) |
 | Tue 15 Dec 03:00 | ai26-15-1 | thread | published | An automated process that fails silently is worse than a manual proces | none |

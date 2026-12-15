@@ -1897,7 +1897,7 @@
     {
       "id": "v14a",
       "publish_at": "2026-12-15T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "The Inventory Analytics project is included in my Excel & Data Analyst Starter Kit, alongside Sales and HR. Grab the full bundle for $4.99.\nhttps://aashik22.gumroad.com/l/DataanalystStarterKit",
       "posts": [
         "Your first inventory analysis doesn't need thousands of rows to be useful.",
@@ -1906,7 +1906,17 @@
         "Compare closing stock with each item's reorder level. Sort the items that need attention.",
         "Summarise which items need replenishment and which records need verification. That is a useful portfolio project."
       ],
-      "cta_fallback": "Which part of this would you find hardest to do on your own?"
+      "cta_fallback": "Which part of this would you find hardest to do on your own?",
+      "published_ids": [
+        "18006057119814063",
+        "17889793998511170",
+        "17968215090248488",
+        "18093734435286054",
+        "17961473904317737"
+      ],
+      "cta_id": "18185992375452797",
+      "cta_used": "link",
+      "published_at": "2026-12-15T04:32:41+00:00"
     },
     {
       "id": "v14b",
