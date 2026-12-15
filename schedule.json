@@ -4140,13 +4140,20 @@
     {
       "id": "ai26-16-1",
       "publish_at": "2026-12-16T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Don't let AI turn an unclear business problem into a very detailed wrong answer.",
         "A prompt like 'grow my sales' gives the tool almost nothing to work with. You get an impressive list that may not match your circumstances.",
         "State the specific problem, what you already know and the constraints. Ask for a small next step you can verify.",
         "You don't need better-sounding AI responses. You need answers you can actually use."
-      ]
+      ],
+      "published_ids": [
+        "17917171350474569",
+        "18109687961017873",
+        "18129113884908353",
+        "18123511808321256"
+      ],
+      "published_at": "2026-12-15T22:05:35+00:00"
     },
     {
       "id": "ai26-16-2",
