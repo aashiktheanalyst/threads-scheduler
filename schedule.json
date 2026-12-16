@@ -2071,11 +2071,15 @@
     {
       "id": "v15e",
       "publish_at": "2026-12-16T23:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "It's reasonable to want work that pays fairly and leaves you with a life outside it. Passion is not a requirement for dignity."
-      ]
+      ],
+      "published_ids": [
+        "18114206024227185"
+      ],
+      "published_at": "2026-12-16T17:53:30+00:00"
     },
     {
       "id": "v15d",
