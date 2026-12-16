@@ -4250,11 +4250,15 @@
     {
       "id": "ai26-16-q2",
       "publish_at": "2026-12-16T14:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "Which feels harder to you: writing good prompts or connecting tools?"
-      ]
+      ],
+      "published_ids": [
+        "18131724638313123"
+      ],
+      "published_at": "2026-12-16T08:49:10+00:00"
     },
     {
       "id": "ai26-17-1",

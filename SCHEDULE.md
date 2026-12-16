@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**143 pending, 210 published**
+**142 pending, 211 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 16 Dec 14:00 | ai26-16-q2 | single | pending | Which feels harder to you: writing good prompts or connecting tools? | none |
 | Wed 16 Dec 16:00 | ai26-16-x2 | thread | pending | You don't have to call yourself an expert before sharing what you've l | none |
 | Wed 16 Dec 18:00 | v15c | thread | pending | A good Excel dashboard starts with one uncomfortable question: who is  | link (live) |
 | Wed 16 Dec 19:00 | ai26-16-x3 | thread | pending | A reusable prompt can make repeated summaries less frustrating. | none |
@@ -156,6 +155,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Wed 16 Dec 14:00 | ai26-16-q2 | single | published | Which feels harder to you: writing good prompts or connecting tools? | none |
 | Wed 16 Dec 13:00 | v15b | thread | published | The important things in life are often quiet until something goes wron | none |
 | Wed 16 Dec 12:00 | ai26-16-3 | thread | published | Learning SQL helped me become more comfortable with asking specific qu | none |
 | Wed 16 Dec 11:30 | ai26-16-q1 | single | published | What's one routine you still do the hard way? | none |
