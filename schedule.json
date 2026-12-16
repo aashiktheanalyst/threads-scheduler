@@ -4299,13 +4299,20 @@
     {
       "id": "ai26-17-1",
       "publish_at": "2026-12-17T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "You can run a business on simple systems. Complicated is not automatically professional.",
         "A clear customer list, invoice tracker and weekly review can be enough to understand the next action in a small operation.",
         "Before adding a new app, ask whether it replaces something, removes a manual step or gives you information you need.",
         "If it does none of those things, it may be another thing to manage rather than a solution."
-      ]
+      ],
+      "published_ids": [
+        "18083706071419214",
+        "18004930254111557",
+        "18007080675009101",
+        "17920210170500159"
+      ],
+      "published_at": "2026-12-16T21:31:55+00:00"
     },
     {
       "id": "ai26-17-2",
