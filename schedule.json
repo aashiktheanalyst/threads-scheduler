@@ -4223,14 +4223,23 @@
     {
       "id": "ai26-16-4",
       "publish_at": "2026-12-16T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "The paid Blueprint includes 50 individually structured AI prompts. Here's why structure matters.",
         "A reusable prompt can state the role, input, specific output, constraints and verification step. You know what to replace next time.",
         "Try comparing two fictional prompts: 'write an email' versus 'draft a reply using these facts, without promising a delivery date'.",
         "The second has clearer boundaries. Test both and inspect the output for unsupported statements. That's a small exercise you can reproduce."
       ],
-      "cta": "The paid Blueprint includes 50 ready-to-use prompts, alongside the workflow lessons and trackers. If structured practice is what you're looking for, here's the full edition.\n\nhttps://aashik22.gumroad.com/l/AIAutomationBlueprint"
+      "cta": "The paid Blueprint includes 50 ready-to-use prompts, alongside the workflow lessons and trackers. If structured practice is what you're looking for, here's the full edition.\n\nhttps://aashik22.gumroad.com/l/AIAutomationBlueprint",
+      "published_ids": [
+        "18157820983526790",
+        "18115663688190814",
+        "18001469139022633",
+        "17999222751118208"
+      ],
+      "cta_id": "18447201286151171",
+      "cta_used": "link",
+      "published_at": "2026-12-16T15:12:15+00:00"
     },
     {
       "id": "ai26-16-5",
