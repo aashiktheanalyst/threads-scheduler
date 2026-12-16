@@ -4158,13 +4158,20 @@
     {
       "id": "ai26-16-2",
       "publish_at": "2026-12-16T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Use this prompt when you want to improve a repetitive task.",
         "Describe the task, inputs, steps, output and exceptions. Ask AI to separate the predictable actions from decisions that need a person.",
         "Tell it to suggest the simplest test using fictional data and to list anything it needs clarified before proposing tools.",
         "Review the result and choose one step to try. Do not give a model sensitive information or connect an account before you understand the workflow."
-      ]
+      ],
+      "published_ids": [
+        "18145030366614246",
+        "18502927852105152",
+        "18099877208267556",
+        "18005626109810230"
+      ],
+      "published_at": "2026-12-16T00:35:24+00:00"
     },
     {
       "id": "ai26-16-3",

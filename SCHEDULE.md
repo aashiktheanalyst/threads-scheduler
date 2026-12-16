@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**149 pending, 204 published**
+**148 pending, 205 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 16 Dec 05:00 | ai26-16-2 | thread | pending | Use this prompt when you want to improve a repetitive task. | none |
 | Wed 16 Dec 07:00 | ai26-16-x1 | thread | pending | If an AI output sounds impressive but you can't use it, change the for | none |
 | Wed 16 Dec 09:00 | v15a | thread | pending | Your bank balance is not your profit statement. | link (live) |
 | Wed 16 Dec 11:30 | ai26-16-q1 | single | pending | What's one routine you still do the hard way? | none |
@@ -162,6 +161,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Wed 16 Dec 05:00 | ai26-16-2 | thread | published | Use this prompt when you want to improve a repetitive task. | none |
 | Wed 16 Dec 03:00 | ai26-16-1 | thread | published | Don't let AI turn an unclear business problem into a very detailed wro | none |
 | Tue 15 Dec 23:00 | v14e | single | published | Put the things you reach for every morning in the same place. Fewer sm | none |
 | Tue 15 Dec 22:00 | ai26-15-5 | thread | published | Choose the first task to automate based on evidence, not excitement. | link (live) |
