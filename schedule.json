@@ -5488,13 +5488,20 @@
     {
       "id": "ai26-16-x3",
       "publish_at": "2026-12-16T19:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A reusable prompt can make repeated summaries less frustrating.",
         "Example: use a fictional meeting note. Ask for decisions, tasks, owners and deadlines, and forbid adding names or dates that weren't stated.",
         "Read the output alongside the note. Anything with no owner should say 'not assigned' instead of appearing as a complete task.",
         "Once it behaves reliably, save the instruction for the next meeting and keep a person responsible for confirming the actions."
-      ]
+      ],
+      "published_ids": [
+        "18122339936116047",
+        "18475417987141258",
+        "18419953444080463",
+        "17948468520366436"
+      ],
+      "published_at": "2026-12-16T14:20:44+00:00"
     },
     {
       "id": "ai26-17-x1",
