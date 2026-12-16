@@ -2001,7 +2001,7 @@
     {
       "id": "v15a",
       "publish_at": "2026-12-16T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "The 14-sheet small business Excel system I made tracks margin per product and monthly profit: {{ERP}}. Have a look if you've never seen your real number.",
       "posts": [
         "Your bank balance is not your profit statement.\n\n1. Cash isn't profit",
@@ -2010,7 +2010,17 @@
         "3. Count the boring costs\n\nPackaging. Delivery. Platform fees. Wasted stock. The tape. They're small alone and big together. If they're not in your cost column, your margin is a guess.",
         "4. Sort by margin, not by sales\n\nYour best seller might be your worst earner. Sort the product list by margin and look at the bottom. Then raise the price, cut it, or stop selling it."
       ],
-      "cta_fallback": "Do you know your actual monthly profit, roughly? Or just the bank balance?"
+      "cta_fallback": "Do you know your actual monthly profit, roughly? Or just the bank balance?",
+      "published_ids": [
+        "18106897544383795",
+        "17902618800407923",
+        "18080050595777431",
+        "18174174028417113",
+        "18118498742254761"
+      ],
+      "cta_id": "18147082429608917",
+      "cta_used": "link",
+      "published_at": "2026-12-16T03:38:40+00:00"
     },
     {
       "id": "v15b",
