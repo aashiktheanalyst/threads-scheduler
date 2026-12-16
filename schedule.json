@@ -2047,7 +2047,7 @@
     {
       "id": "v15c",
       "publish_at": "2026-12-16T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A good Excel dashboard starts with one uncomfortable question: who is going to use it?",
         "Choose a fictional sales manager as the audience. They need revenue, volume and product performance.",
@@ -2056,7 +2056,17 @@
         "Ask whether the viewer could take an action based on the result. Remove any chart that doesn't help."
       ],
       "cta": "If you're starting from scratch, my free Survival Sheet covers Excel and SQL fundamentals and a learning roadmap.\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet",
-      "cta_fallback": "Which part of this would you find hardest to do on your own?"
+      "cta_fallback": "Which part of this would you find hardest to do on your own?",
+      "published_ids": [
+        "17888291544526294",
+        "18152897131571342",
+        "18113025962255084",
+        "18123111964799458",
+        "18347192497302337"
+      ],
+      "cta_id": "18133493336513837",
+      "cta_used": "link",
+      "published_at": "2026-12-16T13:23:59+00:00"
     },
     {
       "id": "v15e",
