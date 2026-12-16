@@ -5460,13 +5460,20 @@
     {
       "id": "ai26-16-x2",
       "publish_at": "2026-12-16T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "You don't have to call yourself an expert before sharing what you've learned.",
         "Explain one task that you genuinely understand, show the process and be honest about the part you still need to practise.",
         "People don't need you to know everything. They need to know what they can safely take from your explanation.",
         "The same applies to learning AI: confidence comes from checking real work, not from learning the most impressive words."
-      ]
+      ],
+      "published_ids": [
+        "18103204493669079",
+        "18014950682776067",
+        "18121032386037813",
+        "18138406741781740"
+      ],
+      "published_at": "2026-12-16T10:32:03+00:00"
     },
     {
       "id": "ai26-16-x3",
