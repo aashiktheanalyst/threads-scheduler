@@ -5408,13 +5408,20 @@
     {
       "id": "ai26-16-x1",
       "publish_at": "2026-12-16T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "If an AI output sounds impressive but you can't use it, change the format of the request.",
         "Say who will read the output and what action it supports. Give the relevant facts and a limit on its length.",
         "Ask for the exact output you need, such as a table with issue, owner and next step. Tell it to identify missing information.",
         "Review the draft against the original request. The best prompt is the one that produces something useful enough to check."
-      ]
+      ],
+      "published_ids": [
+        "18017874854763206",
+        "18102090185403316",
+        "17959835010293291",
+        "17973278865221590"
+      ],
+      "published_at": "2026-12-16T01:45:46+00:00"
     },
     {
       "id": "ai26-16-x2",
