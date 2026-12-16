@@ -4248,14 +4248,23 @@
     {
       "id": "ai26-16-5",
       "publish_at": "2026-12-16T22:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "If you use AI for the same job every week, stop starting with a blank chat.",
         "Save a prompt with approved instructions and placeholders. Store it beside the workflow so you can find it when the job appears.",
         "Keep examples of satisfactory output and note common errors. Review the draft before sending or publishing anything.",
         "The full Blueprint provides structured prompts, assignments and troubleshooting guidance to practice this approach across business tasks."
       ],
-      "cta": "Try the approach before investing in anything. The Quick-Start Kit includes five learning modules and a guided exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "Try the approach before investing in anything. The Quick-Start Kit includes five learning modules and a guided exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18030230258928072",
+        "17957082348342527",
+        "18135786536476691",
+        "18107829017390244"
+      ],
+      "cta_id": "18117201610887235",
+      "cta_used": "link",
+      "published_at": "2026-12-16T16:39:04+00:00"
     },
     {
       "id": "ai26-16-q1",
