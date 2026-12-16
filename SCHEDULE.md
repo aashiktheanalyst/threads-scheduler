@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**138 pending, 215 published**
+**137 pending, 216 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 16 Dec 21:00 | v15d | carousel | pending | A readable CV is worth more than an elaborate layout that makes key in | none |
 | Wed 16 Dec 22:00 | ai26-16-5 | thread | pending | If you use AI for the same job every week, stop starting with a blank  | link (live) |
 | Wed 16 Dec 23:00 | v15e | single | pending | It's reasonable to want work that pays fairly and leaves you with a li | none |
 | Thu 17 Dec 03:00 | ai26-17-1 | thread | pending | You can run a business on simple systems. Complicated is not automatic | none |
@@ -151,6 +150,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Wed 16 Dec 21:00 | v15d | carousel | published | A readable CV is worth more than an elaborate layout that makes key in | none |
 | Wed 16 Dec 20:30 | ai26-16-4 | thread | published | The paid Blueprint includes 50 individually structured AI prompts. Her | link (live) |
 | Wed 16 Dec 19:00 | ai26-16-x3 | thread | published | A reusable prompt can make repeated summaries less frustrating. | none |
 | Wed 16 Dec 18:00 | v15c | thread | published | A good Excel dashboard starts with one uncomfortable question: who is  | link (live) |

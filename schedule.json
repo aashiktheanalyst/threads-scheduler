@@ -2081,7 +2081,7 @@
       "id": "v15d",
       "type": "carousel",
       "publish_at": "2026-12-16T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_15/1.jpg",
         "carousels/v2_15/2.jpg",
@@ -2091,7 +2091,11 @@
         "carousels/v2_15/6.jpg",
         "carousels/v2_15/7.jpg"
       ],
-      "caption": "A readable CV is worth more than an elaborate layout that makes key information hard to find. Check these ATS-friendly basics before sending."
+      "caption": "A readable CV is worth more than an elaborate layout that makes key information hard to find. Check these ATS-friendly basics before sending.",
+      "published_ids": [
+        "18035605844877505"
+      ],
+      "published_at": "2026-12-16T15:58:09+00:00"
     },
     {
       "id": "v16a",
