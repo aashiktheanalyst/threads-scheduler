@@ -2025,7 +2025,7 @@
     {
       "id": "v15b",
       "publish_at": "2026-12-16T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "The important things in life are often quiet until something goes wrong.\n\n1. Think about it honestly",
         "Where's your passport? Which account pays the rent? Who'd know your phone passcode? Most people have no clear answer.",
@@ -2033,7 +2033,16 @@
         "3. What goes on the page\n\nDocuments and where they are. Accounts and subscriptions. Who to call. No passwords written in plain text, just where to find them safely.",
         "4. Do it before the new year starts\n\nDecember is the perfect time. Work slows down and the \"fresh start\" feeling does half the motivating.",
         "5. Order lets you relax\n\nNot because anything is about to go wrong. Because you no longer carry it all in your head."
-      ]
+      ],
+      "published_ids": [
+        "18142597972633763",
+        "18122044232609665",
+        "17921061417512973",
+        "18107747711373463",
+        "18132521734855812",
+        "18101967962442270"
+      ],
+      "published_at": "2026-12-16T07:52:50+00:00"
     },
     {
       "id": "v15c",
