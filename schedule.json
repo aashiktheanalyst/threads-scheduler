@@ -4411,14 +4411,23 @@
     {
       "id": "ai26-17-5",
       "publish_at": "2026-12-17T22:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Your sales process shouldn't depend on remembering who sounded interested.",
         "Put enquiries into a consistent pipeline and update each record after a meaningful interaction. Decide what qualifies a lead.",
         "Set a next action and a date for open enquiries. Review overdue items rather than contacting everyone blindly.",
         "Sales and lead management are covered in the paid Blueprint alongside guided practice and interactive trackers. Use the free kit first if you're new."
       ],
-      "cta": "Want to map a repetitive task in your own business? The Quick-Start Kit gives you a practical starting point, including prompts and trackers. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "Want to map a repetitive task in your own business? The Quick-Start Kit gives you a practical starting point, including prompts and trackers. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18031114925867174",
+        "18108513716032485",
+        "18126595831983931",
+        "18131855764861965"
+      ],
+      "cta_id": "17896312893455255",
+      "cta_used": "link",
+      "published_at": "2026-12-17T16:54:28+00:00"
     },
     {
       "id": "ai26-17-q1",
