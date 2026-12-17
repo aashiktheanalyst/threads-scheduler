@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**134 pending, 219 published**
+**133 pending, 220 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Thu 17 Dec 05:00 | ai26-17-2 | thread | pending | A weekly sales review needs three useful questions. | link (live) |
 | Thu 17 Dec 07:00 | ai26-17-x1 | thread | pending | A lost sales enquiry often starts as a perfectly ordinary message. | none |
 | Thu 17 Dec 09:00 | v16a | thread | pending | A CV that says you know Excel is weaker than a CV that explains what y | link (live) |
 | Thu 17 Dec 11:30 | ai26-17-q1 | single | pending | What is one thing you wish you had organised a year ago? | none |
@@ -147,6 +146,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Thu 17 Dec 05:00 | ai26-17-2 | thread | published | A weekly sales review needs three useful questions. | link (live) |
 | Thu 17 Dec 03:00 | ai26-17-1 | thread | published | You can run a business on simple systems. Complicated is not automatic | none |
 | Wed 16 Dec 23:00 | v15e | single | published | It's reasonable to want work that pays fairly and leaves you with a li | none |
 | Wed 16 Dec 22:00 | ai26-16-5 | thread | published | If you use AI for the same job every week, stop starting with a blank  | link (live) |

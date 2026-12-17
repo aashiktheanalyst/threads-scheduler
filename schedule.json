@@ -4317,14 +4317,23 @@
     {
       "id": "ai26-17-2",
       "publish_at": "2026-12-17T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A weekly sales review needs three useful questions.",
         "Which customers are waiting for a reply? Which quotes are still open? Which orders need action this week?",
         "Keep dates and status in one tracker. Filter these specific groups rather than reading through every old message.",
         "Record the decision and next action after each review. A report is worth keeping when it changes what you do next."
       ],
-      "cta": "The next step is to practise on your own example. I created a beginner-friendly Quick-Start Kit for that. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "The next step is to practise on your own example. I created a beginner-friendly Quick-Start Kit for that. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "17921458179561007",
+        "18141867902497627",
+        "18118617557097858",
+        "18139365469672636"
+      ],
+      "cta_id": "18141566848662358",
+      "cta_used": "link",
+      "published_at": "2026-12-17T00:01:28+00:00"
     },
     {
       "id": "ai26-17-3",
