@@ -4462,13 +4462,20 @@
     {
       "id": "ai26-18-1",
       "publish_at": "2026-12-18T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Productivity isn't about filling every empty space in your day.",
         "If every spare moment is used to finish another small administrative task, there is no room to think or rest.",
         "Choose recurring tasks that can be simplified, delegated appropriately or handled with a reliable reminder. Some tasks can simply be removed.",
         "Build systems around the life you want, not the longest possible checklist."
-      ]
+      ],
+      "published_ids": [
+        "18042039086890387",
+        "18113795654262830",
+        "18105778658183534",
+        "18124343830955457"
+      ],
+      "published_at": "2026-12-17T21:32:10+00:00"
     },
     {
       "id": "ai26-18-2",
