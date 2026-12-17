@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**119 pending, 234 published**
+**118 pending, 235 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 18 Dec 05:00 | ai26-18-2 | thread | pending | Your content calendar needs more than a list of post ideas. | none |
 | Fri 18 Dec 07:00 | ai26-18-x1 | thread | pending | If you need to search old conversations to answer a routine question,  | none |
 | Fri 18 Dec 09:00 | v17a | thread | pending | If you keep filtering and adding the same numbers manually, learn what | link (live) |
 | Fri 18 Dec 11:30 | ai26-18-q1 | single | pending | What kind of advice do you actually stop scrolling to read? | none |
@@ -132,6 +131,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 18 Dec 05:00 | ai26-18-2 | thread | published | Your content calendar needs more than a list of post ideas. | none |
 | Fri 18 Dec 03:00 | ai26-18-1 | thread | published | Productivity isn't about filling every empty space in your day. | none |
 | Thu 17 Dec 23:00 | v16e | single | published | Excel confidence isn't knowing every formula. It's knowing how to inve | none |
 | Thu 17 Dec 22:00 | ai26-17-5 | thread | published | Your sales process shouldn't depend on remembering who sounded interes | link (live) |
