@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**127 pending, 226 published**
+**126 pending, 227 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Thu 17 Dec 16:00 | ai26-17-x2 | thread | pending | A business doesn't become less personal when the admin gets simpler. | none |
 | Thu 17 Dec 18:00 | v16c | thread | pending | Before trusting a spreadsheet total, check how the result was produced | link (live) |
 | Thu 17 Dec 19:00 | ai26-17-x3 | thread | pending | Try a quotation approval workflow with fictional prices. | link (live) |
 | Thu 17 Dec 20:30 | ai26-17-4 | thread | pending | Here's a demo of a basic sales pipeline using fictional leads. | text |
@@ -140,6 +139,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Thu 17 Dec 16:00 | ai26-17-x2 | thread | published | A business doesn't become less personal when the admin gets simpler. | none |
 | Thu 17 Dec 14:00 | ai26-17-q2 | single | published | What is one sales step you would like to make repeatable? | none |
 | Thu 17 Dec 13:00 | v16b | thread | published | A boundary around your rate protects your time as well as your income. | none |
 | Thu 17 Dec 12:00 | ai26-17-3 | thread | published | I started creating digital products because I enjoy making complicated | none |

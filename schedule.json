@@ -5600,13 +5600,20 @@
     {
       "id": "ai26-17-x2",
       "publish_at": "2026-12-17T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A business doesn't become less personal when the admin gets simpler.",
         "A template can help you remember the questions to ask, but you should still listen when a customer's situation is different.",
         "Automate gathering routine details and preparing the background. Leave judgment, promises and sensitive decisions with people.",
         "The goal isn't fewer human conversations. It's making the conversations you do have more helpful."
-      ]
+      ],
+      "published_ids": [
+        "17953508463128347",
+        "18423548113083068",
+        "18099548756168680",
+        "18396191542239477"
+      ],
+      "published_at": "2026-12-17T11:11:24+00:00"
     },
     {
       "id": "ai26-17-x3",
