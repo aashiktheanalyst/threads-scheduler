@@ -2150,7 +2150,7 @@
     {
       "id": "v16c",
       "publish_at": "2026-12-17T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "I keep a checklist like this inside my 9-page Excel and SQL cheat sheet. It's free: {{SURVIVAL}}",
       "posts": [
         "Before trusting a spreadsheet total, check how the result was produced.\n\n1. Hidden sheets and columns",
@@ -2160,7 +2160,18 @@
         "4. Filters left on\n\nClear them, then look at the row numbers. Gaps in the numbering mean something is hidden. Someone will ask why the total doesn't match what they see.",
         "5. Open it like the receiver\n\nSave, close, reopen. Does it land on the first sheet, cell A1, sensible zoom? Then Ctrl+P for the print preview. That's what they see first."
       ],
-      "cta_fallback": "What's the worst thing you've found in an Excel file someone sent you?"
+      "cta_fallback": "What's the worst thing you've found in an Excel file someone sent you?",
+      "published_ids": [
+        "18119848916121531",
+        "18096395471235755",
+        "18122819177066166",
+        "18029985485929965",
+        "17942267853410594",
+        "18018451064996386"
+      ],
+      "cta_id": "18104181578400256",
+      "cta_used": "link",
+      "published_at": "2026-12-17T12:46:25+00:00"
     },
     {
       "id": "v16e",
