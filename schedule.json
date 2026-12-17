@@ -5548,13 +5548,20 @@
     {
       "id": "ai26-17-x1",
       "publish_at": "2026-12-17T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A lost sales enquiry often starts as a perfectly ordinary message.",
         "Create a place to record each enquiry, the last response, the next action and whether a decision has been made.",
         "At the start of your review, filter open requests whose next-action date is due. Close those that are resolved rather than letting them clutter the list.",
         "The first sales improvement may be knowing who is waiting, not finding ten more people to contact."
-      ]
+      ],
+      "published_ids": [
+        "17956325157083762",
+        "18658583803011087",
+        "17984352779922303",
+        "17933527647180059"
+      ],
+      "published_at": "2026-12-17T01:48:37+00:00"
     },
     {
       "id": "ai26-17-x2",
