@@ -4412,11 +4412,15 @@
     {
       "id": "ai26-17-q2",
       "publish_at": "2026-12-17T14:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "What is one sales step you would like to make repeatable?"
-      ]
+      ],
+      "published_ids": [
+        "18121877168017805"
+      ],
+      "published_at": "2026-12-17T08:44:39+00:00"
     },
     {
       "id": "ai26-18-1",
