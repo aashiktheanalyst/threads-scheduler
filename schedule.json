@@ -4386,14 +4386,23 @@
     {
       "id": "ai26-17-4",
       "publish_at": "2026-12-17T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Here's a demo of a basic sales pipeline using fictional leads.",
         "Three enquiries arrive: one needs a quote, one is awaiting a reply, and one is closed. Give each a status and record its next action.",
         "Filter for open leads, then sort by follow-up date. The closed lead disappears from the active list without deleting its history.",
         "This is a small, testable workflow. It shows how cleaner records make follow-up more actionable without any claim about increased sales."
       ],
-      "cta": "Try this with a fictional example first. What would you add to the test?"
+      "cta": "Try this with a fictional example first. What would you add to the test?",
+      "published_ids": [
+        "18116916161173771",
+        "18084699572399568",
+        "18105760652536200",
+        "18211516378373866"
+      ],
+      "cta_id": "17906009058610155",
+      "cta_used": "fallback",
+      "published_at": "2026-12-17T15:24:04+00:00"
     },
     {
       "id": "ai26-17-5",
