@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**121 pending, 232 published**
+**120 pending, 233 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Thu 17 Dec 23:00 | v16e | single | pending | Excel confidence isn't knowing every formula. It's knowing how to inve | none |
 | Fri 18 Dec 03:00 | ai26-18-1 | thread | pending | Productivity isn't about filling every empty space in your day. | none |
 | Fri 18 Dec 05:00 | ai26-18-2 | thread | pending | Your content calendar needs more than a list of post ideas. | none |
 | Fri 18 Dec 07:00 | ai26-18-x1 | thread | pending | If you need to search old conversations to answer a routine question,  | none |
@@ -134,6 +133,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Thu 17 Dec 23:00 | v16e | single | published | Excel confidence isn't knowing every formula. It's knowing how to inve | none |
 | Thu 17 Dec 22:00 | ai26-17-5 | thread | published | Your sales process shouldn't depend on remembering who sounded interes | link (live) |
 | Thu 17 Dec 21:00 | v16d | carousel | published | Margin and markup answer different questions. Compare these formulas o | none |
 | Thu 17 Dec 20:30 | ai26-17-4 | thread | published | Here's a demo of a basic sales pipeline using fictional leads. | text |
