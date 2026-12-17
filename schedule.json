@@ -2104,7 +2104,7 @@
     {
       "id": "v16a",
       "publish_at": "2026-12-17T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A CV that says you know Excel is weaker than a CV that explains what you can do with it.",
         "Choose one project you actually completed, even if it used a practice dataset.",
@@ -2113,7 +2113,17 @@
         "Use the same structure in interviews. It helps you explain a process rather than recite a list of tools."
       ],
       "cta": "My $4.99 Starter Kit includes practical projects plus the actual CV template I used, a completed example, writing guide and interview preparation pack.\nhttps://aashik22.gumroad.com/l/DataanalystStarterKit",
-      "cta_fallback": "Which part of this would you find hardest to do on your own?"
+      "cta_fallback": "Which part of this would you find hardest to do on your own?",
+      "published_ids": [
+        "17922723534515845",
+        "18440437258150122",
+        "17955142329054208",
+        "18118802549126422",
+        "18060262412814542"
+      ],
+      "cta_id": "18029228243946066",
+      "cta_used": "link",
+      "published_at": "2026-12-17T03:35:34+00:00"
     },
     {
       "id": "v16b",
