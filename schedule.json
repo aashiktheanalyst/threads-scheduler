@@ -2186,7 +2186,7 @@
       "id": "v16d",
       "type": "carousel",
       "publish_at": "2026-12-17T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_16/1.jpg",
         "carousels/v2_16/2.jpg",
@@ -2196,7 +2196,11 @@
         "carousels/v2_16/6.jpg",
         "carousels/v2_16/7.jpg"
       ],
-      "caption": "Margin and markup answer different questions. Compare these formulas on a sample product before using either to price your own stock."
+      "caption": "Margin and markup answer different questions. Compare these formulas on a sample product before using either to price your own stock.",
+      "published_ids": [
+        "18105413072677636"
+      ],
+      "published_at": "2026-12-17T16:09:37+00:00"
     },
     {
       "id": "v17a",
