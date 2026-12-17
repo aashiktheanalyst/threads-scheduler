@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**125 pending, 228 published**
+**124 pending, 229 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Thu 17 Dec 19:00 | ai26-17-x3 | thread | pending | Try a quotation approval workflow with fictional prices. | link (live) |
 | Thu 17 Dec 20:30 | ai26-17-4 | thread | pending | Here's a demo of a basic sales pipeline using fictional leads. | text |
 | Thu 17 Dec 21:00 | v16d | carousel | pending | Margin and markup answer different questions. Compare these formulas o | none |
 | Thu 17 Dec 22:00 | ai26-17-5 | thread | pending | Your sales process shouldn't depend on remembering who sounded interes | link (live) |
@@ -138,6 +137,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Thu 17 Dec 19:00 | ai26-17-x3 | thread | published | Try a quotation approval workflow with fictional prices. | link (live) |
 | Thu 17 Dec 18:00 | v16c | thread | published | Before trusting a spreadsheet total, check how the result was produced | link (live) |
 | Thu 17 Dec 16:00 | ai26-17-x2 | thread | published | A business doesn't become less personal when the admin gets simpler. | none |
 | Thu 17 Dec 14:00 | ai26-17-q2 | single | published | What is one sales step you would like to make repeatable? | none |

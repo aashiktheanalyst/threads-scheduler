@@ -5629,14 +5629,23 @@
     {
       "id": "ai26-17-x3",
       "publish_at": "2026-12-17T19:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Try a quotation approval workflow with fictional prices.",
         "A standard request with complete details can produce a draft from an approved table. A custom request or discount should go to a person for review.",
         "Record the current version and whether it was approved. When a quote is revised, make the old version clearly inactive.",
         "This prevents the system from sending a draft as if it were a confirmed offer. Test both a standard and an unusual request."
       ],
-      "cta": "The starter kit teaches the basics of mapping and testing a workflow before choosing tools. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "The starter kit teaches the basics of mapping and testing a workflow before choosing tools. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18081446450744186",
+        "18142681162732658",
+        "18140337664738156",
+        "18139210333668863"
+      ],
+      "cta_id": "18118960376198830",
+      "cta_used": "link",
+      "published_at": "2026-12-17T13:45:14+00:00"
     },
     {
       "id": "ai26-18-x1",
