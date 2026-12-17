@@ -4348,13 +4348,20 @@
     {
       "id": "ai26-17-3",
       "publish_at": "2026-12-17T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "I started creating digital products because I enjoy making complicated work easier to understand.",
         "My background in business intelligence involved spreadsheets, data checks and reports. I saw directly how much attention manual processes demand.",
         "That experience shapes the way I create templates and learning materials: practical inputs, clear outputs and ways to check the result.",
         "My focus isn't making everyone an engineer. It's making useful systems understandable enough for everyday work."
-      ]
+      ],
+      "published_ids": [
+        "18069580727757840",
+        "17880001731637621",
+        "17955386682056722",
+        "18658809397031180"
+      ],
+      "published_at": "2026-12-17T06:55:23+00:00"
     },
     {
       "id": "ai26-17-4",
@@ -4383,11 +4390,15 @@
     {
       "id": "ai26-17-q1",
       "publish_at": "2026-12-17T11:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "What is one thing you wish you had organised a year ago?"
-      ]
+      ],
+      "published_ids": [
+        "17977634988194930"
+      ],
+      "published_at": "2026-12-17T06:54:41+00:00"
     },
     {
       "id": "ai26-17-q2",

@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**131 pending, 222 published**
+**129 pending, 224 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Thu 17 Dec 11:30 | ai26-17-q1 | single | pending | What is one thing you wish you had organised a year ago? | none |
-| Thu 17 Dec 12:00 | ai26-17-3 | thread | pending | I started creating digital products because I enjoy making complicated | none |
 | Thu 17 Dec 13:00 | v16b | thread | pending | A boundary around your rate protects your time as well as your income. | none |
 | Thu 17 Dec 14:00 | ai26-17-q2 | single | pending | What is one sales step you would like to make repeatable? | none |
 | Thu 17 Dec 16:00 | ai26-17-x2 | thread | pending | A business doesn't become less personal when the admin gets simpler. | none |
@@ -144,6 +142,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Thu 17 Dec 12:00 | ai26-17-3 | thread | published | I started creating digital products because I enjoy making complicated | none |
+| Thu 17 Dec 11:30 | ai26-17-q1 | single | published | What is one thing you wish you had organised a year ago? | none |
 | Thu 17 Dec 09:00 | v16a | thread | published | A CV that says you know Excel is weaker than a CV that explains what y | link (live) |
 | Thu 17 Dec 07:00 | ai26-17-x1 | thread | published | A lost sales enquiry often starts as a perfectly ordinary message. | none |
 | Thu 17 Dec 05:00 | ai26-17-2 | thread | published | A weekly sales review needs three useful questions. | link (live) |
