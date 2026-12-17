@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**129 pending, 224 published**
+**128 pending, 225 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Thu 17 Dec 13:00 | v16b | thread | pending | A boundary around your rate protects your time as well as your income. | none |
 | Thu 17 Dec 14:00 | ai26-17-q2 | single | pending | What is one sales step you would like to make repeatable? | none |
 | Thu 17 Dec 16:00 | ai26-17-x2 | thread | pending | A business doesn't become less personal when the admin gets simpler. | none |
 | Thu 17 Dec 18:00 | v16c | thread | pending | Before trusting a spreadsheet total, check how the result was produced | link (live) |
@@ -142,6 +141,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Thu 17 Dec 13:00 | v16b | thread | published | A boundary around your rate protects your time as well as your income. | none |
 | Thu 17 Dec 12:00 | ai26-17-3 | thread | published | I started creating digital products because I enjoy making complicated | none |
 | Thu 17 Dec 11:30 | ai26-17-q1 | single | published | What is one thing you wish you had organised a year ago? | none |
 | Thu 17 Dec 09:00 | v16a | thread | published | A CV that says you know Excel is weaker than a CV that explains what y | link (live) |

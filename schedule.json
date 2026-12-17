@@ -2128,7 +2128,7 @@
     {
       "id": "v16b",
       "publish_at": "2026-12-17T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A boundary around your rate protects your time as well as your income.\n\n1. Low rates attract the wrong work",
         "Cheap clients tend to ask for the most. More revisions, more calls, more \"quick favours\". The price tag sets the tone.",
@@ -2136,7 +2136,16 @@
         "3. Say the price without apologising\n\nNo \"sorry, it's a bit high\". No long justification. Number, scope, timeline. Then stop talking.",
         "4. Scope is where money leaks\n\nUnwritten extras are the quiet killer. If it isn't in the agreement, it's a new price. Say so kindly and early.",
         "5. Walking away is a skill\n\nSome jobs cost more than they pay. Learning to decline politely is worth more than learning to pitch."
-      ]
+      ],
+      "published_ids": [
+        "18131351173927801",
+        "18480315580191604",
+        "18608331985068050",
+        "17983461894170931",
+        "18132346246853668",
+        "17930284644202849"
+      ],
+      "published_at": "2026-12-17T07:53:23+00:00"
     },
     {
       "id": "v16c",
