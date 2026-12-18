@@ -4623,13 +4623,20 @@
     {
       "id": "ai26-19-1",
       "publish_at": "2026-12-19T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Your work should not be a collection of emergencies.",
         "A lot of panic comes from not knowing which work is ready, overdue or blocked. Every update turns into another message asking someone what happened.",
         "Give each task a visible status and owner. Decide what happens when it's blocked rather than hiding it in a notes app.",
         "Make the exceptions easy to see. Quiet work is still productive work."
-      ]
+      ],
+      "published_ids": [
+        "18189821629380609",
+        "18150092989614296",
+        "17896182462455626",
+        "18359145934280893"
+      ],
+      "published_at": "2026-12-18T22:05:34+00:00"
     },
     {
       "id": "ai26-19-2",
