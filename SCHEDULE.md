@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**113 pending, 240 published**
+**112 pending, 241 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 18 Dec 14:00 | ai26-18-q2 | single | pending | What part of creating content do you wish was easier? | none |
 | Fri 18 Dec 16:00 | ai26-18-x2 | thread | pending | Not every improvement deserves a new app on your phone. | none |
 | Fri 18 Dec 18:00 | v17c | thread | pending | If your spreadsheet has 10,000 rows, cleaning it manually is probably  | link (live) |
 | Fri 18 Dec 19:00 | ai26-18-x3 | thread | pending | Here's a test for a simple document sorting workflow. | none |
@@ -126,6 +125,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 18 Dec 14:00 | ai26-18-q2 | single | published | What part of creating content do you wish was easier? | none |
 | Fri 18 Dec 13:00 | v17b | thread | published | A calendar full of other people's priorities can leave no time for you | none |
 | Fri 18 Dec 12:00 | ai26-18-3 | thread | published | One thing creating free technical resources taught me: complexity is n | none |
 | Fri 18 Dec 11:30 | ai26-18-q1 | single | published | What kind of advice do you actually stop scrolling to read? | none |
