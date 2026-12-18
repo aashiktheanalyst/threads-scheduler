@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**106 pending, 247 published**
+**105 pending, 248 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 18 Dec 23:00 | v17e | single | pending | You can love your work and need a break from it. Both can be true with | none |
 | Sat 19 Dec 03:00 | ai26-19-1 | thread | pending | Your work should not be a collection of emergencies. | none |
 | Sat 19 Dec 05:00 | ai26-19-2 | thread | pending | Three simple rules for a business checklist people will actually use. | link (live) |
 | Sat 19 Dec 07:00 | ai26-19-x1 | thread | pending | A checklist is more than a list of things you hope to remember. | none |
@@ -119,6 +118,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 18 Dec 23:00 | v17e | single | published | You can love your work and need a break from it. Both can be true with | none |
 | Fri 18 Dec 22:00 | ai26-18-5 | thread | published | Want to automate content without losing the human part? | link (live) |
 | Fri 18 Dec 21:00 | v17d | carousel | published | These three formulas can turn repeated manual report work into somethi | none |
 | Fri 18 Dec 20:30 | ai26-18-4 | thread | published | Here's what my scheduled content system genuinely demonstrates. | link (live) |
