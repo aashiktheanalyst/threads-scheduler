@@ -5743,13 +5743,20 @@
     {
       "id": "ai26-18-x2",
       "publish_at": "2026-12-18T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Not every improvement deserves a new app on your phone.",
         "Before installing one, ask whether a tool you already use can handle the task with a template or a reminder. Keep it easy to find.",
         "If the existing tool is unreliable or creates extra work, compare alternatives against the actual requirement rather than the feature list.",
         "The right system is often the one you'll still use three months from now."
-      ]
+      ],
+      "published_ids": [
+        "18139289816492546",
+        "18104522147425550",
+        "17971066923208449",
+        "18086258360375174"
+      ],
+      "published_at": "2026-12-18T11:02:29+00:00"
     },
     {
       "id": "ai26-18-x3",
