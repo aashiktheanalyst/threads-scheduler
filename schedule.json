@@ -2289,7 +2289,7 @@
       "id": "v17d",
       "type": "carousel",
       "publish_at": "2026-12-18T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_17/1.jpg",
         "carousels/v2_17/2.jpg",
@@ -2299,7 +2299,11 @@
         "carousels/v2_17/6.jpg",
         "carousels/v2_17/7.jpg"
       ],
-      "caption": "These three formulas can turn repeated manual report work into something much more repeatable. Try them on a small dataset first."
+      "caption": "These three formulas can turn repeated manual report work into something much more repeatable. Try them on a small dataset first.",
+      "published_ids": [
+        "18401690512167642"
+      ],
+      "published_at": "2026-12-18T15:55:44+00:00"
     },
     {
       "id": "v18a",
