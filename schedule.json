@@ -2233,7 +2233,7 @@
     {
       "id": "v17b",
       "publish_at": "2026-12-18T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A calendar full of other people's priorities can leave no time for yours.\n\n1. \"I can't take that on right now.\"",
         "It's complete. You don't owe a reason, a backstory or a sorry. A simple no keeps the door open better than a resentful yes.",
@@ -2241,7 +2241,16 @@
         "3. \"That doesn't work for me.\"\n\nSaid calmly, it ends a lot of arguments. You're not attacking them. You're just telling the truth about your limits.",
         "4. They'll feel awkward at first\n\nYour throat will tighten, your face will heat up. That's just a new muscle, not a sign you're being rude.",
         "5. People adapt faster than you think\n\nMost will adjust. The few who won't were using your yes as a resource, and that's good information."
-      ]
+      ],
+      "published_ids": [
+        "18162399163579253",
+        "18003484673823423",
+        "18458306857121734",
+        "18107193728455223",
+        "17885394831630329",
+        "18082933349437600"
+      ],
+      "published_at": "2026-12-18T07:56:36+00:00"
     },
     {
       "id": "v17c",
