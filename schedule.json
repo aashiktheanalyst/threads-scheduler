@@ -4572,14 +4572,23 @@
     {
       "id": "ai26-18-5",
       "publish_at": "2026-12-18T22:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Want to automate content without losing the human part?",
         "Build an idea register with a pain point, purpose and draft. Create a checklist for fact checking and brand tone before scheduling.",
         "Set a due date and status. Review performance later and use actual audience questions to decide what to create next.",
         "The full Blueprint covers marketing and content creation automation as well as business operations. Its structured learning path is designed for practice, not guaranteed reach."
       ],
-      "cta": "The next step is to practise on your own example. I created a beginner-friendly Quick-Start Kit for that. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "The next step is to practise on your own example. I created a beginner-friendly Quick-Start Kit for that. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18131112694904131",
+        "18024642878736673",
+        "18142350619732937",
+        "18137661913790651"
+      ],
+      "cta_id": "18104105396089212",
+      "cta_used": "link",
+      "published_at": "2026-12-18T17:12:49+00:00"
     },
     {
       "id": "ai26-18-q1",
