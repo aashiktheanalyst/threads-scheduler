@@ -5690,13 +5690,20 @@
     {
       "id": "ai26-18-x1",
       "publish_at": "2026-12-18T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "If you need to search old conversations to answer a routine question, make a better reference.",
         "Write down your most common internal questions and the current answers. Add the date and the person responsible for keeping each answer current.",
         "Store the reference where the team can find it. If a policy changes, update the reference before changing any automated draft.",
         "This is a small way to improve consistency without buying another platform."
-      ]
+      ],
+      "published_ids": [
+        "18033415763863635",
+        "18028107869745334",
+        "18080788802771540",
+        "18137831537514212"
+      ],
+      "published_at": "2026-12-18T01:48:58+00:00"
     },
     {
       "id": "ai26-18-x2",
