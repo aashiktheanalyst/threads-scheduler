@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**116 pending, 237 published**
+**114 pending, 239 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 18 Dec 11:30 | ai26-18-q1 | single | pending | What kind of advice do you actually stop scrolling to read? | none |
-| Fri 18 Dec 12:00 | ai26-18-3 | thread | pending | One thing creating free technical resources taught me: complexity is n | none |
 | Fri 18 Dec 13:00 | v17b | thread | pending | A calendar full of other people's priorities can leave no time for you | none |
 | Fri 18 Dec 14:00 | ai26-18-q2 | single | pending | What part of creating content do you wish was easier? | none |
 | Fri 18 Dec 16:00 | ai26-18-x2 | thread | pending | Not every improvement deserves a new app on your phone. | none |
@@ -129,6 +127,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 18 Dec 12:00 | ai26-18-3 | thread | published | One thing creating free technical resources taught me: complexity is n | none |
+| Fri 18 Dec 11:30 | ai26-18-q1 | single | published | What kind of advice do you actually stop scrolling to read? | none |
 | Fri 18 Dec 09:00 | v17a | thread | published | If you keep filtering and adding the same numbers manually, learn what | link (live) |
 | Fri 18 Dec 07:00 | ai26-18-x1 | thread | published | If you need to search old conversations to answer a routine question,  | none |
 | Fri 18 Dec 05:00 | ai26-18-2 | thread | published | Your content calendar needs more than a list of post ideas. | none |

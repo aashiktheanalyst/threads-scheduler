@@ -4508,14 +4508,22 @@
     {
       "id": "ai26-18-3",
       "publish_at": "2026-12-18T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "One thing creating free technical resources taught me: complexity is not the same as value.",
         "The Excel and data analysis resource I shared was designed to put useful information in one place, rather than make a beginner search for every command separately. Hundreds of downloads showed me there was interest in that approach.",
         "That doesn't mean everyone who downloads something is ready to buy, or that everyone gets the same result. It means I can keep making the material easier to use.",
         "When I teach a workflow, I want the learner to know which task it solves, what goes into it, and how to check the result. A fancy example without those three things is hard to apply.",
         "If a tool makes you feel lost, go back to one task you recognise. Learn the step you need today, then build on it tomorrow."
-      ]
+      ],
+      "published_ids": [
+        "18664277725023372",
+        "18036187031872938",
+        "18234285061329470",
+        "18105371585420895",
+        "18107608439530951"
+      ],
+      "published_at": "2026-12-18T06:55:41+00:00"
     },
     {
       "id": "ai26-18-4",
@@ -4544,11 +4552,15 @@
     {
       "id": "ai26-18-q1",
       "publish_at": "2026-12-18T11:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "What kind of advice do you actually stop scrolling to read?"
-      ]
+      ],
+      "published_ids": [
+        "18121131629025513"
+      ],
+      "published_at": "2026-12-18T06:54:42+00:00"
     },
     {
       "id": "ai26-18-q2",
