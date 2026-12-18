@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**110 pending, 243 published**
+**109 pending, 244 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 18 Dec 19:00 | ai26-18-x3 | thread | pending | Here's a test for a simple document sorting workflow. | none |
 | Fri 18 Dec 20:30 | ai26-18-4 | thread | pending | Here's what my scheduled content system genuinely demonstrates. | link (live) |
 | Fri 18 Dec 21:00 | v17d | carousel | pending | These three formulas can turn repeated manual report work into somethi | none |
 | Fri 18 Dec 22:00 | ai26-18-5 | thread | pending | Want to automate content without losing the human part? | link (live) |
@@ -123,6 +122,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 18 Dec 19:00 | ai26-18-x3 | thread | published | Here's a test for a simple document sorting workflow. | none |
 | Fri 18 Dec 18:00 | v17c | thread | published | If your spreadsheet has 10,000 rows, cleaning it manually is probably  | link (live) |
 | Fri 18 Dec 16:00 | ai26-18-x2 | thread | published | Not every improvement deserves a new app on your phone. | none |
 | Fri 18 Dec 14:00 | ai26-18-q2 | single | published | What part of creating content do you wish was easier? | none |

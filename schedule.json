@@ -5771,13 +5771,20 @@
     {
       "id": "ai26-18-x3",
       "publish_at": "2026-12-18T19:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Here's a test for a simple document sorting workflow.",
         "Make sample files with clear names and one with no useful name. Define the categories and where the files should end up.",
         "A known document can move to its category. The ambiguous file should go to a review folder, not a random location.",
         "Check that the original files remain recoverable. Automating organisation should not make important documents harder to find."
-      ]
+      ],
+      "published_ids": [
+        "18082864799754303",
+        "17962391283313884",
+        "18461031124125941",
+        "18090897002315049"
+      ],
+      "published_at": "2026-12-18T14:21:48+00:00"
     },
     {
       "id": "ai26-19-x1",
