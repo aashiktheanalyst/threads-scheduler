@@ -4547,14 +4547,23 @@
     {
       "id": "ai26-18-4",
       "publish_at": "2026-12-18T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Here's what my scheduled content system genuinely demonstrates.",
         "Posts are stored with their text, planned publishing time and status. The script selects due entries and records IDs when it publishes them.",
         "If a thread starts but does not finish, the status and saved IDs allow the next run to resume. This is a concrete example of tracking workflow progress.",
         "The lesson is bigger than social media: capture an input, execute the action, store the result and make exceptions visible."
       ],
-      "cta": "Start with one workflow, not a whole business. My free Quick-Start Kit includes a task audit and a guided first exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "Start with one workflow, not a whole business. My free Quick-Start Kit includes a task audit and a guided first exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18102308300679614",
+        "18112159829194260",
+        "18460727956120547",
+        "18157371766556470"
+      ],
+      "cta_id": "18112962433959391",
+      "cta_used": "link",
+      "published_at": "2026-12-18T15:14:48+00:00"
     },
     {
       "id": "ai26-18-5",
