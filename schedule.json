@@ -4641,14 +4641,23 @@
     {
       "id": "ai26-19-2",
       "publish_at": "2026-12-19T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Three simple rules for a business checklist people will actually use.",
         "Put it where the work happens, not in a forgotten folder. Write each step as a concrete action and remove duplicated checks.",
         "Define what counts as done. For example, a quote is not done just because the PDF exists; approved details and the correct recipient still need checking.",
         "Try the checklist on a sample task. Notice where you get confused, then improve that step instead of adding unnecessary instructions."
       ],
-      "cta": "If you recognise this problem, start with the task audit and first workflow exercise in my Quick-Start Kit. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you recognise this problem, start with the task audit and first workflow exercise in my Quick-Start Kit. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "17985407355135393",
+        "18085287335382869",
+        "18133906441896058",
+        "18004444110042633"
+      ],
+      "cta_id": "18172745047472790",
+      "cta_used": "link",
+      "published_at": "2026-12-18T23:51:13+00:00"
     },
     {
       "id": "ai26-19-3",
