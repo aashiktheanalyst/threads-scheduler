@@ -2209,7 +2209,7 @@
     {
       "id": "v17a",
       "publish_at": "2026-12-18T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "SUMIFS, COUNTIFS and a few other formulas are in a free 9-page Excel and SQL cheat sheet: {{SURVIVAL}}. Print it, pin it, whatever helps.",
       "posts": [
         "If you keep filtering and adding the same numbers manually, learn what SUMIFS can do.\n\n1. one cell, one answer",
@@ -2218,7 +2218,17 @@
         "3. countifs for how many\n\n=COUNTIFS(A:A,F1,E:E,\"Overdue\"). Same idea, no sum range. Great for how many orders, tickets or late deliveries per person.",
         "4. when a pivot is still better\n\nWhen you don't know what to ask yet. Pivots are for exploring. SUMIFS is for the answers you need every Monday, because it sits in your sheet and just updates."
       ],
-      "cta_fallback": "SUMIFS or pivot table, which do you reach for first?"
+      "cta_fallback": "SUMIFS or pivot table, which do you reach for first?",
+      "published_ids": [
+        "18116350103621596",
+        "18187070851440846",
+        "18108175742041111",
+        "17961237339314425",
+        "18039555218671970"
+      ],
+      "cta_id": "18391193086233810",
+      "cta_used": "link",
+      "published_at": "2026-12-18T03:41:33+00:00"
     },
     {
       "id": "v17b",
