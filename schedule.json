@@ -4736,11 +4736,15 @@
     {
       "id": "ai26-19-q2",
       "publish_at": "2026-12-19T14:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "Which part of your daily work would be difficult for someone else to take over?"
-      ]
+      ],
+      "published_ids": [
+        "18097425848287488"
+      ],
+      "published_at": "2026-12-19T08:39:00+00:00"
     },
     {
       "id": "ai26-20-1",
