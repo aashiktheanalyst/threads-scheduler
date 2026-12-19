@@ -4803,13 +4803,20 @@
     {
       "id": "ai26-20-2",
       "publish_at": "2026-12-20T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Here's a better way to deal with duplicate data entry.",
         "Write down every place a new customer record gets typed. Identify the original source and note which fields the other tools actually need.",
         "Standardize the data before connecting anything. Use a stable identifier so an update doesn't create a second customer by accident.",
         "Test a fresh entry, an update and a duplicate. Confirm that the records you expect have changed, not every record in the system."
-      ]
+      ],
+      "published_ids": [
+        "17981691920938225",
+        "17971738962240146",
+        "17930825223202632",
+        "18131393870483169"
+      ],
+      "published_at": "2026-12-19T23:52:57+00:00"
     },
     {
       "id": "ai26-20-3",
