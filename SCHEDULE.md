@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**100 pending, 253 published**
+**99 pending, 254 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sat 19 Dec 12:00 | ai26-19-3 | thread | pending | Working across different sources taught me the value of written defini | none |
 | Sat 19 Dec 13:00 | v18b | thread | pending | Interview nerves often get worse when you're trying to remember a perf | none |
 | Sat 19 Dec 14:00 | ai26-19-q2 | single | pending | Which part of your daily work would be difficult for someone else to t | none |
 | Sat 19 Dec 16:00 | ai26-19-x2 | thread | pending | There is no shame in needing a reference while you work. | none |
@@ -113,6 +112,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sat 19 Dec 12:00 | ai26-19-3 | thread | published | Working across different sources taught me the value of written defini | none |
 | Sat 19 Dec 11:30 | ai26-19-q1 | single | published | What task do you put off because it feels more complicated than it is? | none |
 | Sat 19 Dec 09:00 | v18a | thread | published | Here is a simple way to practise Excel in 20 minutes without another l | link (live) |
 | Sat 19 Dec 07:00 | ai26-19-x1 | thread | published | A checklist is more than a list of things you hope to remember. | none |

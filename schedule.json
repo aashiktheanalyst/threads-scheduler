@@ -4672,13 +4672,20 @@
     {
       "id": "ai26-19-3",
       "publish_at": "2026-12-19T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Working across different sources taught me the value of written definitions.",
         "People can use the same metric name and mean different things. A report then becomes the start of an argument instead of the end of one.",
         "A definition, a source and a validation check make the relationship clearer. I found that especially useful in reporting work.",
         "Even a simple team tracker benefits from this. Agree what 'complete' means before asking software to track it."
-      ]
+      ],
+      "published_ids": [
+        "18030773897927907",
+        "18084917480725531",
+        "17925323544532805",
+        "18401078638162522"
+      ],
+      "published_at": "2026-12-19T07:15:04+00:00"
     },
     {
       "id": "ai26-19-4",
