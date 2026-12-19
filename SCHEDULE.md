@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**103 pending, 250 published**
+**102 pending, 251 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sat 19 Dec 07:00 | ai26-19-x1 | thread | pending | A checklist is more than a list of things you hope to remember. | none |
 | Sat 19 Dec 09:00 | v18a | thread | pending | Here is a simple way to practise Excel in 20 minutes without another l | link (live) |
 | Sat 19 Dec 11:30 | ai26-19-q1 | single | pending | What task do you put off because it feels more complicated than it is? | none |
 | Sat 19 Dec 12:00 | ai26-19-3 | thread | pending | Working across different sources taught me the value of written defini | none |
@@ -116,6 +115,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sat 19 Dec 07:00 | ai26-19-x1 | thread | published | A checklist is more than a list of things you hope to remember. | none |
 | Sat 19 Dec 05:00 | ai26-19-2 | thread | published | Three simple rules for a business checklist people will actually use. | link (live) |
 | Sat 19 Dec 03:00 | ai26-19-1 | thread | published | Your work should not be a collection of emergencies. | none |
 | Fri 18 Dec 23:00 | v17e | single | published | You can love your work and need a break from it. Both can be true with | none |

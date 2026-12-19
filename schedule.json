@@ -5831,13 +5831,20 @@
     {
       "id": "ai26-19-x1",
       "publish_at": "2026-12-19T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A checklist is more than a list of things you hope to remember.",
         "For each item, say what counts as done. 'Check report' is vague; 'compare the total with the approved source' is something you can verify.",
         "If a step fails, write down what to do next and who can resolve it. Don't simply continue because the item exists.",
         "Try the checklist on a small task with someone unfamiliar with it. The unclear steps become obvious."
-      ]
+      ],
+      "published_ids": [
+        "18201018217396726",
+        "18352194481259914",
+        "17938732140421829",
+        "18135356651482379"
+      ],
+      "published_at": "2026-12-19T02:14:35+00:00"
     },
     {
       "id": "ai26-19-x2",
