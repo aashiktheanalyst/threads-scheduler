@@ -2336,7 +2336,7 @@
     {
       "id": "v18b",
       "publish_at": "2026-12-19T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Interview nerves often get worse when you're trying to remember a perfect script.\n\n1. Nerves mean you care",
         "A calm person who doesn't care is much worse for the team. Shaky hands are normal. Interviewers see them all day.",
@@ -2344,7 +2344,16 @@
         "3. It's a two-way meeting\n\nThey need to impress you as well. Ask what a good first 90 days looks like. It makes you sound sharp and it tells you plenty.",
         "4. Silence is fine\n\nIf a question needs a moment, take it. \"Good question, let me think\" is a strong answer opener.",
         "5. Debrief with yourself afterwards\n\nWrite down what went well and one thing to tweak. Then rest. You can't improve while you replay it all night."
-      ]
+      ],
+      "published_ids": [
+        "18135028393886513",
+        "18104084099421263",
+        "18197485501402089",
+        "18019604303968380",
+        "17934697539427775",
+        "18020439824975445"
+      ],
+      "published_at": "2026-12-19T08:00:16+00:00"
     },
     {
       "id": "v18c",
