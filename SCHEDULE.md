@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**97 pending, 256 published**
+**96 pending, 257 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sat 19 Dec 16:00 | ai26-19-x2 | thread | pending | There is no shame in needing a reference while you work. | none |
 | Sat 19 Dec 18:00 | v18c | thread | pending | Your CV introduction should make one thing clear: why you're relevant  | link (live) |
 | Sat 19 Dec 19:00 | ai26-19-x3 | thread | pending | A completed status should mean something real, not just a checked box. | none |
 | Sat 19 Dec 20:30 | ai26-19-4 | thread | pending | Seven interactive Notion business trackers are included in the full Bl | link (live) |
@@ -110,6 +109,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sat 19 Dec 16:00 | ai26-19-x2 | thread | published | There is no shame in needing a reference while you work. | none |
 | Sat 19 Dec 14:00 | ai26-19-q2 | single | published | Which part of your daily work would be difficult for someone else to t | none |
 | Sat 19 Dec 13:00 | v18b | thread | published | Interview nerves often get worse when you're trying to remember a perf | none |
 | Sat 19 Dec 12:00 | ai26-19-3 | thread | published | Working across different sources taught me the value of written defini | none |

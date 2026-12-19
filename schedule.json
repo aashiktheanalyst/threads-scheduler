@@ -5883,13 +5883,20 @@
     {
       "id": "ai26-19-x2",
       "publish_at": "2026-12-19T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "There is no shame in needing a reference while you work.",
         "People forget shortcuts, formulas and exact instructions. A useful note can return that knowledge in a few seconds.",
         "Write your references around actual tasks, not around the entire tool. Include what the output should look like and where mistakes tend to happen.",
         "The better your reference, the less energy you waste pretending to remember everything."
-      ]
+      ],
+      "published_ids": [
+        "18114950498219058",
+        "17924550495465122",
+        "18141160945765560",
+        "17896436310453817"
+      ],
+      "published_at": "2026-12-19T10:59:27+00:00"
     },
     {
       "id": "ai26-19-x3",
