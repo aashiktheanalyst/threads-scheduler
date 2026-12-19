@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**91 pending, 262 published**
+**90 pending, 263 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sat 19 Dec 23:00 | v18e | single | pending | A saving habit you can afford and sustain is more useful than an ambit | none |
 | Sun 20 Dec 03:00 | ai26-20-1 | thread | pending | Don't automate something simply because it annoys you. | none |
 | Sun 20 Dec 05:00 | ai26-20-2 | thread | pending | Here's a better way to deal with duplicate data entry. | none |
 | Sun 20 Dec 07:00 | ai26-20-x1 | thread | pending | Before merging two lists, decide how you'll know two records refer to  | none |
@@ -104,6 +103,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sat 19 Dec 23:00 | v18e | single | published | A saving habit you can afford and sustain is more useful than an ambit | none |
 | Sat 19 Dec 22:00 | ai26-19-5 | thread | published | Writing a process down is an automation skill most people overlook. | link (live) |
 | Sat 19 Dec 21:00 | v18d | carousel | published | Backing up files is only half the job. Try restoring one file so you k | none |
 | Sat 19 Dec 20:30 | ai26-19-4 | thread | published | Seven interactive Notion business trackers are included in the full Bl | link (live) |
