@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**94 pending, 259 published**
+**93 pending, 260 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sat 19 Dec 20:30 | ai26-19-4 | thread | pending | Seven interactive Notion business trackers are included in the full Bl | link (live) |
 | Sat 19 Dec 21:00 | v18d | carousel | pending | Backing up files is only half the job. Try restoring one file so you k | none |
 | Sat 19 Dec 22:00 | ai26-19-5 | thread | pending | Writing a process down is an automation skill most people overlook. | link (live) |
 | Sat 19 Dec 23:00 | v18e | single | pending | A saving habit you can afford and sustain is more useful than an ambit | none |
@@ -107,6 +106,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sat 19 Dec 20:30 | ai26-19-4 | thread | published | Seven interactive Notion business trackers are included in the full Bl | link (live) |
 | Sat 19 Dec 19:00 | ai26-19-x3 | thread | published | A completed status should mean something real, not just a checked box. | none |
 | Sat 19 Dec 18:00 | v18c | thread | published | Your CV introduction should make one thing clear: why you're relevant  | link (live) |
 | Sat 19 Dec 16:00 | ai26-19-x2 | thread | published | There is no shame in needing a reference while you work. | none |

@@ -4709,14 +4709,23 @@
     {
       "id": "ai26-19-4",
       "publish_at": "2026-12-19T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Seven interactive Notion business trackers are included in the full Blueprint.",
         "A tracker is useful when it records enough context to help you decide what to do. It should not become another place to copy everything.",
         "Try a simple example: record one fictional order, add its status and next action, then change it when the work finishes.",
         "When a tracker lets you see open items clearly, you can decide what task to improve first. That is a useful test of the system."
       ],
-      "cta": "If you want to combine learning with organised business records, the full Blueprint includes seven trackers as well as the workflow modules. Here is the paid edition.\n\nhttps://aashik22.gumroad.com/l/AIAutomationBlueprint"
+      "cta": "If you want to combine learning with organised business records, the full Blueprint includes seven trackers as well as the workflow modules. Here is the paid edition.\n\nhttps://aashik22.gumroad.com/l/AIAutomationBlueprint",
+      "published_ids": [
+        "18184761838432623",
+        "17970474489228192",
+        "18032333759703912",
+        "17958854358293247"
+      ],
+      "cta_id": "17926339023458096",
+      "cta_used": "link",
+      "published_at": "2026-12-19T15:16:57+00:00"
     },
     {
       "id": "ai26-19-5",
