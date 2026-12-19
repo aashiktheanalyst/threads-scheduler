@@ -4734,14 +4734,23 @@
     {
       "id": "ai26-19-5",
       "publish_at": "2026-12-19T22:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Writing a process down is an automation skill most people overlook.",
         "Describe the trigger, the expected input, the action and what a valid output looks like. Include a recovery step if something fails.",
         "Ask someone else to read the instructions without filling in the gaps for them. Any question they ask is a clue about what needs clarifying.",
         "The free Quick-Start Kit provides beginner lessons and a guided first exercise. You can start learning this approach without paying."
       ],
-      "cta": "No need to commit to the full Blueprint yet. Work through the starter material first and see if it suits you. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "No need to commit to the full Blueprint yet. Work through the starter material first and see if it suits you. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18150400090606322",
+        "17925239373242248",
+        "18114950690275882",
+        "18509405365102206"
+      ],
+      "cta_id": "18002865318099662",
+      "cta_used": "link",
+      "published_at": "2026-12-19T17:06:31+00:00"
     },
     {
       "id": "ai26-19-q1",
