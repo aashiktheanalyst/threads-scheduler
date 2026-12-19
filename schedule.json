@@ -5911,13 +5911,20 @@
     {
       "id": "ai26-19-x3",
       "publish_at": "2026-12-19T19:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A completed status should mean something real, not just a checked box.",
         "In a fictional order tracker, move an order from received to prepared to dispatched. Require a reference for the dispatch step.",
         "An exception, such as missing stock, gets its own status and owner. It shouldn't appear as dispatched simply because time has passed.",
         "Compare the transaction log and the final status. A dependable workflow can explain why the item is where it is."
-      ]
+      ],
+      "published_ids": [
+        "18145864099618702",
+        "18192894268411227",
+        "18106312199661513",
+        "18181894114488577"
+      ],
+      "published_at": "2026-12-19T13:35:24+00:00"
     },
     {
       "id": "ai26-20-x1",
