@@ -2312,7 +2312,7 @@
     {
       "id": "v18a",
       "publish_at": "2026-12-19T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Here is a simple way to practise Excel in 20 minutes without another lesson.",
         "Spend five minutes making a table of fictional sales. Include at least two products and two months.",
@@ -2321,7 +2321,17 @@
         "Spend the last five minutes explaining the trend in plain English. Repeat the exercise with inventory or HR data another day."
       ],
       "cta": "If you'd rather start with a quick reference, my nine page Survival Sheet is completely free.\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet",
-      "cta_fallback": "Which part of this would you find hardest to do on your own?"
+      "cta_fallback": "Which part of this would you find hardest to do on your own?",
+      "published_ids": [
+        "18138141236504011",
+        "17938171935424893",
+        "17919946503656534",
+        "18141177940670594",
+        "18086893898362423"
+      ],
+      "cta_id": "17997494928062772",
+      "cta_used": "link",
+      "published_at": "2026-12-19T03:35:35+00:00"
     },
     {
       "id": "v18b",
