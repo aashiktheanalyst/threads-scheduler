@@ -4785,13 +4785,20 @@
     {
       "id": "ai26-20-1",
       "publish_at": "2026-12-20T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Don't automate something simply because it annoys you.",
         "Some annoying work shouldn't exist at all. Ask who uses the output and what changes because you do it.",
         "If nobody needs it, remove it. If it's useful but messy, simplify it. Only then consider making the steps repeatable.",
         "The fastest automated task is often the one you've eliminated."
-      ]
+      ],
+      "published_ids": [
+        "18123035804003893",
+        "18115271012625327",
+        "17921252307557358",
+        "18141535861656511"
+      ],
+      "published_at": "2026-12-19T21:57:20+00:00"
     },
     {
       "id": "ai26-20-2",
