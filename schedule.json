@@ -2358,7 +2358,7 @@
     {
       "id": "v18c",
       "publish_at": "2026-12-19T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "The CV template, completed example, writing guide and interview prep are now included in my $4.99 Excel & Data Analyst Starter Kit, alongside practical Excel and SQL exercises.\nhttps://aashik22.gumroad.com/l/DataanalystStarterKit",
       "posts": [
         "Your CV introduction should make one thing clear: why you're relevant to this role.\n\n1. Why that line fails",
@@ -2367,7 +2367,17 @@
         "3. Match the ad\n\nRead the job ad. Take its two or three biggest asks. If you truly do them, use the same words. That isn't cheating, it's translation. The reader is scanning for a match.",
         "4. Shorter than you think\n\nThree lines max. If it needs five, you're writing a cover letter in the wrong place. Put the proof in the bullets below. The summary only points at it."
       ],
-      "cta_fallback": "What's the first line of your CV right now?"
+      "cta_fallback": "What's the first line of your CV right now?",
+      "published_ids": [
+        "18018650660990390",
+        "18010147401008712",
+        "18136856123492672",
+        "17982710775171064",
+        "17891971806492459"
+      ],
+      "cta_id": "18070643045631960",
+      "cta_used": "link",
+      "published_at": "2026-12-19T12:54:15+00:00"
     },
     {
       "id": "v18e",
