@@ -2392,7 +2392,7 @@
       "id": "v18d",
       "type": "carousel",
       "publish_at": "2026-12-19T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_18/1.jpg",
         "carousels/v2_18/2.jpg",
@@ -2402,7 +2402,11 @@
         "carousels/v2_18/6.jpg",
         "carousels/v2_18/7.jpg"
       ],
-      "caption": "Backing up files is only half the job. Try restoring one file so you know the copy actually works. Use the checklist as a starting point."
+      "caption": "Backing up files is only half the job. Try restoring one file so you know the copy actually works. Use the checklist as a starting point.",
+      "published_ids": [
+        "18122198354320435"
+      ],
+      "published_at": "2026-12-19T15:51:20+00:00"
     },
     {
       "id": "v19a",
