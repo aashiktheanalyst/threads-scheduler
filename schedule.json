@@ -4890,14 +4890,23 @@
     {
       "id": "ai26-20-5",
       "publish_at": "2026-12-20T22:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Before connecting two tools, decide what the connection is allowed to do.",
         "Should it create a record, update one, or just notify you? Which fields are required and which should never leave the original system?",
         "Test a fictional input and compare the output. Only extend the workflow when the result is predictable and the failures are manageable.",
         "The paid Blueprint covers data and document workflows, guided builds and troubleshooting, helping you learn the rules behind connections."
       ],
-      "cta": "If you recognise this problem, start with the task audit and first workflow exercise in my Quick-Start Kit. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you recognise this problem, start with the task audit and first workflow exercise in my Quick-Start Kit. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18207649531379391",
+        "18128934424931945",
+        "18659488576012287",
+        "18124372843750572"
+      ],
+      "cta_id": "18052748333833484",
+      "cta_used": "link",
+      "published_at": "2026-12-20T16:40:49+00:00"
     },
     {
       "id": "ai26-20-q1",

@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**77 pending, 276 published**
+**76 pending, 277 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sun 20 Dec 22:00 | ai26-20-5 | thread | pending | Before connecting two tools, decide what the connection is allowed to  | link (live) |
 | Sun 20 Dec 23:00 | v19e | single | pending | Your inbox is a collection of requests, not a ranking of what matters  | none |
 | Mon 21 Dec 03:00 | ai26-21-1 | thread | pending | Your first automation should be boring enough to understand. | none |
 | Mon 21 Dec 05:00 | ai26-21-2 | thread | pending | An AI report explanation needs a clear boundary between facts and gues | link (live) |
@@ -90,6 +89,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sun 20 Dec 22:00 | ai26-20-5 | thread | published | Before connecting two tools, decide what the connection is allowed to  | link (live) |
 | Sun 20 Dec 21:00 | v19d | carousel | published | If your interview answer wanders, give it a structure. STAR helps you  | none |
 | Sun 20 Dec 20:30 | ai26-20-4 | thread | published | One of the most practical exercises in automation is testing failures. | none |
 | Sun 20 Dec 19:00 | ai26-20-x3 | thread | published | Here's a small way to handle repeated form submissions. | link (live) |
