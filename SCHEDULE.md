@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**81 pending, 272 published**
+**80 pending, 273 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sun 20 Dec 18:00 | v19c | thread | pending | A beautiful dashboard can't rescue a misleading metric. | link (live) |
 | Sun 20 Dec 19:00 | ai26-20-x3 | thread | pending | Here's a small way to handle repeated form submissions. | link (live) |
 | Sun 20 Dec 20:30 | ai26-20-4 | thread | pending | One of the most practical exercises in automation is testing failures. | none |
 | Sun 20 Dec 21:00 | v19d | carousel | pending | If your interview answer wanders, give it a structure. STAR helps you  | none |
@@ -94,6 +93,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sun 20 Dec 18:00 | v19c | thread | published | A beautiful dashboard can't rescue a misleading metric. | link (live) |
 | Sun 20 Dec 16:00 | ai26-20-x2 | thread | published | It's normal for a new system to feel slower on day one. | none |
 | Sun 20 Dec 14:00 | ai26-20-q2 | single | published | What's the most annoying error that keeps returning in your workflow? | none |
 | Sun 20 Dec 13:00 | v19b | thread | published | A weekly review shouldn't feel like a second job. Its purpose is to pr | none |

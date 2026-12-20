@@ -2461,7 +2461,7 @@
     {
       "id": "v19c",
       "publish_at": "2026-12-20T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A beautiful dashboard can't rescue a misleading metric.",
         "Suppose a fictional shop sells 100 items this month and 80 last month. That measures volume, not profit.",
@@ -2470,7 +2470,17 @@
         "Make the conclusion specific: what changed, why it might have changed, and what you would check next."
       ],
       "cta": "I put together three practice projects and interactive dashboards in the $4.99 Excel & Data Analyst Starter Kit so you can build your skills through examples.\nhttps://aashik22.gumroad.com/l/DataanalystStarterKit",
-      "cta_fallback": "Which part of this would you find hardest to do on your own?"
+      "cta_fallback": "Which part of this would you find hardest to do on your own?",
+      "published_ids": [
+        "18174429571488915",
+        "18061895081807338",
+        "18444256327195932",
+        "17982487787931108",
+        "17922176652519081"
+      ],
+      "cta_id": "17884939791553546",
+      "cta_used": "link",
+      "published_at": "2026-12-20T13:15:07+00:00"
     },
     {
       "id": "v19e",
