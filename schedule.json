@@ -5969,13 +5969,20 @@
     {
       "id": "ai26-20-x1",
       "publish_at": "2026-12-20T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Before merging two lists, decide how you'll know two records refer to the same thing.",
         "Names can be spelled differently. Use a reliable identifier where one exists, and keep a separate review list for uncertain matches.",
         "On a sample, check the unmatched records as well as the successful matches. Don't assume a large join is correct because it returned rows.",
         "A clean join saves repeated correction, but a wrong join can spread errors across every report using it."
-      ]
+      ],
+      "published_ids": [
+        "17961517167320154",
+        "17971950128984352",
+        "18444000373196824",
+        "18174500917474062"
+      ],
+      "published_at": "2026-12-20T02:10:55+00:00"
     },
     {
       "id": "ai26-20-x2",
