@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**82 pending, 271 published**
+**81 pending, 272 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sun 20 Dec 16:00 | ai26-20-x2 | thread | pending | It's normal for a new system to feel slower on day one. | none |
 | Sun 20 Dec 18:00 | v19c | thread | pending | A beautiful dashboard can't rescue a misleading metric. | link (live) |
 | Sun 20 Dec 19:00 | ai26-20-x3 | thread | pending | Here's a small way to handle repeated form submissions. | link (live) |
 | Sun 20 Dec 20:30 | ai26-20-4 | thread | pending | One of the most practical exercises in automation is testing failures. | none |
@@ -95,6 +94,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sun 20 Dec 16:00 | ai26-20-x2 | thread | published | It's normal for a new system to feel slower on day one. | none |
 | Sun 20 Dec 14:00 | ai26-20-q2 | single | published | What's the most annoying error that keeps returning in your workflow? | none |
 | Sun 20 Dec 13:00 | v19b | thread | published | A weekly review shouldn't feel like a second job. Its purpose is to pr | none |
 | Sun 20 Dec 12:00 | ai26-20-3 | thread | published | Excel and database work made me notice how frustrating duplicate recor | none |

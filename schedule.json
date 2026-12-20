@@ -6021,13 +6021,20 @@
     {
       "id": "ai26-20-x2",
       "publish_at": "2026-12-20T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "It's normal for a new system to feel slower on day one.",
         "You have to learn the steps, test the outcome and fix what doesn't work. That's part of the setup, not a sign that you've failed.",
         "Give a small improvement a fair trial. Compare its results and effort against the old approach instead of assuming it is better.",
         "Keep what genuinely helps. A system is a tool for your work, not something you owe loyalty to."
-      ]
+      ],
+      "published_ids": [
+        "18043643009890739",
+        "18134900650864992",
+        "18123368537073474",
+        "18062755295570354"
+      ],
+      "published_at": "2026-12-20T10:34:54+00:00"
     },
     {
       "id": "ai26-20-x3",
