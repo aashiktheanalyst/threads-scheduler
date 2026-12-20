@@ -4831,13 +4831,20 @@
     {
       "id": "ai26-20-3",
       "publish_at": "2026-12-20T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Excel and database work made me notice how frustrating duplicate records can be.",
         "When records look similar, merging them by name can mix up people or transactions. The answer is not to guess faster.",
         "I learned to check the identifiers and investigate mismatches before joining sources. Reliable data is a prerequisite for useful reporting.",
         "That lesson transfers directly to simple automations. Test what happens when the same record arrives twice."
-      ]
+      ],
+      "published_ids": [
+        "17974486862963873",
+        "18002365874831257",
+        "17953244982067095",
+        "18222039274360882"
+      ],
+      "published_at": "2026-12-20T07:19:23+00:00"
     },
     {
       "id": "ai26-20-4",
