@@ -6049,14 +6049,23 @@
     {
       "id": "ai26-20-x3",
       "publish_at": "2026-12-20T19:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Here's a small way to handle repeated form submissions.",
         "Give each fictional submission a unique reference. When the same reference appears again, flag it as a possible repeat.",
         "Check whether the second submission changed any information before rejecting it. Sometimes it is a legitimate correction.",
         "Test a new record, a duplicate and a corrected record. A workflow should know the difference or ask a person to decide."
       ],
-      "cta": "If you want to try the same style of exercise with your own repetitive tasks, the Quick-Start Kit gives you a structured beginning. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you want to try the same style of exercise with your own repetitive tasks, the Quick-Start Kit gives you a structured beginning. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18081839408459576",
+        "18119971592614890",
+        "18107180876432570",
+        "18030453923944001"
+      ],
+      "cta_id": "17945731245403573",
+      "cta_used": "link",
+      "published_at": "2026-12-20T14:14:51+00:00"
     },
     {
       "id": "ai26-21-x1",
