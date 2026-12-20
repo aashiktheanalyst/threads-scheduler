@@ -2415,7 +2415,7 @@
     {
       "id": "v19a",
       "publish_at": "2026-12-20T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "The Excel invoice generator I made comes with a payment tracker that flags overdue ones: {{INVOICE}}. Might save you a few awkward emails.",
       "posts": [
         "Sending an invoice is not the same as tracking whether it gets paid.\n\n1. A STATUS COLUMN",
@@ -2424,7 +2424,17 @@
         "3. Total what's outstanding\n\n=SUMIF(E:E,\"<>Done\",C:C). One number: money you've earned but don't have yet. Look at it every Friday. Some weeks it'll push you to send that reminder.",
         "4. Chase on a schedule\n\nDay 1 after due: a short, friendly nudge. Day 7: ask when to expect it. Day 14: a firmer note. Decide that now, so you're not deciding mid-awkwardness."
       ],
-      "cta_fallback": "How do you keep track of who owes you right now?"
+      "cta_fallback": "How do you keep track of who owes you right now?",
+      "published_ids": [
+        "17871165498675446",
+        "17899136355618141",
+        "17959345260304066",
+        "18191167255422501",
+        "17921364420557442"
+      ],
+      "cta_id": "18395862418234896",
+      "cta_used": "link",
+      "published_at": "2026-12-20T03:35:17+00:00"
     },
     {
       "id": "v19b",
