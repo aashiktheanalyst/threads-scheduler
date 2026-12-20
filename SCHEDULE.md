@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**75 pending, 278 published**
+**74 pending, 279 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 21 Dec 03:00 | ai26-21-1 | thread | pending | Your first automation should be boring enough to understand. | none |
 | Mon 21 Dec 05:00 | ai26-21-2 | thread | pending | An AI report explanation needs a clear boundary between facts and gues | link (live) |
 | Mon 21 Dec 07:00 | ai26-21-x1 | thread | pending | If your AI summary is used to make a decision, ask where every importa | none |
 | Mon 21 Dec 09:00 | v20a | thread | pending | One of the fastest ways to discover gaps in your SQL knowledge is to j | link (live) |
@@ -88,6 +87,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 21 Dec 03:00 | ai26-21-1 | thread | published | Your first automation should be boring enough to understand. | none |
 | Sun 20 Dec 23:00 | v19e | single | published | Your inbox is a collection of requests, not a ranking of what matters  | none |
 | Sun 20 Dec 22:00 | ai26-20-5 | thread | published | Before connecting two tools, decide what the connection is allowed to  | link (live) |
 | Sun 20 Dec 21:00 | v19d | carousel | published | If your interview answer wanders, give it a structure. STAR helps you  | none |

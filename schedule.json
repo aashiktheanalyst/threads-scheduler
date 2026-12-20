@@ -4941,13 +4941,20 @@
     {
       "id": "ai26-21-1",
       "publish_at": "2026-12-21T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Your first automation should be boring enough to understand.",
         "An agent that manages your entire business sounds exciting. But if you cannot explain what it did, you cannot confidently review it.",
         "Start with one trigger and one action. Build a way to see the output and handle exceptions. Learn how those pieces fit together.",
         "When the basics are reliable, add complexity only if a genuine problem requires it."
-      ]
+      ],
+      "published_ids": [
+        "18157934155530292",
+        "18040137683665434",
+        "18131248780949083",
+        "18106512542453418"
+      ],
+      "published_at": "2026-12-20T21:41:05+00:00"
     },
     {
       "id": "ai26-21-2",
