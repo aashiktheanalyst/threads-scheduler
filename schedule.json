@@ -2439,7 +2439,7 @@
     {
       "id": "v19b",
       "publish_at": "2026-12-20T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A weekly review shouldn't feel like a second job. Its purpose is to prevent small problems from becoming emergencies.\n\n1. Look at the week, once",
         "Open the calendar. Notice the heavy days and the light ones. Surprises feel worse than hard weeks you've seen coming.",
@@ -2447,7 +2447,16 @@
         "3. Sort one small thing\n\nA drawer, a desktop, a pile of receipts. A tiny win on Sunday sets the tone and costs nothing.",
         "4. Lay out what you'll need\n\nBag, charger, clothes, notes. Make Monday morning dull. Dull mornings are calm mornings.",
         "5. Then stop\n\nDon't turn it into a two-hour ritual. Ten minutes, close the laptop, go enjoy what's left of the evening."
-      ]
+      ],
+      "published_ids": [
+        "18120971165153105",
+        "18082380002451078",
+        "18106478015183906",
+        "18663073738048561",
+        "18100375154170076",
+        "18205464019376881"
+      ],
+      "published_at": "2026-12-20T08:04:42+00:00"
     },
     {
       "id": "v19c",
