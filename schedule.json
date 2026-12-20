@@ -2495,7 +2495,7 @@
       "id": "v19d",
       "type": "carousel",
       "publish_at": "2026-12-20T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_19/1.jpg",
         "carousels/v2_19/2.jpg",
@@ -2505,7 +2505,11 @@
         "carousels/v2_19/6.jpg",
         "carousels/v2_19/7.jpg"
       ],
-      "caption": "If your interview answer wanders, give it a structure. STAR helps you tell a specific story rather than listing qualities. Practise with your own experience."
+      "caption": "If your interview answer wanders, give it a structure. STAR helps you tell a specific story rather than listing qualities. Practise with your own experience.",
+      "published_ids": [
+        "18132435175859546"
+      ],
+      "published_at": "2026-12-20T15:42:35+00:00"
     },
     {
       "id": "v20a",
