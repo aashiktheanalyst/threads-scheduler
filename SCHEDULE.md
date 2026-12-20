@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**86 pending, 267 published**
+**85 pending, 268 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sun 20 Dec 11:30 | ai26-20-q1 | single | pending | What is the smallest habit that makes your week easier? | none |
 | Sun 20 Dec 12:00 | ai26-20-3 | thread | pending | Excel and database work made me notice how frustrating duplicate recor | none |
 | Sun 20 Dec 13:00 | v19b | thread | pending | A weekly review shouldn't feel like a second job. Its purpose is to pr | none |
 | Sun 20 Dec 14:00 | ai26-20-q2 | single | pending | What's the most annoying error that keeps returning in your workflow? | none |
@@ -99,6 +98,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sun 20 Dec 11:30 | ai26-20-q1 | single | published | What is the smallest habit that makes your week easier? | none |
 | Sun 20 Dec 09:00 | v19a | thread | published | Sending an invoice is not the same as tracking whether it gets paid. | link (live) |
 | Sun 20 Dec 07:00 | ai26-20-x1 | thread | published | Before merging two lists, decide how you'll know two records refer to  | none |
 | Sun 20 Dec 05:00 | ai26-20-2 | thread | published | Here's a better way to deal with duplicate data entry. | none |
