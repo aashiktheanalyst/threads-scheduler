@@ -4959,14 +4959,23 @@
     {
       "id": "ai26-21-2",
       "publish_at": "2026-12-21T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "An AI report explanation needs a clear boundary between facts and guesses.",
         "Give it verified figures and ask for observations only. For example, a total changed between periods; the cause might still be unknown.",
         "Ask it to identify what data would be needed to support a possible cause. Don't let a plausible explanation become a statement of fact.",
         "Compare claims against the source and remove unsupported language. A report should earn trust, not just sound confident."
       ],
-      "cta": "If you're not sure where to begin, I made a free starter kit for exactly that first step. Try the lessons and make up your own mind. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you're not sure where to begin, I made a free starter kit for exactly that first step. Try the lessons and make up your own mind. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "17961072402289516",
+        "18024589415951566",
+        "17952986745367405",
+        "18100220600262964"
+      ],
+      "cta_id": "18052582811835706",
+      "cta_used": "link",
+      "published_at": "2026-12-20T23:58:31+00:00"
     },
     {
       "id": "ai26-21-3",
