@@ -4868,13 +4868,20 @@
     {
       "id": "ai26-20-4",
       "publish_at": "2026-12-20T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "One of the most practical exercises in automation is testing failures.",
         "With fictional form responses, submit a valid request, an incomplete request and the same request twice.",
         "Inspect each output separately. Does it create the correct record? Does it flag a missing value? Does it avoid an unwanted duplicate?",
         "Even if the first example works, the other two reveal more about reliability. The Blueprint includes guided practice and validation guidance for this reason."
-      ]
+      ],
+      "published_ids": [
+        "17903053764654697",
+        "18442993957144263",
+        "18233353258330989",
+        "18196698706406136"
+      ],
+      "published_at": "2026-12-20T15:01:10+00:00"
     },
     {
       "id": "ai26-20-5",
