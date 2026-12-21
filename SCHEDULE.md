@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**71 pending, 282 published**
+**69 pending, 284 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 21 Dec 11:30 | ai26-21-q1 | single | pending | What did you learn recently that you still haven't been able to apply? | none |
-| Mon 21 Dec 12:00 | ai26-21-3 | thread | pending | Forecasting and trend analysis are part of my background, and they tau | none |
 | Mon 21 Dec 13:00 | v20b | thread | pending | The simplest budget you use beats a sophisticated one you never open. | none |
 | Mon 21 Dec 14:00 | ai26-21-q2 | single | pending | Would you pay for more AI information, or for help actually implementi | none |
 | Mon 21 Dec 16:00 | ai26-21-x2 | thread | pending | You can learn a whole new skill by solving one tiny problem at a time. | none |
@@ -84,6 +82,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 21 Dec 12:00 | ai26-21-3 | thread | published | Forecasting and trend analysis are part of my background, and they tau | none |
+| Mon 21 Dec 11:30 | ai26-21-q1 | single | published | What did you learn recently that you still haven't been able to apply? | none |
 | Mon 21 Dec 09:00 | v20a | thread | published | One of the fastest ways to discover gaps in your SQL knowledge is to j | link (live) |
 | Mon 21 Dec 07:00 | ai26-21-x1 | thread | published | If your AI summary is used to make a decision, ask where every importa | none |
 | Mon 21 Dec 05:00 | ai26-21-2 | thread | published | An AI report explanation needs a clear boundary between facts and gues | link (live) |

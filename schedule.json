@@ -4990,13 +4990,20 @@
     {
       "id": "ai26-21-3",
       "publish_at": "2026-12-21T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Forecasting and trend analysis are part of my background, and they taught me to be cautious with conclusions.",
         "A pattern in a dataset is interesting, but it doesn't automatically tell you why something happened or what will happen next.",
         "I learned to check assumptions and compare results with actual records. That habit matters even more when AI writes the explanation.",
         "If you use AI for analysis, ask it to separate what it knows from what it suspects. Then check both yourself."
-      ]
+      ],
+      "published_ids": [
+        "18064917791655318",
+        "18124135594964302",
+        "18087418661343522",
+        "18175126813484096"
+      ],
+      "published_at": "2026-12-21T06:46:42+00:00"
     },
     {
       "id": "ai26-21-4",
@@ -5025,11 +5032,15 @@
     {
       "id": "ai26-21-q1",
       "publish_at": "2026-12-21T11:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "What did you learn recently that you still haven't been able to apply?"
-      ]
+      ],
+      "published_ids": [
+        "18067021688800997"
+      ],
+      "published_at": "2026-12-21T06:45:59+00:00"
     },
     {
       "id": "ai26-21-q2",
