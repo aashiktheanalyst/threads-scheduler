@@ -2600,7 +2600,7 @@
       "id": "v20d",
       "type": "carousel",
       "publish_at": "2026-12-21T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_20/1.jpg",
         "carousels/v2_20/2.jpg",
@@ -2610,7 +2610,11 @@
         "carousels/v2_20/6.jpg",
         "carousels/v2_20/7.jpg"
       ],
-      "caption": "Irregular income is easier to navigate when you know your essential monthly costs. Use this cushion worksheet with your actual numbers."
+      "caption": "Irregular income is easier to navigate when you know your essential monthly costs. Use this cushion worksheet with your actual numbers.",
+      "published_ids": [
+        "17900328129428613"
+      ],
+      "published_at": "2026-12-21T16:18:09+00:00"
     },
     {
       "id": "v21a",

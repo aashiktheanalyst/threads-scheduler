@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**63 pending, 290 published**
+**62 pending, 291 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 21 Dec 21:00 | v20d | carousel | pending | Irregular income is easier to navigate when you know your essential mo | none |
 | Mon 21 Dec 22:00 | ai26-21-5 | thread | pending | The best test of an AI course is whether you can do something after th | link (live) |
 | Mon 21 Dec 23:00 | v20e | single | pending | Sometimes Sunday dread is one unfinished task taking up far too much m | none |
 | Tue 22 Dec 03:00 | ai26-22-1 | thread | pending | Busy work is not a badge of honor. | none |
@@ -76,6 +75,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 21 Dec 21:00 | v20d | carousel | published | Irregular income is easier to navigate when you know your essential mo | none |
 | Mon 21 Dec 20:30 | ai26-21-4 | thread | published | The 30-day interactive action and evidence tracker is an actual compon | link (live) |
 | Mon 21 Dec 19:00 | ai26-21-x3 | thread | published | A sample customer request can teach you more than a long list of autom | none |
 | Mon 21 Dec 18:00 | v20c | thread | published | A spreadsheet error often begins before you write the first formula. | link (live) |
