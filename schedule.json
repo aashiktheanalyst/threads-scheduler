@@ -2542,7 +2542,7 @@
     {
       "id": "v20b",
       "publish_at": "2026-12-21T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "The simplest budget you use beats a sophisticated one you never open.\n\n1. Tracking every coffee is exhausting",
         "Most people quit after two weeks because it's a part-time job. You don't need that level of detail to feel in control.",
@@ -2550,7 +2550,16 @@
         "3. Give the fun money a name\n\nA set amount for things you enjoy, guilt-free. It makes the rest of the plan easier to stick to.",
         "4. Look backwards, not just forwards\n\nOne look at last month shows more than any pep talk. Patterns are boring. They're also the whole answer.",
         "5. A budget should feel like relief\n\nIf yours makes you feel guilty every time you open it, it's too strict. Loosen it until you'll actually use it."
-      ]
+      ],
+      "published_ids": [
+        "17927750304226218",
+        "17900620734684942",
+        "17915662392664658",
+        "18123588790797501",
+        "18461200042192947",
+        "17877115233642502"
+      ],
+      "published_at": "2026-12-21T08:09:22+00:00"
     },
     {
       "id": "v20c",
