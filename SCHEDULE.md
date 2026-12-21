@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**61 pending, 292 published**
+**60 pending, 293 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 21 Dec 23:00 | v20e | single | pending | Sometimes Sunday dread is one unfinished task taking up far too much m | none |
 | Tue 22 Dec 03:00 | ai26-22-1 | thread | pending | Busy work is not a badge of honor. | none |
 | Tue 22 Dec 05:00 | ai26-22-2 | thread | pending | Three fields can make a handoff much clearer. | none |
 | Tue 22 Dec 07:00 | ai26-22-x1 | thread | pending | A task passed between two people should not disappear into an inbox. | none |
@@ -74,6 +73,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 21 Dec 23:00 | v20e | single | published | Sometimes Sunday dread is one unfinished task taking up far too much m | none |
 | Mon 21 Dec 22:00 | ai26-21-5 | thread | published | The best test of an AI course is whether you can do something after th | link (live) |
 | Mon 21 Dec 21:00 | v20d | carousel | published | Irregular income is easier to navigate when you know your essential mo | none |
 | Mon 21 Dec 20:30 | ai26-21-4 | thread | published | The 30-day interactive action and evidence tracker is an actual compon | link (live) |

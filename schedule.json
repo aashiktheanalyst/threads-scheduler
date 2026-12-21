@@ -2590,11 +2590,15 @@
     {
       "id": "v20e",
       "publish_at": "2026-12-21T23:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "Sometimes Sunday dread is one unfinished task taking up far too much mental space. Resolve what you can, then let the evening be yours."
-      ]
+      ],
+      "published_ids": [
+        "18590702800073746"
+      ],
+      "published_at": "2026-12-21T17:48:27+00:00"
     },
     {
       "id": "v20d",
