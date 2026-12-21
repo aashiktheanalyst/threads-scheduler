@@ -5028,14 +5028,23 @@
     {
       "id": "ai26-21-4",
       "publish_at": "2026-12-21T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "The 30-day interactive action and evidence tracker is an actual component of my paid product.",
         "It is there to help you decide what to work on, record actions and keep evidence of implementation. A completed lesson is not the same as a completed workflow.",
         "For example, record your intended workflow, test input, actual output and what still needs fixing. Keep evidence without exposing private data.",
         "You can then return to the record when you practice again. It is a way to see your own progress, not a promise of results within 30 days."
       ],
-      "cta": "If you're looking for a structured implementation plan rather than another collection of tips, see the paid Blueprint with its 30-day action and evidence tracker.\n\nhttps://aashik22.gumroad.com/l/AIAutomationBlueprint"
+      "cta": "If you're looking for a structured implementation plan rather than another collection of tips, see the paid Blueprint with its 30-day action and evidence tracker.\n\nhttps://aashik22.gumroad.com/l/AIAutomationBlueprint",
+      "published_ids": [
+        "18127012867961325",
+        "18104565803558603",
+        "18153618058562697",
+        "17975605856960263"
+      ],
+      "cta_id": "17974921683207788",
+      "cta_used": "link",
+      "published_at": "2026-12-21T15:27:59+00:00"
     },
     {
       "id": "ai26-21-5",
