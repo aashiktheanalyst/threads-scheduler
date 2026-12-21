@@ -6162,13 +6162,20 @@
     {
       "id": "ai26-21-x2",
       "publish_at": "2026-12-21T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "You can learn a whole new skill by solving one tiny problem at a time.",
         "Start with something familiar enough that you can recognise a good answer. A simple tracker or a repeatable email is enough.",
         "Write down which part you did manually and which part a tool handled. That distinction will help you understand how to improve the process.",
         "Learning becomes less overwhelming when each step produces something you can actually see."
-      ]
+      ],
+      "published_ids": [
+        "18029624207951723",
+        "18135618019848410",
+        "18035825072915073",
+        "17883676404561133"
+      ],
+      "published_at": "2026-12-21T11:00:57+00:00"
     },
     {
       "id": "ai26-21-x3",
