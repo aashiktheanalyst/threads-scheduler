@@ -5104,13 +5104,20 @@
     {
       "id": "ai26-22-1",
       "publish_at": "2026-12-22T03:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Busy work is not a badge of honor.",
         "When someone needs to send five messages just to find one status update, the process is demanding attention without creating value.",
         "One shared record with a clear owner and next action can make the information easier to find. Check it before starting a new conversation.",
         "It's not about working less carefully. It's about doing the careful work once in a way you can repeat."
-      ]
+      ],
+      "published_ids": [
+        "17988640127897509",
+        "18124233772979444",
+        "18118993052239355",
+        "17926751013287348"
+      ],
+      "published_at": "2026-12-21T21:33:42+00:00"
     },
     {
       "id": "ai26-22-2",
