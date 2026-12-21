@@ -2564,7 +2564,7 @@
     {
       "id": "v20c",
       "publish_at": "2026-12-21T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "the 9-page excel and sql cheat sheet i made has the cleaning formulas on one page. it's free: {{SURVIVAL}}",
       "posts": [
         "A spreadsheet error often begins before you write the first formula.\n\n1. copy the raw sheet",
@@ -2574,7 +2574,18 @@
         "4. standardise names\n\n=PROPER(A2) turns \"JOHN smith\" into \"John Smith\". then remove duplicates, then filter for leftovers like \"N/A\", \"n.a.\" and blanks. ten minutes here saves an hour of confused analysis.",
         "5. paste as values\n\nonce the clean column looks right: copy, paste special, values, delete the old column. otherwise the cleaning formulas break the moment you delete the source."
       ],
-      "cta_fallback": "what's the messiest dataset you've had to clean?"
+      "cta_fallback": "what's the messiest dataset you've had to clean?",
+      "published_ids": [
+        "18144395380725280",
+        "17997972003002987",
+        "18427189627153819",
+        "18138597571741012",
+        "18041159789886276",
+        "18458085451132300"
+      ],
+      "cta_id": "17966698628999280",
+      "cta_used": "link",
+      "published_at": "2026-12-21T12:37:10+00:00"
     },
     {
       "id": "v20e",
