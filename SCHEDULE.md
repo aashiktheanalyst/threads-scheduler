@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**65 pending, 288 published**
+**64 pending, 289 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 21 Dec 19:00 | ai26-21-x3 | thread | pending | A sample customer request can teach you more than a long list of autom | none |
 | Mon 21 Dec 20:30 | ai26-21-4 | thread | pending | The 30-day interactive action and evidence tracker is an actual compon | link (live) |
 | Mon 21 Dec 21:00 | v20d | carousel | pending | Irregular income is easier to navigate when you know your essential mo | none |
 | Mon 21 Dec 22:00 | ai26-21-5 | thread | pending | The best test of an AI course is whether you can do something after th | link (live) |
@@ -78,6 +77,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 21 Dec 19:00 | ai26-21-x3 | thread | published | A sample customer request can teach you more than a long list of autom | none |
 | Mon 21 Dec 18:00 | v20c | thread | published | A spreadsheet error often begins before you write the first formula. | link (live) |
 | Mon 21 Dec 16:00 | ai26-21-x2 | thread | published | You can learn a whole new skill by solving one tiny problem at a time. | none |
 | Mon 21 Dec 14:00 | ai26-21-q2 | single | published | Would you pay for more AI information, or for help actually implementi | none |

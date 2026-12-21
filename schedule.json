@@ -6191,13 +6191,20 @@
     {
       "id": "ai26-21-x3",
       "publish_at": "2026-12-21T19:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A sample customer request can teach you more than a long list of automation tool names.",
         "Take an imaginary request asking for a service and a date. Write the first action, the data required and the desired response.",
         "Use separate steps for checking availability, preparing a reply and getting approval if needed. Never promise availability you haven't confirmed.",
         "Test an unavailable date and a missing detail. You now have a small, observable workflow rather than an abstract idea."
-      ]
+      ],
+      "published_ids": [
+        "18226167121355483",
+        "18664226086006373",
+        "18036551246860591",
+        "18086855117583322"
+      ],
+      "published_at": "2026-12-21T13:42:58+00:00"
     },
     {
       "id": "ai26-22-x1",
