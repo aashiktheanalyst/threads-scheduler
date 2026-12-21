@@ -5122,13 +5122,20 @@
     {
       "id": "ai26-22-2",
       "publish_at": "2026-12-22T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Three fields can make a handoff much clearer.",
         "Record what is being handed over, the person responsible next, and the next action. Include the deadline when it matters.",
         "Make required information explicit. An incomplete request should be flagged before the other person has to chase it.",
         "After completing the handoff, confirm receipt and change the status. The record is useful when people can see what is waiting and why."
-      ]
+      ],
+      "published_ids": [
+        "18136134695507662",
+        "18101290916401893",
+        "18132947263651708",
+        "18427221505158968"
+      ],
+      "published_at": "2026-12-21T23:32:44+00:00"
     },
     {
       "id": "ai26-22-3",

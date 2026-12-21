@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**59 pending, 294 published**
+**58 pending, 295 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 22 Dec 05:00 | ai26-22-2 | thread | pending | Three fields can make a handoff much clearer. | none |
 | Tue 22 Dec 07:00 | ai26-22-x1 | thread | pending | A task passed between two people should not disappear into an inbox. | none |
 | Tue 22 Dec 09:00 | v21a | thread | pending | If an interviewer asks how you would clean a messy spreadsheet, don't  | link (live) |
 | Tue 22 Dec 11:30 | ai26-22-q1 | single | pending | What's a small boundary that would make your day better? | none |
@@ -72,6 +71,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 22 Dec 05:00 | ai26-22-2 | thread | published | Three fields can make a handoff much clearer. | none |
 | Tue 22 Dec 03:00 | ai26-22-1 | thread | published | Busy work is not a badge of honor. | none |
 | Mon 21 Dec 23:00 | v20e | single | published | Sometimes Sunday dread is one unfinished task taking up far too much m | none |
 | Mon 21 Dec 22:00 | ai26-21-5 | thread | published | The best test of an AI course is whether you can do something after th | link (live) |
