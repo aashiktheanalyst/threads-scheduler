@@ -2518,7 +2518,7 @@
     {
       "id": "v20a",
       "publish_at": "2026-12-21T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "One of the fastest ways to discover gaps in your SQL knowledge is to join two tables.",
         "Create a small customer table and an orders table with customer IDs.",
@@ -2527,7 +2527,17 @@
         "Group the orders and compare totals with the original table. A successful query should be explainable, not just executable."
       ],
       "cta": "The Starter Kit has SQL exercises with answers, 50 Excel formula examples and three portfolio projects. Everything is $4.99.\nhttps://aashik22.gumroad.com/l/DataanalystStarterKit",
-      "cta_fallback": "Which part of this would you find hardest to do on your own?"
+      "cta_fallback": "Which part of this would you find hardest to do on your own?",
+      "published_ids": [
+        "17891305593623939",
+        "18085659398735705",
+        "18125227837957923",
+        "17876896305649221",
+        "18173101762484625"
+      ],
+      "cta_id": "18105621515452786",
+      "cta_used": "link",
+      "published_at": "2026-12-21T03:51:23+00:00"
     },
     {
       "id": "v20b",
