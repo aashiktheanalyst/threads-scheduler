@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**73 pending, 280 published**
+**72 pending, 281 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 21 Dec 07:00 | ai26-21-x1 | thread | pending | If your AI summary is used to make a decision, ask where every importa | none |
 | Mon 21 Dec 09:00 | v20a | thread | pending | One of the fastest ways to discover gaps in your SQL knowledge is to j | link (live) |
 | Mon 21 Dec 11:30 | ai26-21-q1 | single | pending | What did you learn recently that you still haven't been able to apply? | none |
 | Mon 21 Dec 12:00 | ai26-21-3 | thread | pending | Forecasting and trend analysis are part of my background, and they tau | none |
@@ -86,6 +85,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 21 Dec 07:00 | ai26-21-x1 | thread | published | If your AI summary is used to make a decision, ask where every importa | none |
 | Mon 21 Dec 05:00 | ai26-21-2 | thread | published | An AI report explanation needs a clear boundary between facts and gues | link (live) |
 | Mon 21 Dec 03:00 | ai26-21-1 | thread | published | Your first automation should be boring enough to understand. | none |
 | Sun 20 Dec 23:00 | v19e | single | published | Your inbox is a collection of requests, not a ranking of what matters  | none |

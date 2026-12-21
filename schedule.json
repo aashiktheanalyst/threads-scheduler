@@ -6110,13 +6110,20 @@
     {
       "id": "ai26-21-x1",
       "publish_at": "2026-12-21T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "If your AI summary is used to make a decision, ask where every important number came from.",
         "Give the tool a clearly labelled source with the period and metric definitions. Ask it to quote the relevant figures without inventing explanations.",
         "Check any percentage or change with a separate calculation. If it lacks data, make that absence visible.",
         "A good report can say 'not enough information'. That is more useful than a confident answer that isn't supported."
-      ]
+      ],
+      "published_ids": [
+        "18020260304976518",
+        "17987224362135348",
+        "18105625973446682",
+        "17960963478331445"
+      ],
+      "published_at": "2026-12-21T02:22:11+00:00"
     },
     {
       "id": "ai26-21-x2",
