@@ -2647,7 +2647,7 @@
     {
       "id": "v21b",
       "publish_at": "2026-12-22T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Self-respect includes saying no to work that costs more than it gives back.\n\n1. It's showing up for your own plans",
         "Gym, call, the thing you said you'd start. Keeping a small promise to yourself builds more trust than any pep talk.",
@@ -2655,7 +2655,16 @@
         "3. It's not over-explaining\n\nIf you need three paragraphs to justify a decision, you probably don't believe it yet. Work out why.",
         "4. It's choosing the quiet yes\n\nThe friends, work and habits that leave you calmer after, not wired. Notice how you feel at the end.",
         "5. It doesn't need an audience\n\nNobody claps when you stick to a boundary. You just feel steadier the next morning. That's the payoff."
-      ]
+      ],
+      "published_ids": [
+        "18114053879460199",
+        "18122351965824578",
+        "18113437331356153",
+        "18019801709989418",
+        "18182646082446891",
+        "18270569476307795"
+      ],
+      "published_at": "2026-12-22T07:38:56+00:00"
     },
     {
       "id": "v21c",
@@ -5150,13 +5159,20 @@
     {
       "id": "ai26-22-3",
       "publish_at": "2026-12-22T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "In my old reporting work, fresh data was not enough if the next step was unclear.",
         "A dashboard could show a change, but the people responsible still needed to know which records required attention.",
         "I learned to think about the workflow after the report: who checks it, how often, and what they do with exceptions.",
         "This is why I care about business systems, not just spreadsheets or AI. A visible result should lead to a sensible action."
-      ]
+      ],
+      "published_ids": [
+        "17878651098602198",
+        "17981693415168772",
+        "18126096650100137",
+        "18201249016392925"
+      ],
+      "published_at": "2026-12-22T07:37:56+00:00"
     },
     {
       "id": "ai26-22-4",
