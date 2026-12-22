@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**52 pending, 301 published**
+**51 pending, 302 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 22 Dec 16:00 | ai26-22-x2 | thread | pending | If you always say yes to every new request, even your best system will | none |
 | Tue 22 Dec 18:00 | v21c | thread | pending | Your business records should answer useful questions, not just store t | link (live) |
 | Tue 22 Dec 19:00 | ai26-22-x3 | thread | pending | Try a small example of an automated handover notification. | link (live) |
 | Tue 22 Dec 20:30 | ai26-22-4 | thread | pending | Here's how a simple handoff can be tested using a fictional order. | text |
@@ -65,6 +64,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 22 Dec 16:00 | ai26-22-x2 | thread | published | If you always say yes to every new request, even your best system will | none |
 | Tue 22 Dec 14:00 | ai26-22-q2 | single | published | Which step do you always double-check before handing work over? | none |
 | Tue 22 Dec 13:00 | v21b | thread | published | Self-respect includes saying no to work that costs more than it gives  | none |
 | Tue 22 Dec 12:00 | ai26-22-3 | thread | published | In my old reporting work, fresh data was not enough if the next step w | none |

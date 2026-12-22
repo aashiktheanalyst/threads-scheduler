@@ -6301,13 +6301,20 @@
     {
       "id": "ai26-22-x2",
       "publish_at": "2026-12-22T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "If you always say yes to every new request, even your best system will eventually fill up.",
         "Write down what you're responsible for, what needs someone else's decision and what can wait. Check capacity before promising a date.",
         "A simple system can show the workload, but it cannot make an impossible deadline reasonable.",
         "Good boundaries are part of good operations. They protect the people doing the work and the people waiting for it."
-      ]
+      ],
+      "published_ids": [
+        "17898883218437289",
+        "18121811006014877",
+        "17925585237494613",
+        "17973328722219487"
+      ],
+      "published_at": "2026-12-22T11:05:45+00:00"
     },
     {
       "id": "ai26-22-x3",
