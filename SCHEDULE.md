@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**47 pending, 306 published**
+**46 pending, 307 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 22 Dec 22:00 | ai26-22-5 | thread | pending | Before building an AI agent, learn triggers, actions and conditions. | link (live) |
 | Tue 22 Dec 23:00 | v21e | single | pending | Your timeline and somebody else's timeline have different starting poi | none |
 | Wed 23 Dec 03:00 | ai26-23-1 | thread | pending | Don't enter 2027 with a workflow you already know is broken. | none |
 | Wed 23 Dec 05:00 | ai26-23-2 | thread | pending | Three records are worth reviewing before the new year. | link (live) |
@@ -60,6 +59,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 22 Dec 22:00 | ai26-22-5 | thread | published | Before building an AI agent, learn triggers, actions and conditions. | link (live) |
 | Tue 22 Dec 21:00 | v21d | carousel | published | A pivot table turns rows of transactions into a useful summary. Follow | none |
 | Tue 22 Dec 20:30 | ai26-22-4 | thread | published | Here's how a simple handoff can be tested using a fictional order. | text |
 | Tue 22 Dec 19:00 | ai26-22-x3 | thread | published | Try a small example of an automated handover notification. | link (live) |

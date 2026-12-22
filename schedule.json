@@ -5212,14 +5212,23 @@
     {
       "id": "ai26-22-5",
       "publish_at": "2026-12-22T22:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Before building an AI agent, learn triggers, actions and conditions.",
         "A trigger starts the process. An action performs a defined task. A condition decides whether that task should happen.",
         "A fictional invoice example: review date arrives, balance is checked, and a reminder is drafted only when it is unpaid. A person checks before sending.",
         "The free Quick-Start Kit introduces beginner automation concepts and lets you practice a guided first workflow at no cost."
       ],
-      "cta": "If you're not sure where to begin, I made a free starter kit for exactly that first step. Try the lessons and make up your own mind. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you're not sure where to begin, I made a free starter kit for exactly that first step. Try the lessons and make up your own mind. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18007306391809795",
+        "18136087240702275",
+        "18106938422377061",
+        "18225369172356237"
+      ],
+      "cta_id": "17923793205536516",
+      "cta_used": "link",
+      "published_at": "2026-12-22T17:18:03+00:00"
     },
     {
       "id": "ai26-22-q1",
