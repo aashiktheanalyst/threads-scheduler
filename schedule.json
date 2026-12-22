@@ -6249,13 +6249,20 @@
     {
       "id": "ai26-22-x1",
       "publish_at": "2026-12-22T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A task passed between two people should not disappear into an inbox.",
         "Give the handoff a clear reference, the work completed so far, and the action the next person needs to take.",
         "Include a date and a way to flag problems. The receiving person should be able to see what is expected without digging through old messages.",
         "Try this on one regular handoff first. If it works, use the same structure for other recurring tasks."
-      ]
+      ],
+      "published_ids": [
+        "17960327787082447",
+        "18022099649977110",
+        "17868637776695230",
+        "17996377538858115"
+      ],
+      "published_at": "2026-12-22T02:26:13+00:00"
     },
     {
       "id": "ai26-22-x2",
