@@ -2669,7 +2669,7 @@
     {
       "id": "v21c",
       "publish_at": "2026-12-22T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "I built a 14-sheet Excel system for small businesses where these three answers sit on one place: {{ERP}}",
       "posts": [
         "Your business records should answer useful questions, not just store transactions.\n\n1. What's selling?",
@@ -2678,7 +2678,17 @@
         "3. Who owes me money?\n\n=SUMIFS(Invoices!D:D,Invoices!E:E,\"Unpaid\") gives the total outstanding. One number, no digging through chats. Then a filter lists exactly who.",
         "4. When it takes longer than ten seconds\n\nThe data is in too many places, or named differently in each. Most Excel mess is just inconsistent naming: \"Blue Tee\" in one sheet, \"blue t-shirt\" in another. Pick one name per item and stick to it."
       ],
-      "cta_fallback": "Which of the three can you answer instantly today?"
+      "cta_fallback": "Which of the three can you answer instantly today?",
+      "published_ids": [
+        "18201066496398107",
+        "18152862742572813",
+        "18144418120555407",
+        "18172376296488707",
+        "18423199561087902"
+      ],
+      "cta_id": "17915750541307128",
+      "cta_used": "link",
+      "published_at": "2026-12-22T12:32:38+00:00"
     },
     {
       "id": "v21e",
