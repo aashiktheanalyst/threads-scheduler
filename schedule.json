@@ -6329,14 +6329,23 @@
     {
       "id": "ai26-22-x3",
       "publish_at": "2026-12-22T19:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Try a small example of an automated handover notification.",
         "When a fictional order is ready, prepare a message with the order reference, collection details and the next action.",
         "Send or queue it only after the readiness status is confirmed. If the order is cancelled, remove it from the notification list.",
         "Test all three outcomes before using real orders. A message sent at the wrong time is not a successful automation."
       ],
-      "cta": "If you're not sure how to turn a manual sequence into a workflow, the Quick-Start Kit gives you a guided place to begin. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "If you're not sure how to turn a manual sequence into a workflow, the Quick-Start Kit gives you a guided place to begin. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18099558980160936",
+        "18102562820137624",
+        "17983372221150332",
+        "18115347446180210"
+      ],
+      "cta_id": "18080888999467164",
+      "cta_used": "link",
+      "published_at": "2026-12-22T13:43:22+00:00"
     },
     {
       "id": "ai26-23-x1",

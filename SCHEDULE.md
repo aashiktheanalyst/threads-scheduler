@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**50 pending, 303 published**
+**49 pending, 304 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 22 Dec 19:00 | ai26-22-x3 | thread | pending | Try a small example of an automated handover notification. | link (live) |
 | Tue 22 Dec 20:30 | ai26-22-4 | thread | pending | Here's how a simple handoff can be tested using a fictional order. | text |
 | Tue 22 Dec 21:00 | v21d | carousel | pending | A pivot table turns rows of transactions into a useful summary. Follow | none |
 | Tue 22 Dec 22:00 | ai26-22-5 | thread | pending | Before building an AI agent, learn triggers, actions and conditions. | link (live) |
@@ -63,6 +62,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 22 Dec 19:00 | ai26-22-x3 | thread | published | Try a small example of an automated handover notification. | link (live) |
 | Tue 22 Dec 18:00 | v21c | thread | published | Your business records should answer useful questions, not just store t | link (live) |
 | Tue 22 Dec 16:00 | ai26-22-x2 | thread | published | If you always say yes to every new request, even your best system will | none |
 | Tue 22 Dec 14:00 | ai26-22-q2 | single | published | Which step do you always double-check before handing work over? | none |
