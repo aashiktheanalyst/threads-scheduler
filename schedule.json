@@ -5187,14 +5187,23 @@
     {
       "id": "ai26-22-4",
       "publish_at": "2026-12-22T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Here's how a simple handoff can be tested using a fictional order.",
         "Record: order 001, artwork approved, next owner production, due Friday. The next person can understand the action without reading the entire message history.",
         "Now create a second sample record without approval. It should stay in a review queue instead of moving straight to production.",
         "This example illustrates conditions in an automation. The logic determines what should happen before the next action is allowed."
       ],
-      "cta": "Try this with a fictional example first. What would you add to the test?"
+      "cta": "Try this with a fictional example first. What would you add to the test?",
+      "published_ids": [
+        "18129456068056725",
+        "18106925672055407",
+        "18114531928902691",
+        "18666704875060810"
+      ],
+      "cta_id": "18124240327978300",
+      "cta_used": "fallback",
+      "published_at": "2026-12-22T15:28:21+00:00"
     },
     {
       "id": "ai26-22-5",
