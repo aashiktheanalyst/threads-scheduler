@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**45 pending, 308 published**
+**44 pending, 309 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 23 Dec 03:00 | ai26-23-1 | thread | pending | Don't enter 2027 with a workflow you already know is broken. | none |
 | Wed 23 Dec 05:00 | ai26-23-2 | thread | pending | Three records are worth reviewing before the new year. | link (live) |
 | Wed 23 Dec 07:00 | ai26-23-x1 | thread | pending | A year-end review shouldn't require digging through twelve months of m | none |
 | Wed 23 Dec 09:00 | v22a | thread | pending | If you still type SUM every time you add a column, try this shortcut. | link (live) |
@@ -58,6 +57,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Wed 23 Dec 03:00 | ai26-23-1 | thread | published | Don't enter 2027 with a workflow you already know is broken. | none |
 | Tue 22 Dec 23:00 | v21e | single | published | Your timeline and somebody else's timeline have different starting poi | none |
 | Tue 22 Dec 22:00 | ai26-22-5 | thread | published | Before building an AI agent, learn triggers, actions and conditions. | link (live) |
 | Tue 22 Dec 21:00 | v21d | carousel | published | A pivot table turns rows of transactions into a useful summary. Follow | none |
