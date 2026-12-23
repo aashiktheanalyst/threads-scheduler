@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**40 pending, 313 published**
+**38 pending, 315 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 23 Dec 12:00 | ai26-23-3 | thread | pending | Before paying for another piece of software, ask yourself one question | none |
-| Wed 23 Dec 13:00 | v22b | thread | pending | A screenshot is helpful only if you can find it when you need it. | none |
 | Wed 23 Dec 14:00 | ai26-23-q2 | single | pending | Which workflow would make next January less stressful? | none |
 | Wed 23 Dec 16:00 | ai26-23-x2 | thread | pending | Don't choose a January productivity goal because it sounds good on pap | none |
 | Wed 23 Dec 18:00 | v22c | thread | pending | You don't need a perfect portfolio before you start building one. | link (live) |
@@ -53,6 +51,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Wed 23 Dec 13:00 | v22b | thread | published | A screenshot is helpful only if you can find it when you need it. | none |
+| Wed 23 Dec 12:00 | ai26-23-3 | thread | published | Before paying for another piece of software, ask yourself one question | none |
 | Wed 23 Dec 11:30 | ai26-23-q1 | single | published | What repeated problem do you want to leave behind this year? | none |
 | Wed 23 Dec 09:00 | v22a | thread | published | If you still type SUM every time you add a column, try this shortcut. | link (live) |
 | Wed 23 Dec 07:00 | ai26-23-x1 | thread | published | A year-end review shouldn't require digging through twelve months of m | none |

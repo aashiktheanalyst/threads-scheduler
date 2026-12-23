@@ -2750,7 +2750,7 @@
     {
       "id": "v22b",
       "publish_at": "2026-12-23T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A screenshot is helpful only if you can find it when you need it.\n\n1. Digital clutter is real clutter",
         "Phone gallery, downloads folder, 47 tabs, the folder called \"final_final2\". You carry all of it as a low hum of \"I should deal with that\".",
@@ -2758,7 +2758,16 @@
         "3. Name things for future you\n\n\"Lease 2026 signed\" beats \"scan0042\". When you're stressed, clear names are a kindness.",
         "4. Back it up once\n\nOne copy of anything important is zero copies. Put your must-keep files in a second place and write down where.",
         "5. Order is permission to relax\n\nWhen you know where things are, your head gets quieter. It's a bigger change than it sounds."
-      ]
+      ],
+      "published_ids": [
+        "18089216087727563",
+        "18143706352782439",
+        "18118026452620807",
+        "18401051305231820",
+        "18465177847121219",
+        "18115948586630132"
+      ],
+      "published_at": "2026-12-23T07:42:58+00:00"
     },
     {
       "id": "v22c",
@@ -5312,14 +5321,22 @@
     {
       "id": "ai26-23-3",
       "publish_at": "2026-12-23T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Before paying for another piece of software, ask yourself one question: what job am I actually buying it to do?",
         "When I wanted to schedule my own content, a free plan wasn't enough for the number of posts I intended to publish. Instead of comparing ten more subscription plans, I wrote down the operations I needed.",
         "That led me to build my own publishing system. It stores scheduled items, runs the publishing action and records the outcome. The tool was a choice made after I understood the process.",
         "You can do the same with quotations, reminders, recurring reports or customer enquiries. List the inputs and the outcome first. Include exceptions that still need a person.",
         "Sometimes the right answer is to buy a tool. Sometimes it's a spreadsheet or a simple workflow. Make that decision based on the actual task, the cost and how much maintenance you can handle."
-      ]
+      ],
+      "published_ids": [
+        "18507989596111874",
+        "17961887892313129",
+        "18105233342655859",
+        "18125794430911781",
+        "18007566293808521"
+      ],
+      "published_at": "2026-12-23T07:41:56+00:00"
     },
     {
       "id": "ai26-23-4",
