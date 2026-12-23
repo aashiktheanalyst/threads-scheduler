@@ -5376,14 +5376,23 @@
     {
       "id": "ai26-23-5",
       "publish_at": "2026-12-23T22:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "If your January goal is 'learn AI', make it more specific today.",
         "Choose a job you want to handle better, like organizing incoming enquiries. Define the result you want to see and one safe example to test.",
         "Schedule a short session to learn that specific workflow. Review the output before moving to another task.",
         "The full Blueprint provides a structured path across practical business workflows and a 30-day action plan to help you organize learning."
       ],
-      "cta": "Try the approach before investing in anything. The Quick-Start Kit includes five learning modules and a guided exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "Try the approach before investing in anything. The Quick-Start Kit includes five learning modules and a guided exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18137849602704957",
+        "17963194065017656",
+        "18119184131134110",
+        "18128333422993780"
+      ],
+      "cta_id": "18033973373873820",
+      "cta_used": "link",
+      "published_at": "2026-12-23T17:22:44+00:00"
     },
     {
       "id": "ai26-23-q1",

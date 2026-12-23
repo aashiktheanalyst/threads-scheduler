@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**32 pending, 321 published**
+**31 pending, 322 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 23 Dec 22:00 | ai26-23-5 | thread | pending | If your January goal is 'learn AI', make it more specific today. | link (live) |
 | Wed 23 Dec 23:00 | v22e | single | pending | Tailoring a CV is not changing your history. It's putting the most rel | none |
 | Thu 24 Dec 03:00 | ai26-24-1 | thread | pending | You don't need the perfect productivity setup for the new year. | none |
 | Thu 24 Dec 05:00 | ai26-24-2 | thread | pending | How to choose an AI or automation tool without wasting money. | none |
@@ -45,6 +44,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Wed 23 Dec 22:00 | ai26-23-5 | thread | published | If your January goal is 'learn AI', make it more specific today. | link (live) |
 | Wed 23 Dec 21:00 | v22d | carousel | published | A reminder system can keep overdue invoices visible without relying on | none |
 | Wed 23 Dec 20:30 | ai26-23-4 | thread | published | The Blueprint teaches 15 modules, but the important part is what they  | link (live) |
 | Wed 23 Dec 19:00 | ai26-23-x3 | thread | published | Here's a way to prepare a repeated task for the new year. | none |
