@@ -5281,14 +5281,23 @@
     {
       "id": "ai26-23-2",
       "publish_at": "2026-12-23T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Three records are worth reviewing before the new year.",
         "First, customer enquiries waiting for a next action. Second, outstanding invoices with a verified balance. Third, open commitments with deadlines.",
         "Give each record a clear status and remove outdated duplicates. Don't delete records that need to be retained.",
         "Decide what needs attention first and schedule it. Then note one manual step you could simplify next year."
       ],
-      "cta": "Want to map a repetitive task in your own business? The Quick-Start Kit gives you a practical starting point, including prompts and trackers. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "Want to map a repetitive task in your own business? The Quick-Start Kit gives you a practical starting point, including prompts and trackers. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": [
+        "18106102100420199",
+        "18175263601484422",
+        "17874133854661329",
+        "18236975350327353"
+      ],
+      "cta_id": "17919624375566521",
+      "cta_used": "link",
+      "published_at": "2026-12-23T00:07:38+00:00"
     },
     {
       "id": "ai26-23-3",
