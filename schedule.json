@@ -6392,13 +6392,20 @@
     {
       "id": "ai26-23-x1",
       "publish_at": "2026-12-23T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "A year-end review shouldn't require digging through twelve months of messages.",
         "Pick one record that matters, such as invoices or stock movements. Gather the entries and identify missing periods or unclear statuses.",
         "Make a copy before cleaning anything. Compare the cleaned totals with the originals and record unresolved differences.",
         "Once you understand this year's records, you can create a simpler way to collect the next year's information."
-      ]
+      ],
+      "published_ids": [
+        "18081112568779650",
+        "18131278723922257",
+        "18083741831417912",
+        "18663839179003651"
+      ],
+      "published_at": "2026-12-23T02:07:25+00:00"
     },
     {
       "id": "ai26-23-x2",
