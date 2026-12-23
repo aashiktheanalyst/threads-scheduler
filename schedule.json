@@ -5445,13 +5445,20 @@
     {
       "id": "ai26-24-2",
       "publish_at": "2026-12-24T05:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "How to choose an AI or automation tool without wasting money.",
         "Write the exact job and the required input and output. Check whether a tool you already have can handle the predictable steps.",
         "Try a fictional sample with the simplest option. Check pricing, permissions and data handling before committing to a service.",
         "Choose the tool only if it genuinely improves the process and the costs make sense. The workflow comes before the subscription."
-      ]
+      ],
+      "published_ids": [
+        "18118094672176456",
+        "18109997081534507",
+        "17919886698665088",
+        "18124624067282533"
+      ],
+      "published_at": "2026-12-23T23:33:50+00:00"
     },
     {
       "id": "ai26-24-3",
