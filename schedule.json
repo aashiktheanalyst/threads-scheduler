@@ -2806,7 +2806,7 @@
       "id": "v22d",
       "type": "carousel",
       "publish_at": "2026-12-23T21:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "images": [
         "carousels/v2_22/1.jpg",
         "carousels/v2_22/2.jpg",
@@ -2816,7 +2816,11 @@
         "carousels/v2_22/6.jpg",
         "carousels/v2_22/7.jpg"
       ],
-      "caption": "A reminder system can keep overdue invoices visible without relying on memory. Use this tracker layout and start with your open invoices."
+      "caption": "A reminder system can keep overdue invoices visible without relying on memory. Use this tracker layout and start with your open invoices.",
+      "published_ids": [
+        "18018932453763205"
+      ],
+      "published_at": "2026-12-23T15:34:50+00:00"
     },
     {
       "id": "v23a",
@@ -5351,14 +5355,23 @@
     {
       "id": "ai26-23-4",
       "publish_at": "2026-12-23T20:30:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "The Blueprint teaches 15 modules, but the important part is what they connect.",
         "The material covers familiar tasks such as emails, leads, marketing, invoices, documents and inventory. Each gives you a concrete place to apply the concepts.",
         "The guided practice builds let you work with examples. The prompts and trackers are supporting resources, not a promise that software will run your business for you.",
         "You can inspect the free kit to see whether the approach makes sense for your learning style before considering the full product."
       ],
-      "cta": "If you want the full learning path, including 15 modules, 10 guided builds and the implementation plan, here is the paid Blueprint. Take a look at what is included before deciding.\n\nhttps://aashik22.gumroad.com/l/AIAutomationBlueprint"
+      "cta": "If you want the full learning path, including 15 modules, 10 guided builds and the implementation plan, here is the paid Blueprint. Take a look at what is included before deciding.\n\nhttps://aashik22.gumroad.com/l/AIAutomationBlueprint",
+      "published_ids": [
+        "17924967774544801",
+        "18137945665826957",
+        "18178551622460942",
+        "18082294292737084"
+      ],
+      "cta_id": "18481235554185728",
+      "cta_used": "link",
+      "published_at": "2026-12-23T15:34:10+00:00"
     },
     {
       "id": "ai26-23-5",
