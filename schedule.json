@@ -2726,7 +2726,7 @@
     {
       "id": "v22a",
       "publish_at": "2026-12-23T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "cta": "More shortcuts like these are in a free 9-page Excel and SQL cheat sheet: {{SURVIVAL}}. Take it, it costs nothing.",
       "posts": [
         "If you still type SUM every time you add a column, try this shortcut.\n\n1. SUM WITHOUT TYPING",
@@ -2735,7 +2735,17 @@
         "3. Ctrl + Shift + L toggles filters\n\nOn and off, no ribbon hunting. Pair it with Ctrl + Arrow to jump to the end of a data block instead of scrolling 4,000 rows with a mouse wheel.",
         "4. F4 locks references\n\nTyping a formula and need $A$1? Press F4 while the cursor is on the reference. It cycles through $A$1, A$1, $A1, A1. Stops you typing dollar signs by hand. I live in Excel all day and this one never gets old."
       ],
-      "cta_fallback": "What's the one Excel shortcut you can't live without?"
+      "cta_fallback": "What's the one Excel shortcut you can't live without?",
+      "published_ids": [
+        "17905713354505553",
+        "18031866317936134",
+        "17927540184531155",
+        "18082847882777478",
+        "18033294428923229"
+      ],
+      "cta_id": "18448105540195768",
+      "cta_used": "link",
+      "published_at": "2026-12-23T03:45:16+00:00"
     },
     {
       "id": "v22b",

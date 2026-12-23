@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**42 pending, 311 published**
+**41 pending, 312 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 23 Dec 09:00 | v22a | thread | pending | If you still type SUM every time you add a column, try this shortcut. | link (live) |
 | Wed 23 Dec 11:30 | ai26-23-q1 | single | pending | What repeated problem do you want to leave behind this year? | none |
 | Wed 23 Dec 12:00 | ai26-23-3 | thread | pending | Before paying for another piece of software, ask yourself one question | none |
 | Wed 23 Dec 13:00 | v22b | thread | pending | A screenshot is helpful only if you can find it when you need it. | none |
@@ -55,6 +54,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Wed 23 Dec 09:00 | v22a | thread | published | If you still type SUM every time you add a column, try this shortcut. | link (live) |
 | Wed 23 Dec 07:00 | ai26-23-x1 | thread | published | A year-end review shouldn't require digging through twelve months of m | none |
 | Wed 23 Dec 05:00 | ai26-23-2 | thread | published | Three records are worth reviewing before the new year. | link (live) |
 | Wed 23 Dec 03:00 | ai26-23-1 | thread | published | Don't enter 2027 with a workflow you already know is broken. | none |
