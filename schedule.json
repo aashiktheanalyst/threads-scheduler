@@ -2772,7 +2772,7 @@
     {
       "id": "v22c",
       "publish_at": "2026-12-23T18:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "You don't need a perfect portfolio before you start building one.",
         "Choose a sales project this week and ask a question you can answer with a small dataset.",
@@ -2781,7 +2781,17 @@
         "Keep the best examples and write a short explanation of what you learned. Evidence of practice matters more than a folder full of certificates."
       ],
       "cta": "Start with my free Excel and SQL Survival Sheet, which includes a learning roadmap. Over 500 people have already downloaded it.\nhttps://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet",
-      "cta_fallback": "Which part of this would you find hardest to do on your own?"
+      "cta_fallback": "Which part of this would you find hardest to do on your own?",
+      "published_ids": [
+        "18111964499570920",
+        "17967647826266251",
+        "18127631341989955",
+        "17951047173388078",
+        "18410774221205097"
+      ],
+      "cta_id": "18212473900374341",
+      "cta_used": "link",
+      "published_at": "2026-12-23T12:55:38+00:00"
     },
     {
       "id": "v22e",

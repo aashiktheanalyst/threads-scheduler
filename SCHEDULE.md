@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**36 pending, 317 published**
+**35 pending, 318 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 23 Dec 18:00 | v22c | thread | pending | You don't need a perfect portfolio before you start building one. | link (live) |
 | Wed 23 Dec 19:00 | ai26-23-x3 | thread | pending | Here's a way to prepare a repeated task for the new year. | none |
 | Wed 23 Dec 20:30 | ai26-23-4 | thread | pending | The Blueprint teaches 15 modules, but the important part is what they  | link (live) |
 | Wed 23 Dec 21:00 | v22d | carousel | pending | A reminder system can keep overdue invoices visible without relying on | none |
@@ -49,6 +48,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Wed 23 Dec 18:00 | v22c | thread | published | You don't need a perfect portfolio before you start building one. | link (live) |
 | Wed 23 Dec 16:00 | ai26-23-x2 | thread | published | Don't choose a January productivity goal because it sounds good on pap | none |
 | Wed 23 Dec 14:00 | ai26-23-q2 | single | published | Which workflow would make next January less stressful? | none |
 | Wed 23 Dec 13:00 | v22b | thread | published | A screenshot is helpful only if you can find it when you need it. | none |
