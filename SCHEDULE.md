@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**38 pending, 315 published**
+**37 pending, 316 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 23 Dec 14:00 | ai26-23-q2 | single | pending | Which workflow would make next January less stressful? | none |
 | Wed 23 Dec 16:00 | ai26-23-x2 | thread | pending | Don't choose a January productivity goal because it sounds good on pap | none |
 | Wed 23 Dec 18:00 | v22c | thread | pending | You don't need a perfect portfolio before you start building one. | link (live) |
 | Wed 23 Dec 19:00 | ai26-23-x3 | thread | pending | Here's a way to prepare a repeated task for the new year. | none |
@@ -51,6 +50,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Wed 23 Dec 14:00 | ai26-23-q2 | single | published | Which workflow would make next January less stressful? | none |
 | Wed 23 Dec 13:00 | v22b | thread | published | A screenshot is helpful only if you can find it when you need it. | none |
 | Wed 23 Dec 12:00 | ai26-23-3 | thread | published | Before paying for another piece of software, ask yourself one question | none |
 | Wed 23 Dec 11:30 | ai26-23-q1 | single | published | What repeated problem do you want to leave behind this year? | none |
