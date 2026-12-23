@@ -6473,13 +6473,20 @@
     {
       "id": "ai26-23-x3",
       "publish_at": "2026-12-23T19:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Here's a way to prepare a repeated task for the new year.",
         "Take a fictional monthly report and list its sources, checks, output and reviewer. Put them in the order they actually happen.",
         "Test the instructions with sample data before introducing automatic refresh or delivery. Capture what needs fixing.",
         "The finished workflow should be easy to describe and easy to verify. That is something you can build on in January."
-      ]
+      ],
+      "published_ids": [
+        "18134923957829096",
+        "18177479683460557",
+        "18198181138433878",
+        "17871219558680547"
+      ],
+      "published_at": "2026-12-23T13:53:28+00:00"
     },
     {
       "id": "ai26-24-x1",
