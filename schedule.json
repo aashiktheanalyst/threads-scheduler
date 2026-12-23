@@ -6445,13 +6445,20 @@
     {
       "id": "ai26-23-x2",
       "publish_at": "2026-12-23T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Don't choose a January productivity goal because it sounds good on paper.",
         "Choose one recurring frustration you actually experienced this year. Write down what happened the last time it caused a problem.",
         "Decide what would count as an improvement: fewer corrections, faster replies, or a clearer record of what is waiting.",
         "A specific problem gives you a better goal than promising to become a completely different person on January 1."
-      ]
+      ],
+      "published_ids": [
+        "18083480801436238",
+        "17971542027214792",
+        "18139279669763481",
+        "18036326360876331"
+      ],
+      "published_at": "2026-12-23T11:15:58+00:00"
     },
     {
       "id": "ai26-23-x3",
