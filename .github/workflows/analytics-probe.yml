@@ -1,0 +1,45 @@
+name: Threads analytics permission check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/analytics-probe.yml"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify read-only insights access without recording analytics
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os, json
+          from urllib.request import Request, urlopen
+          from urllib.error import HTTPError
+          from urllib.parse import urlencode
+          token = os.environ.get("THREADS_ACCESS_TOKEN")
+          if not token:
+              raise SystemExit("Missing Threads credential")
+          base = "https://graph.threads.net/v1.0"
+          def probe(label, path, metric):
+              req = Request(base + path + "?" + urlencode({"metric":metric}), headers={"Authorization":"Bearer " + token})
+              try:
+                  with urlopen(req, timeout=15) as response:
+                      body = json.load(response)
+                  ok = isinstance(body.get("data"), list) and not body.get("error")
+                  print(label + ": " + ("available" if ok else "unavailable"))
+                  return ok
+              except HTTPError as e:
+                  print(label + ": unavailable (HTTP %s)" % e.code)
+                  return False
+              except Exception:
+                  print(label + ": unavailable")
+                  return False
+          account_ok = probe("Account insight read access","/me/threads_insights","views")
+          post_ok = probe("Post insight read access","/18139184119705275/insights","views,likes,replies,reposts,quotes")
+          if not account_ok and not post_ok:
+              raise SystemExit("Insights permission unavailable")
+          PY
