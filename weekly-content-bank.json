@@ -855,6 +855,81 @@
       "question": "Which is harder in your attendance reporting: combining files or checking the data quality?",
       "origin": "local_model",
       "case_id": "case-037"
+    },
+    {
+      "id": "refill-803e19b36dcc580c6a3e",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "New service requests arrive in a form—how do you ensure each one gets a unique ID and is properly flagged?",
+      "steps": [
+        "Start with a form containing request type, request date and task owner.",
+        "Assign a request ID and mark new submissions as awaiting review.",
+        "Flag missing owner or repeated request ID separately instead of assuming the record is valid.",
+        "Compare the number of unique request IDs with the source submissions."
+      ],
+      "question": "How do you verify that all unique request IDs match the number of source submissions?",
+      "origin": "local_model",
+      "case_id": "case-001"
+    },
+    {
+      "id": "refill-9cf5106aa48f773cb993",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "Your reorder system is missing the silent alarm that signals when stock counts are missing or incorrect.",
+      "steps": [
+        "Start with a stock table with item ID, available quantity and reorder level.",
+        "Create a review list when available quantity falls below its documented reorder level.",
+        "Flag missing stock count or an unknown item ID separately instead of assuming the record is valid.",
+        "Compare flagged items with the verified stock table before ordering."
+      ],
+      "question": "How do you ensure flagged items in your review list match the actual stock table before placing an order?",
+      "origin": "local_model",
+      "case_id": "case-003"
+    },
+    {
+      "id": "refill-f88d40ec83b8161bfb25",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "A supplier requests approval for a new order but the log is missing key details",
+      "steps": [
+        "Start with a purchase request log with request ID, requested items and approval status.",
+        "Route proposed requests to a reviewer without placing an order.",
+        "Flag an incomplete item list or approval status not yet recorded separately instead of assuming the record is valid.",
+        "Confirm review status and original request before any commitment."
+      ],
+      "question": "How do you ensure the review process is accurate before committing to the request?",
+      "origin": "local_model",
+      "case_id": "case-006"
+    },
+    {
+      "id": "refill-efc978c3e2b849959090",
+      "product": "excel",
+      "theme": "cleaning",
+      "hook": "Your spreadsheet might have customer addresses with inconsistent formatting—how do you ensure cleanup doesn't lose valid data?",
+      "steps": [
+        "Start with a table with customer ID, city, postal code and address fields.",
+        "Preserve source values and standardize only documented formatting rules.",
+        "Flag missing city or postal code stored as a number separately instead of assuming the record is valid.",
+        "Check row counts and investigate missing or ambiguous fields."
+      ],
+      "question": "How do you handle missing city or postal code data when standardizing addresses?",
+      "origin": "local_model",
+      "case_id": "case-035"
+    },
+    {
+      "id": "refill-ae8c3789b344303d99b8",
+      "product": "excel",
+      "theme": "cleaning",
+      "hook": "A return quantity of 150 for an order of 100 is a red flag.",
+      "steps": [
+        "Start with a table with return ID, original order ID, quantity and reason.",
+        "Check valid IDs and flag quantities that require investigation.",
+        "Flag a return quantity exceeding the original order or missing reason separately instead of assuming the record is valid.",
+        "Review flagged rows against the underlying order before analysis."
+      ],
+      "question": "How should you prioritize investigating flagged return quantities?",
+      "origin": "local_model",
+      "case_id": "case-039"
     }
   ]
 }
