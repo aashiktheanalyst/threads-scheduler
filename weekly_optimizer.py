@@ -154,7 +154,7 @@ def plan(schedule, bank, report, sales, now, dry):
     seen_ids = {x["id"] for x in old}
 
     def choose(product, kind, day_seen):
-        eligible = [l for l in lessons if l["product"] == product and (l["id"],kind) not in used
+        eligible = [l for l in lessons if l["product"] == product and ((l["id"],kind) not in used or (kind == "short" and (l["id"],"short_b") not in used))
                     and l["id"] not in day_seen and len(l.get("steps", [])) == 4]
         if not eligible:
             raise ValueError("Fresh content bank exhausted for a required product or format.")
@@ -166,19 +166,21 @@ def plan(schedule, bank, report, sales, now, dry):
             if kind == "long":
                 posts = [l["hook"]] + l["steps"]
             elif kind == "short":
-                posts = [l["steps"][0] + "\n\n" + l["steps"][1] + "\n\n" + l["steps"][3]]
+                alternate = (l["id"],"short") in used
+                posts = [l["steps"][1] + "\n\n" + l["steps"][2] if alternate else l["steps"][0] + "\n\n" + l["steps"][1] + "\n\n" + l["steps"][3]]
             else:
                 posts = [l["question"]]
             if posts[0].strip().lower() in used_text:
                 continue
             if any(not isinstance(p,str) or not p.strip() or len(p)>500 for p in posts):
                 continue
-            used.add((l["id"],kind))
+            actual_kind = "short_b" if kind=="short" and (l["id"],"short") in used else kind
+            used.add((l["id"],actual_kind))
             day_seen.add(l["id"])
             used_text.add(posts[0].strip().lower())
             count_theme[l["theme"]] += 1
             count_product[l["product"]] += 1
-            return l, posts
+            return l, posts, actual_kind
         raise ValueError("No eligible nonduplicate lesson remains.")
 
     for i in range(7):
@@ -194,7 +196,7 @@ def plan(schedule, bank, report, sales, now, dry):
             ("22:00","long",paid_product,"paid"),
         ]
         for slot,kind,product,offer in formats:
-            lesson, posts = choose(product,kind,day_seen)
+            lesson, posts, actual_kind = choose(product,kind,day_seen)
             stamp = dt.datetime.combine(day,dt.time.fromisoformat(slot),TZ)
             entry_id = f"auto-{day:%Y%m%d}-{slot.replace(':','')}"
             if entry_id in seen_ids or stamp.astimezone(dt.timezone.utc) in occupied or stamp <= now:
@@ -203,7 +205,7 @@ def plan(schedule, bank, report, sales, now, dry):
             occupied.add(stamp.astimezone(dt.timezone.utc))
             item = {"id":entry_id,"publish_at":stamp.isoformat(),"status":"pending",
                     "type":"thread" if kind=="long" else "single","posts":posts,
-                    "auto_lesson":lesson["id"],"auto_kind":kind,"auto_theme":lesson["theme"],"auto_product":product}
+                    "auto_lesson":lesson["id"],"auto_kind":actual_kind,"auto_theme":lesson["theme"],"auto_product":product}
             if offer:
                 utm = urlencode({"utm_source":"threads","utm_medium":"organic_social","utm_campaign":f"weekly_{start:%Y%m%d}","utm_content":entry_id})
                 item["cta"] = CTA[(product,offer)] + LINKS[(product,offer)] + "?" + utm
@@ -218,8 +220,8 @@ def plan(schedule, bank, report, sales, now, dry):
                  "topic_scores":scores,"product_post_counts":dict(count_product),"theme_counts":dict(count_theme),
                  "remaining_long_lessons":{p:sum(l["product"]==p and (l["id"],"long") not in used for l in lessons) for p in ("ai","excel")}}
 
-def request(path, token, method="GET", payload=None):
-    headers={"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json",
+def request(path, token, method="GET", payload=None, accept="application/vnd.github+json"):
+    headers={"Authorization":"Bearer "+token,"Accept":accept,
              "User-Agent":"weekly-threads-scheduler","X-GitHub-Api-Version":"2022-11-28"}
     if payload is not None: headers["Content-Type"]="application/json"
     req=Request(GH+path,headers=headers,method=method,data=json.dumps(payload).encode() if payload is not None else None)
@@ -232,7 +234,7 @@ def request(path, token, method="GET", payload=None):
         return 0,None
 
 def get_file(repo,path,token,optional=False):
-    code,meta=request("/repos/"+repo+"/contents/"+path+"?ref=main",token)
+    code,meta=request("/repos/"+repo+"/contents/"+path+"?ref=main",token,accept="application/vnd.github.object+json")
     if optional and code==404: return None,None
     if code!=200 or not isinstance(meta,dict) or not meta.get("sha"):
         raise RuntimeError("Required repository data unavailable.")
