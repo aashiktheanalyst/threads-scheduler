@@ -5537,11 +5537,15 @@
     {
       "id": "ai26-24-q2",
       "publish_at": "2026-12-24T14:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "type": "single",
       "posts": [
         "What would make you confident enough to pay for an automation learning resource?"
-      ]
+      ],
+      "published_ids": [
+        "18113765978214993"
+      ],
+      "published_at": "2026-12-24T08:40:40+00:00"
     },
     {
       "id": "ai26-25-1",

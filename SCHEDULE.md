@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**58 pending, 330 published**
+**57 pending, 331 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Thu 24 Dec 14:00 | ai26-24-q2 | single | pending | What would make you confident enough to pay for an automation learning | none |
 | Thu 24 Dec 16:00 | ai26-24-x2 | thread | pending | You don't need a huge workspace makeover to feel organised. | none |
 | Thu 24 Dec 18:00 | v23c | thread | pending | Ten minutes spent clarifying your CV can be more useful than ten more  | link (live) |
 | Thu 24 Dec 19:00 | ai26-24-x3 | thread | pending | You can evaluate a learning resource before buying the full version. | link (live) |
@@ -71,6 +70,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Thu 24 Dec 14:00 | ai26-24-q2 | single | published | What would make you confident enough to pay for an automation learning | none |
 | Thu 24 Dec 13:00 | v23b | thread | published | December 31 is a date, not a verdict on the person you've been all yea | none |
 | Thu 24 Dec 12:00 | ai26-24-3 | thread | published | My analyst experience shaped how I think about tools. | none |
 | Thu 24 Dec 11:30 | ai26-24-q1 | single | published | What tool do you already use but wish you understood better? | none |
