@@ -6583,13 +6583,20 @@
     {
       "id": "ai26-24-x2",
       "publish_at": "2026-12-24T16:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "You don't need a huge workspace makeover to feel organised.",
         "Start with the place where work gets lost. Maybe that is one folder, one inbox or a list that hasn't been updated.",
         "Agree on what belongs there, when you will review it and where completed items go. Keep the structure short enough to remember.",
         "A small change that makes tomorrow less frustrating is worth more than a perfect setup you never use."
-      ]
+      ],
+      "published_ids": [
+        "18138063118793754",
+        "17961746361275979",
+        "18087566390535068",
+        "18185368993443277"
+      ],
+      "published_at": "2026-12-24T10:31:11+00:00"
     },
     {
       "id": "ai26-24-x3",

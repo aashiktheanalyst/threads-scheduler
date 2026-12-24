@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**57 pending, 331 published**
+**56 pending, 332 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Thu 24 Dec 16:00 | ai26-24-x2 | thread | pending | You don't need a huge workspace makeover to feel organised. | none |
 | Thu 24 Dec 18:00 | v23c | thread | pending | Ten minutes spent clarifying your CV can be more useful than ten more  | link (live) |
 | Thu 24 Dec 19:00 | ai26-24-x3 | thread | pending | You can evaluate a learning resource before buying the full version. | link (live) |
 | Thu 24 Dec 20:30 | ai26-24-4 | thread | pending | The Blueprint's free and paid versions have different jobs. | link (live) |
@@ -70,6 +69,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Thu 24 Dec 16:00 | ai26-24-x2 | thread | published | You don't need a huge workspace makeover to feel organised. | none |
 | Thu 24 Dec 14:00 | ai26-24-q2 | single | published | What would make you confident enough to pay for an automation learning | none |
 | Thu 24 Dec 13:00 | v23b | thread | published | December 31 is a date, not a verdict on the person you've been all yea | none |
 | Thu 24 Dec 12:00 | ai26-24-3 | thread | published | My analyst experience shaped how I think about tools. | none |
