@@ -5604,7 +5604,7 @@
     {
       "id": "ai26-25-2",
       "publish_at": "2026-12-25T05:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "posts": [
         "A simple roadmap for your first automation project in 2027.",
         "Choose one frequent predictable job, such as logging a request. Write its trigger, required fields and expected result.",
@@ -5612,7 +5612,9 @@
         "Keep the evidence, fix what fails and then decide whether it is ready for real use. Repeat with the next workflow only when you're comfortable."
       ],
       "cta": "No need to commit to the full Blueprint yet. Work through the starter material first and see if it suits you. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
-      "published_ids": []
+      "published_ids": [
+        "18120142394030786"
+      ]
     },
     {
       "id": "ai26-25-3",
