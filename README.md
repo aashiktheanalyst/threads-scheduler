@@ -1,5 +1,7 @@
 # Free Threads scheduler
 
+> **Current system (December 2026):** Automatic token renewal, weekly optimization, content-bank replenishment, private analytics, workflow recovery, and preventive maintenance are installed. The older initial setup and manual token-refresh guidance below is historical, not a routine requirement. For safe troubleshooting with Codex on a local computer, read [AGENTS.md](AGENTS.md). Never paste credentials into chat or replay a potentially published post.
+
 Publishes your threads on a schedule straight to Threads, with the CTA posted 1 minute after each thread. Runs free on GitHub Actions. No server, no monthly fee.
 
 ## One-time setup (about 20 minutes)
