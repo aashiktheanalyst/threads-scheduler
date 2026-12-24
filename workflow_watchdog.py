@@ -132,8 +132,9 @@ def main():
                 if key in old: incidents[key]=dict(old[key],last_seen=stamp)
                 elif safety(jobs(r))=="uncertain": record(key,"uncertain",r)
     journal=api(SRC,"/contents/publish-journal.json?ref=main",st,missing=True,raw=True) or {}
-    for held_id in journal:
-        record("held-"+str(held_id),"uncertain")
+    for held_id, checkpoint in journal.items():
+        if NOW-ts(checkpoint["started_at"])>=timedelta(minutes=30):
+            record("held-"+str(held_id),"uncertain")
     schedule=api(SRC,"/contents/schedule.json?ref=main",st,raw=True)
     for p in schedule["threads"]:
         due=ts(p["publish_at"])
