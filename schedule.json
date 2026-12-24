@@ -2919,7 +2919,8 @@
         "carousels/v2_23/6.jpg",
         "carousels/v2_23/7.jpg"
       ],
-      "caption": "Your repeat customers are already in your sales data. This Excel layout helps you identify the strongest relationships before planning outreach."
+      "caption": "Your repeat customers are already in your sales data. This Excel layout helps you identify the strongest relationships before planning outreach.",
+      "published_ids": []
     },
     {
       "id": "v24a",
@@ -5510,7 +5511,7 @@
     {
       "id": "ai26-24-4",
       "publish_at": "2026-12-24T20:30:00+05:30",
-      "status": "partial",
+      "status": "published",
       "posts": [
         "The Blueprint's free and paid versions have different jobs.",
         "The free kit contains five modules, ten prompts, two trackers and a guided first exercise. It's useful on its own and includes previews.",
@@ -5525,7 +5526,8 @@
         "18102570761671562"
       ],
       "cta_id": "18159934723549804",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2026-12-24T15:43:35+00:00"
     },
     {
       "id": "ai26-24-5",
