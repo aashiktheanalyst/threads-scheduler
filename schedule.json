@@ -5535,7 +5535,7 @@
     {
       "id": "ai26-24-5",
       "publish_at": "2026-12-24T22:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "posts": [
         "Don't pay for a course just because it has a big list of lessons.",
         "Look for a specific problem you can solve, an exercise you can complete and a way to check whether the output is right.",
@@ -5550,7 +5550,8 @@
         "17960453343337171"
       ],
       "cta_id": "18124098830080980",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2026-12-24T17:18:47+00:00"
     },
     {
       "id": "ai26-24-q1",
