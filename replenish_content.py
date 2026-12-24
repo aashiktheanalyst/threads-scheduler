@@ -318,6 +318,20 @@ def generate(force=False,no_model=False):
                         if candidate and eligible(candidate,existing+accepted):
                             accepted.append(candidate); added+=1; paired.update((a["id"],b["id"]))
                 if added<wanted:
+                    # Expand the practice bank with new cross-topic contrast exercises.
+                    # Keep instructions grounded in two independently curated real-world tasks.
+                    for a in group:
+                        if added>=wanted: break
+                        for b in group:
+                            if added>=wanted: break
+                            if a["theme"]==b["theme"]: continue
+                            raw={"hook":f"Compare two different work tasks: {a['scenario']} and {b['scenario']}.",
+                                 "steps":[sentence(a["rule"]),sentence(a["validation"]),sentence(b["rule"]),sentence(b["validation"])],
+                                 "question":f"Which check would you apply first when comparing {a['scenario']} with {b['scenario']}?"}
+                            candidate=wrap(a,raw,"grounded_scenario")
+                            if candidate and eligible(candidate,existing+accepted):
+                                accepted.append(candidate); added+=1
+                if added<wanted:
                     print("A reserve target could not be fully met. Validated lessons only will be appended.")
         finally:
             if proc:
