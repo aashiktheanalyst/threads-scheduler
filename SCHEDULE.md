@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**54 pending, 334 published**
+**52 pending, 336 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Thu 24 Dec 20:30 | ai26-24-4 | thread | pending | The Blueprint's free and paid versions have different jobs. | link (live) |
-| Thu 24 Dec 21:00 | v23d | carousel | pending | Your repeat customers are already in your sales data. This Excel layou | none |
 | Thu 24 Dec 22:00 | ai26-24-5 | thread | pending | Don't pay for a course just because it has a big list of lessons. | link (live) |
 | Thu 24 Dec 23:00 | v23e | single | pending | Rest isn't something you unlock when your list reaches zero. The list  | none |
 | Fri 25 Dec 03:00 | ai26-25-1 | thread | pending | Your 2027 advantage is not learning every new AI tool. | none |
@@ -67,6 +65,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Thu 24 Dec 21:00 | v23d | carousel | published | Your repeat customers are already in your sales data. This Excel layou | none |
+| Thu 24 Dec 20:30 | ai26-24-4 | thread | published | The Blueprint's free and paid versions have different jobs. | link (live) |
 | Thu 24 Dec 19:00 | ai26-24-x3 | thread | published | You can evaluate a learning resource before buying the full version. | link (live) |
 | Thu 24 Dec 18:00 | v23c | thread | published | Ten minutes spent clarifying your CV can be more useful than ten more  | link (live) |
 | Thu 24 Dec 16:00 | ai26-24-x2 | thread | published | You don't need a huge workspace makeover to feel organised. | none |
