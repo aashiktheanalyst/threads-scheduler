@@ -6531,13 +6531,20 @@
     {
       "id": "ai26-24-x1",
       "publish_at": "2026-12-24T07:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "Don't compare automation tools by how many features their websites list.",
         "Write the task you need to solve, the data it uses and the constraints you cannot ignore. Set a budget you can afford.",
         "Try the free or trial option using fictional records. Check whether its output meets your requirements and whether you can recover from errors.",
         "A tool earns its place by solving the problem, not by claiming it can solve a hundred others."
-      ]
+      ],
+      "published_ids": [
+        "18139184119705275",
+        "18117495167172562",
+        "18175060348476136",
+        "18386389558212612"
+      ],
+      "published_at": "2026-12-24T02:24:24+00:00"
     },
     {
       "id": "ai26-24-x2",
