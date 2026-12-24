@@ -780,6 +780,81 @@
         "Build a small final project showing the steps you can now complete independently."
       ],
       "question": "What Excel task would make you more confident at work if you mastered it?"
+    },
+    {
+      "id": "refill-99901bdfb95a8462fab7",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "Your calendar is full, but a client needs to reschedule. How do you find the right appointment to update?",
+      "steps": [
+        "Check the appointment register for the reference ID of the rescheduling request",
+        "Create a new entry with the confirmed new date and status",
+        "Compare the new date with the old one to ensure no conflicts",
+        "Review the updated entry to confirm it matches the original appointment"
+      ],
+      "question": "Does the new date belong to the same appointment as the original?",
+      "origin": "local_model",
+      "case_id": "case-002"
+    },
+    {
+      "id": "refill-8420252c12835af41670",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "Organize dated business documents with a clear naming system",
+      "steps": [
+        "Check existing files for date, type, and reference fields",
+        "Create a template for consistent filenames using date, type, and reference",
+        "Compare generated filenames against existing files to avoid duplicates",
+        "Review and adjust the template if duplicates or missing data are found"
+      ],
+      "question": "What date format should be used for consistent filenames?",
+      "origin": "local_model",
+      "case_id": "case-004"
+    },
+    {
+      "id": "refill-36a65c094f30927cbc5e",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "Track missed deadlines to improve task reliability",
+      "steps": [
+        "Check your task register for unfinished tasks due today",
+        "Create a list of tasks with no due date or overdue status",
+        "Compare tasks against their completion state in the source document",
+        "Review and mark tasks as incomplete if they were not completed"
+      ],
+      "question": "Which tasks are still uncompleted and due today?",
+      "origin": "local_model",
+      "case_id": "case-005"
+    },
+    {
+      "id": "refill-e1c04e57fe69bf32793c",
+      "product": "excel",
+      "theme": "cleaning",
+      "hook": "Your inventory codes may hide errors in spreadsheets.",
+      "steps": [
+        "Check for inconsistent spacing in item ID columns",
+        "Create a helper column to extract core code without extra spaces",
+        "Compare codes before and after cleaning to ensure no data loss",
+        "Review duplicates to confirm codes are unique and valid"
+      ],
+      "question": "What codes remain after cleaning?",
+      "origin": "local_model",
+      "case_id": "case-036"
+    },
+    {
+      "id": "refill-78a6ea80d7db4bafc11e",
+      "product": "excel",
+      "theme": "cleaning",
+      "hook": "How to merge attendance data from multiple files into one clean report",
+      "steps": [
+        "Check all files for consistent headers and date formats",
+        "Create a master sheet with unique employee IDs and dates",
+        "Compare data across files to identify duplicates or inconsistencies",
+        "Review and validate row counts to ensure accuracy"
+      ],
+      "question": "What's the best way to handle a file with an extra header or different date format?",
+      "origin": "local_model",
+      "case_id": "case-037"
     }
   ]
 }
