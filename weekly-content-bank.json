@@ -785,14 +785,14 @@
       "id": "refill-99901bdfb95a8462fab7",
       "product": "ai",
       "theme": "workflow",
-      "hook": "Your calendar is full, but a client needs to reschedule. How do you find the right appointment to update?",
+      "hook": "One careless rescheduling update can create two appointments for the same request. Here's how to avoid it.",
       "steps": [
-        "Check the appointment register for the reference ID of the rescheduling request",
-        "Create a new entry with the confirmed new date and status",
-        "Compare the new date with the old one to ensure no conflicts",
-        "Review the updated entry to confirm it matches the original appointment"
+        "Check the appointment register and find the unique reference ID before proposing any change.",
+        "Confirm the new date with the person involved; don't treat a suggested date as agreed.",
+        "Update only the matching appointment record and keep a trace of its previous date.",
+        "Check for conflicting appointments and verify the new date belongs to the original reference."
       ],
-      "question": "Does the new date belong to the same appointment as the original?",
+      "question": "How do you make sure a rescheduled appointment doesn't create a duplicate?",
       "origin": "local_model",
       "case_id": "case-002"
     },
@@ -800,14 +800,14 @@
       "id": "refill-8420252c12835af41670",
       "product": "ai",
       "theme": "workflow",
-      "hook": "Organize dated business documents with a clear naming system",
+      "hook": "A consistent filename can save you from opening five documents just to find one reference.",
       "steps": [
-        "Check existing files for date, type, and reference fields",
-        "Create a template for consistent filenames using date, type, and reference",
-        "Compare generated filenames against existing files to avoid duplicates",
-        "Review and adjust the template if duplicates or missing data are found"
+        "Check existing documents for a verified date, document type and unique reference.",
+        "Create a naming pattern that preserves the original file extension and uses the verified fields.",
+        "Compare every proposed filename with the current folder before changing anything.",
+        "Flag missing dates or duplicate names for review; keep original documents until the proposed names are checked."
       ],
-      "question": "What date format should be used for consistent filenames?",
+      "question": "Which detail would make your business documents easier to find later?",
       "origin": "local_model",
       "case_id": "case-004"
     },
@@ -815,14 +815,14 @@
       "id": "refill-36a65c094f30927cbc5e",
       "product": "ai",
       "theme": "workflow",
-      "hook": "Track missed deadlines to improve task reliability",
+      "hook": "A task marked complete should never appear in your overdue reminder.",
       "steps": [
-        "Check your task register for unfinished tasks due today",
-        "Create a list of tasks with no due date or overdue status",
-        "Compare tasks against their completion state in the source document",
-        "Review and mark tasks as incomplete if they were not completed"
+        "Check the task register for a unique task ID, due date and recorded completion state.",
+        "Create a review list of unfinished tasks whose verified due dates have arrived or passed.",
+        "Flag blank dates separately instead of treating every task without a date as late.",
+        "Verify the review list against the source register before sending a reminder or marking a task complete."
       ],
-      "question": "Which tasks are still uncompleted and due today?",
+      "question": "Do your task reminders distinguish overdue work from tasks with no deadline?",
       "origin": "local_model",
       "case_id": "case-005"
     },
@@ -830,14 +830,14 @@
       "id": "refill-e1c04e57fe69bf32793c",
       "product": "excel",
       "theme": "cleaning",
-      "hook": "Your inventory codes may hide errors in spreadsheets.",
+      "hook": "Cleaning an inventory code can create a bigger problem if you accidentally remove its leading zeros.",
       "steps": [
-        "Check for inconsistent spacing in item ID columns",
-        "Create a helper column to extract core code without extra spaces",
-        "Compare codes before and after cleaning to ensure no data loss",
-        "Review duplicates to confirm codes are unique and valid"
+        "Check whether item codes are stored as text and retain a copy of the original column.",
+        "Create a helper column that removes only documented unwanted spaces, preserving leading zeros.",
+        "Compare source and cleaned codes; flag cases where different originals now match the same value.",
+        "Review duplicate results against the product register before using cleaned codes as lookup keys."
       ],
-      "question": "What codes remain after cleaning?",
+      "question": "Have you ever discovered that Excel removed a leading zero from an important code?",
       "origin": "local_model",
       "case_id": "case-036"
     },
@@ -845,14 +845,14 @@
       "id": "refill-78a6ea80d7db4bafc11e",
       "product": "excel",
       "theme": "cleaning",
-      "hook": "How to merge attendance data from multiple files into one clean report",
+      "hook": "Combining attendance files is easy until one month uses a different date format or column name.",
       "steps": [
-        "Check all files for consistent headers and date formats",
-        "Create a master sheet with unique employee IDs and dates",
-        "Compare data across files to identify duplicates or inconsistencies",
-        "Review and validate row counts to ensure accuracy"
+        "Check the monthly files for consistent headers, date formats and employee reference fields.",
+        "Create a Power Query folder connection and inspect the sample file before expanding the combined data.",
+        "Flag unexpected headers and repeated employee-date records for review rather than deleting them blindly.",
+        "Compare the imported row counts with the source files before refreshing the final report."
       ],
-      "question": "What's the best way to handle a file with an extra header or different date format?",
+      "question": "Which is harder in your attendance reporting: combining files or checking the data quality?",
       "origin": "local_model",
       "case_id": "case-037"
     }
