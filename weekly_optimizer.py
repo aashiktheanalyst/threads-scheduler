@@ -76,10 +76,12 @@ def performance(report, schedule, now):
             continue
         # Compare only similar-aged roots, not cumulative account reach.
         bucket = int(age // 24)
-        cohorts[bucket].append(views)
+        interactions = sum(m.get(k,0) for k in ("likes","replies","reposts","quotes") if numeric(m.get(k)))
+        metric = views + 5 * interactions
+        cohorts[bucket].append(metric)
         theme = theme_of(entry)
         if theme:
-            records.append((theme, bucket, views))
+            records.append((theme, bucket, metric))
     scores = collections.defaultdict(list)
     for theme, bucket, views in records:
         group = cohorts[bucket]
@@ -88,6 +90,30 @@ def performance(report, schedule, now):
             if med > 0:
                 scores[theme].append(min(3, views / med))
     return {k: statistics.median(v) for k, v in scores.items() if len(v) >= 3}, "fresh"
+
+def experiment_preference(report, schedule, now):
+    if not isinstance(report,dict): return None
+    captured=parse_time(report.get("collected_at"))
+    if not captured or not dt.timedelta(0)<=now-captured<=dt.timedelta(days=2): return None
+    entries={x["id"]:x for x in schedule["threads"]}
+    groups=collections.defaultdict(list)
+    for row in report.get("posts",[]):
+        x=entries.get(row.get("schedule_id"),{})
+        variant=x.get("auto_experiment")
+        m=row.get("root_lifetime") or {}
+        age=row.get("age_hours")
+        if variant not in (0,1) or not numeric(age) or not 24<=age<=168 or not numeric(m.get("views")): continue
+        score=m["views"]+5*sum(m.get(k,0) for k in ("likes","replies","reposts","quotes") if numeric(m.get(k)))
+        groups[(variant,x.get("auto_kind"),int(age//24))].append(score)
+    pairs=[]
+    for (v,k,a),xs in groups.items():
+        ys=groups.get((1,k,a),[])
+        if v==0 and len(xs)>=3 and len(ys)>=3:
+            p,q=statistics.median(xs),statistics.median(ys)
+            if max(p,q)>0: pairs.append((q-p)/max(p,q))
+    if len(pairs)<3: return None
+    m=statistics.median(pairs)
+    return 1 if m>=0.2 else (0 if m<=-0.2 else None)
 
 def product_mix(sales, today):
     # Baseline: 10 AI and 4 Excel long threads per week. Only separately
@@ -120,7 +146,7 @@ def product_mix(sales, today):
         return 1, "ai_attributed_conversion_test"
     return 2, "baseline_no_clear_conversion_winner"
 
-def plan(schedule, bank, report, sales, now, dry):
+def plan(schedule, bank, report, sales, now, dry, blocked_links=()):
     today = now.astimezone(TZ).date()
     old = schedule["threads"]
     if not isinstance(old, list) or len({x["id"] for x in old}) != len(old):
@@ -129,8 +155,8 @@ def plan(schedule, bank, report, sales, now, dry):
     if any(d is None for d in dates):
         raise ValueError("Schedule contains invalid timestamps.")
     latest = max((d.astimezone(TZ).date() for d in dates), default=today-dt.timedelta(days=1))
-    pending_dates = {d.astimezone(TZ).date() for x,d in zip(old,dates) if x.get("status") in ("pending","partial")}
-    if not dry and all(today+dt.timedelta(days=i) in pending_dates for i in range(1,7)):
+    pending_dates = collections.Counter(d.astimezone(TZ).date() for x,d in zip(old,dates) if x.get("status") in ("pending","partial"))
+    if not dry and all(pending_dates[today+dt.timedelta(days=i)] >= 5 for i in range(1,7)):
         return [], {"status":"coverage_already_sufficient"}
     earliest = today if now.astimezone(TZ).time() < dt.time(8,45) else today + dt.timedelta(days=1)
     start = max(latest + dt.timedelta(days=1), earliest)
@@ -138,6 +164,7 @@ def plan(schedule, bank, report, sales, now, dry):
         return [], {"status":"future_schedule_already_exists"}
     scores, insight_status = performance(report, schedule, now)
     excel_per_kind, sales_decision = product_mix(sales, today)
+    preferred=experiment_preference(report,schedule,now)
     # Each day has one free and one contextual paid CTA. Space Excel offers
     # across the week; cap its shift to two additional long-form posts.
     free_excel = {1,4} if excel_per_kind == 2 else ({2} if excel_per_kind == 1 else {0,2,5})
@@ -188,12 +215,18 @@ def plan(schedule, bank, report, sales, now, dry):
         day_seen = set()
         free_product = "excel" if i in free_excel else "ai"
         paid_product = "excel" if i in paid_excel else "ai"
+        # Alternate controlled timing / offer-order tests while preserving five posts daily.
+        experiment = (day.toordinal() // 7 + i) % 2 if preferred is None else (1-preferred if i in (2,5) else preferred)
+        evening = "18:30" if experiment else "18:00"
+        late = "22:30" if experiment else "22:00"
+        offers = [(free_product,"free"),(paid_product,"paid")]
+        if experiment: offers.reverse()
         formats = [
             ("09:00","short","ai",None),
             ("13:00","question","excel" if i%3==1 else "ai",None),
-            ("18:00","long",free_product,"free"),
-            ("20:30","short","excel" if i%3==0 else "ai",None),
-            ("22:00","long",paid_product,"paid"),
+            (evening,"long",*offers[0]),
+            ("21:00" if experiment else "20:30","short","excel" if i%3==0 else "ai",None),
+            (late,"long",*offers[1]),
         ]
         for slot,kind,product,offer in formats:
             lesson, posts, actual_kind = choose(product,kind,day_seen)
@@ -205,10 +238,13 @@ def plan(schedule, bank, report, sales, now, dry):
             occupied.add(stamp.astimezone(dt.timezone.utc))
             item = {"id":entry_id,"publish_at":stamp.isoformat(),"status":"pending",
                     "type":"thread" if kind=="long" else "single","posts":posts,
-                    "auto_lesson":lesson["id"],"auto_kind":actual_kind,"auto_theme":lesson["theme"],"auto_product":product}
+                    "auto_lesson":lesson["id"],"auto_kind":actual_kind,"auto_theme":lesson["theme"],"auto_product":product,"auto_experiment":experiment,"auto_offer":offer}
             if offer:
                 utm = urlencode({"utm_source":"threads","utm_medium":"organic_social","utm_campaign":f"weekly_{start:%Y%m%d}","utm_content":entry_id})
-                item["cta"] = CTA[(product,offer)] + LINKS[(product,offer)] + "?" + utm
+                if product+"_"+offer in blocked_links:
+                    item["cta"] = "Save this practical checklist and test one step in your own work."
+                else:
+                    item["cta"] = CTA[(product,offer)] + LINKS[(product,offer)] + "?" + utm
                 item["cta_fallback"] = "Explore the resource through my profile if a useful next step for you."
                 if len(item["cta"])>500 or len(posts)<5:
                     raise ValueError("Long thread/CTA validation failed.")
@@ -217,7 +253,7 @@ def plan(schedule, bank, report, sales, now, dry):
         raise ValueError("Expected five posts per day for seven days.")
     return new, {"status":"planned","start_date":str(start),"end_date":str(start+dt.timedelta(days=6)),
                  "new_posts":len(new),"sales_decision":sales_decision,"insight_status":insight_status,
-                 "topic_scores":scores,"product_post_counts":dict(count_product),"theme_counts":dict(count_theme),
+                 "topic_scores":scores,"product_post_counts":dict(count_product),"theme_counts":dict(count_theme),"experiment":"time_and_offer_order; engagement weighted theme selection; no inferred sales","preferred_variant":preferred,
                  "remaining_long_lessons":{p:sum(l["product"]==p and (l["id"],"long") not in used for l in lessons) for p in ("ai","excel")}}
 
 def request(path, token, method="GET", payload=None, accept="application/vnd.github+json"):
@@ -262,13 +298,15 @@ def main():
     now=dt.datetime.now(dt.timezone.utc)
     report,_=get_file(DST,"reports/latest.json",private,optional=True)
     sales,_=get_file(DST,"sales/latest.json",private,optional=True)
+    maintenance,_=get_file(DST,"health/maintenance.json",private,optional=True)
+    blocked_links={k for k,v in (maintenance or {}).get("link_failure_streak",{}).items() if v>=2}
     bank=json.loads(Path("weekly-content-bank.json").read_text(encoding="utf-8"))
     # Read schedule fresh and use a compare-and-swap SHA. No other existing
     # posts or top-level settings are modified.
     schedule,sha=get_file(SRC,"schedule.json",source)
     before=copy.deepcopy(schedule)
     try:
-        new,summary=plan(schedule,bank,report,sales,now,dry)
+        new,summary=plan(schedule,bank,report,sales,now,dry,blocked_links)
     except ValueError:
         summary={"status":"planning_blocked","reason":"Fresh content bank or schedule validation needs review."}
         new=[]
