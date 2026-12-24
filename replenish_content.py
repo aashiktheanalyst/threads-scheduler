@@ -226,19 +226,19 @@ def setup_model(folder):
         proc.terminate()
         raise
 
-def model_lesson(case,history):
+def model_lesson(case,history,grounded):
     prompt=(
       "Write exactly one original practical English educational Threads lesson for a small-business owner or analyst. "
       "The only facts you may rely on are the public practice scenario below and ordinary spreadsheet/workflow principles. "
       "Use a hypothetical exercise, not a true story, testimonial, revenue claim, price, product claim, or promise. "
       "No CTA, links, hashtags, personal details, passwords, code, formulas, legal, investment, or medical advice. "
-      "Give a strong specific opening hook (25-160 characters), exactly four DIFFERENT actionable steps, each 55-145 characters "
-      "starting with a verb (e.g. Check, Create, Compare, Review), and one specific question ending in ?. "
-      "Show an actual input, rule, exception and validation. No generic motivational copy. "
-      "Avoid the previously used hooks below and choose a different practical angle. "
-      "Return only JSON object {\"hook\":\"...\",\"steps\":[\"...\",\"...\",\"...\",\"...\"],\"question\":\"...?\"}. "
+      "Write only a strong specific opening hook (25-160 characters) and one useful discussion question ending in ?. "
+      "The four verified practical steps below are fixed and must not be rewritten or contradicted. "
+      "Avoid previously used hooks; no generic motivational copy. "
+      "Return only JSON object {\"hook\":\"...\",\"question\":\"...?\"}. "
       "/no_think\n"
       +json.dumps({k:v for k,v in case.items() if k!="id"},ensure_ascii=False)
+      +"\nVerified instructional steps: "+json.dumps(grounded["steps"],ensure_ascii=False)
       +"\nPreviously used hooks: "+json.dumps(history[-6:],ensure_ascii=False))
     payload={"model":"local","messages":[{"role":"system","content":"You are a careful practical educator. Output JSON only; do not invent evidence."},
                                          {"role":"user","content":prompt}],
@@ -248,7 +248,14 @@ def model_lesson(case,history):
     with urllib.request.urlopen(req,timeout=100) as res:
         out=json.load(res)
     raw=out["choices"][0]["message"]["content"]
-    return json.loads(raw)
+    result=json.loads(raw)
+    if not isinstance(result,dict): raise ValueError("Model output is not an object.")
+    return {"hook":result.get("hook"),"question":result.get("question"),"steps":grounded["steps"]}
+
+def paired_lesson(a,b):
+    return {"hook":f"Two practical checks to compare: {a['scenario']} and {b['scenario']}.",
+            "steps":[sentence(a["rule"]),sentence(a["validation"]),sentence(b["rule"]),sentence(b["validation"])],
+            "question":f"Which would you improve first: {a['scenario']} or {b['scenario']}?"}
 
 def generate(force=False,no_model=False):
     bank=read(BANK); schedule=read(SCHEDULE); cases=read(CASES)["cases"]
@@ -278,7 +285,10 @@ def generate(force=False,no_model=False):
                         if added>=wanted or time.monotonic()-started>720 or model_failed: break
                         history=[l["hook"] for l in existing+accepted if l.get("case_id")==case["id"]]
                         try:
-                            candidate=wrap(case,model_lesson(case,history),"local_model")
+                            available=[card_lesson(case,angle) for angle in range(3)]
+                            anchor=next((g for g in available if not any(len(l.get("steps",[]))==4 and all(similar(x,y) for x,y in zip(g["steps"],l["steps"])) for l in existing+accepted)),None)
+                            if anchor is None: continue
+                            candidate=wrap(case,model_lesson(case,history,anchor),"local_model")
                         except (TimeoutError,OSError,HTTPError):
                             model_failed=True
                             break
@@ -295,6 +305,18 @@ def generate(force=False,no_model=False):
                         if candidate and eligible(candidate,existing+accepted):
                             accepted.append(candidate); added+=1
                     if added>=wanted: break
+                if added<wanted:
+                    # Combine related but different grounded cases as comparison exercises.
+                    # Keep this reserve for when the single-case lessons are depleted.
+                    paired=set()
+                    candidates=[(a,b) for ix,a in enumerate(group) for b in group[ix+1:] if a["theme"]==b["theme"]]
+                    candidates.sort(key=lambda ab:(counts[ab[0]["id"]]+counts[ab[1]["id"]],ab[0]["id"],ab[1]["id"]))
+                    for a,b in candidates:
+                        if added>=wanted: break
+                        if a["id"] in paired or b["id"] in paired: continue
+                        candidate=wrap(a,paired_lesson(a,b),"grounded_scenario")
+                        if candidate and eligible(candidate,existing+accepted):
+                            accepted.append(candidate); added+=1; paired.update((a["id"],b["id"]))
                 if added<wanted:
                     print("A reserve target could not be fully met. Validated lessons only will be appended.")
         finally:
