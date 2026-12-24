@@ -2829,7 +2829,7 @@
     {
       "id": "v23a",
       "publish_at": "2026-12-24T09:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "If your January goal is to learn Excel, decide what you want to be able to do instead.",
         "Week one: clean a messy table and verify the totals.",
@@ -2838,7 +2838,17 @@
         "Week four: practise SQL and explain your project out loud as if you're in an interview."
       ],
       "cta": "If you want the exercises and projects ready to go, I made a $4.99 Starter Kit with Excel, SQL, dashboards and career preparation resources.\nhttps://aashik22.gumroad.com/l/DataanalystStarterKit",
-      "cta_fallback": "Which part of this would you find hardest to do on your own?"
+      "cta_fallback": "Which part of this would you find hardest to do on your own?",
+      "published_ids": [
+        "17982811914169772",
+        "18152246305576842",
+        "18087662300415507",
+        "18094342946317156",
+        "18479019088186274"
+      ],
+      "cta_id": "18131385476294197",
+      "cta_used": "link",
+      "published_at": "2026-12-24T03:45:47+00:00"
     },
     {
       "id": "v23b",

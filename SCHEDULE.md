@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**27 pending, 326 published**
+**26 pending, 327 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Thu 24 Dec 09:00 | v23a | thread | pending | If your January goal is to learn Excel, decide what you want to be abl | link (live) |
 | Thu 24 Dec 11:30 | ai26-24-q1 | single | pending | What tool do you already use but wish you understood better? | none |
 | Thu 24 Dec 12:00 | ai26-24-3 | thread | pending | My analyst experience shaped how I think about tools. | none |
 | Thu 24 Dec 13:00 | v23b | thread | pending | December 31 is a date, not a verdict on the person you've been all yea | none |
@@ -40,6 +39,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Thu 24 Dec 09:00 | v23a | thread | published | If your January goal is to learn Excel, decide what you want to be abl | link (live) |
 | Thu 24 Dec 07:00 | ai26-24-x1 | thread | published | Don't compare automation tools by how many features their websites lis | none |
 | Thu 24 Dec 05:00 | ai26-24-2 | thread | published | How to choose an AI or automation tool without wasting money. | none |
 | Thu 24 Dec 03:00 | ai26-24-1 | thread | published | You don't need the perfect productivity setup for the new year. | none |
