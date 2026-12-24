@@ -5586,14 +5586,16 @@
     {
       "id": "ai26-25-1",
       "publish_at": "2026-12-25T03:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "posts": [
         "Your 2027 advantage is not learning every new AI tool.",
         "It is learning how to recognize repetitive work, break it into steps and build a process you can explain.",
         "Tools will change. The habit of defining an input, action, output and check is useful across many tools.",
         "Start with a task that matters to you. A small working system is a more useful goal than a long list of AI bookmarks."
       ],
-      "published_ids": []
+      "published_ids": [
+        "18201802021394255"
+      ]
     },
     {
       "id": "ai26-25-2",
