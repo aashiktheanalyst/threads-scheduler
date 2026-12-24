@@ -10,7 +10,7 @@ on:
         description: Audit without dispatching or backing up production state
   push:
     branches: [main]
-    paths: [".github/workflows/maintenance.yml", "preventive_maintenance.py"]
+    paths: [".github/workflows/maintenance.yml", "preventive_maintenance.py", "system_selftest.py"]
 permissions:
   contents: read
   actions: write
@@ -26,6 +26,8 @@ jobs:
         with:
           ref: main
           persist-credentials: false
+      - name: Run offline regression tests
+        run: python system_selftest.py
       - name: Generate restricted reporting token
         id: report-token
         uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e
