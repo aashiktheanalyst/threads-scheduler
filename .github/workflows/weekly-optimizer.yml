@@ -1,0 +1,43 @@
+name: Weekly content optimization
+on:
+  schedule:
+    # Friday morning, with Saturday catch-up; both avoid the normal publish window.
+    - cron: "3 2 * * 5,6"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Validate and preview only (recommended for tests)
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths: [".github/workflows/weekly-optimizer.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: publish
+  cancel-in-progress: false
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read trusted scheduler code
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Generate restricted reporting repository token
+        id: report-token
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: Iv23liJ3dTIvtVBX2Fr5
+          private-key: ${{ secrets.THREADS_ANALYTICS_APP_PRIVATE_KEY }}
+          owner: aashiktheanalyst
+          repositories: threads-sales-analytics
+          permission-contents: write
+      - name: Optimize next week without paid AI
+        env:
+          SOURCE_TOKEN: ${{ github.token }}
+          REPORT_TOKEN: ${{ steps.report-token.outputs.token }}
+          DRY_RUN: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        run: python weekly_optimizer.py
