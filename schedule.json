@@ -2875,7 +2875,7 @@
     {
       "id": "v23c",
       "publish_at": "2026-12-24T18:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "cta": "The CV template, completed example, writing guide and interview prep are now included in my $4.99 Excel & Data Analyst Starter Kit, alongside practical Excel and SQL exercises.\nhttps://aashik22.gumroad.com/l/DataanalystStarterKit",
       "posts": [
         "Ten minutes spent clarifying your CV can be more useful than ten more minutes changing its colours.\n\n1. minutes 1 to 3: read the ad",
@@ -2893,7 +2893,8 @@
         "18035843936684464"
       ],
       "cta_id": "18152398228601147",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2026-12-24T13:08:32+00:00"
     },
     {
       "id": "v23e",
