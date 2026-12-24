@@ -11,7 +11,7 @@ on:
         default: true
   push:
     branches: [main]
-    paths: [".github/workflows/weekly-optimizer.yml"]
+    paths: [".github/workflows/weekly-optimizer.yml", "weekly_optimizer.py"]
 permissions:
   contents: write
 concurrency:
