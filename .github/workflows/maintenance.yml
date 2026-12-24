@@ -1,0 +1,43 @@
+name: Preventive maintenance
+on:
+  schedule:
+    - cron: "11 3 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        type: boolean
+        default: true
+        description: Audit without dispatching or backing up production state
+  push:
+    branches: [main]
+    paths: [".github/workflows/maintenance.yml", "preventive_maintenance.py"]
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: preventive-maintenance
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Generate restricted reporting token
+        id: report-token
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e
+        with:
+          client-id: Iv23liJ3dTIvtVBX2Fr5
+          private-key: ${{ secrets.THREADS_ANALYTICS_APP_PRIVATE_KEY }}
+          owner: aashiktheanalyst
+          repositories: threads-sales-analytics
+          permission-contents: write
+      - name: Audit and preserve continuity
+        env:
+          SOURCE_TOKEN: ${{ github.token }}
+          REPORT_TOKEN: ${{ steps.report-token.outputs.token }}
+          DRY_RUN: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        run: python preventive_maintenance.py
