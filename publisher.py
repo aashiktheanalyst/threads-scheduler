@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import subprocess
 import time
 import urllib.error
 import urllib.parse
@@ -161,6 +162,42 @@ def validate(d=None, quiet=False):
     return bad
 
 
+# ---------- Durable publication checkpoint ----------
+JOURNAL = Path("publish-journal.json")
+DURABLE = os.environ.get("DURABLE_PUBLISH") == "1"
+
+def journal():
+    return json.loads(JOURNAL.read_text()) if JOURNAL.exists() else {}
+
+def checkpoint(d, value):
+    if not DURABLE:
+        return
+    JOURNAL.write_text(json.dumps(value, indent=2)+"\n", encoding="utf-8")
+    save(d)
+    subprocess.run(["git","add","--",str(FILE),str(JOURNAL)],check=True)
+    if subprocess.run(["git","diff","--cached","--quiet"]).returncode:
+        subprocess.run(["git","commit","-m","Checkpoint publication state"],check=True)
+        subprocess.run(["git","pull","--rebase","origin","main"],check=True)
+        subprocess.run(["git","push","origin","HEAD:main"],check=True)
+
+def guarded_publish(d, t, kind, publish):
+    if not DURABLE:
+        return publish()
+    value=journal()
+    if t["id"] in value:
+        raise RuntimeError("Uncertain publication requires reconciliation")
+    value[t["id"]]={"part":kind,"started_at":datetime.now(timezone.utc).isoformat()}
+    checkpoint(d,value)
+    return publish()
+
+def confirmed(d,t):
+    if DURABLE:
+        value=journal()
+        value.pop(t["id"],None)
+        checkpoint(d,value)
+    else:
+        save(d)
+
 # ---------- Threads API ----------
 def call(method, path, token, params=None):
     params = dict(params or {})
@@ -176,7 +213,7 @@ def call(method, path, token, params=None):
         with urllib.request.urlopen(req, timeout=30) as r:
             return json.loads(r.read())
     except urllib.error.HTTPError as e:
-        raise RuntimeError(f"HTTP {e.code}: {e.read().decode(errors='replace')[:300]}") from None
+        raise RuntimeError(f"Threads API HTTP {e.code}") from None
 
 
 def publish_text(user_id, token, text, reply_to=None):
@@ -219,8 +256,9 @@ def publish_carousel(user_id, token, images, caption):
 def run(dry=False):
     d = load()
     now = datetime.now(timezone.utc)
+    held = journal() if DURABLE and not dry else {}
     due = sorted(
-        (t for t in d["threads"]
+        (t for t in d["threads"] if t["id"] not in held
          if t["status"] in ("pending", "partial") and parse_ts(t["publish_at"]) <= now),
         key=lambda t: t["publish_at"],
     )
@@ -233,6 +271,10 @@ def run(dry=False):
         return 1
     user_id, failed = None, False
     for t in due[:MAX_PER_RUN]:
+        if DURABLE and t["id"] in journal() and not dry:
+            print("Publication held for duplicate protection.", file=sys.stderr)
+            failed = True
+            continue
         late = now - parse_ts(t["publish_at"])
         if t["status"] == "pending" and late > timedelta(hours=MAX_LATE_HOURS):
             t["status"] = "missed"
@@ -253,31 +295,34 @@ def run(dry=False):
             ids = t.setdefault("published_ids", [])
             if t.get("type") == "carousel":
                 if not ids:
-                    ids.append(publish_carousel(user_id, token, t["images"], t.get("caption", "")))
+                    ids.append(guarded_publish(d,t,"carousel",lambda: publish_carousel(user_id, token, t["images"], t.get("caption", ""))))
                     t["status"] = "partial"
-                    save(d)
+                    confirmed(d,t)
             else:
                 while len(ids) < len(t["posts"]):
                     reply_to = ids[-1] if ids else None
-                    new_id = publish_text(user_id, token, t["posts"][len(ids)], reply_to)
+                    new_id = guarded_publish(d,t,"part-"+str(len(ids)),lambda: publish_text(user_id, token, t["posts"][len(ids)], reply_to))
                     ids.append(new_id)
                     t["status"] = "partial"
-                    save(d)
+                    confirmed(d,t)
             cta = resolve_cta(t)
             if cta and not t.get("cta_id"):
                 time.sleep(CTA_DELAY)
-                t["cta_id"] = publish_text(user_id, token, cta, ids[-1])
+                t["cta_id"] = guarded_publish(d,t,"cta",lambda: publish_text(user_id, token, cta, ids[-1]))
                 t["cta_used"] = "link" if "http" in cta else "fallback"
+                confirmed(d,t)
             t["status"] = "published"
             t["published_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
             t.pop("last_error", None)
             save(d)
             print(f"{t['id']}: published")
         except Exception as e:  # keep going, retry next run
-            t["last_error"] = str(e)[:300]
+            t["last_error"] = "Publication failed; check workflow health."
             save(d)
-            print(f"{t['id']}: FAILED {e}", file=sys.stderr)
+            print("Publication failed; see workflow health.", file=sys.stderr)
             failed = True
+            if DURABLE:
+                return 1
     return 1 if failed else 0
 
 
