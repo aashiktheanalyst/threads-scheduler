@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**25 pending, 328 published**
+**58 pending, 330 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Thu 24 Dec 12:00 | ai26-24-3 | thread | pending | My analyst experience shaped how I think about tools. | none |
-| Thu 24 Dec 13:00 | v23b | thread | pending | December 31 is a date, not a verdict on the person you've been all yea | none |
 | Thu 24 Dec 14:00 | ai26-24-q2 | single | pending | What would make you confident enough to pay for an automation learning | none |
 | Thu 24 Dec 16:00 | ai26-24-x2 | thread | pending | You don't need a huge workspace makeover to feel organised. | none |
 | Thu 24 Dec 18:00 | v23c | thread | pending | Ten minutes spent clarifying your CV can be more useful than ten more  | link (live) |
@@ -33,11 +31,48 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 | Fri 25 Dec 21:00 | v24d | carousel | pending | Before sending an application, run this short check. Clear information | none |
 | Fri 25 Dec 22:00 | ai26-25-5 | thread | pending | Your next year doesn't have to be another year of manually repeating t | link (live) |
 | Fri 25 Dec 23:00 | v24e | single | pending | Before making a new-year money goal, look at the year that actually ha | none |
+| Sat 26 Dec 09:00 | sale26-1-1 | single | pending | If you answer the same customer question 10 times a day, stop writing  | none |
+| Sat 26 Dec 13:00 | sale26-1-2 | single | pending | Quick Excel test: your sales list has 200 rows. You need the total for | none |
+| Sat 26 Dec 18:00 | sale26-1-3 | thread | pending | I once found a tool that only let me schedule 15 posts a month for fre | link (live) |
+| Sat 26 Dec 20:30 | sale26-1-4 | single | pending | What task would you gladly never do manually again: answering FAQs, ch | none |
+| Sat 26 Dec 22:00 | sale26-1-5 | thread | pending | If you're already using ChatGPT but still do every business task manua | link (live) |
+| Sun 27 Dec 09:00 | sale26-2-1 | single | pending | An Excel formula that returns the wrong answer can be worse than an er | none |
+| Sun 27 Dec 13:00 | sale26-2-2 | single | pending | Try this before automating your inbox: write down the 3 questions you  | none |
+| Sun 27 Dec 18:00 | sale26-2-3 | thread | pending | Over 500 people downloaded my free Excel and Data Analyst Survival She | link (live) |
+| Sun 27 Dec 20:30 | sale26-2-4 | single | pending | If you were given a messy Excel file in an interview tomorrow, which p | none |
+| Sun 27 Dec 22:00 | sale26-2-5 | thread | pending | If you have watched dozens of Excel tutorials but still don't know wha | link (live) |
+| Mon 28 Dec 09:00 | sale26-3-1 | single | pending | A simple way to stop losing track of leads: | none |
+| Mon 28 Dec 13:00 | sale26-3-2 | single | pending | Before buying an AI tool, calculate the cost of the task first. | none |
+| Mon 28 Dec 18:00 | sale26-3-3 | thread | pending | The good thing about learning automation as a beginner is that you don | link (live) |
+| Mon 28 Dec 20:30 | sale26-3-4 | single | pending | If AI could remove just one hour of repetitive work from your week, wh | none |
+| Mon 28 Dec 22:00 | sale26-3-5 | thread | pending | A small business doesn't need an expensive AI stack to get started. It | link (live) |
+| Tue 29 Dec 09:00 | sale26-4-1 | single | pending | If XLOOKUP gives you #N/A even though the customer exists, check for h | none |
+| Tue 29 Dec 13:00 | sale26-4-2 | single | pending | SQL practice for today: which products sold more than 10 times? | none |
+| Tue 29 Dec 18:00 | sale26-4-3 | thread | pending | A portfolio project doesn't need a famous brand or a huge dataset. It  | link (live) |
+| Tue 29 Dec 20:30 | sale26-4-4 | single | pending | What's the last Excel tutorial you watched but still haven't tried on  | none |
+| Tue 29 Dec 22:00 | sale26-4-5 | thread | pending | Most beginners don't need a bigger list of things to learn. They need  | link (live) |
+| Wed 30 Dec 09:00 | sale26-5-1 | single | pending | Copy this prompt into ChatGPT with a fictional example first: | none |
+| Wed 30 Dec 13:00 | sale26-5-2 | single | pending | One rule I learned from reporting: if five people send five versions o | none |
+| Wed 30 Dec 18:00 | sale26-5-3 | thread | pending | If you're manually sending the same invoice reminder over and over, tr | link (live) |
+| Wed 30 Dec 20:30 | sale26-5-4 | single | pending | Business owners: what's harder right now, finding customers or keeping | none |
+| Wed 30 Dec 22:00 | sale26-5-5 | thread | pending | Automation shouldn't mean spending your weekend watching another ten t | link (live) |
+| Thu 31 Dec 09:00 | sale26-6-1 | single | pending | Your first Excel portfolio project in 2027 can start with three questi | none |
+| Thu 31 Dec 13:00 | sale26-6-2 | single | pending | Never tell an interviewer you know every Excel formula. Nobody needs t | none |
+| Thu 31 Dec 16:00 | sale26-6-3 | thread | pending | When I worked with reports, the hardest part wasn't creating charts. I | link (live) |
+| Thu 31 Dec 19:00 | sale26-6-5 | thread | pending | If you want to become better at Excel next year, don't make your goal  | link (live) |
+| Thu 31 Dec 22:00 | sale26-6-4 | single | pending | If you're planning to improve your Excel skills next year, what's your | none |
+| Fri 01 Jan 09:00 | sale26-7-1 | single | pending | Before you set a productivity goal for 2027, look at one task you did  | none |
+| Fri 01 Jan 13:00 | sale26-7-2 | single | pending | A useful AI workflow has four parts: a clear task, reliable inputs, a  | none |
+| Fri 01 Jan 18:00 | sale26-7-3 | thread | pending | My free AI automation guide and the paid Blueprint have different purp | link (live) |
+| Fri 01 Jan 20:30 | sale26-7-4 | single | pending | What's one process you'd like to have working better by the end of Jan | none |
+| Fri 01 Jan 22:00 | sale26-7-5 | thread | pending | If you're tired of going into each new year with the same repetitive w | link (live) |
 
 ## Published and past
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Thu 24 Dec 13:00 | v23b | thread | published | December 31 is a date, not a verdict on the person you've been all yea | none |
+| Thu 24 Dec 12:00 | ai26-24-3 | thread | published | My analyst experience shaped how I think about tools. | none |
 | Thu 24 Dec 11:30 | ai26-24-q1 | single | published | What tool do you already use but wish you understood better? | none |
 | Thu 24 Dec 09:00 | v23a | thread | published | If your January goal is to learn Excel, decide what you want to be abl | link (live) |
 | Thu 24 Dec 07:00 | ai26-24-x1 | thread | published | Don't compare automation tools by how many features their websites lis | none |

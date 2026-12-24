@@ -2853,7 +2853,7 @@
     {
       "id": "v23b",
       "publish_at": "2026-12-24T13:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "December 31 is a date, not a verdict on the person you've been all year.\n\n1. Nothing about the date is magic",
         "The year ends and you're suddenly meant to have a summary and a plan. It's a Thursday or a Saturday like any other.",
@@ -2861,7 +2861,16 @@
         "3. Skip the grand resolution\n\nBig promises on Jan 1 mostly fade by February. Choose one small change you could keep on your worst day.",
         "4. Let some things stay unfinished\n\nNot every goal needs closing before midnight. A project can roll into January without it meaning anything bad.",
         "5. Be kind about the scoreboard\n\nYou're not behind, you're mid-story. Rest a bit and let next year start slowly."
-      ]
+      ],
+      "published_ids": [
+        "18029257646945460",
+        "18115507208628225",
+        "18035142044863230",
+        "18110663138200253",
+        "18110052839013975",
+        "18085840952465157"
+      ],
+      "published_at": "2026-12-24T07:43:22+00:00"
     },
     {
       "id": "v23c",
@@ -5473,13 +5482,20 @@
     {
       "id": "ai26-24-3",
       "publish_at": "2026-12-24T12:00:00+05:30",
-      "status": "pending",
+      "status": "published",
       "posts": [
         "My analyst experience shaped how I think about tools.",
         "Excel, Power BI and SQL each solved different problems for me. Knowing when to use one was as important as knowing the commands.",
         "A familiar spreadsheet sometimes answered a question faster than building a new dashboard. In other cases, a repeatable data pipeline was more useful.",
         "Don't feel behind because you don't know every AI platform. Start with the problem and learn what is needed to solve it."
-      ]
+      ],
+      "published_ids": [
+        "18115384100300304",
+        "18122799080107501",
+        "18119409167125881",
+        "18059658923823976"
+      ],
+      "published_at": "2026-12-24T07:42:22+00:00"
     },
     {
       "id": "ai26-24-4",
