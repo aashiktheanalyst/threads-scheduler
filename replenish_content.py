@@ -47,7 +47,7 @@ ACTION = re.compile(r"^(?:start|choose|list|record|create|keep|check|compare|"
                     r"extract|propose|route|categorize|draft|summarize|"
                     r"classify|highlight|count|treat|decide|combine|"
                     r"show|describe|label|limit|retain|save|"
-                    r"design|examine|reconcile|observe|simulate)\b", re.I)
+                    r"design|examine|reconcile|observe|simulate|change|calculate|exclude|convert)\b", re.I)
 
 def read(path):
     return json.loads(path.read_text(encoding="utf-8"))
@@ -120,7 +120,7 @@ def card_lesson(case,angle):
     elif angle==1:
         hook=f"Practise {s} using a small sample before you build a full solution."
         steps=[sentence(f"Create a fictional sample of {inp}"),
-               sentence(f"Include a normal record and a deliberate exception: {exc}") if False else sentence(f"Test a normal record and a deliberate exception involving {exc}"),
+               sentence(f"Test a normal record and a deliberate exception involving {exc}"),
                sentence(rule),
                sentence(f"Verify the result against the source: {lower_first(check)}")]
         question=f"Which test would you run first to check your approach to {s}?"
