@@ -1,0 +1,67 @@
+name: Replenish educational content bank
+on:
+  schedule:
+    # Wednesday and Sunday; reserve check before Friday optimizer.
+    - cron: "37 2 * * 0,3"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Generate a small validation batch even when reserve is sufficient
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: [".github/workflows/replenish-content.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: content-bank-replenishment
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    permissions:
+      contents: read
+    outputs:
+      candidates: ${{ steps.compose.outputs.candidates }}
+    steps:
+      - name: Read public lesson and scenario data
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Replenish from local model or grounded fallback
+        id: compose
+        env:
+          FORCE_BATCH: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.force) }}
+        run: |
+          if [ "$FORCE_BATCH" = true ]; then
+            python replenish_content.py --force
+          else
+            python replenish_content.py
+          fi
+  save:
+    needs: generate
+    if: needs.generate.outputs.candidates != '' && needs.generate.outputs.candidates != 'W10='
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Read current trusted content bank
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+      - name: Independently validate and append lessons only
+        env:
+          CANDIDATES: ${{ needs.generate.outputs.candidates }}
+        run: |
+          python replenish_content.py --merge
+          git diff --quiet -- weekly-content-bank.json && exit 0
+          git config user.name "content-bank-bot"
+          git config user.email "content-bank-bot@users.noreply.github.com"
+          git add -- weekly-content-bank.json
+          git commit -m "Replenish practical education lessons"
+          git pull --rebase origin main
+          git push origin HEAD:main
