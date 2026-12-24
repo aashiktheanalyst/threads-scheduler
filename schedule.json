@@ -2884,7 +2884,8 @@
         "3. minutes 5 to 8: the bullets\n\nmove the three most relevant bullets to the top of each role. don't invent anything. just reorder what's true so the match is visible at a glance.",
         "4. minutes 8 to 10: save it right\n\nsave as a pdf, open the pdf, check nothing shifted. keep a master copy untouched, and put tailored copies in a folder named by company, so you know what you sent where."
       ],
-      "cta_fallback": "how long does one application take you right now?"
+      "cta_fallback": "how long does one application take you right now?",
+      "published_ids": []
     },
     {
       "id": "v23e",
