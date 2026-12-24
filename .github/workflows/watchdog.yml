@@ -1,0 +1,44 @@
+name: Workflow watchdog
+on:
+  schedule:
+    - cron: "47 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Audit only, without production retries
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths: [".github/workflows/watchdog.yml", "workflow_watchdog.py"]
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: workflow-watchdog
+  cancel-in-progress: false
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Read trusted watchdog
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Create restricted private reporting token
+        id: report-token
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e
+        with:
+          client-id: Iv23liJ3dTIvtVBX2Fr5
+          private-key: ${{ secrets.THREADS_ANALYTICS_APP_PRIVATE_KEY }}
+          owner: aashiktheanalyst
+          repositories: threads-sales-analytics
+          permission-contents: write
+      - name: Check and safely recover workflows
+        env:
+          SOURCE_TOKEN: ${{ github.token }}
+          REPORT_TOKEN: ${{ steps.report-token.outputs.token }}
+          DRY_RUN: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+          PROBE_DISPATCH: ${{ github.event_name == 'push' }}
+        run: python workflow_watchdog.py
