@@ -5510,7 +5510,7 @@
     {
       "id": "ai26-24-4",
       "publish_at": "2026-12-24T20:30:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "posts": [
         "The Blueprint's free and paid versions have different jobs.",
         "The free kit contains five modules, ten prompts, two trackers and a guided first exercise. It's useful on its own and includes previews.",
@@ -5518,7 +5518,9 @@
         "Compare the scope honestly. Choose the free version to start exploring, or the complete version if you want a broader learning path and more practice."
       ],
       "cta": "If you recognise this problem, start with the task audit and first workflow exercise in my Quick-Start Kit. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
-      "published_ids": []
+      "published_ids": [
+        "18128349100977425"
+      ]
     },
     {
       "id": "ai26-24-5",
