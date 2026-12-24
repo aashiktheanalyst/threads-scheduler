@@ -6611,7 +6611,7 @@
     {
       "id": "ai26-24-x3",
       "publish_at": "2026-12-24T19:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "posts": [
         "You can evaluate a learning resource before buying the full version.",
         "Choose one exercise. Check whether it explains the problem, gives clear steps and helps you verify what you produced.",
@@ -6626,7 +6626,8 @@
         "18151437478588290"
       ],
       "cta_id": "17950528020384351",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2026-12-24T14:05:56+00:00"
     },
     {
       "id": "ai26-25-x1",
