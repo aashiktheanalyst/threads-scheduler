@@ -2899,14 +2899,15 @@
     {
       "id": "v23e",
       "publish_at": "2026-12-24T23:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "single",
       "posts": [
         "Rest isn't something you unlock when your list reaches zero. The list can wait while you take care of yourself."
       ],
       "published_ids": [
         "18112020554528063"
-      ]
+      ],
+      "published_at": "2026-12-24T17:58:48+00:00"
     },
     {
       "id": "v23d",
