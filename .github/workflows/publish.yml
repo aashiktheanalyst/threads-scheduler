@@ -15,13 +15,20 @@ jobs:
   run:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Configure checkpoint identity
+        run: |
+          git config user.name "scheduler"
+          git config user.email "scheduler@users.noreply.github.com"
       - name: Publish what is due
         run: python publisher.py run
         env:
+          DURABLE_PUBLISH: "1"
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
       - name: Refresh schedule view
         if: always()
@@ -32,4 +39,5 @@ jobs:
           git config user.name "scheduler"
           git config user.email "scheduler@users.noreply.github.com"
           git add schedule.json SCHEDULE.md
+          if [ -f publish-journal.json ]; then git add publish-journal.json; fi
           git diff --cached --quiet || (git commit -m "update schedule state" && git pull --rebase && git push)
