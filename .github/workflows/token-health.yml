@@ -1,0 +1,102 @@
+name: Threads token health
+on:
+  workflow_dispatch:
+    inputs:
+      renew_now:
+        description: Renew a valid long-lived token now (requires rotator secret)
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 2 * * *"
+  push:
+    branches: [main]
+    paths: [".github/workflows/token-health.yml"]
+
+# Never overlap with publishing or another renewal.
+concurrency: publish
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check expiry, API quota and optional renewal
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.THREADS_SECRET_ROTATOR }}
+          RENEW_NOW: ${{ inputs.renew_now || false }}
+        run: |
+          python - <<'PY'
+          import json, os, subprocess, time
+          from datetime import datetime, timezone
+          from urllib.request import Request, urlopen
+          from urllib.parse import urlencode
+          from urllib.error import HTTPError
+
+          token = os.environ.get("THREADS_ACCESS_TOKEN", "")
+          if not token:
+              raise SystemExit("THREADS_ACCESS_TOKEN is missing.")
+          host = "https://graph.threads.net"
+          def get(path, params=None):
+              url = host + path + ("?" + urlencode(params) if params else "")
+              req = Request(url, headers={"Authorization": "Bearer " + token})
+              try:
+                  with urlopen(req, timeout=20) as response:
+                      return json.load(response)
+              except HTTPError as e:
+                  # Do not print URLs, response bodies, or credentials.
+                  print("API check returned HTTP", e.code)
+                  return {}
+              except Exception:
+                  print("API check could not complete.")
+                  return {}
+
+          def report(msg):
+              print(msg)
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+                  f.write(msg + "\n\n")
+
+          me = get("/v1.0/me", {"fields": "id"})
+          if not me.get("id"):
+              report("Token authentication could not be verified. Check Meta permissions or renew the token.")
+              raise SystemExit(1)
+          report("Token authentication: successful.")
+          meta = get("/debug_token", {"input_token": token}).get("data", {})
+          expires = meta.get("expires_at", 0)
+          remaining = None
+          if isinstance(expires, (int, float)) and expires > 0:
+              remaining = (expires - time.time()) / 86400
+              report("Token expires (UTC): " + datetime.fromtimestamp(expires, timezone.utc).isoformat())
+              report("Days remaining: %.1f" % remaining)
+          else:
+              report("Exact expiry unavailable with the current token permissions. Use Meta's access token debugger to confirm.")
+          q = get("/v1.0/me/threads_publishing_limit", {"fields": "quota_usage,config"})
+          for row in q.get("data", []):
+              conf = row.get("config", {})
+              used, total = row.get("quota_usage"), conf.get("quota_total")
+              if isinstance(used, (int, float)) and isinstance(total, (int, float)):
+                  report("Publishing API quota: %s of %s used in the configured window." % (used, total))
+          force = os.environ.get("RENEW_NOW", "").lower() == "true"
+          if not os.environ.get("GH_TOKEN"):
+              report("Automatic renewal is not configured. A repository-scoped Secrets: write credential is required.")
+              if force:
+                  raise SystemExit(1)
+          elif force or (remaining is not None and 0 < remaining <= 14):
+              # Meta only renews valid long-lived tokens. Store the replacement directly
+              # as a GitHub Actions secret; never write it to logs, artifacts or git.
+              result = get("/refresh_access_token", {"grant_type": "th_refresh_token", "access_token": token})
+              fresh = result.get("access_token")
+              if not fresh:
+                  report("Renewal was rejected by Meta. Existing GitHub secret has not been changed.")
+                  raise SystemExit(1)
+              print("::add-mask::" + fresh)
+              proc = subprocess.run(["gh", "secret", "set", "THREADS_ACCESS_TOKEN", "--repo", os.environ["GITHUB_REPOSITORY"]], input=fresh, text=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+              if proc.returncode != 0:
+                  report("Meta returned a refreshed token, but GitHub could not save it. Check rotator permissions.")
+                  raise SystemExit(1)
+              report("GitHub token secret renewed successfully. Validity in days: %.1f" % (result.get("expires_in", 0) / 86400))
+          else:
+              report("Renewal not needed or exact expiry unavailable; no credential was changed.")
+          PY
