@@ -1,0 +1,585 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "id": "case-001",
+      "product": "ai",
+      "theme": "workflow",
+      "scenario": "new service requests",
+      "input": "A form containing request type, request date and task owner",
+      "rule": "Assign a request ID and mark new submissions as awaiting review",
+      "exception": "Missing owner or repeated request ID",
+      "validation": "Compare the number of unique request IDs with the source submissions"
+    },
+    {
+      "id": "case-002",
+      "product": "ai",
+      "theme": "workflow",
+      "scenario": "appointment rescheduling",
+      "input": "An appointment register with reference ID, scheduled date and status",
+      "rule": "Change only the matching appointment after a confirmed new date",
+      "exception": "Two appointments with the same reference or no confirmed date",
+      "validation": "Verify that the old and updated date belong to the same appointment"
+    },
+    {
+      "id": "case-003",
+      "product": "ai",
+      "theme": "workflow",
+      "scenario": "stock reorder review",
+      "input": "A stock table with item ID, available quantity and reorder level",
+      "rule": "Create a review list when available quantity falls below its documented reorder level",
+      "exception": "Missing stock count or an unknown item ID",
+      "validation": "Compare flagged items with the verified stock table before ordering"
+    },
+    {
+      "id": "case-004",
+      "product": "ai",
+      "theme": "workflow",
+      "scenario": "file naming cleanup",
+      "input": "A folder of dated business documents with a document type and reference",
+      "rule": "Propose a consistent filename while preserving the original extension",
+      "exception": "A duplicate proposed filename or missing date",
+      "validation": "Check proposed names against the existing folder before renaming"
+    },
+    {
+      "id": "case-005",
+      "product": "ai",
+      "theme": "workflow",
+      "scenario": "daily task completion",
+      "input": "A task register with task ID, owner, due date and completion state",
+      "rule": "List only unfinished tasks due for review",
+      "exception": "A blank due date or overdue task already closed",
+      "validation": "Check each item against its status in the source register"
+    },
+    {
+      "id": "case-006",
+      "product": "ai",
+      "theme": "workflow",
+      "scenario": "supplier request approval",
+      "input": "A purchase request log with request ID, requested items and approval status",
+      "rule": "Route proposed requests to a reviewer without placing an order",
+      "exception": "An incomplete item list or approval status not yet recorded",
+      "validation": "Confirm review status and original request before any commitment"
+    },
+    {
+      "id": "case-007",
+      "product": "ai",
+      "theme": "workflow",
+      "scenario": "project handoff checklist",
+      "input": "A project record with deliverable list, reviewer and readiness status",
+      "rule": "Prepare a handoff checklist based on verified deliverables",
+      "exception": "A missing file or unverified readiness state",
+      "validation": "Match every deliverable to its source and reviewer before marking complete"
+    },
+    {
+      "id": "case-008",
+      "product": "ai",
+      "theme": "workflow",
+      "scenario": "meeting action tracking",
+      "input": "Meeting notes with action, agreed owner and due date",
+      "rule": "Extract only explicit action items into a reviewable list",
+      "exception": "A suggested action with no agreed owner or date",
+      "validation": "Compare each proposed task with the original notes before adding it"
+    },
+    {
+      "id": "case-009",
+      "product": "ai",
+      "theme": "workflow",
+      "scenario": "weekly team workload",
+      "input": "A register with tasks, assigned owners and current states",
+      "rule": "Group open tasks by owner without treating task counts as effort estimates",
+      "exception": "A task with two owners or unspecified status",
+      "validation": "Check unique task IDs and confirm reassignment with the appropriate person"
+    },
+    {
+      "id": "case-010",
+      "product": "ai",
+      "theme": "workflow",
+      "scenario": "new customer onboarding",
+      "input": "A customer onboarding checklist with request ID and completion flags",
+      "rule": "Identify the next incomplete checklist item for the team's review",
+      "exception": "An unchecked prerequisite or duplicate onboarding record",
+      "validation": "Review completed and incomplete steps against the checklist"
+    },
+    {
+      "id": "case-011",
+      "product": "ai",
+      "theme": "workflow",
+      "scenario": "shared document review",
+      "input": "A document log with version number, reviewer and review state",
+      "rule": "Flag documents awaiting review without replacing approved versions",
+      "exception": "Two different files claiming the same version",
+      "validation": "Compare the document reference and version before sending a reminder"
+    },
+    {
+      "id": "case-012",
+      "product": "ai",
+      "theme": "workflow",
+      "scenario": "returns and exchanges",
+      "input": "A return request log with order reference, reason and review status",
+      "rule": "Categorize requests for review using the recorded reason",
+      "exception": "Missing order reference or a disputed request",
+      "validation": "Match the request to the original order before making a decision"
+    },
+    {
+      "id": "case-013",
+      "product": "ai",
+      "theme": "workflow",
+      "scenario": "recurring equipment checks",
+      "input": "A maintenance task log with equipment ID, check date and state",
+      "rule": "List due checks for a human reviewer",
+      "exception": "Unverified completion or uncertain equipment identifier",
+      "validation": "Review each alert against the documented maintenance checklist"
+    },
+    {
+      "id": "case-014",
+      "product": "ai",
+      "theme": "workflow",
+      "scenario": "content production pipeline",
+      "input": "A content register with concept, draft status and review date",
+      "rule": "Create a review list for ready drafts; don't publish automatically without the approved process",
+      "exception": "Unreviewed claims or a missing draft",
+      "validation": "Check that the final reviewed version matches the item reference"
+    },
+    {
+      "id": "case-015",
+      "product": "ai",
+      "theme": "email",
+      "scenario": "new quotation inquiries",
+      "input": "An incoming request with item, quantity, requested date and contact channel",
+      "rule": "Extract required fields and draft a clarification when details are absent",
+      "exception": "An unclear quantity or unverified price",
+      "validation": "Compare the proposed draft against source request and verified price list"
+    },
+    {
+      "id": "case-016",
+      "product": "ai",
+      "theme": "email",
+      "scenario": "delivery status questions",
+      "input": "An inbox request with order reference and a verified delivery-state register",
+      "rule": "Draft a reply using only the confirmed recorded status",
+      "exception": "An unknown order or unavailable status",
+      "validation": "Check the order reference and actual latest update before sending"
+    },
+    {
+      "id": "case-017",
+      "product": "ai",
+      "theme": "email",
+      "scenario": "meeting follow-up drafts",
+      "input": "Meeting notes with agreed decisions and outstanding questions",
+      "rule": "Draft a summary separating decisions and open items",
+      "exception": "A suggestion not yet agreed by attendees",
+      "validation": "Review each stated decision against the actual meeting notes"
+    },
+    {
+      "id": "case-018",
+      "product": "ai",
+      "theme": "email",
+      "scenario": "support request triage",
+      "input": "A set of customer inquiries with subject and request text",
+      "rule": "Assign a proposed category and a review priority based on explicit rules",
+      "exception": "A complaint with ambiguous details or any urgent safety issue",
+      "validation": "Confirm the category and route exceptions to a person"
+    },
+    {
+      "id": "case-019",
+      "product": "ai",
+      "theme": "email",
+      "scenario": "project update summaries",
+      "input": "A project tracker with completed tasks, blockers and next review dates",
+      "rule": "Prepare a concise summary of confirmed progress and open items",
+      "exception": "A task with a conflicting completion status",
+      "validation": "Verify status and dates against the current tracker before sharing"
+    },
+    {
+      "id": "case-020",
+      "product": "ai",
+      "theme": "email",
+      "scenario": "supplier quotation comparisons",
+      "input": "Quotations with item, unit, price and documented validity date",
+      "rule": "Extract comparable information into a review table",
+      "exception": "Different units, expired quotation or unverified price",
+      "validation": "Compare like-for-like quantities and the original quote before making a decision"
+    },
+    {
+      "id": "case-021",
+      "product": "ai",
+      "theme": "email",
+      "scenario": "customer FAQ updates",
+      "input": "A list of repeated questions and current approved answers",
+      "rule": "Suggest a draft answer using approved information only",
+      "exception": "A policy exception or unconfirmed offer",
+      "validation": "Verify all factual answers and route unusual requests to a person"
+    },
+    {
+      "id": "case-022",
+      "product": "ai",
+      "theme": "sales",
+      "scenario": "proposal follow-up",
+      "input": "A proposal register with inquiry ID, sent date and next review date",
+      "rule": "Identify proposals eligible for a respectful manual follow-up",
+      "exception": "A declined offer, expired proposal or customer opt-out",
+      "validation": "Exclude opted-out contacts and confirm the outstanding request"
+    },
+    {
+      "id": "case-023",
+      "product": "ai",
+      "theme": "sales",
+      "scenario": "lead source tracking",
+      "input": "An inquiry register with inquiry ID, source tag and qualified status",
+      "rule": "Group inquiries by recorded source while preserving unknowns",
+      "exception": "Untracked source or duplicate inquiry",
+      "validation": "Compare source-tagged totals with the original register"
+    },
+    {
+      "id": "case-024",
+      "product": "ai",
+      "theme": "sales",
+      "scenario": "free resource distribution",
+      "input": "An aggregate link report with source, clicks and free download count",
+      "rule": "Compare free downloads only to their known source link",
+      "exception": "Untracked conversion or cross-channel activity",
+      "validation": "Separate free downloads from paid orders and unknown traffic"
+    },
+    {
+      "id": "case-025",
+      "product": "ai",
+      "theme": "sales",
+      "scenario": "sales discovery calls",
+      "input": "A call note with customer problem, requested next action and open questions",
+      "rule": "Draft a recap that reflects what was actually discussed",
+      "exception": "Unconfirmed price or unagreed next step",
+      "validation": "Review every commitment against the notes before sending"
+    },
+    {
+      "id": "case-026",
+      "product": "ai",
+      "theme": "sales",
+      "scenario": "offer page feedback",
+      "input": "A list of customer questions about product features and access terms",
+      "rule": "Group genuine objections and suggest clearer explanatory content",
+      "exception": "A request implying an unsupported feature",
+      "validation": "Verify every suggested clarification against the actual offer"
+    },
+    {
+      "id": "case-027",
+      "product": "ai",
+      "theme": "sales",
+      "scenario": "quote preparation checklist",
+      "input": "A request log with required quantity, scope and delivery requirements",
+      "rule": "Collect missing information before drafting a quote for review",
+      "exception": "An ambiguous requirement or unverified price",
+      "validation": "Confirm scope against the source request; never invent a commitment"
+    },
+    {
+      "id": "case-028",
+      "product": "ai",
+      "theme": "sales",
+      "scenario": "weekly marketing review",
+      "input": "Aggregate post and product-link metrics with source and date range",
+      "rule": "Separate reach, clicks, free downloads and paid purchases",
+      "exception": "Different reporting periods or ambiguous source attribution",
+      "validation": "Compare matching time periods and mark unknown attribution explicitly"
+    },
+    {
+      "id": "case-029",
+      "product": "ai",
+      "theme": "finance",
+      "scenario": "monthly expense categorization",
+      "input": "An expense register with date, category, amount and reference",
+      "rule": "Suggest a category using a documented rule, and flag exceptions",
+      "exception": "Unclear description or conflicting duplicate reference",
+      "validation": "Check proposed categories and totals against the original register"
+    },
+    {
+      "id": "case-030",
+      "product": "ai",
+      "theme": "finance",
+      "scenario": "invoice reconciliation",
+      "input": "An invoice register and a confirmed receipt list sharing invoice reference",
+      "rule": "Compare recorded received amounts to issued invoices",
+      "exception": "Partial payment, duplicate receipt or missing reference",
+      "validation": "Review unmatched items and confirm balances before contacting customers"
+    },
+    {
+      "id": "case-031",
+      "product": "ai",
+      "theme": "finance",
+      "scenario": "subscription renewal review",
+      "input": "A register of tools with renewal date, owner and reviewed status",
+      "rule": "List upcoming renewal dates so owners can review them",
+      "exception": "Uncertain renewal date or unknown owner",
+      "validation": "Verify dates and subscriptions against reliable records"
+    },
+    {
+      "id": "case-032",
+      "product": "ai",
+      "theme": "finance",
+      "scenario": "purchase request tracking",
+      "input": "A request table with item, requested quantity, approved quantity and status",
+      "rule": "Identify requests awaiting review without creating financial commitments",
+      "exception": "Requested and approved quantities differ",
+      "validation": "Verify the approval and source record before any order"
+    },
+    {
+      "id": "case-033",
+      "product": "ai",
+      "theme": "finance",
+      "scenario": "cash receipt record checks",
+      "input": "A register with receipt reference, date, amount and status",
+      "rule": "Flag repeated receipt references and missing values for review",
+      "exception": "Partial information or inconsistent recorded amount",
+      "validation": "Match receipt records against verified evidence before reporting"
+    },
+    {
+      "id": "case-034",
+      "product": "ai",
+      "theme": "finance",
+      "scenario": "weekly operational expenses",
+      "input": "A categorized expense sheet with dates and review state",
+      "rule": "Summarize only verified expenses over the same seven-day period",
+      "exception": "An unreviewed transaction or missing date",
+      "validation": "Reconcile aggregate totals with reviewed source rows"
+    },
+    {
+      "id": "case-035",
+      "product": "excel",
+      "theme": "cleaning",
+      "scenario": "customer address data cleanup",
+      "input": "A table with customer ID, city, postal code and address fields",
+      "rule": "Preserve source values and standardize only documented formatting rules",
+      "exception": "Missing city or postal code stored as a number",
+      "validation": "Check row counts and investigate missing or ambiguous fields"
+    },
+    {
+      "id": "case-036",
+      "product": "excel",
+      "theme": "cleaning",
+      "scenario": "product code normalization",
+      "input": "A table with item ID, description and price",
+      "rule": "Treat codes as text and remove only verified unwanted whitespace",
+      "exception": "Leading zero or a duplicate normalized code",
+      "validation": "Compare distinct IDs before and after cleaning"
+    },
+    {
+      "id": "case-037",
+      "product": "excel",
+      "theme": "cleaning",
+      "scenario": "monthly attendance file consolidation",
+      "input": "Multiple files with employee reference, date and attendance status",
+      "rule": "Combine consistent headers and set reliable data types",
+      "exception": "One file has an extra header or a different date format",
+      "validation": "Compare imported row counts and identify duplicate person-date records"
+    },
+    {
+      "id": "case-038",
+      "product": "excel",
+      "theme": "cleaning",
+      "scenario": "survey response preparation",
+      "input": "A table with response ID, submitted date and selected option",
+      "rule": "Check required fields and separate incomplete responses",
+      "exception": "Duplicate response ID or blank selection",
+      "validation": "Report how many valid and incomplete records remain"
+    },
+    {
+      "id": "case-039",
+      "product": "excel",
+      "theme": "cleaning",
+      "scenario": "sales return data quality",
+      "input": "A table with return ID, original order ID, quantity and reason",
+      "rule": "Check valid IDs and flag quantities that require investigation",
+      "exception": "A return quantity exceeding the original order or missing reason",
+      "validation": "Review flagged rows against the underlying order before analysis"
+    },
+    {
+      "id": "case-040",
+      "product": "excel",
+      "theme": "cleaning",
+      "scenario": "inventory movement records",
+      "input": "A table with item ID, movement date, movement type and quantity",
+      "rule": "Ensure all movement quantities and types are valid before summarizing",
+      "exception": "A blank movement type or unknown item ID",
+      "validation": "Compare the signed movement totals with verified source records"
+    },
+    {
+      "id": "case-041",
+      "product": "excel",
+      "theme": "formula",
+      "scenario": "order exception tracker",
+      "input": "A table with order reference, ordered quantity, delivered quantity and status",
+      "rule": "Compare ordered and delivered quantities per order",
+      "exception": "Blank ordered quantity or a partially delivered row",
+      "validation": "Inspect sample rows for full delivery, partial delivery and missing input"
+    },
+    {
+      "id": "case-042",
+      "product": "excel",
+      "theme": "formula",
+      "scenario": "invoice due date classification",
+      "input": "A table with invoice ID, due date and confirmed payment state",
+      "rule": "Classify an unpaid invoice with a verified due date in the past as overdue",
+      "exception": "Blank due date or fully paid invoice",
+      "validation": "Check known overdue, upcoming and paid sample records"
+    },
+    {
+      "id": "case-043",
+      "product": "excel",
+      "theme": "formula",
+      "scenario": "product margin review",
+      "input": "A table with sales revenue, recorded product cost and product ID",
+      "rule": "Calculate the difference between recorded revenue and matching cost when both are known",
+      "exception": "Missing cost or a zero revenue row in a percentage calculation",
+      "validation": "Reconcile product-level totals before interpreting margins"
+    },
+    {
+      "id": "case-044",
+      "product": "excel",
+      "theme": "formula",
+      "scenario": "stock alert sheet",
+      "input": "A table with item identifier, quantity in stock and minimum stock level",
+      "rule": "Highlight records that require replenishment review when below the documented threshold",
+      "exception": "Missing threshold or invalid stock count",
+      "validation": "Check items below, equal to and above the threshold"
+    },
+    {
+      "id": "case-045",
+      "product": "excel",
+      "theme": "formula",
+      "scenario": "inquiry response time",
+      "input": "An inquiry table with received time and recorded first-response time",
+      "rule": "Calculate elapsed time only when both timestamps exist",
+      "exception": "Open inquiry or response time earlier than received time",
+      "validation": "Check the date-time fields and investigate negative durations"
+    },
+    {
+      "id": "case-046",
+      "product": "excel",
+      "theme": "formula",
+      "scenario": "service project progress",
+      "input": "A task table with task ID, project ID and verified completion state",
+      "rule": "Count completed and total unique tasks for each project",
+      "exception": "No tasks or duplicate task references",
+      "validation": "Verify counts and avoid reporting an undefined percentage for an empty project"
+    },
+    {
+      "id": "case-047",
+      "product": "excel",
+      "theme": "dashboard",
+      "scenario": "order fulfillment overview",
+      "input": "An order table with date, status and delivered quantity",
+      "rule": "Show completed, pending and partially delivered orders separately",
+      "exception": "An unspecified order state or mixed time periods",
+      "validation": "Compare displayed totals to matching source rows"
+    },
+    {
+      "id": "case-048",
+      "product": "excel",
+      "theme": "dashboard",
+      "scenario": "support workload report",
+      "input": "A request log with status, type, owner and opened date",
+      "rule": "Compare open requests by category and show the reporting date",
+      "exception": "A request without a category or reopened case",
+      "validation": "Check open counts against the latest register"
+    },
+    {
+      "id": "case-049",
+      "product": "excel",
+      "theme": "dashboard",
+      "scenario": "product mix analysis",
+      "input": "A transaction table with period, product and quantity sold",
+      "rule": "Compare product units by consistent reporting period",
+      "exception": "Returned units or missing product codes",
+      "validation": "Check totals against the cleaned transaction table"
+    },
+    {
+      "id": "case-050",
+      "product": "excel",
+      "theme": "dashboard",
+      "scenario": "project delivery overview",
+      "input": "A project table with project ID, due date and recorded delivery state",
+      "rule": "Separate upcoming, late and completed projects using verified dates",
+      "exception": "Missing due date or a disputed completion state",
+      "validation": "Check counts against the project register"
+    },
+    {
+      "id": "case-051",
+      "product": "excel",
+      "theme": "sql",
+      "scenario": "unique order counting",
+      "input": "An order header table and a line-item table related by order ID",
+      "rule": "Decide whether the business question counts orders or order lines before aggregation",
+      "exception": "One order has several item rows",
+      "validation": "Check unique order counts against the header table"
+    },
+    {
+      "id": "case-052",
+      "product": "excel",
+      "theme": "sql",
+      "scenario": "customer and inquiry matching",
+      "input": "A customer reference table and inquiry table related by customer ID",
+      "rule": "Preserve unmatched inquiries for investigation when matches are optional",
+      "exception": "An unmatched customer ID or repeated IDs in the customer table",
+      "validation": "Compare row counts and unmatched keys before and after matching"
+    },
+    {
+      "id": "case-053",
+      "product": "excel",
+      "theme": "sql",
+      "scenario": "date-filtered inventory movement",
+      "input": "An inventory movement table with item ID and movement timestamp",
+      "rule": "Select a clearly defined date range before grouping quantities by item",
+      "exception": "A timestamp at the boundary of the period",
+      "validation": "Check records at both period boundaries against the expected inclusion rule"
+    },
+    {
+      "id": "case-054",
+      "product": "excel",
+      "theme": "sql",
+      "scenario": "product sales aggregation",
+      "input": "A sales line table with item ID, sales quantity and date",
+      "rule": "Group at item and date-period grain before comparing products",
+      "exception": "Duplicate line reference or missing item code",
+      "validation": "Reconcile total quantity before and after grouping"
+    },
+    {
+      "id": "case-055",
+      "product": "excel",
+      "theme": "career",
+      "scenario": "sales analysis portfolio exercise",
+      "input": "A fictional transaction dataset with product, date, revenue and cost columns",
+      "rule": "Frame a question about product performance and define the measures",
+      "exception": "Missing cost or incomplete reporting period",
+      "validation": "Explain limitations and reconcile summarized values to source records"
+    },
+    {
+      "id": "case-056",
+      "product": "excel",
+      "theme": "career",
+      "scenario": "inventory analyst practice",
+      "input": "A fictional stock movement dataset with item, date, quantity and movement type",
+      "rule": "Identify items needing investigation using consistent movement logic",
+      "exception": "Unknown item code or conflicting quantities",
+      "validation": "Document the check and explain what the evidence can and cannot show"
+    },
+    {
+      "id": "case-057",
+      "product": "excel",
+      "theme": "career",
+      "scenario": "HR reporting practice",
+      "input": "A fictional attendance dataset with employee reference, date and attendance state",
+      "rule": "Summarize recorded attendance consistently without drawing unsupported conclusions about individuals",
+      "exception": "Missing state or duplicate person-date row",
+      "validation": "Report coverage and explain the data quality limitations"
+    },
+    {
+      "id": "case-058",
+      "product": "excel",
+      "theme": "career",
+      "scenario": "customer inquiry portfolio exercise",
+      "input": "A fictional inquiry table with source, date, state and response time",
+      "rule": "Describe a qualified business question before cleaning and summarizing the data",
+      "exception": "Untracked source or missing response time",
+      "validation": "Explain which measures are reliable and why missing data matters"
+    }
+  ]
+}
