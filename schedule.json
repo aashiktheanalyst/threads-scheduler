@@ -2909,7 +2909,7 @@
       "id": "v23d",
       "type": "carousel",
       "publish_at": "2026-12-24T21:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "images": [
         "carousels/v2_23/1.jpg",
         "carousels/v2_23/2.jpg",
@@ -2920,7 +2920,9 @@
         "carousels/v2_23/7.jpg"
       ],
       "caption": "Your repeat customers are already in your sales data. This Excel layout helps you identify the strongest relationships before planning outreach.",
-      "published_ids": []
+      "published_ids": [
+        "18402201199163555"
+      ]
     },
     {
       "id": "v24a",
