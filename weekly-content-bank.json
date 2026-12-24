@@ -930,6 +930,81 @@
       "question": "How should you prioritize investigating flagged return quantities?",
       "origin": "local_model",
       "case_id": "case-039"
+    },
+    {
+      "id": "refill-c5fac1e834f1f888eb9c",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "Ensure every deliverable in your project handoff is traceable to its source and reviewer before finalizing.",
+      "steps": [
+        "Start with a project record with deliverable list, reviewer and readiness status.",
+        "Prepare a handoff checklist based on verified deliverables.",
+        "Flag a missing file or unverified readiness state separately instead of assuming the record is valid.",
+        "Match every deliverable to its source and reviewer before marking complete."
+      ],
+      "question": "How do you verify that each item in your handoff checklist is properly validated?",
+      "origin": "local_model",
+      "case_id": "case-007"
+    },
+    {
+      "id": "refill-a968536eaef55afb2909",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "Your meeting notes are full of vague 'suggestions'—how do you ensure only the agreed actions get into your workflow?",
+      "steps": [
+        "Start with meeting notes with action, agreed owner and due date.",
+        "Extract only explicit action items into a reviewable list.",
+        "Flag a suggested action with no agreed owner or date separately instead of assuming the record is valid.",
+        "Compare each proposed task with the original notes before adding it."
+      ],
+      "question": "How do you verify that each extracted action item accurately reflects the original meeting notes?",
+      "origin": "local_model",
+      "case_id": "case-008"
+    },
+    {
+      "id": "refill-2cc292af42d44ff375f0",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "Your team's weekly workload is scattered across multiple tools—time to consolidate and prioritize.",
+      "steps": [
+        "Start with a register with tasks, assigned owners and current states.",
+        "Group open tasks by owner without treating task counts as effort estimates.",
+        "Flag a task with two owners or unspecified status separately instead of assuming the record is valid.",
+        "Check unique task IDs and confirm reassignment with the appropriate person."
+      ],
+      "question": "How do you ensure tasks are grouped correctly without misrepresenting workload distribution?",
+      "origin": "local_model",
+      "case_id": "case-009"
+    },
+    {
+      "id": "refill-5f56d1d3f3559aed8954",
+      "product": "excel",
+      "theme": "cleaning",
+      "hook": "Check that every inventory move has a valid type and item before trusting the numbers.",
+      "steps": [
+        "Start with a table with item ID, movement date, movement type and quantity.",
+        "Ensure all movement quantities and types are valid before summarizing.",
+        "Flag a blank movement type or unknown item ID separately instead of assuming the record is valid.",
+        "Compare the signed movement totals with verified source records."
+      ],
+      "question": "How do you ensure unknown item IDs are flagged in your inventory tracking system?",
+      "origin": "local_model",
+      "case_id": "case-040"
+    },
+    {
+      "id": "refill-88fcfad635f9e1d84cf5",
+      "product": "excel",
+      "theme": "formula",
+      "hook": "Your inventory might be missing orders—check if quantities are entered correctly.",
+      "steps": [
+        "Start with a table with order reference, ordered quantity, delivered quantity and status.",
+        "Compare ordered and delivered quantities per order.",
+        "Flag blank ordered quantity or a partially delivered row separately instead of assuming the record is valid.",
+        "Inspect sample rows for full delivery, partial delivery and missing input."
+      ],
+      "question": "How do you ensure all orders have valid quantities and delivery status?",
+      "origin": "local_model",
+      "case_id": "case-041"
     }
   ]
 }
