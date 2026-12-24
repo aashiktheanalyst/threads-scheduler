@@ -80,7 +80,7 @@ def main():
     streak={k:(prior.get("link_failure_streak",{}).get(k,0)+1 if v=="not_found" else 0) for k,v in links.items()}
     incidents=[]
     if any(n>=2 for n in streak.values()): incidents.append("confirmed_public_product_link_unavailable")
-    if journal: incidents.append("publication_checkpoint_requires_reconciliation")
+    if any(NOW-datetime.fromisoformat(v["started_at"])>=timedelta(minutes=30) for v in journal.values()): incidents.append("publication_checkpoint_requires_reconciliation")
     # Monitor dependency availability; never upgrade executable code blindly.
     deps={}
     for repo in ("ggml-org/llama.cpp","actions/checkout","actions/create-github-app-token"):
