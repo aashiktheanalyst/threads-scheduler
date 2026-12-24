@@ -1,0 +1,214 @@
+name: Private Threads analytics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "43 1 * * *"
+  push:
+    branches: [main]
+    paths: [".github/workflows/threads-analytics.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: private-threads-analytics
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Generate restricted installation token
+        id: report-token
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: Iv23liJ3dTIvtVBX2Fr5
+          private-key: ${{ secrets.THREADS_ANALYTICS_APP_PRIVATE_KEY }}
+          owner: aashiktheanalyst
+          repositories: threads-sales-analytics
+          permission-contents: write
+      - name: Collect and transfer aggregate insights privately
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          SOURCE_TOKEN: ${{ github.token }}
+          REPORT_TOKEN: ${{ steps.report-token.outputs.token }}
+        run: |
+          python - <<'PY'
+          import base64, json, os, re, time
+          from datetime import datetime, timedelta, timezone
+          from urllib.request import Request, urlopen
+          from urllib.error import HTTPError
+          from urllib.parse import urlencode
+          from concurrent.futures import ThreadPoolExecutor
+
+          SOURCE = "aashiktheanalyst/threads-scheduler"
+          DEST = "aashiktheanalyst/threads-sales-analytics"
+          GH = "https://api.github.com"
+          META = "https://graph.threads.net/v1.0"
+          TZ = timezone(timedelta(hours=5, minutes=30))
+          now = datetime.now(timezone.utc)
+          today = now.astimezone(TZ).date().isoformat()
+          source_token = os.environ.get("SOURCE_TOKEN")
+          report_token = os.environ.get("REPORT_TOKEN")
+          meta_token = os.environ.get("THREADS_ACCESS_TOKEN")
+          if not all((source_token, report_token, meta_token)):
+              raise SystemExit("Required credential missing; no report written.")
+
+          def call(url, token, method="GET", data=None, accept="application/json"):
+              headers = {"Authorization": "Bearer " + token, "Accept": accept,
+                         "User-Agent": "private-threads-analytics"}
+              if url.startswith(GH + "/"):
+                  headers["X-GitHub-Api-Version"] = "2022-11-28"
+              if data is not None:
+                  headers["Content-Type"] = "application/json"
+              req = Request(url, headers=headers, method=method,
+                            data=json.dumps(data).encode() if data is not None else None)
+              try:
+                  with urlopen(req, timeout=15) as res:
+                      return res.status, json.load(res)
+              except HTTPError as exc:
+                  return exc.code, None
+              except Exception:
+                  return 0, None
+
+          def gh(path, token, **kw):
+              return call(GH + path, token, **kw)
+
+          def graph(path, params):
+              return call(META + path + "?" + urlencode(params), meta_token)
+
+          status, dest = gh("/repos/" + DEST, report_token)
+          if status != 200 or not isinstance(dest, dict) or dest.get("private") is not True:
+              raise SystemExit("Destination privacy could not be verified; no report written.")
+          if dest.get("full_name", "").lower() != DEST.lower() or dest.get("default_branch") != "main":
+              raise SystemExit("Unexpected destination; no report written.")
+
+          status, schedule = gh("/repos/" + SOURCE + "/contents/schedule.json?ref=main",
+                                source_token, accept="application/vnd.github.raw+json")
+          if status != 200 or not isinstance(schedule, dict) or not isinstance(schedule.get("threads"), list):
+              raise SystemExit("Schedule could not be read; no report written.")
+
+          def dt(value):
+              try:
+                  d = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+                  return d if d.tzinfo else None
+              except ValueError:
+                  return None
+
+          def number(value):
+              return value if type(value) in (int, float) and 0 <= value < 10**15 else None
+
+          def metric_rows(body, allowed):
+              result = {}
+              if not isinstance(body, dict) or not isinstance(body.get("data"), list):
+                  return result
+              for row in body["data"]:
+                  if not isinstance(row, dict) or row.get("name") not in allowed:
+                      continue
+                  vals = []
+                  for v in row.get("values", []):
+                      if not isinstance(v, dict):
+                          continue
+                      n = number(v.get("value"))
+                      if n is None:
+                          continue
+                      item = {"value": n}
+                      end = dt(v.get("end_time"))
+                      if end:
+                          item["end_time"] = end.isoformat()
+                      vals.append(item)
+                  total = row.get("total_value")
+                  if isinstance(total, dict):
+                      n = number(total.get("value"))
+                      if n is not None:
+                          vals.append({"value": n, "kind": "total_value"})
+                  if vals:
+                      result[row["name"]] = {"values": vals,
+                                             "period": row.get("period") if row.get("period") in ("day","week","days_28","lifetime","total_over_range","month") else None}
+              return result
+
+          account = {}
+          account_status = {}
+          # Use complete local days. API-provided period/date boundaries are retained.
+          until = now.astimezone(TZ).replace(hour=0, minute=0, second=0, microsecond=0)
+          since = until - timedelta(days=14)
+          for name in ("views", "likes", "replies", "reposts", "quotes", "clicks"):
+              code, body = graph("/me/threads_insights",
+                  {"metric": name, "since": int(since.timestamp()), "until": int(until.timestamp())})
+              account.update(metric_rows(body, {name}))
+              account_status[name] = "available" if name in account else "unavailable"
+              if code in (401, 429):
+                  break
+
+          allowed = {"views", "likes", "replies", "reposts", "quotes"}
+          id_pattern = re.compile(r"^[0-9]{5,30}$")
+          candidates = []
+          for entry in schedule["threads"]:
+              if not isinstance(entry, dict) or entry.get("status") != "published":
+                  continue
+              published = dt(entry.get("published_at") or entry.get("publish_at"))
+              ids = entry.get("published_ids")
+              sid = entry.get("id")
+              if (not published or not now - timedelta(days=15) <= published <= now
+                  or not isinstance(ids, list) or not ids or not isinstance(sid, str)
+                  or not re.fullmatch(r"[A-Za-z0-9_-]{1,100}", sid)):
+                  continue
+              root = str(ids[0])
+              if not id_pattern.fullmatch(root):
+                  continue
+              cta = str(entry.get("cta_id", ""))
+              candidates.append((published, sid, root, cta if id_pattern.fullmatch(cta) and cta != root else None))
+          candidates.sort(reverse=True)
+          cap = 220
+          selected = candidates[:cap]
+
+          def post_metrics(media):
+              if not media:
+                  return None
+              status, body = graph("/" + media + "/insights", {"metric": "views,likes,replies,reposts,quotes"})
+              metrics = metric_rows(body, allowed)
+              # Post insights are cumulative; avoid guessing when more than one datapoint is returned.
+              return {k: v["values"][0]["value"] for k, v in metrics.items() if len(v["values"]) == 1} or None
+
+          def collect(entry):
+              published, sid, root, cta = entry
+              return {"schedule_id": sid, "published_at": published.isoformat(),
+                      "age_hours": round((now-published).total_seconds()/3600, 1),
+                      "root_lifetime": post_metrics(root), "cta_lifetime": post_metrics(cta)}
+
+          with ThreadPoolExecutor(max_workers=3) as pool:
+              posts = list(pool.map(collect, selected))
+          covered = sum(bool(p["root_lifetime"]) for p in posts)
+          if not account and covered == 0:
+              raise SystemExit("No usable insights returned; prior private report retained.")
+          report = {"schema_version": 1, "collected_at": now.isoformat(), "local_date": today,
+                    "account_requested_since": since.isoformat(), "account_requested_until": until.isoformat(),
+                    "account_metrics": account, "account_metric_status": account_status,
+                    "post_scope": "Published scheduled roots and recorded CTA posts; cumulative lifetime counts; last 15 days.",
+                    "candidate_count": len(candidates), "selected_count": len(selected),
+                    "roots_with_metrics": covered, "capped": len(candidates) > cap,
+                    "posts": posts, "sales_data": "not_connected_user_screenshots_only"}
+
+          blob = base64.b64encode((json.dumps(report, indent=2, allow_nan=False) + "\n").encode()).decode()
+          def save(path):
+              endpoint = "/repos/" + DEST + "/contents/" + path
+              for attempt in range(3):
+                  code, previous = gh(endpoint, report_token)
+                  if code not in (200, 404):
+                      return False
+                  payload = {"message": "Refresh aggregate Threads report", "content": blob, "branch": "main"}
+                  if code == 200:
+                      if not isinstance(previous, dict) or not previous.get("sha"):
+                          return False
+                      payload["sha"] = previous["sha"]
+                  result, _ = gh(endpoint, report_token, method="PUT", data=payload)
+                  if result in (200, 201):
+                      return True
+                  if result not in (409, 422):
+                      return False
+                  time.sleep(2)
+              return False
+
+          if not save("reports/" + today + ".json") or not save("reports/latest.json"):
+              raise SystemExit("Private report transfer failed; check restricted app configuration.")
+          # Public workflow logs contain status only, never analytics, payloads, or secrets.
+          print("Private aggregate report saved successfully.")
+          PY
