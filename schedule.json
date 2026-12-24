@@ -6616,6 +6616,377 @@
         "Then decide if the workflow deserves more time. One finished improvement gives you evidence for your next decision."
       ],
       "cta": "If this is a skill you want to build next year, the starter kit gives you five modules and a guided first exercise. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+    },
+    {
+      "id": "sale26-1-1",
+      "publish_at": "2026-12-26T09:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "If you answer the same customer question 10 times a day, stop writing 10 different replies.\n\nSave the approved answer once. Add the customer's name and relevant details. Ask AI to adapt the tone without changing the facts.\n\nThat's one useful automation you can start with today."
+      ]
+    },
+    {
+      "id": "sale26-1-2",
+      "publish_at": "2026-12-26T13:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Quick Excel test: your sales list has 200 rows. You need the total for one product in one region.\n\n=SUMIFS(D2:D201,B2:B201,\"Laptop\",C2:C201,\"West\")\n\nD is revenue, B is product, C is region. Change the criteria and see the answer instantly. That's a skill worth practising."
+      ]
+    },
+    {
+      "id": "sale26-1-3",
+      "publish_at": "2026-12-26T18:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "I once found a tool that only let me schedule 15 posts a month for free. I wanted to avoid another subscription.",
+        "So I built a GitHub scheduler. A JSON file holds the date and content. GitHub Actions runs a Python script that checks what is due.",
+        "The script calls the Threads API and records the published IDs. If a thread is interrupted, the code can continue where it left off.",
+        "It published every one of my 240 scheduled slots from Dec 8 to 23. It made no sales. That's an important lesson: automate the repetitive work, not the thinking."
+      ],
+      "cta": "AI automation becomes easier once you understand triggers, actions and checks. I made a free starting guide for that. https://aashik22.gumroad.com/l/AutomationBlueprintFree?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-1-3"
+    },
+    {
+      "id": "sale26-1-4",
+      "publish_at": "2026-12-26T20:30:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "What task would you gladly never do manually again: answering FAQs, chasing invoices, compiling reports or something else?"
+      ]
+    },
+    {
+      "id": "sale26-1-5",
+      "publish_at": "2026-12-26T22:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "If you're already using ChatGPT but still do every business task manually, you might be missing the step between a prompt and a system.",
+        "Take a customer enquiry. Capture the details in one place, draft a reply using approved information, then review and send it.",
+        "Define which enquiries require your judgement. Set a clear next action and record whether the response was sent.",
+        "The AI Business Automation Blueprint teaches this approach through 15 learning modules, 10 guided workflow builds, 50 prompts, 7 trackers and a 30 day action plan. It is training, not a tool that runs your business for you."
+      ],
+      "cta": "If you want the complete learning path rather than another collection of AI tips, see what is included in the paid Blueprint: https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-1-5"
+    },
+    {
+      "id": "sale26-2-1",
+      "publish_at": "2026-12-27T09:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "An Excel formula that returns the wrong answer can be worse than an error message.\n\nBefore sharing a report, add up five rows manually. Compare the result with your formula, then test a blank and a duplicate. Your dashboard can be beautiful and still be wrong."
+      ]
+    },
+    {
+      "id": "sale26-2-2",
+      "publish_at": "2026-12-27T13:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Try this before automating your inbox: write down the 3 questions you answer most often. Create one approved answer for each. Only then use AI to draft variations. Review the draft before sending. The rules are more important than the tool."
+      ]
+    },
+    {
+      "id": "sale26-2-3",
+      "publish_at": "2026-12-27T18:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "Over 500 people downloaded my free Excel and Data Analyst Survival Sheet. But a cheat sheet cannot practise for you.",
+        "Here's a challenge: make a fictional table with 20 orders. Find the highest revenue product and the monthly total.",
+        "Now build a PivotTable and a chart. Change an order amount, refresh, and check the answer again.",
+        "Finally explain the result in one sentence. If you can do that without watching a tutorial, you're actually building a skill."
+      ],
+      "cta": "Start with the free reference sheet if you need the formulas and SQL basics: https://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-2-3"
+    },
+    {
+      "id": "sale26-2-4",
+      "publish_at": "2026-12-27T20:30:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "If you were given a messy Excel file in an interview tomorrow, which part would worry you most: cleaning, formulas, dashboards or explaining your findings?"
+      ]
+    },
+    {
+      "id": "sale26-2-5",
+      "publish_at": "2026-12-27T22:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "If you have watched dozens of Excel tutorials but still don't know what to practise, I know exactly what that gap feels like.",
+        "You need to solve questions without copying the instructor. Then put the formulas to work on data and check your answers.",
+        "Try analysing sales, inventory and HR records. These are three very different business questions, even when you use the same tool.",
+        "I put 100 Excel questions, 50 formula examples, 3 projects, dashboards, SQL exercises with answers and cleaning files into one starter kit. The CV and interview resources are included too."
+      ],
+      "cta": "The Excel & Data Analyst Starter Kit is $4.99. See the full bundle if you're ready to practise: https://aashik22.gumroad.com/l/DataanalystStarterKit?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-2-5"
+    },
+    {
+      "id": "sale26-3-1",
+      "publish_at": "2026-12-28T09:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "A simple way to stop losing track of leads:\n\n1. Store name, enquiry and date in one sheet.\n2. Add a next action and due date.\n3. Filter for overdue actions every morning.\n\nOnly then automate a reminder. An automation needs a reliable list to work from."
+      ]
+    },
+    {
+      "id": "sale26-3-2",
+      "publish_at": "2026-12-28T13:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Before buying an AI tool, calculate the cost of the task first.\n\n12 minutes per day × 20 working days = 4 hours per month.\n\nIf setting up the workflow takes 30 minutes and it remains reliable, it may be worth automating. If it takes longer than the manual work, skip it."
+      ]
+    },
+    {
+      "id": "sale26-3-3",
+      "publish_at": "2026-12-28T18:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "The good thing about learning automation as a beginner is that you don't need to start with an AI agent.",
+        "Pick an invoice reminder. A due date is the trigger condition, checking paid status is the rule, a draft reminder is the action.",
+        "Test with fictional records: one paid, one unpaid, one missing due date. The paid customer should never get an overdue reminder.",
+        "Keep a human review step while you test. The goal is a reliable routine, not a flashy tool."
+      ],
+      "cta": "For a structured first exercise, my AI Automation Quick Start is completely free to start: https://aashik22.gumroad.com/l/AutomationBlueprintFree?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-3-3"
+    },
+    {
+      "id": "sale26-3-4",
+      "publish_at": "2026-12-28T20:30:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "If AI could remove just one hour of repetitive work from your week, where would you want that hour back?"
+      ]
+    },
+    {
+      "id": "sale26-3-5",
+      "publish_at": "2026-12-28T22:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "A small business doesn't need an expensive AI stack to get started. It needs a process that somebody can actually follow.",
+        "Start with customer information, invoices, emails or marketing. Map the current steps on one page before choosing tools.",
+        "Write down the exceptions. Test the happy path and the cases that shouldn't be automated. Record what still needs human review.",
+        "I built the full Automation Blueprint for people who want structured practice, guided workflows and an implementation plan rather than figuring it all out from disconnected tutorials."
+      ],
+      "cta": "Explore the paid AI Business Automation Blueprint here. The free starter is available separately if you want to try the approach first. https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-3-5"
+    },
+    {
+      "id": "sale26-4-1",
+      "publish_at": "2026-12-29T09:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "If XLOOKUP gives you #N/A even though the customer exists, check for hidden spaces.\n\n=TRIM(A2)\n\nTry cleaning both lookup columns, then check whether the ID is stored as text on one side and a number on the other. Fix the data before replacing the formula."
+      ]
+    },
+    {
+      "id": "sale26-4-2",
+      "publish_at": "2026-12-29T13:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "SQL practice for today: which products sold more than 10 times?\n\nSELECT product, COUNT(*) AS orders\nFROM sales\nGROUP BY product\nHAVING COUNT(*) > 10;\n\nWHERE filters rows before grouping. HAVING filters the groups after they are calculated."
+      ]
+    },
+    {
+      "id": "sale26-4-3",
+      "publish_at": "2026-12-29T18:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "A portfolio project doesn't need a famous brand or a huge dataset. It needs a question worth answering.",
+        "For a fictional shop, ask which items are running low. Start with opening stock, incoming stock and outgoing sales.",
+        "Calculate closing stock and compare it with the reorder level. Show items below the limit in a simple dashboard.",
+        "Write a recommendation and check a few records against the original table. You can now explain the project in an interview."
+      ],
+      "cta": "If you're learning the basics, the free Excel and SQL Survival Sheet gives you a starting reference: https://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-4-3"
+    },
+    {
+      "id": "sale26-4-4",
+      "publish_at": "2026-12-29T20:30:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "What's the last Excel tutorial you watched but still haven't tried on your own data?"
+      ]
+    },
+    {
+      "id": "sale26-4-5",
+      "publish_at": "2026-12-29T22:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "Most beginners don't need a bigger list of things to learn. They need something they can open and work through today.",
+        "Build confidence by practising formulas on real looking examples, then move to a dataset you have to clean yourself.",
+        "Create a dashboard, explain what it tells you, and use that explanation as evidence of your skills in an interview.",
+        "My Excel & Data Analyst Starter Kit includes projects, interactive dashboards, SQL exercises and career preparation resources. It gives you material to work with rather than just telling you what to study."
+      ],
+      "cta": "Get the complete practice bundle for $4.99 if this is the next step you need: https://aashik22.gumroad.com/l/DataanalystStarterKit?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-4-5"
+    },
+    {
+      "id": "sale26-5-1",
+      "publish_at": "2026-12-30T09:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Copy this prompt into ChatGPT with a fictional example first:\n\n'Ask me one question at a time about a repetitive task. Map its inputs, trigger, steps, exceptions and expected output. Suggest the simplest workflow and a test case. Do not assume facts I haven't provided.'\n\nUse the answers to plan before automating."
+      ]
+    },
+    {
+      "id": "sale26-5-2",
+      "publish_at": "2026-12-30T13:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "One rule I learned from reporting: if five people send five versions of the same tracker, automating the report won't solve the underlying problem. Agree on the columns, file names and data owner first. Then automate the consolidation."
+      ]
+    },
+    {
+      "id": "sale26-5-3",
+      "publish_at": "2026-12-30T18:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "If you're manually sending the same invoice reminder over and over, try this simple design.",
+        "Create columns for invoice number, due date, amount and payment status. Work with fictional records first.",
+        "Set the rule: paid invoices are excluded. Overdue unpaid invoices are flagged. Missing dates require a manual check.",
+        "Let AI draft a polite reminder from approved facts, then review before sending. Once tested, decide which parts are safe to automate."
+      ],
+      "cta": "I explain how to start mapping and testing workflows in my free AI Business Automation Quick Start guide: https://aashik22.gumroad.com/l/AutomationBlueprintFree?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-5-3"
+    },
+    {
+      "id": "sale26-5-4",
+      "publish_at": "2026-12-30T20:30:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Business owners: what's harder right now, finding customers or keeping up with the work after they arrive?"
+      ]
+    },
+    {
+      "id": "sale26-5-5",
+      "publish_at": "2026-12-30T22:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "Automation shouldn't mean spending your weekend watching another ten tutorials. It should mean finishing one useful improvement.",
+        "Choose one workflow. Learn the trigger, action and conditions. Build a small example using safe test data.",
+        "Track whether you can repeat it and handle exceptions. Move to the next task only when you understand what the first one does.",
+        "My full Blueprint brings 10 guided workflow builds, 50 prompts, 7 trackers and a 30 day implementation plan into one structured resource."
+      ],
+      "cta": "If you want to learn by building, the complete paid AI Business Automation Blueprint is here: https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-5-5"
+    },
+    {
+      "id": "sale26-6-1",
+      "publish_at": "2026-12-31T09:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Your first Excel portfolio project in 2027 can start with three questions:\n\nWhich product sells most?\nWhich month performed best?\nWhich product has the lowest profit margin?\n\nMake a table, answer the questions, verify the totals and explain the findings. That's the project."
+      ]
+    },
+    {
+      "id": "sale26-6-2",
+      "publish_at": "2026-12-31T13:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Never tell an interviewer you know every Excel formula. Nobody needs that. Explain how you choose the right formula, check the output and fix errors. Demonstrate it using a project you actually completed."
+      ]
+    },
+    {
+      "id": "sale26-6-3",
+      "publish_at": "2026-12-31T16:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "When I worked with reports, the hardest part wasn't creating charts. It was getting inconsistent records into a form I could trust.",
+        "Take a fictional HR dataset. Standardise department labels and date formats. Check whether blank employee IDs are valid.",
+        "Decide what one row represents before counting employees. Separate headcount from attendance records.",
+        "Create the summary only after these checks. A reliable answer beats a visually impressive number that nobody can explain."
+      ],
+      "cta": "The free Survival Sheet covers a number of Excel and SQL fundamentals if you're getting started: https://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-6-3"
+    },
+    {
+      "id": "sale26-6-4",
+      "publish_at": "2026-12-31T22:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "If you're planning to improve your Excel skills next year, what's your actual goal: a new job, better performance at work, or building a freelance skill?"
+      ]
+    },
+    {
+      "id": "sale26-6-5",
+      "publish_at": "2026-12-31T19:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "If you want to become better at Excel next year, don't make your goal 'finish a course'. Make it 'solve a business problem without help'.",
+        "Practise conditional calculations and lookups, then clean an unfamiliar dataset. Check your work with a second method.",
+        "Build a dashboard from sales, inventory or HR data and explain what happened. Keep that as a portfolio example.",
+        "I organised practice questions, formula examples, 3 portfolio projects, dashboards, SQL exercises and career resources into the Excel & Data Analyst Starter Kit."
+      ],
+      "cta": "The full bundle is $4.99. One payment, and practise at your own pace: https://aashik22.gumroad.com/l/DataanalystStarterKit?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-6-5"
+    },
+    {
+      "id": "sale26-7-1",
+      "publish_at": "2027-01-01T09:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Before you set a productivity goal for 2027, look at one task you did repeatedly in 2026.\n\nWrite down what starts it, what steps you take and what a good result looks like.\n\nIf the steps are predictable, that is your first automation candidate."
+      ]
+    },
+    {
+      "id": "sale26-7-2",
+      "publish_at": "2027-01-01T13:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "A useful AI workflow has four parts: a clear task, reliable inputs, a rule for what should happen and a way to check the output. Remove any one of those and you can end up with more work than you started with."
+      ]
+    },
+    {
+      "id": "sale26-7-3",
+      "publish_at": "2027-01-01T18:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "My free AI automation guide and the paid Blueprint have different purposes. Here's how to decide which makes sense for you.",
+        "If you've never mapped a workflow, start with the free version. Learn the basic concepts, then try the guided example.",
+        "If you can follow the first exercise and want to practise more business use cases, the full Blueprint expands that learning path.",
+        "If you don't have a repetitive task to improve yet, don't buy anything just because AI is popular. Find the problem first."
+      ],
+      "cta": "Start completely free here: https://aashik22.gumroad.com/l/AutomationBlueprintFree?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-7-3"
+    },
+    {
+      "id": "sale26-7-4",
+      "publish_at": "2027-01-01T20:30:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "What's one process you'd like to have working better by the end of January? Be specific. Not 'use AI', but what would you actually want to finish faster?"
+      ]
+    },
+    {
+      "id": "sale26-7-5",
+      "publish_at": "2027-01-01T22:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "If you're tired of going into each new year with the same repetitive work, choose one system to build this month.",
+        "Your first workflow could be customer enquiries, email drafts, invoice reminders or marketing planning. Pick a task you understand.",
+        "Map the steps, use fictional examples, test the results and keep human review where it's necessary.",
+        "The paid AI Business Automation Blueprint gives you a structured 15 module learning path, 10 guided workflow builds, 50 prompts, 7 business trackers and a 30 day implementation tracker."
+      ],
+      "cta": "If you want a clear place to begin building, explore the full Blueprint and decide whether it fits your work: https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-7-5"
     }
   ]
 }
