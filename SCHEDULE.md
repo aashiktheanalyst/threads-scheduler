@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**49 pending, 339 published**
+**48 pending, 340 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 25 Dec 05:00 | ai26-25-2 | thread | pending | A simple roadmap for your first automation project in 2027. | link (live) |
 | Fri 25 Dec 07:00 | ai26-25-x1 | thread | pending | The first thing I'd simplify next year is any task that always starts  | none |
 | Fri 25 Dec 09:00 | v24a | thread | pending | Before planning next year's growth, make sure you can answer the basic | link (live) |
 | Fri 25 Dec 11:30 | ai26-25-q1 | single | pending | What is the first everyday routine you want to simplify in 2027? | none |
@@ -62,6 +61,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 25 Dec 05:00 | ai26-25-2 | thread | published | A simple roadmap for your first automation project in 2027. | link (live) |
 | Fri 25 Dec 03:00 | ai26-25-1 | thread | published | Your 2027 advantage is not learning every new AI tool. | none |
 | Thu 24 Dec 23:00 | v23e | single | published | Rest isn't something you unlock when your list reaches zero. The list  | none |
 | Thu 24 Dec 22:00 | ai26-24-5 | thread | published | Don't pay for a course just because it has a big list of lessons. | link (live) |

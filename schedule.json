@@ -5604,7 +5604,7 @@
     {
       "id": "ai26-25-2",
       "publish_at": "2026-12-25T05:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "posts": [
         "A simple roadmap for your first automation project in 2027.",
         "Choose one frequent predictable job, such as logging a request. Write its trigger, required fields and expected result.",
@@ -5619,7 +5619,8 @@
         "17928016158448300"
       ],
       "cta_id": "18226128934348965",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2026-12-24T23:40:57+00:00"
     },
     {
       "id": "ai26-25-3",
