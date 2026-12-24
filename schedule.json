@@ -5611,7 +5611,8 @@
         "Build or sketch the smallest solution using sample records. Test a normal case, an incomplete case and a duplicate.",
         "Keep the evidence, fix what fails and then decide whether it is ready for real use. Repeat with the next workflow only when you're comfortable."
       ],
-      "cta": "No need to commit to the full Blueprint yet. Work through the starter material first and see if it suits you. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree"
+      "cta": "No need to commit to the full Blueprint yet. Work through the starter material first and see if it suits you. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
+      "published_ids": []
     },
     {
       "id": "ai26-25-3",
