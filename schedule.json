@@ -5535,7 +5535,7 @@
     {
       "id": "ai26-24-5",
       "publish_at": "2026-12-24T22:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "posts": [
         "Don't pay for a course just because it has a big list of lessons.",
         "Look for a specific problem you can solve, an exercise you can complete and a way to check whether the output is right.",
@@ -5543,7 +5543,9 @@
         "The free Quick-Start Kit is deliberately useful before you spend anything. Start there and decide whether you want the full Blueprint afterward."
       ],
       "cta": "Want to map a repetitive task in your own business? The Quick-Start Kit gives you a practical starting point, including prompts and trackers. It's completely free to start.\n\nhttps://aashik22.gumroad.com/l/AutomationBlueprintFree",
-      "published_ids": []
+      "published_ids": [
+        "18659144125057976"
+      ]
     },
     {
       "id": "ai26-24-q1",
