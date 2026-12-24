@@ -5586,7 +5586,7 @@
     {
       "id": "ai26-25-1",
       "publish_at": "2026-12-25T03:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "posts": [
         "Your 2027 advantage is not learning every new AI tool.",
         "It is learning how to recognize repetitive work, break it into steps and build a process you can explain.",
@@ -5598,7 +5598,8 @@
         "18115101017260497",
         "18056920907818814",
         "18126530927071395"
-      ]
+      ],
+      "published_at": "2026-12-24T22:11:01+00:00"
     },
     {
       "id": "ai26-25-2",
