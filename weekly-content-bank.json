@@ -1,0 +1,785 @@
+{
+  "schema_version": 1,
+  "lessons": [
+    {
+      "id": "lesson-001",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "The first thing to automate isn't the task. It's the decision about when that task starts.",
+      "steps": [
+        "List the triggers: new email, submitted form, updated row or a date passing. Pick one trigger you can observe reliably.",
+        "Write the information that must be present before the task proceeds. If a field is missing, stop instead of guessing.",
+        "Separate repeatable rules from judgment. Automate the rule and send exceptions to yourself.",
+        "Run the workflow using three test cases: normal, incomplete and unexpected. Keep the manual fallback until all three behave."
+      ],
+      "question": "Which repetitive task has the clearest trigger in your business?"
+    },
+    {
+      "id": "lesson-002",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "If your AI workflow needs you to explain the context every single time, you haven't built a workflow yet.",
+      "steps": [
+        "Create a small reference sheet with business rules, accepted inputs and an output example.",
+        "Pass only the relevant fields from the sheet into the AI step; don't paste an entire customer list.",
+        "Ask for a predictable output structure so the next step knows what to read.",
+        "Check the output against the rule sheet and route anything uncertain to review."
+      ],
+      "question": "What information do you find yourself repeatedly explaining to AI?"
+    },
+    {
+      "id": "lesson-003",
+      "product": "ai",
+      "theme": "email",
+      "hook": "Your inbox probably contains a workflow you haven't noticed yet.",
+      "steps": [
+        "Group recent messages into inquiries, updates, invoices and exceptions before choosing what to automate.",
+        "Draft a short response template for each repeated category. Keep names and commitments editable.",
+        "Use AI to classify and draft, rather than automatically send promises on your behalf.",
+        "Review the draft and record the request status in a tracker so replies don't disappear into the inbox."
+      ],
+      "question": "Which email do you answer so frequently that you could type it from memory?"
+    },
+    {
+      "id": "lesson-004",
+      "product": "ai",
+      "theme": "sales",
+      "hook": "A missed customer follow-up is often a tracking problem, not a marketing problem.",
+      "steps": [
+        "Capture each new inquiry with a date, contact channel, request type and next action.",
+        "Choose a follow-up date rather than relying on an unread notification.",
+        "Use an automated reminder for outstanding items and draft a helpful reply based on the actual inquiry.",
+        "Mark each inquiry resolved, inactive or converted; never continue automated messages after someone opts out."
+      ],
+      "question": "How do you remember who needs a follow-up tomorrow?"
+    },
+    {
+      "id": "lesson-005",
+      "product": "ai",
+      "theme": "finance",
+      "hook": "An invoice system should tell you what needs attention without you opening ten files.",
+      "steps": [
+        "Give every invoice a unique ID and record amount, due date and payment state in one tracker.",
+        "Calculate overdue status from the due date and actual recorded payment state.",
+        "Create one reminder listing invoices that need review; verify amounts before sending anything.",
+        "Resolve disputed or partially paid invoices manually; the workflow should not assume payment was received."
+      ],
+      "question": "What part of invoicing costs you the most time?"
+    },
+    {
+      "id": "lesson-006",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "Don't automate a broken process just because the tool makes it possible.",
+      "steps": [
+        "Observe one complete manual run and note every handoff and delay.",
+        "Remove unnecessary approvals, duplicate entry and fields that nobody uses.",
+        "Write a clean sequence with a single source of truth before connecting tools.",
+        "Measure rework after the first few runs; if errors rise, pause and improve the rules."
+      ],
+      "question": "What process at work seems unnecessarily complicated?"
+    },
+    {
+      "id": "lesson-007",
+      "product": "ai",
+      "theme": "email",
+      "hook": "A useful customer reply starts with understanding the question, not writing faster.",
+      "steps": [
+        "Collect the question alongside only the product or service information needed to answer it.",
+        "Have AI extract the customer's actual request, desired format and missing information.",
+        "Draft a response using verified facts. If an answer is unknown, ask rather than inventing it.",
+        "Review tone, price and promises before sending; store the final reply only when necessary."
+      ],
+      "question": "What question do your customers ask that is difficult to answer quickly?"
+    },
+    {
+      "id": "lesson-008",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "Here is a small automation you can design without paying for another productivity tool.",
+      "steps": [
+        "Choose a spreadsheet row that changes regularly: an order, request or task.",
+        "Define one field that signals the change, such as a new status.",
+        "Decide whether the output is a reminder, a summary or a checklist. Start with one.",
+        "Test with dummy entries and keep a manual way to recover if the integration fails."
+      ],
+      "question": "Which simple spreadsheet task would you automate first?"
+    },
+    {
+      "id": "lesson-009",
+      "product": "ai",
+      "theme": "finance",
+      "hook": "A business dashboard is not useful if its numbers cannot be trusted.",
+      "steps": [
+        "Decide what each metric means before collecting it. Revenue, cash received and invoices raised are different.",
+        "Keep the source records separate from the calculated summary.",
+        "Check for duplicate transactions, missing dates and unmatched invoice IDs on every refresh.",
+        "Display the refresh date and flag exceptions instead of silently replacing missing values with zero."
+      ],
+      "question": "Which business number do you wish you could trust at a glance?"
+    },
+    {
+      "id": "lesson-010",
+      "product": "ai",
+      "theme": "sales",
+      "hook": "Before you build a customer chatbot, fix your information source.",
+      "steps": [
+        "Write down the five most common questions and verify the answers against your current offer.",
+        "Separate facts that the assistant can answer from decisions that need a person.",
+        "Give the assistant a clear escalation rule for disputes, unusual requests and price exceptions.",
+        "Test ambiguous questions and ensure the chatbot tells people when it doesn't know."
+      ],
+      "question": "What customer question would you never want AI to answer without checking?"
+    },
+    {
+      "id": "lesson-011",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "When a workflow saves time but creates errors, the savings aren't real.",
+      "steps": [
+        "Record how long the current task takes and how often it needs correction.",
+        "Identify the most consequential error before building the automation.",
+        "Add a validation step that compares required fields, totals or dates to a known reference.",
+        "Measure both time saved and corrections needed after implementation; keep the change only if it helps overall."
+      ],
+      "question": "How do you decide whether an automation actually worked?"
+    },
+    {
+      "id": "lesson-012",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "A good automation has an off switch.",
+      "steps": [
+        "Write a manual fallback for the task before connecting the tools.",
+        "Keep input data unchanged and make outputs separately traceable.",
+        "Create a clear error alert with a description of what failed, not a dump of private records.",
+        "If the destination is unavailable, stop and retry later rather than duplicating actions."
+      ],
+      "question": "If your automation fails tomorrow, would you know how to recover?"
+    },
+    {
+      "id": "lesson-013",
+      "product": "ai",
+      "theme": "sales",
+      "hook": "You don't need a giant CRM to stop losing track of potential clients.",
+      "steps": [
+        "Start with columns for inquiry date, need, status and next action; collect only necessary information.",
+        "Give each status a concrete meaning: awaiting reply, proposal sent, closed or inactive.",
+        "Use a scheduled review to list items needing attention rather than sending everyone the same message.",
+        "Track how many relevant inquiries actually become customers, not simply how many names you collected."
+      ],
+      "question": "What makes following up with potential clients difficult for you?"
+    },
+    {
+      "id": "lesson-014",
+      "product": "ai",
+      "theme": "email",
+      "hook": "AI can draft a reply in seconds. That doesn't mean the reply is ready to send.",
+      "steps": [
+        "Provide the actual customer question and verified service information.",
+        "Ask for a short response that identifies what is known and what needs clarification.",
+        "Check any time frame, policy, price or delivery commitment manually.",
+        "Build a review queue until you understand the kinds of answers the system gets wrong."
+      ],
+      "question": "Where would you draw the line between AI drafting and AI sending?"
+    },
+    {
+      "id": "lesson-015",
+      "product": "ai",
+      "theme": "finance",
+      "hook": "The quickest way to lose control of expenses is to record them in five different places.",
+      "steps": [
+        "Choose one register for the date, amount, category and transaction reference.",
+        "Record expenses consistently and keep receipts linked without exposing sensitive payment details.",
+        "Use rules for categorization and flag uncertain entries instead of guessing.",
+        "Review exceptions at week end and compare register totals with your verified statement."
+      ],
+      "question": "Which financial admin task would you most like to simplify?"
+    },
+    {
+      "id": "lesson-016",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "If an AI tool can't explain why it changed a row, don't let it change the master file.",
+      "steps": [
+        "Use a staging sheet to capture proposed changes alongside the original record.",
+        "Validate required values and flag suspicious changes, including blank fields.",
+        "Review the proposed changes and update originals only through a controlled step.",
+        "Keep a timestamp and reference so errors are easy to trace or reverse."
+      ],
+      "question": "Have you ever had an automated edit change something it shouldn't?"
+    },
+    {
+      "id": "lesson-017",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "The real value of automation is not doing more things. It's having fewer things to remember.",
+      "steps": [
+        "List every recurring task that depends on remembering a date or status.",
+        "Select one predictable task and give it a clear trigger and an owner.",
+        "Create an actionable reminder with the minimum information needed to act.",
+        "Set a rule for clearing or resolving completed tasks so reminders stay useful."
+      ],
+      "question": "What's the one business task you regularly forget?"
+    },
+    {
+      "id": "lesson-018",
+      "product": "ai",
+      "theme": "email",
+      "hook": "A daily AI summary can be useful, but only if it tells you what to do next.",
+      "steps": [
+        "Choose a defined source of updates and exclude information unrelated to your role.",
+        "Ask for separate sections: urgent decisions, waiting for replies and completed work.",
+        "Require a source reference or date for each important item so you can verify it.",
+        "Make the summary a review tool; don't let it mark messages complete automatically."
+      ],
+      "question": "What would make a daily business summary genuinely useful to you?"
+    },
+    {
+      "id": "lesson-019",
+      "product": "ai",
+      "theme": "sales",
+      "hook": "Your content calendar should start with customer problems, not a list of content formats.",
+      "steps": [
+        "Collect recurring questions that customers actually ask about the work.",
+        "Group the questions into pain points, practical solutions and objections.",
+        "Turn one question into a useful explanation with a real example before adding an offer.",
+        "Measure qualified inquiries and relevant clicks alongside views, and update your next topics accordingly."
+      ],
+      "question": "What question would your ideal customer search for tonight?"
+    },
+    {
+      "id": "lesson-020",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "Before connecting your spreadsheet to another app, decide what happens to duplicates.",
+      "steps": [
+        "Choose a stable unique identifier for each record so updates can be matched.",
+        "Check whether the record already exists before creating a new one.",
+        "If the record exists, compare relevant fields and update only what is intended.",
+        "Test by sending the same event twice; the result should still be one record."
+      ],
+      "question": "Where do duplicate records cause problems in your workflow?"
+    },
+    {
+      "id": "lesson-021",
+      "product": "ai",
+      "theme": "finance",
+      "hook": "An overdue payment list is more useful than a complicated finance dashboard when the goal is follow-up.",
+      "steps": [
+        "Create a list of open invoices with verified outstanding balances and due dates.",
+        "Separate overdue items from invoices that are not due yet.",
+        "Sort the list by due date, and make disputed payments a separate category.",
+        "Review the list before sending reminders; confirm the balance and customer relationship."
+      ],
+      "question": "Would a simple overdue list solve a problem for your business?"
+    },
+    {
+      "id": "lesson-022",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "Here's how to decide whether a repetitive task deserves an automation.",
+      "steps": [
+        "Estimate the number of times you repeat it each week and the average time it takes.",
+        "Identify the rules you follow and the exceptions that require judgment.",
+        "Compare the likely savings with setup and maintenance effort.",
+        "Start with a low-risk task where manual recovery is easy, then measure the result."
+      ],
+      "question": "Which task takes the most time relative to how simple it is?"
+    },
+    {
+      "id": "lesson-023",
+      "product": "ai",
+      "theme": "email",
+      "hook": "The best AI email prompt usually isn't the longest prompt.",
+      "steps": [
+        "State the purpose of the reply and give a short description of the recipient's question.",
+        "Supply the verified facts the answer must use, plus any constraints.",
+        "Ask for an output that is brief, friendly and leaves unknowns as questions.",
+        "Review the draft for invented promises and remove unnecessary personal information."
+      ],
+      "question": "What kind of email takes you longer than it should?"
+    },
+    {
+      "id": "lesson-024",
+      "product": "ai",
+      "theme": "sales",
+      "hook": "A lead tracker should help you decide the next action, not create another admin job.",
+      "steps": [
+        "Record new inquiries using a small set of fields and one consistent status list.",
+        "Add a next action and date only when there is a genuine reason to follow up.",
+        "Set a daily review of upcoming actions rather than chasing every old contact.",
+        "Compare qualified inquiries with actual conversions to see which sources produce useful leads."
+      ],
+      "question": "What is your biggest challenge after someone shows interest?"
+    },
+    {
+      "id": "lesson-025",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "Most automation tutorials show the successful path. The useful part is what happens when it breaks.",
+      "steps": [
+        "Choose a sample task and list the three most common things that can go wrong.",
+        "Decide whether each error should stop the process, request clarification or trigger a retry.",
+        "Write the expected result and run a test for each error case.",
+        "Only activate the live workflow after checking the normal path and each failure path."
+      ],
+      "question": "What's the most frustrating error you've faced in an automated workflow?"
+    },
+    {
+      "id": "lesson-026",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "A system can be simple and still be reliable.",
+      "steps": [
+        "Name the input, the transformation and the output on a single page.",
+        "Set an explicit rule for each transformation instead of relying on assumptions.",
+        "Record a timestamp when the task completes and identify any failed items.",
+        "Document how to make a manual correction without rerunning the whole task."
+      ],
+      "question": "What is one process you could document on a single page?"
+    },
+    {
+      "id": "lesson-027",
+      "product": "ai",
+      "theme": "finance",
+      "hook": "If you can't tell the difference between expected cash and received cash, simplify the tracker first.",
+      "steps": [
+        "Keep invoice amount, amount received and outstanding balance in separate columns.",
+        "Use a verified payment date only when payment has actually arrived.",
+        "Create a weekly summary of unpaid amounts alongside confirmed receipts.",
+        "Investigate mismatches manually before using the summary to make a financial decision."
+      ],
+      "question": "Which part of tracking invoices or payments feels hardest?"
+    },
+    {
+      "id": "lesson-028",
+      "product": "ai",
+      "theme": "sales",
+      "hook": "A useful sales workflow should respect the customer, even when you automate it.",
+      "steps": [
+        "Make it clear what someone asked for and which channel they used.",
+        "Draft follow-ups that address that request instead of pushing unrelated products.",
+        "Set limits on follow-up frequency and stop when someone declines or opts out.",
+        "Measure responses and useful conversations, not the number of messages sent."
+      ],
+      "question": "What makes a follow-up message feel helpful rather than annoying?"
+    },
+    {
+      "id": "lesson-029",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "One reason AI workflows feel overwhelming: people try to connect five tools before testing one step.",
+      "steps": [
+        "Start with a single task and write the desired output in plain English.",
+        "Test the AI step with realistic but non-sensitive sample inputs.",
+        "When the output is consistent, connect the next step and check how its fields map.",
+        "Keep the workflow small until you know it solves the problem without extra work."
+      ],
+      "question": "Which automation tool feels unnecessarily confusing right now?"
+    },
+    {
+      "id": "lesson-030",
+      "product": "ai",
+      "theme": "email",
+      "hook": "Your team probably doesn't need another inbox. It needs a way to see unresolved requests.",
+      "steps": [
+        "Create a shared status list for incoming tasks, owners and next actions.",
+        "Categorize requests by work type, not just by email sender or subject line.",
+        "Generate a daily list of unresolved work and separate items waiting for another person.",
+        "Review the list together before closing or reassigning a request."
+      ],
+      "question": "What task tends to get lost between messages and spreadsheets?"
+    },
+    {
+      "id": "lesson-031",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "The easiest way to break an automation is to change the name of a field without telling the next step.",
+      "steps": [
+        "Define which headers and data types the next tool expects.",
+        "Validate those inputs before sending them to the next stage.",
+        "Use a mapping table when changing a source's column names.",
+        "Test a sample after every change, and keep the previous working version available."
+      ],
+      "question": "Have you ever had a workflow fail because someone changed a spreadsheet header?"
+    },
+    {
+      "id": "lesson-032",
+      "product": "ai",
+      "theme": "sales",
+      "hook": "If your marketing generates interest but nobody knows what to do next, the offer may be unclear.",
+      "steps": [
+        "Describe one specific outcome your resource helps the right person achieve.",
+        "Give an example of the task it helps with before listing features.",
+        "Explain clearly which parts are free and what a paid upgrade adds.",
+        "Track the action people take after visiting the offer, not only how many people see it."
+      ],
+      "question": "What is the biggest objection people have before trying your offer?"
+    },
+    {
+      "id": "lesson-033",
+      "product": "ai",
+      "theme": "finance",
+      "hook": "Weekly business reporting doesn't need to start with a blank spreadsheet every Monday.",
+      "steps": [
+        "Define a fixed reporting period and a consistent list of figures.",
+        "Collect the figures from one verified source and keep raw rows separate.",
+        "Use formulas or a controlled workflow to summarize the same measures each week.",
+        "Check totals and exceptions before sharing the report; label any incomplete data."
+      ],
+      "question": "Which report do you rebuild from scratch too often?"
+    },
+    {
+      "id": "lesson-034",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "A good AI workflow can say 'I don't know.'",
+      "steps": [
+        "Decide which facts must be present before a result can be used.",
+        "Instruct the AI to mark missing information rather than fill it with plausible guesses.",
+        "Set a confidence or completeness check based on explicit criteria, not just a model's confidence claim.",
+        "Route uncertain cases to a human decision and collect examples for improvement."
+      ],
+      "question": "Which decisions should always stay under human review in your work?"
+    },
+    {
+      "id": "lesson-035",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "Don't spend an afternoon optimizing a task that happens once a year.",
+      "steps": [
+        "List repeatable tasks and estimate frequency, time and potential errors.",
+        "Prioritize high-frequency, predictable, low-risk tasks first.",
+        "Build a small test with a manual override rather than a complex full system.",
+        "Review after one week and choose the next automation only when the first is reliable."
+      ],
+      "question": "Which repetitive task would you remove from your workday first?"
+    },
+    {
+      "id": "lesson-036",
+      "product": "ai",
+      "theme": "email",
+      "hook": "If your AI summaries keep getting facts wrong, change the input and the checking process.",
+      "steps": [
+        "Provide a clearly labeled source and specify the date range or task to summarize.",
+        "Ask for only conclusions supported by the source and separate open questions.",
+        "Require references to the original item for any important claim.",
+        "Review a sample of the output against the source before relying on it."
+      ],
+      "question": "What kind of summary would save you time if it were accurate?"
+    },
+    {
+      "id": "lesson-037",
+      "product": "ai",
+      "theme": "sales",
+      "hook": "Productive marketing automation begins when you know what a qualified lead looks like.",
+      "steps": [
+        "Define the audience problem your product addresses and signs of genuine interest.",
+        "Record which useful content or resource brought each inquiry when known.",
+        "Track opt-in, reply and paid conversion as distinct events.",
+        "Prioritize the topics that produce relevant requests; if attribution is missing, say so."
+      ],
+      "question": "Do you know which content brings the most relevant people to your offer?"
+    },
+    {
+      "id": "lesson-038",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "The goal is not to give AI access to everything. It's to give it exactly what it needs.",
+      "steps": [
+        "List the data fields the workflow genuinely requires.",
+        "Remove unnecessary personal data and use restricted credentials for integrations.",
+        "Separate sample testing from live data and check permissions before activation.",
+        "Review access regularly and revoke credentials that are no longer needed."
+      ],
+      "question": "Which tools in your workflow have more access than they need?"
+    },
+    {
+      "id": "lesson-039",
+      "product": "ai",
+      "theme": "finance",
+      "hook": "A spreadsheet can stop you missing invoice due dates without automatically emailing anyone.",
+      "steps": [
+        "Add an invoice date, due date, status and balance column.",
+        "Use a formula or conditional formatting to identify overdue unpaid rows.",
+        "Build a recurring review list with verified due dates and outstanding balances.",
+        "Check the list before contacting customers, and update statuses after verified payments."
+      ],
+      "question": "Would you prefer reminders or fully automated emails for invoices?"
+    },
+    {
+      "id": "lesson-040",
+      "product": "ai",
+      "theme": "workflow",
+      "hook": "The first automation project should be boring enough to finish.",
+      "steps": [
+        "Pick a task like sorting submissions, creating a review list or drafting routine replies.",
+        "Write the expected inputs, rules and outputs in four short sentences.",
+        "Build a prototype with dummy data and test the edge cases.",
+        "Set a simple measure of success and improve only when the first version is working."
+      ],
+      "question": "Which boring task would make your day better if it disappeared?"
+    },
+    {
+      "id": "lesson-041",
+      "product": "excel",
+      "theme": "cleaning",
+      "hook": "Before you learn another Excel formula, learn how to make messy data usable.",
+      "steps": [
+        "Convert the source range to a table with one header row and one record per row.",
+        "Trim extra spaces and check data types, especially dates and numbers stored as text.",
+        "Use a duplicate check on a reliable record ID, rather than deleting rows blindly.",
+        "Keep the raw data unchanged and document the cleaned result before analysis."
+      ],
+      "question": "What's the messiest data problem you've encountered in Excel?"
+    },
+    {
+      "id": "lesson-042",
+      "product": "excel",
+      "theme": "formula",
+      "hook": "Knowing XLOOKUP is useful. Knowing when a lookup should fail is even more useful.",
+      "steps": [
+        "Choose a unique key in your lookup table and test whether duplicate keys exist.",
+        "Use exact match for record IDs and return a clear not-found value.",
+        "Check a few results manually, including an ID that does not exist.",
+        "Investigate unmatched rows instead of replacing every missing value with zero."
+      ],
+      "question": "Which Excel formula do you understand in tutorials but struggle to apply at work?"
+    },
+    {
+      "id": "lesson-043",
+      "product": "excel",
+      "theme": "dashboard",
+      "hook": "A dashboard should answer a business question before it tries to look impressive.",
+      "steps": [
+        "Choose one audience and the decision they need to make.",
+        "Define three useful KPIs from reliable source columns.",
+        "Build a summary table and use charts that match the comparison you need.",
+        "Add a date filter and reconcile the totals with the original records."
+      ],
+      "question": "What's one number you would put on a dashboard for your own work?"
+    },
+    {
+      "id": "lesson-044",
+      "product": "excel",
+      "theme": "sql",
+      "hook": "The difference between a SQL exercise and a business query is knowing why the rows matter.",
+      "steps": [
+        "Write the business question in one sentence before opening the query editor.",
+        "Identify which table contains the event and which table adds context.",
+        "Join on the documented keys and check row counts before and after joining.",
+        "Group the result at the correct level and compare a sample with the source."
+      ],
+      "question": "Which SQL concept feels hardest to apply to real data?"
+    },
+    {
+      "id": "lesson-045",
+      "product": "excel",
+      "theme": "career",
+      "hook": "A portfolio project doesn't need a fancy dataset. It needs a credible business problem.",
+      "steps": [
+        "Pick a question such as which products are driving margin or why stock runs out.",
+        "Define the data columns required and explain any missing information.",
+        "Show your cleaning steps, calculations and the final dashboard or summary.",
+        "Write three specific findings and one evidence-based recommendation."
+      ],
+      "question": "What kind of data analyst portfolio project would you enjoy building?"
+    },
+    {
+      "id": "lesson-046",
+      "product": "excel",
+      "theme": "formula",
+      "hook": "A spreadsheet error is not always a formula problem. Sometimes it's a data quality warning.",
+      "steps": [
+        "Identify which cells are input values, calculations and outputs.",
+        "Check whether the referenced cells contain the expected data type.",
+        "Handle expected missing values explicitly, instead of hiding every error with IFERROR.",
+        "Trace a sample value through the calculation and repair the real cause."
+      ],
+      "question": "Which Excel error do you see most often?"
+    },
+    {
+      "id": "lesson-047",
+      "product": "excel",
+      "theme": "cleaning",
+      "hook": "If you spend hours combining files manually, learn this reusable Power Query method.",
+      "steps": [
+        "Put files with the same column structure in a dedicated folder.",
+        "Use Get Data From Folder and inspect the sample file transformation.",
+        "Filter unwanted files and set data types before loading the combined table.",
+        "Refresh after adding a new file and compare the resulting row count to expected totals."
+      ],
+      "question": "What kind of files do you repeatedly combine at work?"
+    },
+    {
+      "id": "lesson-048",
+      "product": "excel",
+      "theme": "dashboard",
+      "hook": "A sales dashboard that only shows revenue can miss the most important business question.",
+      "steps": [
+        "Define revenue, cost and profit consistently for each transaction.",
+        "Summarize by product and period so comparisons use the same scope.",
+        "Use a simple chart for trends and a ranked table for product comparisons.",
+        "Explain which result needs attention and note any missing cost information."
+      ],
+      "question": "Which matters more in your reporting: revenue, profit or another measure?"
+    },
+    {
+      "id": "lesson-049",
+      "product": "excel",
+      "theme": "sql",
+      "hook": "A JOIN can quietly double your numbers. Here's the check I always recommend.",
+      "steps": [
+        "Determine the intended grain of each table, such as one row per order or customer.",
+        "Check whether the join key is unique on the side you expect to be unique.",
+        "Compare row counts and totals before and after the JOIN.",
+        "If rows multiply unexpectedly, fix the relationship or aggregate at the right grain before reporting."
+      ],
+      "question": "Have you ever had a SQL query return more rows than expected?"
+    },
+    {
+      "id": "lesson-050",
+      "product": "excel",
+      "theme": "career",
+      "hook": "A good Excel interview answer is often about your process, not memorizing formulas.",
+      "steps": [
+        "Describe the business problem and the data you received.",
+        "Explain how you checked and cleaned the source before calculating anything.",
+        "Name the formula, Power Query step or pivot that answered the question.",
+        "Describe how you verified your output and what decision the result supported."
+      ],
+      "question": "Which part of a data analyst interview worries you most?"
+    },
+    {
+      "id": "lesson-051",
+      "product": "excel",
+      "theme": "cleaning",
+      "hook": "Manual date formatting can hide a bigger data problem.",
+      "steps": [
+        "Check whether dates are stored as true Excel date values or text.",
+        "Use a consistent locale when transforming mixed date formats.",
+        "Flag invalid or ambiguous dates for review instead of guessing their meaning.",
+        "Verify the earliest and latest dates against the source, then build time-based summaries."
+      ],
+      "question": "What data type causes the most trouble in your spreadsheets?"
+    },
+    {
+      "id": "lesson-052",
+      "product": "excel",
+      "theme": "formula",
+      "hook": "A PivotTable is not a replacement for understanding your data.",
+      "steps": [
+        "Make sure each row represents a well-defined business record.",
+        "Check blanks, duplicates and the data type of your value columns.",
+        "Create the PivotTable with a suitable aggregation, such as SUM for sales or COUNT for events.",
+        "Reconcile the PivotTable grand total with the cleaned source table."
+      ],
+      "question": "Do you prefer PivotTables or formulas for everyday reports?"
+    },
+    {
+      "id": "lesson-053",
+      "product": "excel",
+      "theme": "dashboard",
+      "hook": "Before building a chart, ask what comparison the reader needs to make.",
+      "steps": [
+        "Use a line chart for trends over time, a bar chart for category comparisons and a table for precise details.",
+        "Keep the number of series small enough to interpret easily.",
+        "Label the units, time period and any filters affecting the displayed values.",
+        "Remove decoration that doesn't improve the reader's understanding of the result."
+      ],
+      "question": "Which chart do you struggle to choose when presenting data?"
+    },
+    {
+      "id": "lesson-054",
+      "product": "excel",
+      "theme": "sql",
+      "hook": "Practice SQL by solving one question at a time rather than memorizing every keyword.",
+      "steps": [
+        "Start with a question that needs filtering, such as orders in a specific month.",
+        "Select only useful columns and apply the correct date conditions.",
+        "Add GROUP BY when you need category totals and check the grouping level.",
+        "Compare the query output with a small manually calculated sample."
+      ],
+      "question": "Which would you practise first: filtering, joins or aggregation?"
+    },
+    {
+      "id": "lesson-055",
+      "product": "excel",
+      "theme": "career",
+      "hook": "A portfolio can demonstrate practical skill even when you don't have a famous company on your CV.",
+      "steps": [
+        "Create a clear project objective using a realistic business scenario.",
+        "Prepare the dataset and explain the quality checks you performed.",
+        "Build the analysis and show the evidence behind each result.",
+        "Describe which decision the analysis supports, including limitations and next steps."
+      ],
+      "question": "What is stopping you from starting your first portfolio project?"
+    },
+    {
+      "id": "lesson-056",
+      "product": "excel",
+      "theme": "formula",
+      "hook": "Conditional formatting is most useful when it highlights a decision, not when every cell has a colour.",
+      "steps": [
+        "Identify a meaningful condition, such as a due date passed or stock below a reorder level.",
+        "Use a rule that reads the actual status and value rather than formatting rows manually.",
+        "Test examples that should and should not be highlighted, including blanks.",
+        "Keep the colours consistent and add an explicit status label so the meaning is clear."
+      ],
+      "question": "What would you like your Excel tracker to highlight automatically?"
+    },
+    {
+      "id": "lesson-057",
+      "product": "excel",
+      "theme": "cleaning",
+      "hook": "A clean dataset has fewer surprises when you build your dashboard.",
+      "steps": [
+        "Create a simple data dictionary defining what each column means.",
+        "Check required columns, data types and record counts before transforming.",
+        "Document any corrections and keep a separate list of rows needing review.",
+        "Repeat the same validation checks on the next refresh instead of assuming all files match."
+      ],
+      "question": "What do you check first when someone sends you a new dataset?"
+    },
+    {
+      "id": "lesson-058",
+      "product": "excel",
+      "theme": "dashboard",
+      "hook": "A useful inventory dashboard can start with four questions.",
+      "steps": [
+        "Track the items currently in stock and verify the quantities against stock movements.",
+        "Compare stock with a documented reorder level instead of treating every item equally.",
+        "Show items that need attention separately from products with sufficient stock.",
+        "Investigate unexpected balances before using the dashboard for purchasing decisions."
+      ],
+      "question": "What would you want an inventory dashboard to warn you about?"
+    },
+    {
+      "id": "lesson-059",
+      "product": "excel",
+      "theme": "sql",
+      "hook": "A NULL in your data is not automatically the same as zero.",
+      "steps": [
+        "Identify whether the missing value means unknown, not applicable or a record that has not arrived.",
+        "Use IS NULL to inspect missing values before calculating totals or averages.",
+        "Only replace a missing value when the business meaning justifies the replacement.",
+        "Report missing-data coverage alongside the result when it could change interpretation."
+      ],
+      "question": "When do you treat blanks differently from zero in your work?"
+    },
+    {
+      "id": "lesson-060",
+      "product": "excel",
+      "theme": "career",
+      "hook": "The best learning plan for Excel is a list of problems you can solve without help.",
+      "steps": [
+        "Choose one task each week, such as cleaning sales data or reconciling two lists.",
+        "Practise with realistic examples instead of immediately following a solution video.",
+        "Check your result against a known answer and write down any errors you made.",
+        "Build a small final project showing the steps you can now complete independently."
+      ],
+      "question": "What Excel task would make you more confident at work if you mastered it?"
+    }
+  ]
+}
