@@ -1,0 +1,298 @@
+"""Append fresh weekly content using private measurements, never rewrite queued posts."""
+import base64
+import collections
+import copy
+import datetime as dt
+import json
+import math
+import os
+import re
+import statistics
+import sys
+from pathlib import Path
+from urllib.error import HTTPError
+from urllib.parse import urlencode
+from urllib.request import Request, urlopen
+
+SRC = "aashiktheanalyst/threads-scheduler"
+DST = "aashiktheanalyst/threads-sales-analytics"
+GH = "https://api.github.com"
+TZ = dt.timezone(dt.timedelta(hours=5, minutes=30))
+LINKS = {
+    ("ai", "free"): "https://aashik22.gumroad.com/l/AutomationBlueprintFree",
+    ("ai", "paid"): "https://aashik22.gumroad.com/l/AIAutomationBlueprint",
+    ("excel", "free"): "https://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet",
+    ("excel", "paid"): "https://aashik22.gumroad.com/l/DataanalystStarterKit",
+}
+CTA = {
+    ("ai", "free"): "If you want a structured place to start learning business automation, I put together a Quick Start resource. It's completely free to start. ",
+    ("ai", "paid"): "Want to go from individual tasks to structured workflows? The full AI Business Automation Blueprint brings the guided builds, prompts and trackers together. ",
+    ("excel", "free"): "If you're learning Excel and SQL, my 9-page Data Analyst Survival Sheet is completely free to start. ",
+    ("excel", "paid"): "If you want to practise on real business-style exercises, the Excel & Data Analyst Starter Kit includes formula practice, SQL exercises and portfolio projects. ",
+}
+KEYWORDS = {
+    "finance": r"\binvoice|payment|overdue|expense|cash flow|budget",
+    "email": r"\bemail|inbox|customer reply|message",
+    "sales": r"\blead|follow.up|customer enquir|sales workflow|marketing|offer",
+    "cleaning": r"\bcleaning|messy data|duplicate|power query|data quality",
+    "formula": r"\bformula|xlookup|pivot|conditional formatting|spreadsheet error",
+    "dashboard": r"\bdashboard|chart|inventory report",
+    "sql": r"\bsql|join|query",
+    "career": r"\bportfolio|interview|cv template|analyst job",
+    "workflow": r"\bautomation|automate|workflow|process|repetitive",
+}
+
+def numeric(v):
+    return isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(v) and v >= 0
+
+def parse_time(s):
+    try:
+        out = dt.datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+        return out if out.tzinfo else None
+    except (ValueError, TypeError):
+        return None
+
+def theme_of(entry):
+    theme = entry.get("auto_theme")
+    if theme in KEYWORDS:
+        return theme
+    text = " ".join(str(x) for x in entry.get("posts", [])[:1]).lower()
+    matched = [k for k, p in KEYWORDS.items() if re.search(p, text)]
+    return matched[0] if len(matched) == 1 else None
+
+def performance(report, schedule, now):
+    captured = parse_time(report.get("collected_at")) if isinstance(report, dict) else None
+    if not captured or not dt.timedelta(0) <= now - captured <= dt.timedelta(days=2):
+        return {}, "missing_or_stale"
+    lookup = {x["id"]: x for x in schedule["threads"]}
+    cohorts = collections.defaultdict(list)
+    records = []
+    for row in report.get("posts", []):
+        entry = lookup.get(row.get("schedule_id"), {})
+        m = row.get("root_lifetime") or {}
+        age = row.get("age_hours")
+        views = m.get("views")
+        if not numeric(age) or not 24 <= age <= 168 or not numeric(views):
+            continue
+        # Compare only similar-aged roots, not cumulative account reach.
+        bucket = int(age // 24)
+        cohorts[bucket].append(views)
+        theme = theme_of(entry)
+        if theme:
+            records.append((theme, bucket, views))
+    scores = collections.defaultdict(list)
+    for theme, bucket, views in records:
+        group = cohorts[bucket]
+        if len(group) >= 5:
+            med = statistics.median(group)
+            if med > 0:
+                scores[theme].append(min(3, views / med))
+    return {k: statistics.median(v) for k, v in scores.items() if len(v) >= 3}, "fresh"
+
+def product_mix(sales, today):
+    # Baseline: 10 AI and 4 Excel long threads per week. Only separately
+    # attributed paid-product orders and paid-link clicks can shift this.
+    base = (2, "baseline_missing_or_insufficient_attribution")
+    if not isinstance(sales, dict) or sales.get("verified_from_user_screenshot") is not True or sales.get("source") != "threads":
+        return base
+    try:
+        start = dt.date.fromisoformat(sales["period_start"])
+        end = dt.date.fromisoformat(sales["period_end"])
+    except (KeyError, ValueError, TypeError):
+        return base
+    if not (0 <= (today - end).days <= 8 and (end - start).days == 6):
+        return base
+    values = {}
+    for product in ("ai", "excel"):
+        row = sales.get(product)
+        if not isinstance(row, dict):
+            return base
+        clicks, orders = row.get("paid_link_clicks"), row.get("attributed_paid_orders")
+        if not numeric(clicks) or not numeric(orders) or int(clicks) != clicks or int(orders) != orders or clicks < 20 or orders > clicks:
+            return base
+        values[product] = (orders / clicks, orders)
+    if sum(v[1] for v in values.values()) < 5:
+        return base
+    a, e = values["ai"], values["excel"]
+    if e[1] >= 3 and e[0] >= 1.5 * a[0] and e[0] - a[0] >= 0.02:
+        return 3, "excel_attributed_conversion_test"
+    if a[1] >= 3 and a[0] >= 1.5 * e[0] and a[0] - e[0] >= 0.02:
+        return 1, "ai_attributed_conversion_test"
+    return 2, "baseline_no_clear_conversion_winner"
+
+def plan(schedule, bank, report, sales, now, dry):
+    today = now.astimezone(TZ).date()
+    old = schedule["threads"]
+    if not isinstance(old, list) or len({x["id"] for x in old}) != len(old):
+        raise ValueError("Schedule integrity check failed.")
+    dates = [parse_time(x.get("publish_at")) for x in old]
+    if any(d is None for d in dates):
+        raise ValueError("Schedule contains invalid timestamps.")
+    latest = max((d.astimezone(TZ).date() for d in dates), default=today-dt.timedelta(days=1))
+    pending_dates = {d.astimezone(TZ).date() for x,d in zip(old,dates) if x.get("status") in ("pending","partial")}
+    if not dry and all(today+dt.timedelta(days=i) in pending_dates for i in range(1,7)):
+        return [], {"status":"coverage_already_sufficient"}
+    earliest = today if now.astimezone(TZ).time() < dt.time(8,45) else today + dt.timedelta(days=1)
+    start = max(latest + dt.timedelta(days=1), earliest)
+    if not dry and start > today + dt.timedelta(days=7):
+        return [], {"status":"future_schedule_already_exists"}
+    scores, insight_status = performance(report, schedule, now)
+    excel_per_kind, sales_decision = product_mix(sales, today)
+    # Each day has one free and one contextual paid CTA. Space Excel offers
+    # across the week; cap its shift to two additional long-form posts.
+    free_excel = {1,4} if excel_per_kind == 2 else ({2} if excel_per_kind == 1 else {0,2,5})
+    paid_excel = {2,5} if excel_per_kind == 2 else ({5} if excel_per_kind == 1 else {1,3,6})
+    used = {(x.get("auto_lesson"),x.get("auto_kind")) for x in old}
+    used_text = {x["posts"][0].strip().lower() for x in old if x.get("posts")}
+    lessons = bank["lessons"]
+    if len({x["id"] for x in lessons}) != len(lessons):
+        raise ValueError("Content bank has duplicate lesson IDs.")
+    count_theme = collections.Counter()
+    count_product = collections.Counter()
+    new = []
+    occupied = {d.astimezone(dt.timezone.utc) for d in dates}
+    seen_ids = {x["id"] for x in old}
+
+    def choose(product, kind, day_seen):
+        eligible = [l for l in lessons if l["product"] == product and (l["id"],kind) not in used
+                    and l["id"] not in day_seen and len(l.get("steps", [])) == 4]
+        if not eligible:
+            raise ValueError("Fresh content bank exhausted for a required product or format.")
+        # Favor measured high-performing themes if enough comparable posts
+        # exist, but preserve topic variety and avoid repeating a lesson daily.
+        eligible.sort(key=lambda l:(-(min(1.6, scores.get(l["theme"],1.0)) - 0.35*count_theme[l["theme"]]),
+                                  l["id"]))
+        for l in eligible:
+            if kind == "long":
+                posts = [l["hook"]] + l["steps"]
+            elif kind == "short":
+                posts = [l["steps"][0] + "\n\n" + l["steps"][1] + "\n\n" + l["steps"][3]]
+            else:
+                posts = [l["question"]]
+            if posts[0].strip().lower() in used_text:
+                continue
+            if any(not isinstance(p,str) or not p.strip() or len(p)>500 for p in posts):
+                continue
+            used.add((l["id"],kind))
+            day_seen.add(l["id"])
+            used_text.add(posts[0].strip().lower())
+            count_theme[l["theme"]] += 1
+            count_product[l["product"]] += 1
+            return l, posts
+        raise ValueError("No eligible nonduplicate lesson remains.")
+
+    for i in range(7):
+        day = start + dt.timedelta(days=i)
+        day_seen = set()
+        free_product = "excel" if i in free_excel else "ai"
+        paid_product = "excel" if i in paid_excel else "ai"
+        formats = [
+            ("09:00","short","ai",None),
+            ("13:00","question","excel" if i%3==1 else "ai",None),
+            ("18:00","long",free_product,"free"),
+            ("20:30","short","excel" if i%3==0 else "ai",None),
+            ("22:00","long",paid_product,"paid"),
+        ]
+        for slot,kind,product,offer in formats:
+            lesson, posts = choose(product,kind,day_seen)
+            stamp = dt.datetime.combine(day,dt.time.fromisoformat(slot),TZ)
+            entry_id = f"auto-{day:%Y%m%d}-{slot.replace(':','')}"
+            if entry_id in seen_ids or stamp.astimezone(dt.timezone.utc) in occupied or stamp <= now:
+                raise ValueError("New slot conflicts with an existing or past post.")
+            seen_ids.add(entry_id)
+            occupied.add(stamp.astimezone(dt.timezone.utc))
+            item = {"id":entry_id,"publish_at":stamp.isoformat(),"status":"pending",
+                    "type":"thread" if kind=="long" else "single","posts":posts,
+                    "auto_lesson":lesson["id"],"auto_kind":kind,"auto_theme":lesson["theme"],"auto_product":product}
+            if offer:
+                utm = urlencode({"utm_source":"threads","utm_medium":"organic_social","utm_campaign":f"weekly_{start:%Y%m%d}","utm_content":entry_id})
+                item["cta"] = CTA[(product,offer)] + LINKS[(product,offer)] + "?" + utm
+                item["cta_fallback"] = "Explore the resource through my profile if a useful next step for you."
+                if len(item["cta"])>500 or len(posts)<5:
+                    raise ValueError("Long thread/CTA validation failed.")
+            new.append(item)
+    if len(new)!=35:
+        raise ValueError("Expected five posts per day for seven days.")
+    return new, {"status":"planned","start_date":str(start),"end_date":str(start+dt.timedelta(days=6)),
+                 "new_posts":len(new),"sales_decision":sales_decision,"insight_status":insight_status,
+                 "topic_scores":scores,"product_post_counts":dict(count_product),"theme_counts":dict(count_theme),
+                 "remaining_long_lessons":{p:sum(l["product"]==p and (l["id"],"long") not in used for l in lessons) for p in ("ai","excel")}}
+
+def request(path, token, method="GET", payload=None):
+    headers={"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json",
+             "User-Agent":"weekly-threads-scheduler","X-GitHub-Api-Version":"2022-11-28"}
+    if payload is not None: headers["Content-Type"]="application/json"
+    req=Request(GH+path,headers=headers,method=method,data=json.dumps(payload).encode() if payload is not None else None)
+    try:
+        with urlopen(req,timeout=30) as r:
+            return r.status,json.load(r)
+    except HTTPError as e:
+        return e.code,None
+    except Exception:
+        return 0,None
+
+def get_file(repo,path,token,optional=False):
+    code,meta=request("/repos/"+repo+"/contents/"+path+"?ref=main",token)
+    if optional and code==404: return None,None
+    if code!=200 or not isinstance(meta,dict) or not meta.get("sha"):
+        raise RuntimeError("Required repository data unavailable.")
+    sha=meta["sha"]
+    if meta.get("encoding")!="base64":
+        code,meta=request("/repos/"+repo+"/git/blobs/"+sha,token)
+        if code!=200 or not isinstance(meta,dict) or meta.get("encoding")!="base64":
+            raise RuntimeError("Repository blob unavailable.")
+    return json.loads(base64.b64decode(meta["content"])),sha
+
+def save_file(repo,path,token,data,sha=None):
+    payload={"message":"Update weekly scheduler state" if repo==SRC else "Save private weekly optimization summary",
+             "content":base64.b64encode((json.dumps(data,ensure_ascii=False,indent=2)+"\n").encode()).decode(),"branch":"main"}
+    if sha: payload["sha"]=sha
+    code,_=request("/repos/"+repo+"/contents/"+path,token,"PUT",payload)
+    return code in (200,201)
+
+def main():
+    dry=os.environ.get("DRY_RUN","true").lower()!="false"
+    source=os.environ["SOURCE_TOKEN"]
+    private=os.environ["REPORT_TOKEN"]
+    status,dest=request("/repos/"+DST,private)
+    if status!=200 or not isinstance(dest,dict) or dest.get("private") is not True or dest.get("full_name","").lower()!=DST.lower():
+        raise RuntimeError("Reporting destination not verified private.")
+    now=dt.datetime.now(dt.timezone.utc)
+    report,_=get_file(DST,"reports/latest.json",private,optional=True)
+    sales,_=get_file(DST,"sales/latest.json",private,optional=True)
+    bank=json.loads(Path("weekly-content-bank.json").read_text(encoding="utf-8"))
+    # Read schedule fresh and use a compare-and-swap SHA. No other existing
+    # posts or top-level settings are modified.
+    schedule,sha=get_file(SRC,"schedule.json",source)
+    before=copy.deepcopy(schedule)
+    try:
+        new,summary=plan(schedule,bank,report,sales,now,dry)
+    except ValueError:
+        summary={"status":"planning_blocked","reason":"Fresh content bank or schedule validation needs review."}
+        new=[]
+    summary["reviewed_at"]=now.isoformat()
+    summary["dry_run"]=dry
+    if new and not dry:
+        schedule["threads"].extend(new)
+        if schedule["threads"][:len(before["threads"])]!=before["threads"] or any(schedule[k]!=v for k,v in before.items() if k!="threads"):
+            raise RuntimeError("Existing schedule preservation check failed.")
+        if not save_file(SRC,"schedule.json",source,schedule,sha):
+            summary["status"]="write_conflict_or_permission_error"
+        else:
+            summary["status"]="scheduled"
+    elif new:
+        summary["status"]="dry_run_validated"
+        summary["preview"]=[{"id":x["id"],"publish_at":x["publish_at"],"type":x["type"],"posts":x["posts"],"cta":x.get("cta")} for x in new]
+    path="optimization/dry-run.json" if dry else "optimization/latest.json"
+    _,oldsha=get_file(DST,path,private,optional=True)
+    if not save_file(DST,path,private,summary,oldsha):
+        raise RuntimeError("Private optimization summary could not be saved.")
+    if summary["status"] in ("planning_blocked","write_conflict_or_permission_error"):
+        raise RuntimeError("Optimization stopped safely. Review private summary.")
+    print("Weekly optimization completed; private summary saved. No private analytics printed.")
+
+if __name__=="__main__":
+    try: main()
+    except Exception:
+        print("Optimization stopped safely; inspect the private summary if available.",file=sys.stderr)
+        sys.exit(1)
