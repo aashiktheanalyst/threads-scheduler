@@ -24,7 +24,7 @@ def api(repo,path,token,method="GET",data=None,optional=False,raw=False):
             return json.loads(b) if b else {}
     except HTTPError as e:
         if optional and e.code==404: return None
-        raise RuntimeError("GitHub request failed") from None
+        raise RuntimeError("GitHub request failed HTTP "+str(e.code)) from None
 def read(repo,path,token,optional=False):
     return api(repo,"/contents/"+path+"?ref=main",token,optional=optional,raw=True)
 def write(path,value,token):
@@ -137,4 +137,10 @@ def main():
     print("Preventive maintenance completed; no new attention needed.")
 if __name__=="__main__":
     try: main()
-    except Exception: raise SystemExit("Maintenance audit failed safely; inspect private report.") from None
+    except Exception as e:
+        import traceback
+        # Only exception type and source line, never request URLs or secret values.
+        frames=traceback.extract_tb(e.__traceback__)
+        print("Maintenance failed:",type(e).__name__, "at", [(f.name,f.lineno) for f in frames[-4:]])
+        if isinstance(e,RuntimeError) and str(e).startswith("GitHub request failed HTTP "): print(str(e))
+        raise SystemExit("Maintenance audit failed safely; inspect private report.") from None
