@@ -41,6 +41,7 @@ jobs:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
           VERIFY_ROTATOR: ${{ inputs.verify_rotator || false }}
           RENEW_NOW: ${{ inputs.renew_now || false }}
+          FALLBACK_WINDOW: ${{ github.event_name == 'schedule' }}
         run: |
           python - <<'PY'
           import json, os, subprocess, time
@@ -104,7 +105,9 @@ jobs:
                   report("GitHub App secret write verification failed.")
                   raise SystemExit(1)
               report("GitHub App secret write verification: successful. Existing valid Threads token preserved.")
-          elif force or (remaining is not None and 0 < remaining <= 14):
+          elif remaining is not None and remaining <= 0:
+              raise SystemExit("Token expired; reauthorization required.")
+          elif force or (remaining is not None and 0 < remaining <= 14) or (remaining is None and os.environ.get("FALLBACK_WINDOW") == "true" and datetime.now(timezone.utc).day in (1, 15)):
               # Meta only renews valid long-lived tokens. Store the replacement directly
               # as a GitHub Actions secret; never write it to logs, artifacts or git.
               result = get("/refresh_access_token", {"grant_type": "th_refresh_token", "access_token": token})
@@ -119,5 +122,7 @@ jobs:
                   raise SystemExit(1)
               report("GitHub token secret renewed successfully. Validity in days: %.1f" % (result.get("expires_in", 0) / 86400))
           else:
-              report("Renewal not needed or exact expiry unavailable; no credential was changed.")
+              if remaining is None:
+                  raise SystemExit("Expiry could not be verified; fallback refresh runs twice monthly while valid.")
+              report("Renewal not needed; no credential was changed.")
           PY
