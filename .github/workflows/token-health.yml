@@ -3,7 +3,11 @@ on:
   workflow_dispatch:
     inputs:
       renew_now:
-        description: Renew a valid long-lived token now (requires rotator secret)
+        description: Renew a valid long-lived Threads token now
+        type: boolean
+        default: false
+      verify_rotator:
+        description: Verify app write permission by securely saving the same valid Threads token
         type: boolean
         default: false
   schedule:
@@ -22,10 +26,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Generate short-lived GitHub App installation token
+        id: app-token
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: Iv23liBtowjzh5G5rZU5
+          private-key: ${{ secrets.THREADS_APP_PRIVATE_KEY }}
+          owner: aashiktheanalyst
+          repositories: threads-scheduler
+          permission-secrets: write
       - name: Check expiry, API quota and optional renewal
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
-          GH_TOKEN: ${{ secrets.THREADS_SECRET_ROTATOR }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          VERIFY_ROTATOR: ${{ inputs.verify_rotator || false }}
           RENEW_NOW: ${{ inputs.renew_now || false }}
         run: |
           python - <<'PY'
@@ -80,9 +94,16 @@ jobs:
                   report("Publishing API quota: %s of %s used in the configured window." % (used, total))
           force = os.environ.get("RENEW_NOW", "").lower() == "true"
           if not os.environ.get("GH_TOKEN"):
-              report("Automatic renewal is not configured. A repository-scoped Secrets: write credential is required.")
-              if force:
+              report("GitHub App installation token missing; automatic renewal cannot run.")
+              raise SystemExit(1)
+          elif os.environ.get("VERIFY_ROTATOR", "").lower() == "true" and not force:
+              # Verify the app can securely write the existing, already authenticated
+              # Threads token without requesting another Meta refresh within 24 hours.
+              proc = subprocess.run(["gh", "secret", "set", "THREADS_ACCESS_TOKEN", "--repo", os.environ["GITHUB_REPOSITORY"]], input=token, text=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+              if proc.returncode != 0:
+                  report("GitHub App secret write verification failed.")
                   raise SystemExit(1)
+              report("GitHub App secret write verification: successful. Existing valid Threads token preserved.")
           elif force or (remaining is not None and 0 < remaining <= 14):
               # Meta only renews valid long-lived tokens. Store the replacement directly
               # as a GitHub Actions secret; never write it to logs, artifacts or git.
