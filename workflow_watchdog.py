@@ -14,6 +14,7 @@ CFG = {
     "threads-analytics.yml": (32, 2, {}),
     "weekly-optimizer.yml": (192, 2, {"dry_run":"false"}),
     "replenish-content.yml": (120, 2, {"force":"false"}),
+    "maintenance.yml": (32, 2, {"dry_run":"false"}),
 }
 FAIL = {"failure","startup_failure","timed_out","action_required"}
 def ts(s): return datetime.fromisoformat(s.replace("Z","+00:00"))
@@ -130,6 +131,9 @@ def main():
                 key="publish-run-"+str(r["id"])
                 if key in old: incidents[key]=dict(old[key],last_seen=stamp)
                 elif safety(jobs(r))=="uncertain": record(key,"uncertain",r)
+    journal=api(SRC,"/contents/publish-journal.json?ref=main",st,missing=True,raw=True) or {}
+    for held_id in journal:
+        record("held-"+str(held_id),"uncertain")
     schedule=api(SRC,"/contents/schedule.json?ref=main",st,raw=True)
     for p in schedule["threads"]:
         due=ts(p["publish_at"])
