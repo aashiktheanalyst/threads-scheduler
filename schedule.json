@@ -6680,7 +6680,8 @@
         "Choose one category of recurring work and give its records a clear location. Use consistent names and record who is responsible for updates.",
         "Try finding three records without relying on memory or searching old messages. Fix the parts that still take too long.",
         "Once the information has a reliable home, you can decide whether reminders, reporting or other actions should be automated."
-      ]
+      ],
+      "published_ids": []
     },
     {
       "id": "ai26-25-x2",
