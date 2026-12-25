@@ -2987,7 +2987,8 @@
         "Build a short summary of the finding and what you would investigate next. Repeat until the process feels familiar."
       ],
       "cta": "My $4.99 Starter Kit is designed for that next step: 100 practice questions, 50 formula examples, three projects and SQL exercises with answers.\nhttps://aashik22.gumroad.com/l/DataanalystStarterKit",
-      "cta_fallback": "Which part of this would you find hardest to do on your own?"
+      "cta_fallback": "Which part of this would you find hardest to do on your own?",
+      "published_ids": []
     },
     {
       "id": "v24e",
@@ -6722,7 +6723,7 @@
     {
       "id": "ai26-25-x2",
       "publish_at": "2026-12-25T16:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "posts": [
         "You can't plan a calmer year by pretending last year's problems didn't exist.",
         "Choose one routine that genuinely made work harder. Think about what you could change without doing more hours.",
@@ -6734,7 +6735,8 @@
         "18347364592302970",
         "18119367461613733",
         "17902410138613651"
-      ]
+      ],
+      "published_at": "2026-12-25T15:16:45+00:00"
     },
     {
       "id": "ai26-25-x3",
