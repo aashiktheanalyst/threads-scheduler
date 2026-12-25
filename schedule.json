@@ -2956,7 +2956,7 @@
     {
       "id": "v24b",
       "publish_at": "2026-12-25T13:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "posts": [
         "A quieter week can be a useful chance to prepare your next career move.\n\n1. December is quiet",
         "Work slows, calendars empty out. It's the best time to sit with your CV when there's no deadline breathing down you.",
@@ -2972,7 +2972,8 @@
         "18153967453564588",
         "18107666105401568",
         "17933567049439122"
-      ]
+      ],
+      "published_at": "2026-12-25T07:46:12+00:00"
     },
     {
       "id": "v24c",
