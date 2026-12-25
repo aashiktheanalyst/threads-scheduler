@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**47 pending, 341 published**
+**46 pending, 342 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 25 Dec 09:00 | v24a | thread | pending | Before planning next year's growth, make sure you can answer the basic | link (live) |
 | Fri 25 Dec 11:30 | ai26-25-q1 | single | pending | What is the first everyday routine you want to simplify in 2027? | none |
 | Fri 25 Dec 12:00 | ai26-25-3 | thread | pending | One thing I want to carry forward from my work as a data analyst is th | none |
 | Fri 25 Dec 13:00 | v24b | thread | pending | A quieter week can be a useful chance to prepare your next career move | none |
@@ -60,6 +59,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 25 Dec 09:00 | v24a | thread | published | Before planning next year's growth, make sure you can answer the basic | link (live) |
 | Fri 25 Dec 07:00 | ai26-25-x1 | thread | published | The first thing I'd simplify next year is any task that always starts  | none |
 | Fri 25 Dec 05:00 | ai26-25-2 | thread | published | A simple roadmap for your first automation project in 2027. | link (live) |
 | Fri 25 Dec 03:00 | ai26-25-1 | thread | published | Your 2027 advantage is not learning every new AI tool. | none |
