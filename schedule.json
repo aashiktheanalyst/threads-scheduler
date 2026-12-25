@@ -2941,7 +2941,8 @@
         "3. Pick three numbers to watch weekly\n\nSales, expenses, and stock running low. Three. Not twelve. A dashboard you never open is worse than a notebook.",
         "4. Make January's copy now\n\nDuplicate a blank sheet and name it January 2027. The first sale of the year has somewhere to go. Starting organised is a small win that tends to stick."
       ],
-      "cta_fallback": "What's the one number you wish you'd tracked in your business this year?"
+      "cta_fallback": "What's the one number you wish you'd tracked in your business this year?",
+      "published_ids": []
     },
     {
       "id": "v24b",
