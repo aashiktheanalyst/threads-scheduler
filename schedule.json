@@ -5672,7 +5672,7 @@
     {
       "id": "ai26-25-4",
       "publish_at": "2026-12-25T20:30:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "posts": [
         "Here's what I actually built the Blueprint to contain.",
         "The complete Notion learning workspace includes 15 modules, 10 workflow practice builds, 50 prompts and seven trackers. It also includes practical assignments and a 30-day evidence tracker.",
@@ -5680,7 +5680,9 @@
         "That is the concrete difference between the two. It's learning and implementation material, not an installed automation service or guaranteed outcome."
       ],
       "cta": "For the complete learning path, the paid Blueprint includes 15 modules, 10 builds, 50 prompts, seven trackers and a 30-day action plan. Explore the full edition if that is the next step for you.\n\nhttps://aashik22.gumroad.com/l/AIAutomationBlueprint",
-      "published_ids": []
+      "published_ids": [
+        "18226812142344032"
+      ]
     },
     {
       "id": "ai26-25-5",
