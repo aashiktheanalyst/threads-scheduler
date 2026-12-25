@@ -5679,7 +5679,8 @@
         "The starter kit offers a smaller set of lessons, prompts and trackers plus one guided automation, so beginners can try the approach.",
         "That is the concrete difference between the two. It's learning and implementation material, not an installed automation service or guaranteed outcome."
       ],
-      "cta": "For the complete learning path, the paid Blueprint includes 15 modules, 10 builds, 50 prompts, seven trackers and a 30-day action plan. Explore the full edition if that is the next step for you.\n\nhttps://aashik22.gumroad.com/l/AIAutomationBlueprint"
+      "cta": "For the complete learning path, the paid Blueprint includes 15 modules, 10 builds, 50 prompts, seven trackers and a 30-day action plan. Explore the full edition if that is the next step for you.\n\nhttps://aashik22.gumroad.com/l/AIAutomationBlueprint",
+      "published_ids": []
     },
     {
       "id": "ai26-25-5",
@@ -6750,7 +6751,7 @@
     {
       "id": "ai26-25-x3",
       "publish_at": "2026-12-25T19:00:00+05:30",
-      "status": "pending",
+      "status": "missed",
       "posts": [
         "A realistic first automation project can be described on one page.",
         "Write the current process, the repetitive step you want to improve, the expected result and a test case. Use made-up data until it works.",
