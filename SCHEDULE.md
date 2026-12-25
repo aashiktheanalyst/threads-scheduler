@@ -2,15 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**1 missed, 40 pending, 347 published**
+**2 missed, 37 pending, 349 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 25 Dec 19:00 | ai26-25-x3 | thread | pending | A realistic first automation project can be described on one page. | link (live) |
-| Fri 25 Dec 20:30 | ai26-25-4 | thread | pending | Here's what I actually built the Blueprint to contain. | link (live) |
-| Fri 25 Dec 21:00 | v24d | carousel | pending | Before sending an application, run this short check. Clear information | none |
 | Fri 25 Dec 22:00 | ai26-25-5 | thread | pending | Your next year doesn't have to be another year of manually repeating t | link (live) |
 | Fri 25 Dec 23:00 | v24e | single | pending | Before making a new-year money goal, look at the year that actually ha | none |
 | Sat 26 Dec 09:00 | sale26-1-1 | single | pending | If you answer the same customer question 10 times a day, stop writing  | none |
@@ -53,6 +50,9 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 25 Dec 21:00 | v24d | carousel | published | Before sending an application, run this short check. Clear information | none |
+| Fri 25 Dec 20:30 | ai26-25-4 | thread | published | Here's what I actually built the Blueprint to contain. | link (live) |
+| Fri 25 Dec 19:00 | ai26-25-x3 | thread | missed | A realistic first automation project can be described on one page. | link (live) |
 | Fri 25 Dec 18:00 | v24c | thread | published | The difference between knowing Excel and being confident with it is pr | link (live) |
 | Fri 25 Dec 16:00 | ai26-25-x2 | thread | published | You can't plan a calmer year by pretending last year's problems didn't | none |
 | Fri 25 Dec 14:00 | ai26-25-q2 | single | missed | What would count as a genuinely useful automation result for your busi | none |
