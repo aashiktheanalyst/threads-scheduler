@@ -2932,7 +2932,7 @@
     {
       "id": "v24a",
       "publish_at": "2026-12-25T09:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "cta": "If you want a ready January setup, the 14-sheet small business Excel system is here: {{ERP}}. Sales, stock and expenses already connected.",
       "posts": [
         "Before planning next year's growth, make sure you can answer the basic questions about this year's business.\n\n1. Close out this year in one file",
@@ -2942,7 +2942,9 @@
         "4. Make January's copy now\n\nDuplicate a blank sheet and name it January 2027. The first sale of the year has somewhere to go. Starting organised is a small win that tends to stick."
       ],
       "cta_fallback": "What's the one number you wish you'd tracked in your business this year?",
-      "published_ids": []
+      "published_ids": [
+        "18138626893740997"
+      ]
     },
     {
       "id": "v24b",
