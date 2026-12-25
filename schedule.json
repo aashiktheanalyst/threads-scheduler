@@ -6674,14 +6674,16 @@
     {
       "id": "ai26-25-x1",
       "publish_at": "2026-12-25T07:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "posts": [
         "The first thing I'd simplify next year is any task that always starts with 'where did I save that?'",
         "Choose one category of recurring work and give its records a clear location. Use consistent names and record who is responsible for updates.",
         "Try finding three records without relying on memory or searching old messages. Fix the parts that still take too long.",
         "Once the information has a reliable home, you can decide whether reminders, reporting or other actions should be automated."
       ],
-      "published_ids": []
+      "published_ids": [
+        "18131494678975093"
+      ]
     },
     {
       "id": "ai26-25-x2",
