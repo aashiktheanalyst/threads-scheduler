@@ -6674,7 +6674,7 @@
     {
       "id": "ai26-25-x1",
       "publish_at": "2026-12-25T07:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "posts": [
         "The first thing I'd simplify next year is any task that always starts with 'where did I save that?'",
         "Choose one category of recurring work and give its records a clear location. Use consistent names and record who is responsible for updates.",
@@ -6686,7 +6686,8 @@
         "18098907224502766",
         "18137015851833678",
         "18672600517052291"
-      ]
+      ],
+      "published_at": "2026-12-25T02:24:10+00:00"
     },
     {
       "id": "ai26-25-x2",
