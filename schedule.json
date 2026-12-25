@@ -5699,7 +5699,7 @@
     {
       "id": "ai26-25-q2",
       "publish_at": "2026-12-25T14:00:00+05:30",
-      "status": "pending",
+      "status": "missed",
       "type": "single",
       "posts": [
         "What would count as a genuinely useful automation result for your business?"
@@ -6728,7 +6728,8 @@
         "Choose one routine that genuinely made work harder. Think about what you could change without doing more hours.",
         "Write the smallest improvement you can start now, and decide when you will check whether it worked.",
         "A better year doesn't require a perfect plan. It requires a few honest decisions that you can keep."
-      ]
+      ],
+      "published_ids": []
     },
     {
       "id": "ai26-25-x3",
