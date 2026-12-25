@@ -5635,14 +5635,16 @@
     {
       "id": "ai26-25-3",
       "publish_at": "2026-12-25T12:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "posts": [
         "One thing I want to carry forward from my work as a data analyst is the habit of verifying results.",
         "Whether I am building a spreadsheet, a dashboard or a learning resource, the output should make sense when compared with its inputs.",
         "That habit helps me explain automation without hype: learn the process, test it, and make the next action clearer.",
         "You don't have to know everything before you start. You can build confidence one useful system at a time."
       ],
-      "published_ids": []
+      "published_ids": [
+        "17917968324483433"
+      ]
     },
     {
       "id": "ai26-25-4",
