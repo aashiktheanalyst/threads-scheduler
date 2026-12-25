@@ -2978,7 +2978,7 @@
     {
       "id": "v24c",
       "publish_at": "2026-12-25T18:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "posts": [
         "The difference between knowing Excel and being confident with it is practice without instructions.",
         "Start with one unfamiliar dataset and write down what you want to discover.",
@@ -2988,7 +2988,9 @@
       ],
       "cta": "My $4.99 Starter Kit is designed for that next step: 100 practice questions, 50 formula examples, three projects and SQL exercises with answers.\nhttps://aashik22.gumroad.com/l/DataanalystStarterKit",
       "cta_fallback": "Which part of this would you find hardest to do on your own?",
-      "published_ids": []
+      "published_ids": [
+        "17917984329595154"
+      ]
     },
     {
       "id": "v24e",
