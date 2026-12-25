@@ -2956,7 +2956,7 @@
     {
       "id": "v24b",
       "publish_at": "2026-12-25T13:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "posts": [
         "A quieter week can be a useful chance to prepare your next career move.\n\n1. December is quiet",
         "Work slows, calendars empty out. It's the best time to sit with your CV when there's no deadline breathing down you.",
@@ -2965,7 +2965,9 @@
         "4. Make it easy to skim\n\nClear headings, plain fonts, one page if you can manage it. A recruiter should understand you in seconds.",
         "5. Move before you need to\n\nLooking when you're not desperate gives you choices. You negotiate better and think clearer."
       ],
-      "published_ids": []
+      "published_ids": [
+        "18123266726109381"
+      ]
     },
     {
       "id": "v24c",
