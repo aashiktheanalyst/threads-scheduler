@@ -3012,7 +3012,7 @@
       "id": "v24d",
       "type": "carousel",
       "publish_at": "2026-12-25T21:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "images": [
         "carousels/v2_24/1.jpg",
         "carousels/v2_24/2.jpg",
@@ -3023,7 +3023,9 @@
         "carousels/v2_24/7.jpg"
       ],
       "caption": "Before sending an application, run this short check. Clear information and accurate details matter more than decorative formatting.",
-      "published_ids": []
+      "published_ids": [
+        "17956344363352095"
+      ]
     },
     {
       "id": "ai26-4-1",
