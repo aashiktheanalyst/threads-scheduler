@@ -2978,7 +2978,7 @@
     {
       "id": "v24c",
       "publish_at": "2026-12-25T18:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "posts": [
         "The difference between knowing Excel and being confident with it is practice without instructions.",
         "Start with one unfamiliar dataset and write down what you want to discover.",
@@ -2996,7 +2996,8 @@
         "18138436180767332"
       ],
       "cta_id": "18113120039639080",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2026-12-25T15:19:08+00:00"
     },
     {
       "id": "v24e",
