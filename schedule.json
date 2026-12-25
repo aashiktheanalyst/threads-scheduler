@@ -5670,12 +5670,14 @@
     {
       "id": "ai26-25-q1",
       "publish_at": "2026-12-25T11:30:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "single",
       "posts": [
         "What is the first everyday routine you want to simplify in 2027?"
       ],
-      "published_ids": []
+      "published_ids": [
+        "18588496375079018"
+      ]
     },
     {
       "id": "ai26-25-q2",
