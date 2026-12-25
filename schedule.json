@@ -5641,7 +5641,8 @@
         "Whether I am building a spreadsheet, a dashboard or a learning resource, the output should make sense when compared with its inputs.",
         "That habit helps me explain automation without hype: learn the process, test it, and make the next action clearer.",
         "You don't have to know everything before you start. You can build confidence one useful system at a time."
-      ]
+      ],
+      "published_ids": []
     },
     {
       "id": "ai26-25-4",
@@ -5670,14 +5671,15 @@
     {
       "id": "ai26-25-q1",
       "publish_at": "2026-12-25T11:30:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "single",
       "posts": [
         "What is the first everyday routine you want to simplify in 2027?"
       ],
       "published_ids": [
         "18588496375079018"
-      ]
+      ],
+      "published_at": "2026-12-25T06:30:18+00:00"
     },
     {
       "id": "ai26-25-q2",
