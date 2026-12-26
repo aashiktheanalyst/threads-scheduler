@@ -3002,7 +3002,7 @@
     {
       "id": "v24e",
       "publish_at": "2026-12-25T23:00:00+05:30",
-      "status": "pending",
+      "status": "missed",
       "type": "single",
       "posts": [
         "Before making a new-year money goal, look at the year that actually happened. Your real numbers are a better starting point than a resolution."
@@ -5697,7 +5697,7 @@
     {
       "id": "ai26-25-5",
       "publish_at": "2026-12-25T22:00:00+05:30",
-      "status": "pending",
+      "status": "missed",
       "posts": [
         "Your next year doesn't have to be another year of manually repeating the same work.",
         "Pick one annoyance you can describe clearly. Map the job, find the simplest improvement and test it with a sample before relying on it.",
