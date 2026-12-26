@@ -6832,7 +6832,7 @@
     {
       "id": "sale26-1-5",
       "publish_at": "2026-12-26T22:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "thread",
       "posts": [
         "If you're already using ChatGPT but still do every business task manually, you might be missing the step between a prompt and a system.",
@@ -6848,7 +6848,8 @@
         "18426420940084480"
       ],
       "cta_id": "17922505836515791",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2026-12-26T18:53:14+00:00"
     },
     {
       "id": "sale26-2-1",

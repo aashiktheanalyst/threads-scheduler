@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**5 missed, 32 pending, 351 published**
+**5 missed, 30 pending, 353 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sat 26 Dec 20:30 | sale26-1-4 | single | pending | What task would you gladly never do manually again: answering FAQs, ch | none |
-| Sat 26 Dec 22:00 | sale26-1-5 | thread | pending | If you're already using ChatGPT but still do every business task manua | link (live) |
 | Sun 27 Dec 09:00 | sale26-2-1 | single | pending | An Excel formula that returns the wrong answer can be worse than an er | none |
 | Sun 27 Dec 13:00 | sale26-2-2 | single | pending | Try this before automating your inbox: write down the 3 questions you  | none |
 | Sun 27 Dec 18:00 | sale26-2-3 | thread | pending | Over 500 people downloaded my free Excel and Data Analyst Survival She | link (live) |
@@ -45,6 +43,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sat 26 Dec 22:00 | sale26-1-5 | thread | published | If you're already using ChatGPT but still do every business task manua | link (live) |
+| Sat 26 Dec 20:30 | sale26-1-4 | single | published | What task would you gladly never do manually again: answering FAQs, ch | none |
 | Sat 26 Dec 18:00 | sale26-1-3 | thread | published | I once found a tool that only let me schedule 15 posts a month for fre | link (live) |
 | Sat 26 Dec 13:00 | sale26-1-2 | single | missed | Quick Excel test: your sales list has 200 rows. You need the total for | none |
 | Sat 26 Dec 09:00 | sale26-1-1 | single | published | If you answer the same customer question 10 times a day, stop writing  | none |
