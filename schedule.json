@@ -6819,14 +6819,15 @@
     {
       "id": "sale26-1-4",
       "publish_at": "2026-12-26T20:30:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "single",
       "posts": [
         "What task would you gladly never do manually again: answering FAQs, chasing invoices, compiling reports or something else?"
       ],
       "published_ids": [
         "18043549553852160"
-      ]
+      ],
+      "published_at": "2026-12-26T18:51:05+00:00"
     },
     {
       "id": "sale26-1-5",
@@ -6839,7 +6840,8 @@
         "Define which enquiries require your judgement. Set a clear next action and record whether the response was sent.",
         "The AI Business Automation Blueprint teaches this approach through 15 learning modules, 10 guided workflow builds, 50 prompts, 7 trackers and a 30 day action plan. It is training, not a tool that runs your business for you."
       ],
-      "cta": "If you want the complete learning path rather than another collection of AI tips, see what is included in the paid Blueprint: https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-1-5"
+      "cta": "If you want the complete learning path rather than another collection of AI tips, see what is included in the paid Blueprint: https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-1-5",
+      "published_ids": []
     },
     {
       "id": "sale26-2-1",
