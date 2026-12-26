@@ -6775,14 +6775,15 @@
     {
       "id": "sale26-1-1",
       "publish_at": "2026-12-26T09:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "single",
       "posts": [
         "If you answer the same customer question 10 times a day, stop writing 10 different replies.\n\nSave the approved answer once. Add the customer's name and relevant details. Ask AI to adapt the tone without changing the facts.\n\nThat's one useful automation you can start with today."
       ],
       "published_ids": [
         "18133927396889815"
-      ]
+      ],
+      "published_at": "2026-12-26T07:07:23+00:00"
     },
     {
       "id": "sale26-1-2",

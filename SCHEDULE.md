@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**4 missed, 35 pending, 349 published**
+**4 missed, 34 pending, 350 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sat 26 Dec 09:00 | sale26-1-1 | single | pending | If you answer the same customer question 10 times a day, stop writing  | none |
 | Sat 26 Dec 13:00 | sale26-1-2 | single | pending | Quick Excel test: your sales list has 200 rows. You need the total for | none |
 | Sat 26 Dec 18:00 | sale26-1-3 | thread | pending | I once found a tool that only let me schedule 15 posts a month for fre | link (live) |
 | Sat 26 Dec 20:30 | sale26-1-4 | single | pending | What task would you gladly never do manually again: answering FAQs, ch | none |
@@ -48,6 +47,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sat 26 Dec 09:00 | sale26-1-1 | single | published | If you answer the same customer question 10 times a day, stop writing  | none |
 | Fri 25 Dec 23:00 | v24e | single | missed | Before making a new-year money goal, look at the year that actually ha | none |
 | Fri 25 Dec 22:00 | ai26-25-5 | thread | missed | Your next year doesn't have to be another year of manually repeating t | link (live) |
 | Fri 25 Dec 21:00 | v24d | carousel | published | Before sending an application, run this short check. Clear information | none |
