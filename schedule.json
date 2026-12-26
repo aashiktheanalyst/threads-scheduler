@@ -6832,7 +6832,7 @@
     {
       "id": "sale26-1-5",
       "publish_at": "2026-12-26T22:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "thread",
       "posts": [
         "If you're already using ChatGPT but still do every business task manually, you might be missing the step between a prompt and a system.",
@@ -6841,7 +6841,9 @@
         "The AI Business Automation Blueprint teaches this approach through 15 learning modules, 10 guided workflow builds, 50 prompts, 7 trackers and a 30 day action plan. It is training, not a tool that runs your business for you."
       ],
       "cta": "If you want the complete learning path rather than another collection of AI tips, see what is included in the paid Blueprint: https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-1-5",
-      "published_ids": []
+      "published_ids": [
+        "18014244545786622"
+      ]
     },
     {
       "id": "sale26-2-1",
