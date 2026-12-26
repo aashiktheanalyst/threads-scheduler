@@ -6819,12 +6819,14 @@
     {
       "id": "sale26-1-4",
       "publish_at": "2026-12-26T20:30:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "single",
       "posts": [
         "What task would you gladly never do manually again: answering FAQs, chasing invoices, compiling reports or something else?"
       ],
-      "published_ids": []
+      "published_ids": [
+        "18043549553852160"
+      ]
     },
     {
       "id": "sale26-1-5",
