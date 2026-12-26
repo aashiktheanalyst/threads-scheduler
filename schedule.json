@@ -6797,7 +6797,7 @@
     {
       "id": "sale26-1-3",
       "publish_at": "2026-12-26T18:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "thread",
       "posts": [
         "I once found a tool that only let me schedule 15 posts a month for free. I wanted to avoid another subscription.",
@@ -6813,7 +6813,8 @@
         "18150937408501504"
       ],
       "cta_id": "18002240931052474",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2026-12-26T14:10:22+00:00"
     },
     {
       "id": "sale26-1-4",
