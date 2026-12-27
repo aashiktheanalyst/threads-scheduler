@@ -6911,7 +6911,7 @@
     {
       "id": "sale26-2-5",
       "publish_at": "2026-12-27T22:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "thread",
       "posts": [
         "If you have watched dozens of Excel tutorials but still don't know what to practise, I know exactly what that gap feels like.",
@@ -6920,7 +6920,9 @@
         "I put 100 Excel questions, 50 formula examples, 3 projects, dashboards, SQL exercises with answers and cleaning files into one starter kit. The CV and interview resources are included too."
       ],
       "cta": "The Excel & Data Analyst Starter Kit is $4.99. See the full bundle if you're ready to practise: https://aashik22.gumroad.com/l/DataanalystStarterKit?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-2-5",
-      "published_ids": []
+      "published_ids": [
+        "18141300112778895"
+      ]
     },
     {
       "id": "sale26-3-1",
