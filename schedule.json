@@ -6898,14 +6898,15 @@
     {
       "id": "sale26-2-4",
       "publish_at": "2026-12-27T20:30:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "single",
       "posts": [
         "If you were given a messy Excel file in an interview tomorrow, which part would worry you most: cleaning, formulas, dashboards or explaining your findings?"
       ],
       "published_ids": [
         "18178122532480827"
-      ]
+      ],
+      "published_at": "2026-12-27T18:37:06+00:00"
     },
     {
       "id": "sale26-2-5",
@@ -6918,7 +6919,8 @@
         "Try analysing sales, inventory and HR records. These are three very different business questions, even when you use the same tool.",
         "I put 100 Excel questions, 50 formula examples, 3 projects, dashboards, SQL exercises with answers and cleaning files into one starter kit. The CV and interview resources are included too."
       ],
-      "cta": "The Excel & Data Analyst Starter Kit is $4.99. See the full bundle if you're ready to practise: https://aashik22.gumroad.com/l/DataanalystStarterKit?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-2-5"
+      "cta": "The Excel & Data Analyst Starter Kit is $4.99. See the full bundle if you're ready to practise: https://aashik22.gumroad.com/l/DataanalystStarterKit?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-2-5",
+      "published_ids": []
     },
     {
       "id": "sale26-3-1",
