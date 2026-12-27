@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**6 missed, 27 pending, 355 published**
+**6 missed, 25 pending, 357 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sun 27 Dec 20:30 | sale26-2-4 | single | pending | If you were given a messy Excel file in an interview tomorrow, which p | none |
-| Sun 27 Dec 22:00 | sale26-2-5 | thread | pending | If you have watched dozens of Excel tutorials but still don't know wha | link (live) |
 | Mon 28 Dec 09:00 | sale26-3-1 | single | pending | A simple way to stop losing track of leads: | none |
 | Mon 28 Dec 13:00 | sale26-3-2 | single | pending | Before buying an AI tool, calculate the cost of the task first. | none |
 | Mon 28 Dec 18:00 | sale26-3-3 | thread | pending | The good thing about learning automation as a beginner is that you don | link (live) |
@@ -40,6 +38,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sun 27 Dec 22:00 | sale26-2-5 | thread | published | If you have watched dozens of Excel tutorials but still don't know wha | link (live) |
+| Sun 27 Dec 20:30 | sale26-2-4 | single | published | If you were given a messy Excel file in an interview tomorrow, which p | none |
 | Sun 27 Dec 18:00 | sale26-2-3 | thread | published | Over 500 people downloaded my free Excel and Data Analyst Survival She | link (live) |
 | Sun 27 Dec 13:00 | sale26-2-2 | single | missed | Try this before automating your inbox: write down the 3 questions you  | none |
 | Sun 27 Dec 09:00 | sale26-2-1 | single | published | An Excel formula that returns the wrong answer can be worse than an er | none |

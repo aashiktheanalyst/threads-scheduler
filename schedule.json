@@ -6911,7 +6911,7 @@
     {
       "id": "sale26-2-5",
       "publish_at": "2026-12-27T22:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "thread",
       "posts": [
         "If you have watched dozens of Excel tutorials but still don't know what to practise, I know exactly what that gap feels like.",
@@ -6927,7 +6927,8 @@
         "17923417602540734"
       ],
       "cta_id": "18157955635538214",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2026-12-27T18:39:14+00:00"
     },
     {
       "id": "sale26-3-1",
