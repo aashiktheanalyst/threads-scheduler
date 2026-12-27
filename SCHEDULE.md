@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**5 missed, 29 pending, 354 published**
+**6 missed, 27 pending, 355 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sun 27 Dec 13:00 | sale26-2-2 | single | pending | Try this before automating your inbox: write down the 3 questions you  | none |
-| Sun 27 Dec 18:00 | sale26-2-3 | thread | pending | Over 500 people downloaded my free Excel and Data Analyst Survival She | link (live) |
 | Sun 27 Dec 20:30 | sale26-2-4 | single | pending | If you were given a messy Excel file in an interview tomorrow, which p | none |
 | Sun 27 Dec 22:00 | sale26-2-5 | thread | pending | If you have watched dozens of Excel tutorials but still don't know wha | link (live) |
 | Mon 28 Dec 09:00 | sale26-3-1 | single | pending | A simple way to stop losing track of leads: | none |
@@ -42,6 +40,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sun 27 Dec 18:00 | sale26-2-3 | thread | published | Over 500 people downloaded my free Excel and Data Analyst Survival She | link (live) |
+| Sun 27 Dec 13:00 | sale26-2-2 | single | missed | Try this before automating your inbox: write down the 3 questions you  | none |
 | Sun 27 Dec 09:00 | sale26-2-1 | single | published | An Excel formula that returns the wrong answer can be worse than an er | none |
 | Sat 26 Dec 22:00 | sale26-1-5 | thread | published | If you're already using ChatGPT but still do every business task manua | link (live) |
 | Sat 26 Dec 20:30 | sale26-1-4 | single | published | What task would you gladly never do manually again: answering FAQs, ch | none |

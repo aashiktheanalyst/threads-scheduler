@@ -6876,7 +6876,7 @@
     {
       "id": "sale26-2-3",
       "publish_at": "2026-12-27T18:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "thread",
       "posts": [
         "Over 500 people downloaded my free Excel and Data Analyst Survival Sheet. But a cheat sheet cannot practise for you.",
@@ -6892,7 +6892,8 @@
         "18005505114059013"
       ],
       "cta_id": "18107604767174754",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2026-12-27T13:44:50+00:00"
     },
     {
       "id": "sale26-2-4",
