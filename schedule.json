@@ -6898,12 +6898,14 @@
     {
       "id": "sale26-2-4",
       "publish_at": "2026-12-27T20:30:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "single",
       "posts": [
         "If you were given a messy Excel file in an interview tomorrow, which part would worry you most: cleaning, formulas, dashboards or explaining your findings?"
       ],
-      "published_ids": []
+      "published_ids": [
+        "18178122532480827"
+      ]
     },
     {
       "id": "sale26-2-5",
