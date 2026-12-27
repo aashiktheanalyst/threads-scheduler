@@ -6867,7 +6867,7 @@
     {
       "id": "sale26-2-2",
       "publish_at": "2026-12-27T13:00:00+05:30",
-      "status": "pending",
+      "status": "missed",
       "type": "single",
       "posts": [
         "Try this before automating your inbox: write down the 3 questions you answer most often. Create one approved answer for each. Only then use AI to draft variations. Review the draft before sending. The rules are more important than the tool."
@@ -6884,7 +6884,8 @@
         "Now build a PivotTable and a chart. Change an order amount, refresh, and check the answer again.",
         "Finally explain the result in one sentence. If you can do that without watching a tutorial, you're actually building a skill."
       ],
-      "cta": "Start with the free reference sheet if you need the formulas and SQL basics: https://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-2-3"
+      "cta": "Start with the free reference sheet if you need the formulas and SQL basics: https://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-2-3",
+      "published_ids": []
     },
     {
       "id": "sale26-2-4",
