@@ -2,15 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**7 missed, 23 pending, 358 published**
+**9 missed, 20 pending, 359 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 28 Dec 18:00 | sale26-3-3 | thread | pending | The good thing about learning automation as a beginner is that you don | link (live) |
-| Mon 28 Dec 20:30 | sale26-3-4 | single | pending | If AI could remove just one hour of repetitive work from your week, wh | none |
-| Mon 28 Dec 22:00 | sale26-3-5 | thread | pending | A small business doesn't need an expensive AI stack to get started. It | link (live) |
 | Tue 29 Dec 09:00 | sale26-4-1 | single | pending | If XLOOKUP gives you #N/A even though the customer exists, check for h | none |
 | Tue 29 Dec 13:00 | sale26-4-2 | single | pending | SQL practice for today: which products sold more than 10 times? | none |
 | Tue 29 Dec 18:00 | sale26-4-3 | thread | pending | A portfolio project doesn't need a famous brand or a huge dataset. It  | link (live) |
@@ -36,6 +33,9 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 28 Dec 22:00 | sale26-3-5 | thread | published | A small business doesn't need an expensive AI stack to get started. It | link (live) |
+| Mon 28 Dec 20:30 | sale26-3-4 | single | missed | If AI could remove just one hour of repetitive work from your week, wh | none |
+| Mon 28 Dec 18:00 | sale26-3-3 | thread | missed | The good thing about learning automation as a beginner is that you don | link (live) |
 | Mon 28 Dec 13:00 | sale26-3-2 | single | published | Before buying an AI tool, calculate the cost of the task first. | none |
 | Mon 28 Dec 09:00 | sale26-3-1 | single | missed | A simple way to stop losing track of leads: | none |
 | Sun 27 Dec 22:00 | sale26-2-5 | thread | published | If you have watched dozens of Excel tutorials but still don't know wha | link (live) |

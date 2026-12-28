@@ -6977,7 +6977,7 @@
     {
       "id": "sale26-3-5",
       "publish_at": "2026-12-28T22:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "thread",
       "posts": [
         "A small business doesn't need an expensive AI stack to get started. It needs a process that somebody can actually follow.",
@@ -6993,7 +6993,8 @@
         "18254167087311155"
       ],
       "cta_id": "18449714038180760",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2026-12-28T21:27:25+00:00"
     },
     {
       "id": "sale26-4-1",
