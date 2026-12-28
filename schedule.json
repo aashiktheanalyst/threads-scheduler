@@ -6942,12 +6942,14 @@
     {
       "id": "sale26-3-2",
       "publish_at": "2026-12-28T13:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "single",
       "posts": [
         "Before buying an AI tool, calculate the cost of the task first.\n\n12 minutes per day × 20 working days = 4 hours per month.\n\nIf setting up the workflow takes 30 minutes and it remains reliable, it may be worth automating. If it takes longer than the manual work, skip it."
       ],
-      "published_ids": []
+      "published_ids": [
+        "18386577694240334"
+      ]
     },
     {
       "id": "sale26-3-3",
