@@ -6955,7 +6955,7 @@
     {
       "id": "sale26-3-3",
       "publish_at": "2026-12-28T18:00:00+05:30",
-      "status": "pending",
+      "status": "missed",
       "type": "thread",
       "posts": [
         "The good thing about learning automation as a beginner is that you don't need to start with an AI agent.",
@@ -6968,7 +6968,7 @@
     {
       "id": "sale26-3-4",
       "publish_at": "2026-12-28T20:30:00+05:30",
-      "status": "pending",
+      "status": "missed",
       "type": "single",
       "posts": [
         "If AI could remove just one hour of repetitive work from your week, where would you want that hour back?"
@@ -6985,7 +6985,8 @@
         "Write down the exceptions. Test the happy path and the cases that shouldn't be automated. Record what still needs human review.",
         "I built the full Automation Blueprint for people who want structured practice, guided workflows and an implementation plan rather than figuring it all out from disconnected tutorials."
       ],
-      "cta": "Explore the paid AI Business Automation Blueprint here. The free starter is available separately if you want to try the approach first. https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-3-5"
+      "cta": "Explore the paid AI Business Automation Blueprint here. The free starter is available separately if you want to try the approach first. https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-3-5",
+      "published_ids": []
     },
     {
       "id": "sale26-4-1",
