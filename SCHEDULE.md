@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**6 missed, 25 pending, 357 published**
+**7 missed, 23 pending, 358 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Mon 28 Dec 09:00 | sale26-3-1 | single | pending | A simple way to stop losing track of leads: | none |
-| Mon 28 Dec 13:00 | sale26-3-2 | single | pending | Before buying an AI tool, calculate the cost of the task first. | none |
 | Mon 28 Dec 18:00 | sale26-3-3 | thread | pending | The good thing about learning automation as a beginner is that you don | link (live) |
 | Mon 28 Dec 20:30 | sale26-3-4 | single | pending | If AI could remove just one hour of repetitive work from your week, wh | none |
 | Mon 28 Dec 22:00 | sale26-3-5 | thread | pending | A small business doesn't need an expensive AI stack to get started. It | link (live) |
@@ -38,6 +36,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Mon 28 Dec 13:00 | sale26-3-2 | single | published | Before buying an AI tool, calculate the cost of the task first. | none |
+| Mon 28 Dec 09:00 | sale26-3-1 | single | missed | A simple way to stop losing track of leads: | none |
 | Sun 27 Dec 22:00 | sale26-2-5 | thread | published | If you have watched dozens of Excel tutorials but still don't know wha | link (live) |
 | Sun 27 Dec 20:30 | sale26-2-4 | single | published | If you were given a messy Excel file in an interview tomorrow, which p | none |
 | Sun 27 Dec 18:00 | sale26-2-3 | thread | published | Over 500 people downloaded my free Excel and Data Analyst Survival She | link (live) |
