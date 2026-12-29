@@ -7003,7 +7003,8 @@
       "type": "single",
       "posts": [
         "If XLOOKUP gives you #N/A even though the customer exists, check for hidden spaces.\n\n=TRIM(A2)\n\nTry cleaning both lookup columns, then check whether the ID is stored as text on one side and a number on the other. Fix the data before replacing the formula."
-      ]
+      ],
+      "published_ids": []
     },
     {
       "id": "sale26-4-2",
