@@ -7025,7 +7025,7 @@
     {
       "id": "sale26-4-3",
       "publish_at": "2026-12-29T18:00:00+05:30",
-      "status": "pending",
+      "status": "missed",
       "type": "thread",
       "posts": [
         "A portfolio project doesn't need a famous brand or a huge dataset. It needs a question worth answering.",
@@ -7042,7 +7042,8 @@
       "type": "single",
       "posts": [
         "What's the last Excel tutorial you watched but still haven't tried on your own data?"
-      ]
+      ],
+      "published_ids": []
     },
     {
       "id": "sale26-4-5",
