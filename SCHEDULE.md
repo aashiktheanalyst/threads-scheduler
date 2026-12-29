@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**9 missed, 19 pending, 360 published**
+**9 missed, 53 pending, 361 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 29 Dec 13:00 | sale26-4-2 | single | pending | SQL practice for today: which products sold more than 10 times? | none |
 | Tue 29 Dec 18:00 | sale26-4-3 | thread | pending | A portfolio project doesn't need a famous brand or a huge dataset. It  | link (live) |
 | Tue 29 Dec 20:30 | sale26-4-4 | single | pending | What's the last Excel tutorial you watched but still haven't tried on  | none |
 | Tue 29 Dec 22:00 | sale26-4-5 | thread | pending | Most beginners don't need a bigger list of things to learn. They need  | link (live) |
@@ -27,11 +26,47 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 | Fri 01 Jan 18:00 | sale26-7-3 | thread | pending | My free AI automation guide and the paid Blueprint have different purp | link (live) |
 | Fri 01 Jan 20:30 | sale26-7-4 | single | pending | What's one process you'd like to have working better by the end of Jan | none |
 | Fri 01 Jan 22:00 | sale26-7-5 | thread | pending | If you're tired of going into each new year with the same repetitive w | link (live) |
+| Sat 02 Jan 09:00 | auto-20270102-0900 | single | pending | Group recent messages into inquiries, updates, invoices and exceptions | none |
+| Sat 02 Jan 13:00 | auto-20270102-1300 | single | pending | How do you remember who needs a follow-up tomorrow? | none |
+| Sat 02 Jan 18:30 | auto-20270102-1830 | thread | pending | An invoice system should tell you what needs attention without you ope | link (live) |
+| Sat 02 Jan 21:00 | auto-20270102-2100 | single | pending | Convert the source range to a table with one header row and one record | none |
+| Sat 02 Jan 22:30 | auto-20270102-2230 | thread | pending | The first thing to automate isn't the task. It's the decision about wh | link (live) |
+| Sun 03 Jan 09:00 | auto-20270103-0900 | single | pending | Draft a short response template for each repeated category. Keep names | none |
+| Sun 03 Jan 13:00 | auto-20270103-1300 | single | pending | Which Excel formula do you understand in tutorials but struggle to app | none |
+| Sun 03 Jan 18:30 | auto-20270103-1830 | thread | pending | A missed customer follow-up is often a tracking problem, not a marketi | link (live) |
+| Sun 03 Jan 21:00 | auto-20270103-2100 | single | pending | Give every invoice a unique ID and record amount, due date and payment | none |
+| Sun 03 Jan 22:30 | auto-20270103-2230 | thread | pending | A dashboard should answer a business question before it tries to look  | link (live) |
+| Mon 04 Jan 09:00 | auto-20270104-0900 | single | pending | List the triggers: new email, submitted form, updated row or a date pa | none |
+| Mon 04 Jan 13:00 | auto-20270104-1300 | single | pending | Which email do you answer so frequently that you could type it from me | none |
+| Mon 04 Jan 18:00 | auto-20270104-1800 | thread | pending | A business dashboard is not useful if its numbers cannot be trusted. | link (live) |
+| Mon 04 Jan 20:30 | auto-20270104-2030 | single | pending | Capture each new inquiry with a date, contact channel, request type an | none |
+| Mon 04 Jan 22:00 | auto-20270104-2200 | thread | pending | The difference between a SQL exercise and a business query is knowing  | link (live) |
+| Tue 05 Jan 09:00 | auto-20270105-0900 | single | pending | Write the information that must be present before the task proceeds. I | none |
+| Tue 05 Jan 13:00 | auto-20270105-1300 | single | pending | What part of invoicing costs you the most time? | none |
+| Tue 05 Jan 18:30 | auto-20270105-1830 | thread | pending | Your inbox probably contains a workflow you haven't noticed yet. | link (live) |
+| Tue 05 Jan 21:00 | auto-20270105-2100 | single | pending | Pick a question such as which products are driving margin or why stock | none |
+| Tue 05 Jan 22:30 | auto-20270105-2230 | thread | pending | Before you build a customer chatbot, fix your information source. | link (live) |
+| Wed 06 Jan 09:00 | auto-20270106-0900 | single | pending | Create a small reference sheet with business rules, accepted inputs an | none |
+| Wed 06 Jan 13:00 | auto-20270106-1300 | single | pending | What's the messiest data problem you've encountered in Excel? | none |
+| Wed 06 Jan 18:00 | auto-20270106-1800 | thread | pending | Knowing XLOOKUP is useful. Knowing when a lookup should fail is even m | link (live) |
+| Wed 06 Jan 20:30 | auto-20270106-2030 | single | pending | Choose a follow-up date rather than relying on an unread notification. | none |
+| Wed 06 Jan 22:00 | auto-20270106-2200 | thread | pending | A useful customer reply starts with understanding the question, not wr | link (live) |
+| Thu 07 Jan 09:00 | auto-20270107-0900 | single | pending | Calculate overdue status from the due date and actual recorded payment | none |
+| Thu 07 Jan 13:00 | auto-20270107-1300 | single | pending | Which repetitive task has the clearest trigger in your business? | none |
+| Thu 07 Jan 18:30 | auto-20270107-1830 | thread | pending | A portfolio project doesn't need a fancy dataset. It needs a credible  | link (live) |
+| Thu 07 Jan 21:00 | auto-20270107-2100 | single | pending | Collect the question alongside only the product or service information | none |
+| Thu 07 Jan 22:30 | auto-20270107-2230 | thread | pending | You don't need a giant CRM to stop losing track of potential clients. | link (live) |
+| Fri 08 Jan 09:00 | auto-20270108-0900 | single | pending | Decide what each metric means before collecting it. Revenue, cash rece | none |
+| Fri 08 Jan 13:00 | auto-20270108-1300 | single | pending | What information do you find yourself repeatedly explaining to AI? | none |
+| Fri 08 Jan 18:00 | auto-20270108-1800 | thread | pending | AI can draft a reply in seconds. That doesn't mean the reply is ready  | link (live) |
+| Fri 08 Jan 20:30 | auto-20270108-2030 | single | pending | Choose one audience and the decision they need to make. | none |
+| Fri 08 Jan 22:00 | auto-20270108-2200 | thread | pending | The quickest way to lose control of expenses is to record them in five | link (live) |
 
 ## Published and past
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 29 Dec 13:00 | sale26-4-2 | single | published | SQL practice for today: which products sold more than 10 times? | none |
 | Tue 29 Dec 09:00 | sale26-4-1 | single | published | If XLOOKUP gives you #N/A even though the customer exists, check for h | none |
 | Mon 28 Dec 22:00 | sale26-3-5 | thread | published | A small business doesn't need an expensive AI stack to get started. It | link (live) |
 | Mon 28 Dec 20:30 | sale26-3-4 | single | missed | If AI could remove just one hour of repetitive work from your week, wh | none |
