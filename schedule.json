@@ -7211,6 +7211,615 @@
         "The paid AI Business Automation Blueprint gives you a structured 15 module learning path, 10 guided workflow builds, 50 prompts, 7 business trackers and a 30 day implementation tracker."
       ],
       "cta": "If you want a clear place to begin building, explore the full Blueprint and decide whether it fits your work: https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-7-5"
+    },
+    {
+      "id": "auto-20270102-0900",
+      "publish_at": "2027-01-02T09:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Group recent messages into inquiries, updates, invoices and exceptions before choosing what to automate.\n\nDraft a short response template for each repeated category. Keep names and commitments editable.\n\nReview the draft and record the request status in a tracker so replies don't disappear into the inbox."
+      ],
+      "auto_lesson": "lesson-003",
+      "auto_kind": "short",
+      "auto_theme": "email",
+      "auto_product": "ai",
+      "auto_experiment": 1,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270102-1300",
+      "publish_at": "2027-01-02T13:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "How do you remember who needs a follow-up tomorrow?"
+      ],
+      "auto_lesson": "lesson-004",
+      "auto_kind": "question",
+      "auto_theme": "sales",
+      "auto_product": "ai",
+      "auto_experiment": 1,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270102-1830",
+      "publish_at": "2027-01-02T18:30:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "An invoice system should tell you what needs attention without you opening ten files.",
+        "Give every invoice a unique ID and record amount, due date and payment state in one tracker.",
+        "Calculate overdue status from the due date and actual recorded payment state.",
+        "Create one reminder listing invoices that need review; verify amounts before sending anything.",
+        "Resolve disputed or partially paid invoices manually; the workflow should not assume payment was received."
+      ],
+      "auto_lesson": "lesson-005",
+      "auto_kind": "long",
+      "auto_theme": "finance",
+      "auto_product": "ai",
+      "auto_experiment": 1,
+      "auto_offer": "paid",
+      "cta": "Want to go from individual tasks to structured workflows? The full AI Business Automation Blueprint brings the guided builds, prompts and trackers together. https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=weekly_20270102&utm_content=auto-20270102-1830",
+      "cta_fallback": "Explore the resource through my profile if a useful next step for you."
+    },
+    {
+      "id": "auto-20270102-2100",
+      "publish_at": "2027-01-02T21:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Convert the source range to a table with one header row and one record per row.\n\nTrim extra spaces and check data types, especially dates and numbers stored as text.\n\nKeep the raw data unchanged and document the cleaned result before analysis."
+      ],
+      "auto_lesson": "lesson-041",
+      "auto_kind": "short",
+      "auto_theme": "cleaning",
+      "auto_product": "excel",
+      "auto_experiment": 1,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270102-2230",
+      "publish_at": "2027-01-02T22:30:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "The first thing to automate isn't the task. It's the decision about when that task starts.",
+        "List the triggers: new email, submitted form, updated row or a date passing. Pick one trigger you can observe reliably.",
+        "Write the information that must be present before the task proceeds. If a field is missing, stop instead of guessing.",
+        "Separate repeatable rules from judgment. Automate the rule and send exceptions to yourself.",
+        "Run the workflow using three test cases: normal, incomplete and unexpected. Keep the manual fallback until all three behave."
+      ],
+      "auto_lesson": "lesson-001",
+      "auto_kind": "long",
+      "auto_theme": "workflow",
+      "auto_product": "ai",
+      "auto_experiment": 1,
+      "auto_offer": "free",
+      "cta": "If you want a structured place to start learning business automation, I put together a Quick Start resource. It's completely free to start. https://aashik22.gumroad.com/l/AutomationBlueprintFree?utm_source=threads&utm_medium=organic_social&utm_campaign=weekly_20270102&utm_content=auto-20270102-2230",
+      "cta_fallback": "Explore the resource through my profile if a useful next step for you."
+    },
+    {
+      "id": "auto-20270103-0900",
+      "publish_at": "2027-01-03T09:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Draft a short response template for each repeated category. Keep names and commitments editable.\n\nUse AI to classify and draft, rather than automatically send promises on your behalf."
+      ],
+      "auto_lesson": "lesson-003",
+      "auto_kind": "short_b",
+      "auto_theme": "email",
+      "auto_product": "ai",
+      "auto_experiment": 1,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270103-1300",
+      "publish_at": "2027-01-03T13:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Which Excel formula do you understand in tutorials but struggle to apply at work?"
+      ],
+      "auto_lesson": "lesson-042",
+      "auto_kind": "question",
+      "auto_theme": "formula",
+      "auto_product": "excel",
+      "auto_experiment": 1,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270103-1830",
+      "publish_at": "2027-01-03T18:30:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "A missed customer follow-up is often a tracking problem, not a marketing problem.",
+        "Capture each new inquiry with a date, contact channel, request type and next action.",
+        "Choose a follow-up date rather than relying on an unread notification.",
+        "Use an automated reminder for outstanding items and draft a helpful reply based on the actual inquiry.",
+        "Mark each inquiry resolved, inactive or converted; never continue automated messages after someone opts out."
+      ],
+      "auto_lesson": "lesson-004",
+      "auto_kind": "long",
+      "auto_theme": "sales",
+      "auto_product": "ai",
+      "auto_experiment": 1,
+      "auto_offer": "paid",
+      "cta": "Want to go from individual tasks to structured workflows? The full AI Business Automation Blueprint brings the guided builds, prompts and trackers together. https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=weekly_20270102&utm_content=auto-20270103-1830",
+      "cta_fallback": "Explore the resource through my profile if a useful next step for you."
+    },
+    {
+      "id": "auto-20270103-2100",
+      "publish_at": "2027-01-03T21:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Give every invoice a unique ID and record amount, due date and payment state in one tracker.\n\nCalculate overdue status from the due date and actual recorded payment state.\n\nResolve disputed or partially paid invoices manually; the workflow should not assume payment was received."
+      ],
+      "auto_lesson": "lesson-005",
+      "auto_kind": "short",
+      "auto_theme": "finance",
+      "auto_product": "ai",
+      "auto_experiment": 1,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270103-2230",
+      "publish_at": "2027-01-03T22:30:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "A dashboard should answer a business question before it tries to look impressive.",
+        "Choose one audience and the decision they need to make.",
+        "Define three useful KPIs from reliable source columns.",
+        "Build a summary table and use charts that match the comparison you need.",
+        "Add a date filter and reconcile the totals with the original records."
+      ],
+      "auto_lesson": "lesson-043",
+      "auto_kind": "long",
+      "auto_theme": "dashboard",
+      "auto_product": "excel",
+      "auto_experiment": 1,
+      "auto_offer": "free",
+      "cta": "If you're learning Excel and SQL, my 9-page Data Analyst Survival Sheet is completely free to start. https://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet?utm_source=threads&utm_medium=organic_social&utm_campaign=weekly_20270102&utm_content=auto-20270103-2230",
+      "cta_fallback": "Explore the resource through my profile if a useful next step for you."
+    },
+    {
+      "id": "auto-20270104-0900",
+      "publish_at": "2027-01-04T09:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "List the triggers: new email, submitted form, updated row or a date passing. Pick one trigger you can observe reliably.\n\nWrite the information that must be present before the task proceeds. If a field is missing, stop instead of guessing.\n\nRun the workflow using three test cases: normal, incomplete and unexpected. Keep the manual fallback until all three behave."
+      ],
+      "auto_lesson": "lesson-001",
+      "auto_kind": "short",
+      "auto_theme": "workflow",
+      "auto_product": "ai",
+      "auto_experiment": 0,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270104-1300",
+      "publish_at": "2027-01-04T13:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Which email do you answer so frequently that you could type it from memory?"
+      ],
+      "auto_lesson": "lesson-003",
+      "auto_kind": "question",
+      "auto_theme": "email",
+      "auto_product": "ai",
+      "auto_experiment": 0,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270104-1800",
+      "publish_at": "2027-01-04T18:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "A business dashboard is not useful if its numbers cannot be trusted.",
+        "Decide what each metric means before collecting it. Revenue, cash received and invoices raised are different.",
+        "Keep the source records separate from the calculated summary.",
+        "Check for duplicate transactions, missing dates and unmatched invoice IDs on every refresh.",
+        "Display the refresh date and flag exceptions instead of silently replacing missing values with zero."
+      ],
+      "auto_lesson": "lesson-009",
+      "auto_kind": "long",
+      "auto_theme": "finance",
+      "auto_product": "ai",
+      "auto_experiment": 0,
+      "auto_offer": "free",
+      "cta": "If you want a structured place to start learning business automation, I put together a Quick Start resource. It's completely free to start. https://aashik22.gumroad.com/l/AutomationBlueprintFree?utm_source=threads&utm_medium=organic_social&utm_campaign=weekly_20270102&utm_content=auto-20270104-1800",
+      "cta_fallback": "Explore the resource through my profile if a useful next step for you."
+    },
+    {
+      "id": "auto-20270104-2030",
+      "publish_at": "2027-01-04T20:30:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Capture each new inquiry with a date, contact channel, request type and next action.\n\nChoose a follow-up date rather than relying on an unread notification.\n\nMark each inquiry resolved, inactive or converted; never continue automated messages after someone opts out."
+      ],
+      "auto_lesson": "lesson-004",
+      "auto_kind": "short",
+      "auto_theme": "sales",
+      "auto_product": "ai",
+      "auto_experiment": 0,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270104-2200",
+      "publish_at": "2027-01-04T22:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "The difference between a SQL exercise and a business query is knowing why the rows matter.",
+        "Write the business question in one sentence before opening the query editor.",
+        "Identify which table contains the event and which table adds context.",
+        "Join on the documented keys and check row counts before and after joining.",
+        "Group the result at the correct level and compare a sample with the source."
+      ],
+      "auto_lesson": "lesson-044",
+      "auto_kind": "long",
+      "auto_theme": "sql",
+      "auto_product": "excel",
+      "auto_experiment": 0,
+      "auto_offer": "paid",
+      "cta": "If you want to practise on real business-style exercises, the Excel & Data Analyst Starter Kit includes formula practice, SQL exercises and portfolio projects. https://aashik22.gumroad.com/l/DataanalystStarterKit?utm_source=threads&utm_medium=organic_social&utm_campaign=weekly_20270102&utm_content=auto-20270104-2200",
+      "cta_fallback": "Explore the resource through my profile if a useful next step for you."
+    },
+    {
+      "id": "auto-20270105-0900",
+      "publish_at": "2027-01-05T09:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Write the information that must be present before the task proceeds. If a field is missing, stop instead of guessing.\n\nSeparate repeatable rules from judgment. Automate the rule and send exceptions to yourself."
+      ],
+      "auto_lesson": "lesson-001",
+      "auto_kind": "short_b",
+      "auto_theme": "workflow",
+      "auto_product": "ai",
+      "auto_experiment": 1,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270105-1300",
+      "publish_at": "2027-01-05T13:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "What part of invoicing costs you the most time?"
+      ],
+      "auto_lesson": "lesson-005",
+      "auto_kind": "question",
+      "auto_theme": "finance",
+      "auto_product": "ai",
+      "auto_experiment": 1,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270105-1830",
+      "publish_at": "2027-01-05T18:30:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "Your inbox probably contains a workflow you haven't noticed yet.",
+        "Group recent messages into inquiries, updates, invoices and exceptions before choosing what to automate.",
+        "Draft a short response template for each repeated category. Keep names and commitments editable.",
+        "Use AI to classify and draft, rather than automatically send promises on your behalf.",
+        "Review the draft and record the request status in a tracker so replies don't disappear into the inbox."
+      ],
+      "auto_lesson": "lesson-003",
+      "auto_kind": "long",
+      "auto_theme": "email",
+      "auto_product": "ai",
+      "auto_experiment": 1,
+      "auto_offer": "paid",
+      "cta": "Want to go from individual tasks to structured workflows? The full AI Business Automation Blueprint brings the guided builds, prompts and trackers together. https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=weekly_20270102&utm_content=auto-20270105-1830",
+      "cta_fallback": "Explore the resource through my profile if a useful next step for you."
+    },
+    {
+      "id": "auto-20270105-2100",
+      "publish_at": "2027-01-05T21:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Pick a question such as which products are driving margin or why stock runs out.\n\nDefine the data columns required and explain any missing information.\n\nWrite three specific findings and one evidence-based recommendation."
+      ],
+      "auto_lesson": "lesson-045",
+      "auto_kind": "short",
+      "auto_theme": "career",
+      "auto_product": "excel",
+      "auto_experiment": 1,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270105-2230",
+      "publish_at": "2027-01-05T22:30:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "Before you build a customer chatbot, fix your information source.",
+        "Write down the five most common questions and verify the answers against your current offer.",
+        "Separate facts that the assistant can answer from decisions that need a person.",
+        "Give the assistant a clear escalation rule for disputes, unusual requests and price exceptions.",
+        "Test ambiguous questions and ensure the chatbot tells people when it doesn't know."
+      ],
+      "auto_lesson": "lesson-010",
+      "auto_kind": "long",
+      "auto_theme": "sales",
+      "auto_product": "ai",
+      "auto_experiment": 1,
+      "auto_offer": "free",
+      "cta": "If you want a structured place to start learning business automation, I put together a Quick Start resource. It's completely free to start. https://aashik22.gumroad.com/l/AutomationBlueprintFree?utm_source=threads&utm_medium=organic_social&utm_campaign=weekly_20270102&utm_content=auto-20270105-2230",
+      "cta_fallback": "Explore the resource through my profile if a useful next step for you."
+    },
+    {
+      "id": "auto-20270106-0900",
+      "publish_at": "2027-01-06T09:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Create a small reference sheet with business rules, accepted inputs and an output example.\n\nPass only the relevant fields from the sheet into the AI step; don't paste an entire customer list.\n\nCheck the output against the rule sheet and route anything uncertain to review."
+      ],
+      "auto_lesson": "lesson-002",
+      "auto_kind": "short",
+      "auto_theme": "workflow",
+      "auto_product": "ai",
+      "auto_experiment": 0,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270106-1300",
+      "publish_at": "2027-01-06T13:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "What's the messiest data problem you've encountered in Excel?"
+      ],
+      "auto_lesson": "lesson-041",
+      "auto_kind": "question",
+      "auto_theme": "cleaning",
+      "auto_product": "excel",
+      "auto_experiment": 0,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270106-1800",
+      "publish_at": "2027-01-06T18:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "Knowing XLOOKUP is useful. Knowing when a lookup should fail is even more useful.",
+        "Choose a unique key in your lookup table and test whether duplicate keys exist.",
+        "Use exact match for record IDs and return a clear not-found value.",
+        "Check a few results manually, including an ID that does not exist.",
+        "Investigate unmatched rows instead of replacing every missing value with zero."
+      ],
+      "auto_lesson": "lesson-042",
+      "auto_kind": "long",
+      "auto_theme": "formula",
+      "auto_product": "excel",
+      "auto_experiment": 0,
+      "auto_offer": "free",
+      "cta": "If you're learning Excel and SQL, my 9-page Data Analyst Survival Sheet is completely free to start. https://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet?utm_source=threads&utm_medium=organic_social&utm_campaign=weekly_20270102&utm_content=auto-20270106-1800",
+      "cta_fallback": "Explore the resource through my profile if a useful next step for you."
+    },
+    {
+      "id": "auto-20270106-2030",
+      "publish_at": "2027-01-06T20:30:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Choose a follow-up date rather than relying on an unread notification.\n\nUse an automated reminder for outstanding items and draft a helpful reply based on the actual inquiry."
+      ],
+      "auto_lesson": "lesson-004",
+      "auto_kind": "short_b",
+      "auto_theme": "sales",
+      "auto_product": "ai",
+      "auto_experiment": 0,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270106-2200",
+      "publish_at": "2027-01-06T22:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "A useful customer reply starts with understanding the question, not writing faster.",
+        "Collect the question alongside only the product or service information needed to answer it.",
+        "Have AI extract the customer's actual request, desired format and missing information.",
+        "Draft a response using verified facts. If an answer is unknown, ask rather than inventing it.",
+        "Review tone, price and promises before sending; store the final reply only when necessary."
+      ],
+      "auto_lesson": "lesson-007",
+      "auto_kind": "long",
+      "auto_theme": "email",
+      "auto_product": "ai",
+      "auto_experiment": 0,
+      "auto_offer": "paid",
+      "cta": "Want to go from individual tasks to structured workflows? The full AI Business Automation Blueprint brings the guided builds, prompts and trackers together. https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=weekly_20270102&utm_content=auto-20270106-2200",
+      "cta_fallback": "Explore the resource through my profile if a useful next step for you."
+    },
+    {
+      "id": "auto-20270107-0900",
+      "publish_at": "2027-01-07T09:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Calculate overdue status from the due date and actual recorded payment state.\n\nCreate one reminder listing invoices that need review; verify amounts before sending anything."
+      ],
+      "auto_lesson": "lesson-005",
+      "auto_kind": "short_b",
+      "auto_theme": "finance",
+      "auto_product": "ai",
+      "auto_experiment": 1,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270107-1300",
+      "publish_at": "2027-01-07T13:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Which repetitive task has the clearest trigger in your business?"
+      ],
+      "auto_lesson": "lesson-001",
+      "auto_kind": "question",
+      "auto_theme": "workflow",
+      "auto_product": "ai",
+      "auto_experiment": 1,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270107-1830",
+      "publish_at": "2027-01-07T18:30:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "A portfolio project doesn't need a fancy dataset. It needs a credible business problem.",
+        "Pick a question such as which products are driving margin or why stock runs out.",
+        "Define the data columns required and explain any missing information.",
+        "Show your cleaning steps, calculations and the final dashboard or summary.",
+        "Write three specific findings and one evidence-based recommendation."
+      ],
+      "auto_lesson": "lesson-045",
+      "auto_kind": "long",
+      "auto_theme": "career",
+      "auto_product": "excel",
+      "auto_experiment": 1,
+      "auto_offer": "paid",
+      "cta": "If you want to practise on real business-style exercises, the Excel & Data Analyst Starter Kit includes formula practice, SQL exercises and portfolio projects. https://aashik22.gumroad.com/l/DataanalystStarterKit?utm_source=threads&utm_medium=organic_social&utm_campaign=weekly_20270102&utm_content=auto-20270107-1830",
+      "cta_fallback": "Explore the resource through my profile if a useful next step for you."
+    },
+    {
+      "id": "auto-20270107-2100",
+      "publish_at": "2027-01-07T21:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Collect the question alongside only the product or service information needed to answer it.\n\nHave AI extract the customer's actual request, desired format and missing information.\n\nReview tone, price and promises before sending; store the final reply only when necessary."
+      ],
+      "auto_lesson": "lesson-007",
+      "auto_kind": "short",
+      "auto_theme": "email",
+      "auto_product": "ai",
+      "auto_experiment": 1,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270107-2230",
+      "publish_at": "2027-01-07T22:30:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "You don't need a giant CRM to stop losing track of potential clients.",
+        "Start with columns for inquiry date, need, status and next action; collect only necessary information.",
+        "Give each status a concrete meaning: awaiting reply, proposal sent, closed or inactive.",
+        "Use a scheduled review to list items needing attention rather than sending everyone the same message.",
+        "Track how many relevant inquiries actually become customers, not simply how many names you collected."
+      ],
+      "auto_lesson": "lesson-013",
+      "auto_kind": "long",
+      "auto_theme": "sales",
+      "auto_product": "ai",
+      "auto_experiment": 1,
+      "auto_offer": "free",
+      "cta": "If you want a structured place to start learning business automation, I put together a Quick Start resource. It's completely free to start. https://aashik22.gumroad.com/l/AutomationBlueprintFree?utm_source=threads&utm_medium=organic_social&utm_campaign=weekly_20270102&utm_content=auto-20270107-2230",
+      "cta_fallback": "Explore the resource through my profile if a useful next step for you."
+    },
+    {
+      "id": "auto-20270108-0900",
+      "publish_at": "2027-01-08T09:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Decide what each metric means before collecting it. Revenue, cash received and invoices raised are different.\n\nKeep the source records separate from the calculated summary.\n\nDisplay the refresh date and flag exceptions instead of silently replacing missing values with zero."
+      ],
+      "auto_lesson": "lesson-009",
+      "auto_kind": "short",
+      "auto_theme": "finance",
+      "auto_product": "ai",
+      "auto_experiment": 0,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270108-1300",
+      "publish_at": "2027-01-08T13:00:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "What information do you find yourself repeatedly explaining to AI?"
+      ],
+      "auto_lesson": "lesson-002",
+      "auto_kind": "question",
+      "auto_theme": "workflow",
+      "auto_product": "ai",
+      "auto_experiment": 0,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270108-1800",
+      "publish_at": "2027-01-08T18:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "AI can draft a reply in seconds. That doesn't mean the reply is ready to send.",
+        "Provide the actual customer question and verified service information.",
+        "Ask for a short response that identifies what is known and what needs clarification.",
+        "Check any time frame, policy, price or delivery commitment manually.",
+        "Build a review queue until you understand the kinds of answers the system gets wrong."
+      ],
+      "auto_lesson": "lesson-014",
+      "auto_kind": "long",
+      "auto_theme": "email",
+      "auto_product": "ai",
+      "auto_experiment": 0,
+      "auto_offer": "free",
+      "cta": "If you want a structured place to start learning business automation, I put together a Quick Start resource. It's completely free to start. https://aashik22.gumroad.com/l/AutomationBlueprintFree?utm_source=threads&utm_medium=organic_social&utm_campaign=weekly_20270102&utm_content=auto-20270108-1800",
+      "cta_fallback": "Explore the resource through my profile if a useful next step for you."
+    },
+    {
+      "id": "auto-20270108-2030",
+      "publish_at": "2027-01-08T20:30:00+05:30",
+      "status": "pending",
+      "type": "single",
+      "posts": [
+        "Choose one audience and the decision they need to make.\n\nDefine three useful KPIs from reliable source columns.\n\nAdd a date filter and reconcile the totals with the original records."
+      ],
+      "auto_lesson": "lesson-043",
+      "auto_kind": "short",
+      "auto_theme": "dashboard",
+      "auto_product": "excel",
+      "auto_experiment": 0,
+      "auto_offer": null
+    },
+    {
+      "id": "auto-20270108-2200",
+      "publish_at": "2027-01-08T22:00:00+05:30",
+      "status": "pending",
+      "type": "thread",
+      "posts": [
+        "The quickest way to lose control of expenses is to record them in five different places.",
+        "Choose one register for the date, amount, category and transaction reference.",
+        "Record expenses consistently and keep receipts linked without exposing sensitive payment details.",
+        "Use rules for categorization and flag uncertain entries instead of guessing.",
+        "Review exceptions at week end and compare register totals with your verified statement."
+      ],
+      "auto_lesson": "lesson-015",
+      "auto_kind": "long",
+      "auto_theme": "finance",
+      "auto_product": "ai",
+      "auto_experiment": 0,
+      "auto_offer": "paid",
+      "cta": "Want to go from individual tasks to structured workflows? The full AI Business Automation Blueprint brings the guided builds, prompts and trackers together. https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=weekly_20270102&utm_content=auto-20270108-2200",
+      "cta_fallback": "Explore the resource through my profile if a useful next step for you."
     }
   ]
 }
