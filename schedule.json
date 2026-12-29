@@ -7051,7 +7051,7 @@
     {
       "id": "sale26-4-5",
       "publish_at": "2026-12-29T22:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "thread",
       "posts": [
         "Most beginners don't need a bigger list of things to learn. They need something they can open and work through today.",
@@ -7067,7 +7067,8 @@
         "18105808886432101"
       ],
       "cta_id": "18122799820814156",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2026-12-29T19:55:53+00:00"
     },
     {
       "id": "sale26-5-1",
