@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**9 missed, 20 pending, 359 published**
+**9 missed, 19 pending, 360 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Tue 29 Dec 09:00 | sale26-4-1 | single | pending | If XLOOKUP gives you #N/A even though the customer exists, check for h | none |
 | Tue 29 Dec 13:00 | sale26-4-2 | single | pending | SQL practice for today: which products sold more than 10 times? | none |
 | Tue 29 Dec 18:00 | sale26-4-3 | thread | pending | A portfolio project doesn't need a famous brand or a huge dataset. It  | link (live) |
 | Tue 29 Dec 20:30 | sale26-4-4 | single | pending | What's the last Excel tutorial you watched but still haven't tried on  | none |
@@ -33,6 +32,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Tue 29 Dec 09:00 | sale26-4-1 | single | published | If XLOOKUP gives you #N/A even though the customer exists, check for h | none |
 | Mon 28 Dec 22:00 | sale26-3-5 | thread | published | A small business doesn't need an expensive AI stack to get started. It | link (live) |
 | Mon 28 Dec 20:30 | sale26-3-4 | single | missed | If AI could remove just one hour of repetitive work from your week, wh | none |
 | Mon 28 Dec 18:00 | sale26-3-3 | thread | missed | The good thing about learning automation as a beginner is that you don | link (live) |

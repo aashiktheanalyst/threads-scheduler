@@ -6999,14 +6999,15 @@
     {
       "id": "sale26-4-1",
       "publish_at": "2026-12-29T09:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "single",
       "posts": [
         "If XLOOKUP gives you #N/A even though the customer exists, check for hidden spaces.\n\n=TRIM(A2)\n\nTry cleaning both lookup columns, then check whether the ID is stored as text on one side and a number on the other. Fix the data before replacing the formula."
       ],
       "published_ids": [
         "18137537192508541"
-      ]
+      ],
+      "published_at": "2026-12-29T03:55:02+00:00"
     },
     {
       "id": "sale26-4-2",
