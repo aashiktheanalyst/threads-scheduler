@@ -7012,12 +7012,14 @@
     {
       "id": "sale26-4-2",
       "publish_at": "2026-12-29T13:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "single",
       "posts": [
         "SQL practice for today: which products sold more than 10 times?\n\nSELECT product, COUNT(*) AS orders\nFROM sales\nGROUP BY product\nHAVING COUNT(*) > 10;\n\nWHERE filters rows before grouping. HAVING filters the groups after they are calculated."
       ],
-      "published_ids": []
+      "published_ids": [
+        "18119398949589727"
+      ]
     },
     {
       "id": "sale26-4-3",
