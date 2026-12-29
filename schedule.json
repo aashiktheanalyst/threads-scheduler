@@ -7038,14 +7038,15 @@
     {
       "id": "sale26-4-4",
       "publish_at": "2026-12-29T20:30:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "single",
       "posts": [
         "What's the last Excel tutorial you watched but still haven't tried on your own data?"
       ],
       "published_ids": [
         "18137446361478732"
-      ]
+      ],
+      "published_at": "2026-12-29T19:53:43+00:00"
     },
     {
       "id": "sale26-4-5",
@@ -7058,7 +7059,8 @@
         "Create a dashboard, explain what it tells you, and use that explanation as evidence of your skills in an interview.",
         "My Excel & Data Analyst Starter Kit includes projects, interactive dashboards, SQL exercises and career preparation resources. It gives you material to work with rather than just telling you what to study."
       ],
-      "cta": "Get the complete practice bundle for $4.99 if this is the next step you need: https://aashik22.gumroad.com/l/DataanalystStarterKit?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-4-5"
+      "cta": "Get the complete practice bundle for $4.99 if this is the next step you need: https://aashik22.gumroad.com/l/DataanalystStarterKit?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-4-5",
+      "published_ids": []
     },
     {
       "id": "sale26-5-1",
