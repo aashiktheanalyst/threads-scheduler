@@ -7038,12 +7038,14 @@
     {
       "id": "sale26-4-4",
       "publish_at": "2026-12-29T20:30:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "single",
       "posts": [
         "What's the last Excel tutorial you watched but still haven't tried on your own data?"
       ],
-      "published_ids": []
+      "published_ids": [
+        "18137446361478732"
+      ]
     },
     {
       "id": "sale26-4-5",
