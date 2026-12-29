@@ -7051,7 +7051,7 @@
     {
       "id": "sale26-4-5",
       "publish_at": "2026-12-29T22:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "thread",
       "posts": [
         "Most beginners don't need a bigger list of things to learn. They need something they can open and work through today.",
@@ -7060,7 +7060,9 @@
         "My Excel & Data Analyst Starter Kit includes projects, interactive dashboards, SQL exercises and career preparation resources. It gives you material to work with rather than just telling you what to study."
       ],
       "cta": "Get the complete practice bundle for $4.99 if this is the next step you need: https://aashik22.gumroad.com/l/DataanalystStarterKit?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-4-5",
-      "published_ids": []
+      "published_ids": [
+        "17918640588594436"
+      ]
     },
     {
       "id": "sale26-5-1",
