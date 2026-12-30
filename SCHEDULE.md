@@ -2,14 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**10 missed, 50 pending, 363 published**
+**10 missed, 48 pending, 365 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Wed 30 Dec 09:00 | sale26-5-1 | single | pending | Copy this prompt into ChatGPT with a fictional example first: | none |
-| Wed 30 Dec 13:00 | sale26-5-2 | single | pending | One rule I learned from reporting: if five people send five versions o | none |
 | Wed 30 Dec 18:00 | sale26-5-3 | thread | pending | If you're manually sending the same invoice reminder over and over, tr | link (live) |
 | Wed 30 Dec 20:30 | sale26-5-4 | single | pending | Business owners: what's harder right now, finding customers or keeping | none |
 | Wed 30 Dec 22:00 | sale26-5-5 | thread | pending | Automation shouldn't mean spending your weekend watching another ten t | link (live) |
@@ -63,6 +61,8 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Wed 30 Dec 13:00 | sale26-5-2 | single | published | One rule I learned from reporting: if five people send five versions o | none |
+| Wed 30 Dec 09:00 | sale26-5-1 | single | published | Copy this prompt into ChatGPT with a fictional example first: | none |
 | Tue 29 Dec 22:00 | sale26-4-5 | thread | published | Most beginners don't need a bigger list of things to learn. They need  | link (live) |
 | Tue 29 Dec 20:30 | sale26-4-4 | single | published | What's the last Excel tutorial you watched but still haven't tried on  | none |
 | Tue 29 Dec 18:00 | sale26-4-3 | thread | missed | A portfolio project doesn't need a famous brand or a huge dataset. It  | link (live) |
