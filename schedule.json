@@ -7134,7 +7134,7 @@
     {
       "id": "sale26-5-5",
       "publish_at": "2026-12-30T22:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "thread",
       "posts": [
         "Automation shouldn't mean spending your weekend watching another ten tutorials. It should mean finishing one useful improvement.",
@@ -7143,7 +7143,9 @@
         "My full Blueprint brings 10 guided workflow builds, 50 prompts, 7 trackers and a 30 day implementation plan into one structured resource."
       ],
       "cta": "If you want to learn by building, the complete paid AI Business Automation Blueprint is here: https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-5-5",
-      "published_ids": []
+      "published_ids": [
+        "17919205005287068"
+      ]
     },
     {
       "id": "sale26-6-1",
