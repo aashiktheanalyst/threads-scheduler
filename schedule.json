@@ -7121,14 +7121,15 @@
     {
       "id": "sale26-5-4",
       "publish_at": "2026-12-30T20:30:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "single",
       "posts": [
         "Business owners: what's harder right now, finding customers or keeping up with the work after they arrive?"
       ],
       "published_ids": [
         "18133671650301858"
-      ]
+      ],
+      "published_at": "2026-12-30T16:40:58+00:00"
     },
     {
       "id": "sale26-5-5",
@@ -7141,7 +7142,8 @@
         "Track whether you can repeat it and handle exceptions. Move to the next task only when you understand what the first one does.",
         "My full Blueprint brings 10 guided workflow builds, 50 prompts, 7 trackers and a 30 day implementation plan into one structured resource."
       ],
-      "cta": "If you want to learn by building, the complete paid AI Business Automation Blueprint is here: https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-5-5"
+      "cta": "If you want to learn by building, the complete paid AI Business Automation Blueprint is here: https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-5-5",
+      "published_ids": []
     },
     {
       "id": "sale26-6-1",
