@@ -7121,12 +7121,14 @@
     {
       "id": "sale26-5-4",
       "publish_at": "2026-12-30T20:30:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "single",
       "posts": [
         "Business owners: what's harder right now, finding customers or keeping up with the work after they arrive?"
       ],
-      "published_ids": []
+      "published_ids": [
+        "18133671650301858"
+      ]
     },
     {
       "id": "sale26-5-5",
