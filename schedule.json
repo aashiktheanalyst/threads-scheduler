@@ -7086,12 +7086,14 @@
     {
       "id": "sale26-5-2",
       "publish_at": "2026-12-30T13:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "single",
       "posts": [
         "One rule I learned from reporting: if five people send five versions of the same tracker, automating the report won't solve the underlying problem. Agree on the columns, file names and data owner first. Then automate the consolidation."
       ],
-      "published_ids": []
+      "published_ids": [
+        "18126331219951934"
+      ]
     },
     {
       "id": "sale26-5-3",
