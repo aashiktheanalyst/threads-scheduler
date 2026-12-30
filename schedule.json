@@ -7134,7 +7134,7 @@
     {
       "id": "sale26-5-5",
       "publish_at": "2026-12-30T22:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "thread",
       "posts": [
         "Automation shouldn't mean spending your weekend watching another ten tutorials. It should mean finishing one useful improvement.",
@@ -7150,7 +7150,8 @@
         "18108794606553833"
       ],
       "cta_id": "18294221209289003",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2026-12-30T16:43:06+00:00"
     },
     {
       "id": "sale26-6-1",
