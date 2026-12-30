@@ -7073,14 +7073,15 @@
     {
       "id": "sale26-5-1",
       "publish_at": "2026-12-30T09:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "single",
       "posts": [
         "Copy this prompt into ChatGPT with a fictional example first:\n\n'Ask me one question at a time about a repetitive task. Map its inputs, trigger, steps, exceptions and expected output. Suggest the simplest workflow and a test case. Do not assume facts I haven't provided.'\n\nUse the answers to plan before automating."
       ],
       "published_ids": [
         "18108690371047582"
-      ]
+      ],
+      "published_at": "2026-12-30T08:44:03+00:00"
     },
     {
       "id": "sale26-5-2",
@@ -7089,7 +7090,8 @@
       "type": "single",
       "posts": [
         "One rule I learned from reporting: if five people send five versions of the same tracker, automating the report won't solve the underlying problem. Agree on the columns, file names and data owner first. Then automate the consolidation."
-      ]
+      ],
+      "published_ids": []
     },
     {
       "id": "sale26-5-3",
