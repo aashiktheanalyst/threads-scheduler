@@ -7073,12 +7073,14 @@
     {
       "id": "sale26-5-1",
       "publish_at": "2026-12-30T09:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "single",
       "posts": [
         "Copy this prompt into ChatGPT with a fictional example first:\n\n'Ask me one question at a time about a repetitive task. Map its inputs, trigger, steps, exceptions and expected output. Suggest the simplest workflow and a test case. Do not assume facts I haven't provided.'\n\nUse the answers to plan before automating."
       ],
-      "published_ids": []
+      "published_ids": [
+        "18108690371047582"
+      ]
     },
     {
       "id": "sale26-5-2",
