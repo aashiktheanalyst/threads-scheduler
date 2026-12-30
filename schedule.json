@@ -7099,7 +7099,7 @@
     {
       "id": "sale26-5-3",
       "publish_at": "2026-12-30T18:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "thread",
       "posts": [
         "If you're manually sending the same invoice reminder over and over, try this simple design.",
@@ -7115,7 +7115,8 @@
         "17982088572180274"
       ],
       "cta_id": "18348223096262035",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2026-12-30T16:40:44+00:00"
     },
     {
       "id": "sale26-5-4",
@@ -7124,7 +7125,8 @@
       "type": "single",
       "posts": [
         "Business owners: what's harder right now, finding customers or keeping up with the work after they arrive?"
-      ]
+      ],
+      "published_ids": []
     },
     {
       "id": "sale26-5-5",
