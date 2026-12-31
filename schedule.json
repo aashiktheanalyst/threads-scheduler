@@ -7178,7 +7178,7 @@
     {
       "id": "sale26-6-3",
       "publish_at": "2026-12-31T16:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "thread",
       "posts": [
         "When I worked with reports, the hardest part wasn't creating charts. It was getting inconsistent records into a form I could trust.",
@@ -7187,7 +7187,9 @@
         "Create the summary only after these checks. A reliable answer beats a visually impressive number that nobody can explain."
       ],
       "cta": "The free Survival Sheet covers a number of Excel and SQL fundamentals if you're getting started: https://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-6-3",
-      "published_ids": []
+      "published_ids": [
+        "18499190368119498"
+      ]
     },
     {
       "id": "sale26-6-4",
