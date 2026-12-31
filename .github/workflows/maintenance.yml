@@ -10,7 +10,7 @@ on:
         description: Audit without dispatching or backing up production state
   push:
     branches: [main]
-    paths: [".github/workflows/maintenance.yml", "preventive_maintenance.py", "system_selftest.py"]
+    paths: [".github/workflows/maintenance.yml", "preventive_maintenance.py", "system_selftest.py", "conversion_selftest.py", "conversion_strategy.py", "landing_review.py"]
 permissions:
   contents: read
   actions: write

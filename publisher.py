@@ -93,6 +93,9 @@ def problems(t):
     out = []
     kind = t.get("type", "thread")
     if kind in ("single", "carousel"):
+        if t.get("auto_format")=="inline_offer":
+            from conversion_strategy import inline_valid
+            return [] if inline_valid(t) else ["invalid tagged inline paid offer"]
         texts = []
         if kind == "single":
             if len(t.get("posts", [])) != 1:
@@ -290,6 +293,8 @@ def run(dry=False):
             print(f"[dry] would publish {t['id']} ({t.get('type', 'thread')}, cta={bool(t.get('cta'))})")
             continue
         try:
+            if t.get("auto_format")=="inline_offer" and problems(t):
+                raise ValueError("Inline offer failed validation")
             if user_id is None:
                 user_id = call("GET", "me", token, {"fields": "id"})["id"]
             ids = t.setdefault("published_ids", [])
