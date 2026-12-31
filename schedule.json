@@ -7156,7 +7156,7 @@
     {
       "id": "sale26-6-1",
       "publish_at": "2026-12-31T09:00:00+05:30",
-      "status": "pending",
+      "status": "missed",
       "type": "single",
       "posts": [
         "Your first Excel portfolio project in 2027 can start with three questions:\n\nWhich product sells most?\nWhich month performed best?\nWhich product has the lowest profit margin?\n\nMake a table, answer the questions, verify the totals and explain the findings. That's the project."
@@ -7186,7 +7186,8 @@
         "Decide what one row represents before counting employees. Separate headcount from attendance records.",
         "Create the summary only after these checks. A reliable answer beats a visually impressive number that nobody can explain."
       ],
-      "cta": "The free Survival Sheet covers a number of Excel and SQL fundamentals if you're getting started: https://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-6-3"
+      "cta": "The free Survival Sheet covers a number of Excel and SQL fundamentals if you're getting started: https://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-6-3",
+      "published_ids": []
     },
     {
       "id": "sale26-6-4",
