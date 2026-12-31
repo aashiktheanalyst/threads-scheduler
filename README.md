@@ -1,6 +1,6 @@
 # Free Threads scheduler
 
-See [conversion automation and optional attribution input](CONVERSION.md) for the current sales-focused experiment design and its data limitations.
+See [conversion automation and optional attribution input](CONVERSION.md) for the current sales-focused experiment design and its data limitations. See [safe publishing recovery](RECOVERY.md) for automatic delayed-publisher handling.
 
 > **Current system (December 2026):** Automatic token renewal, weekly optimization, content-bank replenishment, private analytics, workflow recovery, and preventive maintenance are installed. The older initial setup and manual token-refresh guidance below is historical, not a routine requirement. For safe troubleshooting with Codex on a local computer, read [AGENTS.md](AGENTS.md). Never paste credentials into chat or replay a potentially published post.
 
