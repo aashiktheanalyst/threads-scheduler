@@ -7204,12 +7204,13 @@
       "type": "single",
       "posts": [
         "If you're planning to improve your Excel skills next year, what's your actual goal: a new job, better performance at work, or building a freelance skill?"
-      ]
+      ],
+      "published_ids": []
     },
     {
       "id": "sale26-6-5",
       "publish_at": "2026-12-31T19:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "thread",
       "posts": [
         "If you want to become better at Excel next year, don't make your goal 'finish a course'. Make it 'solve a business problem without help'.",
@@ -7225,7 +7226,8 @@
         "18087552485372251"
       ],
       "cta_id": "18066288194546380",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2026-12-31T18:11:10+00:00"
     },
     {
       "id": "sale26-7-1",
