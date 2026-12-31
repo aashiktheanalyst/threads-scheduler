@@ -7178,7 +7178,7 @@
     {
       "id": "sale26-6-3",
       "publish_at": "2026-12-31T16:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "thread",
       "posts": [
         "When I worked with reports, the hardest part wasn't creating charts. It was getting inconsistent records into a form I could trust.",
@@ -7194,7 +7194,8 @@
         "18115272134630789"
       ],
       "cta_id": "17928617211225409",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2026-12-31T10:35:38+00:00"
     },
     {
       "id": "sale26-6-4",
