@@ -7200,12 +7200,14 @@
     {
       "id": "sale26-6-4",
       "publish_at": "2026-12-31T22:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "single",
       "posts": [
         "If you're planning to improve your Excel skills next year, what's your actual goal: a new job, better performance at work, or building a freelance skill?"
       ],
-      "published_ids": []
+      "published_ids": [
+        "18051256730834142"
+      ]
     },
     {
       "id": "sale26-6-5",
