@@ -7165,12 +7165,14 @@
     {
       "id": "sale26-6-2",
       "publish_at": "2026-12-31T13:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "single",
       "posts": [
         "Never tell an interviewer you know every Excel formula. Nobody needs that. Explain how you choose the right formula, check the output and fix errors. Demonstrate it using a project you actually completed."
       ],
-      "published_ids": []
+      "published_ids": [
+        "18256931470311737"
+      ]
     },
     {
       "id": "sale26-6-3",
