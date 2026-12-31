@@ -42,15 +42,28 @@ def coverage(schedule,today):
 def reserve(bank,schedule):
     import replenish_content as rc
     return rc.deficits(bank,schedule,False)
-def public_link(url):
-    # Only unauthenticated requests for public product pages; no purchase or dashboard.
+def public_page(url, key=None):
+    # Same unauthenticated request as the existing availability check. Never
+    # follow purchase links, log content or send account credentials.
     try:
         with urlopen(Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; ProductLinkHealth/1.0)"}),timeout=15) as res:
             h=urlparse(res.geturl()).hostname or ""
-            return "reachable" if res.status==200 and (h=="gumroad.com" or h.endswith(".gumroad.com")) else "unverified"
+            status="reachable" if res.status==200 and (h=="gumroad.com" or h.endswith(".gumroad.com")) else "unverified"
+            review={"status":"html_unverified"}
+            if key and status=="reachable":
+                from landing_review import summarize
+                try:
+                    data=res.read(524289)
+                    if len(data)<=524288:
+                        review=summarize(data.decode("utf-8",errors="replace"),key)
+                    else: review={"status":"html_size_limit"}
+                except Exception: pass
+            return status,review
     except HTTPError as e:
-        return "not_found" if e.code in (404,410) else "unverified"
-    except Exception: return "unverified"
+        return ("not_found" if e.code in (404,410) else "unverified"),{"status":"html_unverified"}
+    except Exception: return "unverified",{"status":"html_unverified"}
+def public_link(url):
+    return public_page(url)[0]
 def dispatch(st,name,inputs):
     wf=api(SRC,"/actions/workflows/"+name,st)
     if wf.get("state")!="active": return "disabled"
@@ -76,7 +89,9 @@ def main():
     journal=read(SRC,"publish-journal.json",st,True) or {}
     full,gaps,last=coverage(schedule,today)
     need=reserve(bank,schedule)
-    links={k:public_link(v) for k,v in LINKS.items()}
+    page_checks={k:public_page(v,k) for k,v in LINKS.items()}
+    links={k:v[0] for k,v in page_checks.items()}
+    landing_review={k:v[1] for k,v in page_checks.items()}
     streak={k:(prior.get("link_failure_streak",{}).get(k,0)+1 if v=="not_found" else 0) for k,v in links.items()}
     incidents=[]
     if any(n>=2 for n in streak.values()): incidents.append("confirmed_public_product_link_unavailable")
@@ -112,7 +127,7 @@ def main():
         if row["attempts"]>=2: incidents.append("coverage_recovery_exhausted_"+name)
     report={"checked_at":NOW.isoformat(),"dry_run":dry,"full_days_next_seven":full,"underfilled_dates":gaps,
             "last_pending_date":last.isoformat(),"reserve_deficit":need,"public_link_status":links,
-            "link_failure_streak":streak,"dependency_status":deps,"journal_held_count":len(journal),
+            "link_failure_streak":streak,"public_landing_page_review":landing_review,"dependency_status":deps,"journal_held_count":len(journal),
             "schedule_bytes":schedule_bytes,"archive_month":today.strftime("%Y-%m") if not dry else prior.get("archive_month"),
             "backup_sha256":backup["sha256"],"recovery":recovery,"incidents":incidents}
     path="health/maintenance-preview.json" if dry else "health/maintenance.json"

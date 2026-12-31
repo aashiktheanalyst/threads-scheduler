@@ -43,5 +43,7 @@ def main():
     with patch.object(m,"urlopen",side_effect=HTTPError("https://example.invalid",429,"rate limit",{},None)):
         assert m.public_link(m.LINKS["ai_free"])=="unverified"
     assert all(isinstance(x,int) and x>=0 for x in r.deficits(bank,schedule,False).values())
+    import conversion_selftest
+    conversion_selftest.test()
     print("Offline regression passed: scheduling, broken link fallback, experiments, duplicate guard, recovery concurrency, link classification, content reserve.")
 if __name__=="__main__": main()

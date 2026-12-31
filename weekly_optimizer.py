@@ -18,18 +18,9 @@ SRC = "aashiktheanalyst/threads-scheduler"
 DST = "aashiktheanalyst/threads-sales-analytics"
 GH = "https://api.github.com"
 TZ = dt.timezone(dt.timedelta(hours=5, minutes=30))
-LINKS = {
-    ("ai", "free"): "https://aashik22.gumroad.com/l/AutomationBlueprintFree",
-    ("ai", "paid"): "https://aashik22.gumroad.com/l/AIAutomationBlueprint",
-    ("excel", "free"): "https://aashik22.gumroad.com/l/exceldataanalystsurvivalsheet",
-    ("excel", "paid"): "https://aashik22.gumroad.com/l/DataanalystStarterKit",
-}
-CTA = {
-    ("ai", "free"): "If you want a structured place to start learning business automation, I put together a Quick Start resource. It's completely free to start. ",
-    ("ai", "paid"): "Want to go from individual tasks to structured workflows? The full AI Business Automation Blueprint brings the guided builds, prompts and trackers together. ",
-    ("excel", "free"): "If you're learning Excel and SQL, my 9-page Data Analyst Survival Sheet is completely free to start. ",
-    ("excel", "paid"): "If you want to practise on real business-style exercises, the Excel & Data Analyst Starter Kit includes formula practice, SQL exercises and portfolio projects. ",
-}
+import conversion_strategy as conversion
+from conversion_strategy import LINKS
+import publisher
 KEYWORDS = {
     "finance": r"\binvoice|payment|overdue|expense|cash flow|budget",
     "email": r"\bemail|inbox|customer reply|message",
@@ -126,7 +117,7 @@ def product_mix(sales, today):
         end = dt.date.fromisoformat(sales["period_end"])
     except (KeyError, ValueError, TypeError):
         return base
-    if not (0 <= (today - end).days <= 8 and (end - start).days == 6):
+    if not (1 <= (today - end).days <= 8 and (end - start).days == 6):
         return base
     values = {}
     for product in ("ai", "excel"):
@@ -146,7 +137,7 @@ def product_mix(sales, today):
         return 1, "ai_attributed_conversion_test"
     return 2, "baseline_no_clear_conversion_winner"
 
-def plan(schedule, bank, report, sales, now, dry, blocked_links=()):
+def plan(schedule, bank, report, sales, now, dry, blocked_links=(), snapshots=None):
     today = now.astimezone(TZ).date()
     old = schedule["threads"]
     if not isinstance(old, list) or len({x["id"] for x in old}) != len(old):
@@ -157,14 +148,20 @@ def plan(schedule, bank, report, sales, now, dry, blocked_links=()):
     latest = max((d.astimezone(TZ).date() for d in dates), default=today-dt.timedelta(days=1))
     pending_dates = collections.Counter(d.astimezone(TZ).date() for x,d in zip(old,dates) if x.get("status") in ("pending","partial"))
     if not dry and all(pending_dates[today+dt.timedelta(days=i)] >= 5 for i in range(1,7)):
-        return [], {"status":"coverage_already_sufficient"}
+        return [], {"status":"coverage_already_sufficient","commercial_strategy":conversion.decision(sales,snapshots,schedule,report,now)}
     earliest = today if now.astimezone(TZ).time() < dt.time(8,45) else today + dt.timedelta(days=1)
     start = max(latest + dt.timedelta(days=1), earliest)
     if not dry and start > today + dt.timedelta(days=7):
-        return [], {"status":"future_schedule_already_exists"}
+        return [], {"status":"future_schedule_already_exists","commercial_strategy":conversion.decision(sales,snapshots,schedule,report,now)}
     scores, insight_status = performance(report, schedule, now)
     excel_per_kind, sales_decision = product_mix(sales, today)
     preferred=experiment_preference(report,schedule,now)
+    commercial=conversion.decision(sales,snapshots,schedule,report,now)
+    arms=collections.Counter(x.get("auto_product") for x in old
+                             if x.get("auto_format") in ("inline_offer","thread_reply") and x.get("auto_offer")=="paid")
+    angle_counts=collections.Counter((x.get("auto_product"),x.get("auto_offer")) for x in old if x.get("auto_angle"))
+    format_counts=collections.Counter()
+    angle_summary=collections.Counter()
     # Each day has one free and one contextual paid CTA. Space Excel offers
     # across the week; cap its shift to two additional long-form posts.
     free_excel = {1,4} if excel_per_kind == 2 else ({2} if excel_per_kind == 1 else {0,2,5})
@@ -240,20 +237,43 @@ def plan(schedule, bank, report, sales, now, dry, blocked_links=()):
                     "type":"thread" if kind=="long" else "single","posts":posts,
                     "auto_lesson":lesson["id"],"auto_kind":actual_kind,"auto_theme":lesson["theme"],"auto_product":product,"auto_experiment":experiment,"auto_offer":offer}
             if offer:
-                utm = urlencode({"utm_source":"threads","utm_medium":"organic_social","utm_campaign":f"weekly_{start:%Y%m%d}","utm_content":entry_id})
+                n=angle_counts[product,offer]
+                # Extra commercial experimentation during low-data / zero-sale
+                # weeks. Keep helpful education and a free entry point.
+                if offer=="paid" and commercial["mode"]=="zero_sales_conversion_test":
+                    angle_sequence=("comparison","objection","demonstration","comparison","objection","demonstration","practice")
+                elif offer=="paid" and commercial["mode"] in ("exploratory_missing_attribution","insufficient_paid_clicks"):
+                    angle_sequence=("objection","demonstration","comparison","practice","comparison","demonstration")
+                else: angle_sequence=conversion.ANGLES
+                angle=angle_sequence[n % len(angle_sequence)]
+                angle_counts[product,offer]+=1
+                item["auto_angle"]=angle
+                angle_summary[angle]+=1
+                item["auto_format"]="thread_reply"
+                copy_text=conversion.cta_text(product,offer,lesson["theme"],angle)
+                url=conversion.url_for(product,offer,entry_id,start)
+                item["cta_fallback"]="Explore the resource through my profile if a useful next step for you."
                 if product+"_"+offer in blocked_links:
-                    item["cta"] = "Save this practical checklist and test one step in your own work."
+                    item["cta"]="Save this practical checklist and test one step in your own work."
+                    item["auto_format"]="no_link"
                 else:
-                    item["cta"] = CTA[(product,offer)] + LINKS[(product,offer)] + "?" + utm
-                item["cta_fallback"] = "Explore the resource through my profile if a useful next step for you."
-                if len(item["cta"])>500 or len(posts)<5:
-                    raise ValueError("Long thread/CTA validation failed.")
+                    item["cta"]=copy_text+" "+url
+                    if offer=="paid":
+                        arm=conversion.select_arm(product,arms[product],commercial["preferred_paid_format"])
+                        arms[product]+=1
+                        if arm=="inline_offer":
+                            candidate=conversion.render_inline(item,lesson,copy_text,url)
+                            if candidate is not None: item=candidate
+                format_counts[offer+":"+item["auto_format"]]+=1
+            if publisher.problems(item):
+                raise ValueError("New post fails writing or link safety validation.")
             new.append(item)
     if len(new)!=35:
         raise ValueError("Expected five posts per day for seven days.")
     return new, {"status":"planned","start_date":str(start),"end_date":str(start+dt.timedelta(days=6)),
                  "new_posts":len(new),"sales_decision":sales_decision,"insight_status":insight_status,
-                 "topic_scores":scores,"product_post_counts":dict(count_product),"theme_counts":dict(count_theme),"experiment":"time_and_offer_order; engagement weighted theme selection; no inferred sales","preferred_variant":preferred,
+                 "topic_scores":scores,"product_post_counts":dict(count_product),"theme_counts":dict(count_theme),"experiment":"time_and_offer_order; contextual commercial angles; paid inline vs reply format/placement; no inferred sales","preferred_variant":preferred,
+                 "commercial_strategy":commercial,"offer_format_counts":dict(format_counts),"angle_counts":dict(angle_summary),
                  "remaining_long_lessons":{p:sum(l["product"]==p and (l["id"],"long") not in used for l in lessons) for p in ("ai","excel")}}
 
 def request(path, token, method="GET", payload=None, accept="application/vnd.github+json"):
@@ -298,6 +318,10 @@ def main():
     now=dt.datetime.now(dt.timezone.utc)
     report,_=get_file(DST,"reports/latest.json",private,optional=True)
     sales,_=get_file(DST,"sales/latest.json",private,optional=True)
+    try:
+        snapshots,_=get_file(DST,"sales/link-snapshots.json",private,optional=True)
+    except json.JSONDecodeError:
+        snapshots=None  # malformed optional user input must not stop scheduling
     maintenance,_=get_file(DST,"health/maintenance.json",private,optional=True)
     blocked_links={k for k,v in (maintenance or {}).get("link_failure_streak",{}).items() if v>=2}
     bank=json.loads(Path("weekly-content-bank.json").read_text(encoding="utf-8"))
@@ -306,7 +330,7 @@ def main():
     schedule,sha=get_file(SRC,"schedule.json",source)
     before=copy.deepcopy(schedule)
     try:
-        new,summary=plan(schedule,bank,report,sales,now,dry,blocked_links)
+        new,summary=plan(schedule,bank,report,sales,now,dry,blocked_links,snapshots)
     except ValueError:
         summary={"status":"planning_blocked","reason":"Fresh content bank or schedule validation needs review."}
         new=[]

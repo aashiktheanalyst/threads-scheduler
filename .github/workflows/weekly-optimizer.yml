@@ -11,7 +11,7 @@ on:
         default: true
   push:
     branches: [main]
-    paths: [".github/workflows/weekly-optimizer.yml", "weekly_optimizer.py"]
+    paths: [".github/workflows/weekly-optimizer.yml", "weekly_optimizer.py", "conversion_strategy.py", "publisher.py", "system_selftest.py", "conversion_selftest.py", "landing_review.py"]
 permissions:
   contents: write
 concurrency:
@@ -26,6 +26,8 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
+      - name: Test offline before any production planning
+        run: python system_selftest.py
       - name: Generate restricted reporting repository token
         id: report-token
         uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
