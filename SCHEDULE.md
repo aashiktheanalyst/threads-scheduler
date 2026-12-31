@@ -2,14 +2,13 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**10 missed, 45 pending, 368 published**
+**10 missed, 44 pending, 369 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
 | Thu 31 Dec 09:00 | sale26-6-1 | single | pending | Your first Excel portfolio project in 2027 can start with three questi | none |
-| Thu 31 Dec 13:00 | sale26-6-2 | single | pending | Never tell an interviewer you know every Excel formula. Nobody needs t | none |
 | Thu 31 Dec 16:00 | sale26-6-3 | thread | pending | When I worked with reports, the hardest part wasn't creating charts. I | link (live) |
 | Thu 31 Dec 19:00 | sale26-6-5 | thread | pending | If you want to become better at Excel next year, don't make your goal  | link (live) |
 | Thu 31 Dec 22:00 | sale26-6-4 | single | pending | If you're planning to improve your Excel skills next year, what's your | none |
@@ -58,6 +57,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Thu 31 Dec 13:00 | sale26-6-2 | single | published | Never tell an interviewer you know every Excel formula. Nobody needs t | none |
 | Wed 30 Dec 22:00 | sale26-5-5 | thread | published | Automation shouldn't mean spending your weekend watching another ten t | link (live) |
 | Wed 30 Dec 20:30 | sale26-5-4 | single | published | Business owners: what's harder right now, finding customers or keeping | none |
 | Wed 30 Dec 18:00 | sale26-5-3 | thread | published | If you're manually sending the same invoice reminder over and over, tr | link (live) |
