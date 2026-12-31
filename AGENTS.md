@@ -16,7 +16,7 @@ Maintain this autonomous Threads marketing system on free standard public GitHub
 - `.github/workflows/threads-analytics.yml`: read-only Threads insights, private reporting.
 - `weekly_optimizer.py`, `.github/workflows/weekly-optimizer.yml`: append-only weekly planner, dry-run by default for manual dispatch, measured engagement experiments; paid sales evidence only when provided and attributed by the owner.
 - `replenish_content.py`, `weekly-content-bank.json`, `content-scenario-cards.json`: free local model and grounded fallback, validated append-only educational content.
-- `workflow_watchdog.py`, `.github/workflows/watchdog.yml`: bounded recovery attempts and failure escalation.
+- `workflow_watchdog.py`, `.github/workflows/watchdog.yml`: bounded recovery attempts and failure escalation. Fresh delayed-publisher recovery is permitted only via the guarded `recovery_only` dispatch path (see [RECOVERY.md](RECOVERY.md)); no historical run replays or uncertain checkpoints.
 - `preventive_maintenance.py`, `.github/workflows/maintenance.yml`: coverage, reserves, public link health, dependency checks, private backups.
 - `system_selftest.py`: offline regression suite. The README's original setup instructions may predate the automated renewal and recovery safeguards.
 

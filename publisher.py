@@ -256,15 +256,26 @@ def publish_carousel(user_id, token, images, caption):
 
 
 # ---------- commands ----------
-def run(dry=False):
+def run(dry=False, recovery_only=False):
     d = load()
     now = datetime.now(timezone.utc)
-    held = journal() if DURABLE and not dry else {}
-    due = sorted(
+    held = journal() if DURABLE and not dry and not recovery_only else {}
+    due = [] if recovery_only else sorted(
         (t for t in d["threads"] if t["id"] not in held
          if t["status"] in ("pending", "partial") and parse_ts(t["publish_at"]) <= now),
         key=lambda t: t["publish_at"],
     )
+    if recovery_only:
+        from publisher_recovery import recovery_candidates
+        if not DURABLE and not dry:
+            print("Recovery requires durable duplicate protection.",file=sys.stderr)
+            return 1
+        try: current_journal=journal() if JOURNAL.exists() else None
+        except (ValueError,OSError): current_journal=None
+        reason,due=recovery_candidates(d,current_journal,now,MAX_LATE_HOURS)
+        if reason!="eligible":
+            print("Recovery safely deferred: "+reason)
+            return 0 if reason=="no_eligible_overdue_posts" else 1
     if not due:
         print("nothing due")
         return 0
@@ -274,6 +285,17 @@ def run(dry=False):
         return 1
     user_id, failed = None, False
     for t in due[:MAX_PER_RUN]:
+        if recovery_only:
+            # Re-check inside the serialized publisher, immediately before
+            # each new post. A queued run may execute much later than dispatch.
+            try: current_journal=journal() if JOURNAL.exists() else None
+            except (ValueError,OSError): current_journal=None
+            current_reason,eligible=recovery_candidates(d,current_journal,datetime.now(timezone.utc),MAX_LATE_HOURS)
+            if current_reason not in ("eligible","no_eligible_overdue_posts"):
+                print("Recovery safely stopped: "+current_reason)
+                return 1
+            if not any(x["id"]==t["id"] for x in eligible):
+                continue
         if DURABLE and t["id"] in journal() and not dry:
             print("Publication held for duplicate protection.", file=sys.stderr)
             failed = True
@@ -473,7 +495,7 @@ if __name__ == "__main__":
     elif cmd == "status":
         sys.exit(status())
     elif cmd == "run":
-        sys.exit(run(dry="--dry" in args))
+        sys.exit(run(dry="--dry" in args, recovery_only="--recover-pending" in args or os.environ.get("RECOVERY_ONLY")=="true"))
     elif cmd == "refresh":
         sys.exit(refresh())
     else:

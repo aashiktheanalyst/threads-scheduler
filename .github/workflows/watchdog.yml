@@ -10,7 +10,7 @@ on:
         default: true
   push:
     branches: [main]
-    paths: [".github/workflows/watchdog.yml", "workflow_watchdog.py"]
+    paths: [".github/workflows/watchdog.yml", "workflow_watchdog.py", "publisher_recovery.py", "recovery_selftest.py", "publisher.py", ".github/workflows/publish.yml"]
 permissions:
   contents: read
   actions: write
@@ -26,6 +26,8 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+      - name: Verify recovery safety offline
+        run: python recovery_selftest.py
       - name: Create restricted private reporting token
         id: report-token
         uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e

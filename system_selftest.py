@@ -45,5 +45,7 @@ def main():
     assert all(isinstance(x,int) and x>=0 for x in r.deficits(bank,schedule,False).values())
     import conversion_selftest
     conversion_selftest.test()
+    import recovery_selftest
+    recovery_selftest.test()
     print("Offline regression passed: scheduling, broken link fallback, experiments, duplicate guard, recovery concurrency, link classification, content reserve.")
 if __name__=="__main__": main()

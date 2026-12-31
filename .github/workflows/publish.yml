@@ -5,6 +5,11 @@ on:
     # Every 10 min for the slot hour and two hours after. GitHub delays or drops some scheduled runs, so the extra triggers are a buffer.
     - cron: "*/10 0-1,3-18,21-23 * * *"
   workflow_dispatch:
+    inputs:
+      recovery_only:
+        description: Recover only untouched overdue pending posts with durable guards
+        type: boolean
+        default: false
 
 concurrency: publish
 
@@ -29,6 +34,7 @@ jobs:
         run: python publisher.py run
         env:
           DURABLE_PUBLISH: "1"
+          RECOVERY_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.recovery_only }}
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
       - name: Refresh schedule view
         if: always()
