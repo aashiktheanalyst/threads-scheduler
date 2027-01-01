@@ -7248,14 +7248,15 @@
     {
       "id": "sale26-7-2",
       "publish_at": "2027-01-01T13:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "single",
       "posts": [
         "A useful AI workflow has four parts: a clear task, reliable inputs, a rule for what should happen and a way to check the output. Remove any one of those and you can end up with more work than you started with."
       ],
       "published_ids": [
         "17927973594464887"
-      ]
+      ],
+      "published_at": "2027-01-01T12:42:39+00:00"
     },
     {
       "id": "sale26-7-3",
@@ -7268,7 +7269,8 @@
         "If you can follow the first exercise and want to practise more business use cases, the full Blueprint expands that learning path.",
         "If you don't have a repetitive task to improve yet, don't buy anything just because AI is popular. Find the problem first."
       ],
-      "cta": "Start completely free here: https://aashik22.gumroad.com/l/AutomationBlueprintFree?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-7-3"
+      "cta": "Start completely free here: https://aashik22.gumroad.com/l/AutomationBlueprintFree?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-7-3",
+      "published_ids": []
     },
     {
       "id": "sale26-7-4",
