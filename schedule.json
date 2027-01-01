@@ -7235,12 +7235,14 @@
     {
       "id": "sale26-7-1",
       "publish_at": "2027-01-01T09:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "single",
       "posts": [
         "Before you set a productivity goal for 2027, look at one task you did repeatedly in 2026.\n\nWrite down what starts it, what steps you take and what a good result looks like.\n\nIf the steps are predictable, that is your first automation candidate."
       ],
-      "published_ids": []
+      "published_ids": [
+        "18227373598346604"
+      ]
     },
     {
       "id": "sale26-7-2",
