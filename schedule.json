@@ -7261,7 +7261,7 @@
     {
       "id": "sale26-7-3",
       "publish_at": "2027-01-01T18:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "thread",
       "posts": [
         "My free AI automation guide and the paid Blueprint have different purposes. Here's how to decide which makes sense for you.",
@@ -7270,7 +7270,9 @@
         "If you don't have a repetitive task to improve yet, don't buy anything just because AI is popular. Find the problem first."
       ],
       "cta": "Start completely free here: https://aashik22.gumroad.com/l/AutomationBlueprintFree?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-7-3",
-      "published_ids": []
+      "published_ids": [
+        "18126650206980006"
+      ]
     },
     {
       "id": "sale26-7-4",
