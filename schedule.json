@@ -7296,7 +7296,7 @@
     {
       "id": "sale26-7-5",
       "publish_at": "2027-01-01T22:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "thread",
       "posts": [
         "If you're tired of going into each new year with the same repetitive work, choose one system to build this month.",
@@ -7305,7 +7305,9 @@
         "The paid AI Business Automation Blueprint gives you a structured 15 module learning path, 10 guided workflow builds, 50 prompts, 7 business trackers and a 30 day implementation tracker."
       ],
       "cta": "If you want a clear place to begin building, explore the full Blueprint and decide whether it fits your work: https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=dec26_sales&utm_content=sale26-7-5",
-      "published_ids": []
+      "published_ids": [
+        "18667617034051972"
+      ]
     },
     {
       "id": "auto-20270102-0900",
