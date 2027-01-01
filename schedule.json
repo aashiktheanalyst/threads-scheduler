@@ -7283,12 +7283,14 @@
     {
       "id": "sale26-7-4",
       "publish_at": "2027-01-01T20:30:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "single",
       "posts": [
         "What's one process you'd like to have working better by the end of January? Be specific. Not 'use AI', but what would you actually want to finish faster?"
       ],
-      "published_ids": []
+      "published_ids": [
+        "17872051164679097"
+      ]
     },
     {
       "id": "sale26-7-5",
