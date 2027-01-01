@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**11 missed, 40 pending, 372 published**
+**11 missed, 39 pending, 373 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 01 Jan 09:00 | sale26-7-1 | single | pending | Before you set a productivity goal for 2027, look at one task you did  | none |
 | Fri 01 Jan 13:00 | sale26-7-2 | single | pending | A useful AI workflow has four parts: a clear task, reliable inputs, a  | none |
 | Fri 01 Jan 18:00 | sale26-7-3 | thread | pending | My free AI automation guide and the paid Blueprint have different purp | link (live) |
 | Fri 01 Jan 20:30 | sale26-7-4 | single | pending | What's one process you'd like to have working better by the end of Jan | none |
@@ -53,6 +52,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 01 Jan 09:00 | sale26-7-1 | single | published | Before you set a productivity goal for 2027, look at one task you did  | none |
 | Thu 31 Dec 22:00 | sale26-6-4 | single | published | If you're planning to improve your Excel skills next year, what's your | none |
 | Thu 31 Dec 19:00 | sale26-6-5 | thread | published | If you want to become better at Excel next year, don't make your goal  | link (live) |
 | Thu 31 Dec 16:00 | sale26-6-3 | thread | published | When I worked with reports, the hardest part wasn't creating charts. I | link (live) |
