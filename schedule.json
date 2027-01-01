@@ -7296,7 +7296,7 @@
     {
       "id": "sale26-7-5",
       "publish_at": "2027-01-01T22:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "thread",
       "posts": [
         "If you're tired of going into each new year with the same repetitive work, choose one system to build this month.",
@@ -7312,7 +7312,8 @@
         "18180589483475229"
       ],
       "cta_id": "18152517223576017",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2027-01-01T20:36:14+00:00"
     },
     {
       "id": "auto-20270102-0900",

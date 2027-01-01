@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**11 missed, 36 pending, 376 published**
+**11 missed, 35 pending, 377 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Fri 01 Jan 22:00 | sale26-7-5 | thread | pending | If you're tired of going into each new year with the same repetitive w | link (live) |
 | Sat 02 Jan 09:00 | auto-20270102-0900 | single | pending | Group recent messages into inquiries, updates, invoices and exceptions | none |
 | Sat 02 Jan 13:00 | auto-20270102-1300 | single | pending | How do you remember who needs a follow-up tomorrow? | none |
 | Sat 02 Jan 18:30 | auto-20270102-1830 | thread | pending | An invoice system should tell you what needs attention without you ope | link (live) |
@@ -49,6 +48,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Fri 01 Jan 22:00 | sale26-7-5 | thread | published | If you're tired of going into each new year with the same repetitive w | link (live) |
 | Fri 01 Jan 20:30 | sale26-7-4 | single | published | What's one process you'd like to have working better by the end of Jan | none |
 | Fri 01 Jan 18:00 | sale26-7-3 | thread | published | My free AI automation guide and the paid Blueprint have different purp | link (live) |
 | Fri 01 Jan 13:00 | sale26-7-2 | single | published | A useful AI workflow has four parts: a clear task, reliable inputs, a  | none |
