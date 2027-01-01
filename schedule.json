@@ -7261,7 +7261,7 @@
     {
       "id": "sale26-7-3",
       "publish_at": "2027-01-01T18:00:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "thread",
       "posts": [
         "My free AI automation guide and the paid Blueprint have different purposes. Here's how to decide which makes sense for you.",
@@ -7277,7 +7277,8 @@
         "18185137099434975"
       ],
       "cta_id": "17971265948980708",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2027-01-01T12:44:51+00:00"
     },
     {
       "id": "sale26-7-4",
