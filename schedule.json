@@ -7337,7 +7337,7 @@
     {
       "id": "auto-20270102-1300",
       "publish_at": "2027-01-02T13:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "single",
       "posts": [
         "How do you remember who needs a follow-up tomorrow?"
@@ -7348,7 +7348,9 @@
       "auto_product": "ai",
       "auto_experiment": 1,
       "auto_offer": null,
-      "published_ids": []
+      "published_ids": [
+        "18093769790301122"
+      ]
     },
     {
       "id": "auto-20270102-1830",
