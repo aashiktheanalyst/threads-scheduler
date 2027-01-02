@@ -7356,7 +7356,7 @@
     {
       "id": "auto-20270102-1830",
       "publish_at": "2027-01-02T18:30:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "thread",
       "posts": [
         "An invoice system should tell you what needs attention without you opening ten files.",
@@ -7373,7 +7373,9 @@
       "auto_offer": "paid",
       "cta": "Want to go from individual tasks to structured workflows? The full AI Business Automation Blueprint brings the guided builds, prompts and trackers together. https://aashik22.gumroad.com/l/AIAutomationBlueprint?utm_source=threads&utm_medium=organic_social&utm_campaign=weekly_20270102&utm_content=auto-20270102-1830",
       "cta_fallback": "Explore the resource through my profile if a useful next step for you.",
-      "published_ids": []
+      "published_ids": [
+        "18166803001502862"
+      ]
     },
     {
       "id": "auto-20270102-2100",
