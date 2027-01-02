@@ -2,13 +2,12 @@
 
 Updated automatically after every run. Times are Colombo (UTC+05:30).
 
-**11 missed, 34 pending, 378 published**
+**11 missed, 33 pending, 379 published**
 
 ## Upcoming
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
-| Sat 02 Jan 13:00 | auto-20270102-1300 | single | pending | How do you remember who needs a follow-up tomorrow? | none |
 | Sat 02 Jan 18:30 | auto-20270102-1830 | thread | pending | An invoice system should tell you what needs attention without you ope | link (live) |
 | Sat 02 Jan 21:00 | auto-20270102-2100 | single | pending | Convert the source range to a table with one header row and one record | none |
 | Sat 02 Jan 22:30 | auto-20270102-2230 | thread | pending | The first thing to automate isn't the task. It's the decision about wh | link (live) |
@@ -47,6 +46,7 @@ Updated automatically after every run. Times are Colombo (UTC+05:30).
 
 | When | ID | Type | Status | Hook | Follow-up |
 |---|---|---|---|---|---|
+| Sat 02 Jan 13:00 | auto-20270102-1300 | single | published | How do you remember who needs a follow-up tomorrow? | none |
 | Sat 02 Jan 09:00 | auto-20270102-0900 | single | published | Group recent messages into inquiries, updates, invoices and exceptions | none |
 | Fri 01 Jan 22:00 | sale26-7-5 | thread | published | If you're tired of going into each new year with the same repetitive w | link (live) |
 | Fri 01 Jan 20:30 | sale26-7-4 | single | published | What's one process you'd like to have working better by the end of Jan | none |
