@@ -7328,7 +7328,8 @@
       "auto_theme": "email",
       "auto_product": "ai",
       "auto_experiment": 1,
-      "auto_offer": null
+      "auto_offer": null,
+      "published_ids": []
     },
     {
       "id": "auto-20270102-1300",
