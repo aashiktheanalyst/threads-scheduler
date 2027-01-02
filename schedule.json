@@ -7387,7 +7387,7 @@
     {
       "id": "auto-20270102-2100",
       "publish_at": "2027-01-02T21:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "single",
       "posts": [
         "Convert the source range to a table with one header row and one record per row.\n\nTrim extra spaces and check data types, especially dates and numbers stored as text.\n\nKeep the raw data unchanged and document the cleaned result before analysis."
@@ -7398,7 +7398,9 @@
       "auto_product": "excel",
       "auto_experiment": 1,
       "auto_offer": null,
-      "published_ids": []
+      "published_ids": [
+        "18066858062535665"
+      ]
     },
     {
       "id": "auto-20270102-2230",
