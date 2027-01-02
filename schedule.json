@@ -7356,7 +7356,7 @@
     {
       "id": "auto-20270102-1830",
       "publish_at": "2027-01-02T18:30:00+05:30",
-      "status": "partial",
+      "status": "published",
       "type": "thread",
       "posts": [
         "An invoice system should tell you what needs attention without you opening ten files.",
@@ -7381,7 +7381,8 @@
         "18143143481502188"
       ],
       "cta_id": "17928418128455397",
-      "cta_used": "link"
+      "cta_used": "link",
+      "published_at": "2027-01-02T15:53:44+00:00"
     },
     {
       "id": "auto-20270102-2100",
@@ -7396,7 +7397,8 @@
       "auto_theme": "cleaning",
       "auto_product": "excel",
       "auto_experiment": 1,
-      "auto_offer": null
+      "auto_offer": null,
+      "published_ids": []
     },
     {
       "id": "auto-20270102-2230",
