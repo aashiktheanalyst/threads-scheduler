@@ -7318,7 +7318,7 @@
     {
       "id": "auto-20270102-0900",
       "publish_at": "2027-01-02T09:00:00+05:30",
-      "status": "pending",
+      "status": "partial",
       "type": "single",
       "posts": [
         "Group recent messages into inquiries, updates, invoices and exceptions before choosing what to automate.\n\nDraft a short response template for each repeated category. Keep names and commitments editable.\n\nReview the draft and record the request status in a tracker so replies don't disappear into the inbox."
@@ -7329,7 +7329,9 @@
       "auto_product": "ai",
       "auto_experiment": 1,
       "auto_offer": null,
-      "published_ids": []
+      "published_ids": [
+        "18040790186885796"
+      ]
     },
     {
       "id": "auto-20270102-1300",
